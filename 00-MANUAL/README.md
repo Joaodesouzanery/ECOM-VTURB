@@ -10,6 +10,10 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 4 | [04-custos-e-prazos.md](04-custos-e-prazos.md) | **Quanto custa e quanto tempo leva para iniciar** (3 cenários) |
 | 5 | [05-formulas-e-metricas.md](05-formulas-e-metricas.md) | Fórmulas, metas numéricas e glossário |
 | 6 | [06-riscos-e-contradicoes.md](06-riscos-e-contradicoes.md) | Práticas arriscadas, contradições entre fontes e lacunas |
+| 7 | [07-produtos.md](07-produtos.md) | **Como achar, escolher e validar produto/nicho** (4 fontes, gap, commodity, Moscow, seleção de 6, preço) |
+| 8 | [08-fornecedores-e-operacao.md](08-fornecedores-e-operacao.md) | **Fornecedores, cotação (mensagens prontas), pedidos, frete, reembolso e suporte** |
+| 9 | [09-criativos-copy-e-video.md](09-criativos-copy-e-video.md) | **Criativos, copy, edição de vídeo, UGC, influenciadores, Instagram e testes** |
+| 10 | [10-fluxograma-geral.md](10-fluxograma-geral.md) | **Fluxograma mestre** com portões go/no-go e linha do tempo |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).
 **Conferência do ECOM:** [../03-ECOM/cobertura.md](../03-ECOM/cobertura.md) · **Mapas de Meta Ads:** [../02-BASEX/mapas-mentais-meta-ads/analise.md](../02-BASEX/mapas-mentais-meta-ads/analise.md).

@@ -1,6 +1,6 @@
 # 3. Fases e tarefas da operação
 
-Roteiro em 13 fases, com **tarefas**, **entregável**, **quem faz** (Você / Claude+skill) e **fonte**. Os prazos são os que aparecem nos arquivos; onde não há, a estimativa está em [04](04-custos-e-prazos.md). Legenda de skills: `/comando` = comando do vault SistemaBaseX.
+Roteiro em 13 fases, com **tarefas**, **entregável**, **quem faz** (Você / Claude+skill) e **fonte**. Os prazos são os que aparecem nos arquivos; onde não há, a estimativa está em [04](04-custos-e-prazos.md). Aprofundamentos: [07 Produtos](07-produtos.md) · [08 Fornecedores e operação](08-fornecedores-e-operacao.md) · [09 Criativos, copy e vídeo](09-criativos-copy-e-video.md) · [10 Fluxograma geral](10-fluxograma-geral.md). Legenda de skills: `/comando` = comando do vault SistemaBaseX.
 
 ```mermaid
 gantt

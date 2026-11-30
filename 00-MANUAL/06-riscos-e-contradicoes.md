@@ -42,3 +42,15 @@ Esta página reúne o que as fontes **dizem** mas que pede cuidado, o que **se c
 - **Conta de anúncios:** CPM alto, restrições; trocar BM/CA/pixel só depois de aquecer 100%.
 - **Ações sem volta:** `/shopify-worldwide-setup` (use `--dry-run`); nunca colocar senha no chat.
 - **Escalar prejuízo:** só escalar com funil 100% e CPA < CPA máximo.
+
+## 6.5 Riscos e contradições adicionais (levantamento de produtos, fornecedores e criativos)
+Detalhes em [07](07-produtos.md), [08](08-fornecedores-e-operacao.md) e [09](09-criativos-copy-e-video.md).
+- **Suporte × direito de arrependimento (UE):** negativa ao pedido de arrependimento, resposta que "nunca chega" e texto denso "de propósito" (Playbook de Suporte) podem conflitar com os 14 dias da UE; o playbook cita lei do Brasil/UK/EUA. **Não adotar sem parecer jurídico.**
+- **Origem escondida:** o Parcel Panel "esconde a origem da China", mas a política de frete modelo declara fornecedores da Ásia: por "política é promessa", pode ser cobrado.
+- **Três regras de prazo no checkout** (nenhum prazo × 2–7/3–8 dias × 14 dias úteis + 60 dias de estorno) e **três números de devolução** (7, 14, 30 dias).
+- **Playbook Instagram (PDF)** recomenda seguidores comprados, reviews falsos e posts datados; as skills do sistema e a Omnibus os proíbem.
+- **Influenciador:** "esquecer de citar onde comprou" e abordagem com "persuasão velada" = publicidade oculta/manipulação; rotular como publicidade.
+- **Margem:** "bruta >60%" (checklist de commodity) × "líquida 25–30%" (equação) não são conciliadas nos arquivos.
+- **Moeda/escala:** custos em US$ (cotação) × precificação em € × métricas em R$; valores de bid cap divergentes (R$ 5.000/dia com limite R$ 1.000 × "50k").
+- **Taxonomias de criativo** (4 tipos de impacto × 12 formatos + 4 ganchos) sem ponte; **hook com preço** tem 4 regras diferentes.
+- **Lacunas críticas:** capital de giro e repasse do gateway; IVA/OSS e DDP × DDU; trocar de fornecedor; private label e amostras; edição de vídeo; custo de creator/influenciador; disputa de chargeback no Shopify Payments.
