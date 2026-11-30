@@ -30,6 +30,9 @@ Ordem do curso (do mercado ao suporte). Cada item: original em `originais/`, tex
 - **Bloco 09 – Aula 2 – Setup do Meta Ads** (28 p.): estrutura inicial, pixel, dentro do gerenciador, CPM (versão em passos também no ECOM).
 - **Bid Cap Sem Mistério** (.md/.html): leilão = dinheiro × qualidade, CPA de empate, escada de lance (empate → +20% → +50%), ângulos × formatos, checklist.
 
+## 6b. Mapas mentais de Meta Ads (44 prints) – em `mapas-mentais-meta-ads/`
+Aula de Meta Ads em mapas mentais (Miro): estrutura e pixel, **aquecimento de 10 dias (≈ R$ 150)**, métricas, CRO ("mexer o doce"), campanhas gaveta de teste, otimização de campanhas e **escala** (conservadora, agressiva, CBO, duplicação ABO, bid cap, cost cap, lateralização). Veja [transcrição fiel](mapas-mentais-meta-ads/transcricao.md), [análise tática com fluxogramas](mapas-mentais-meta-ads/analise.md) e as imagens em `mapas-mentais-meta-ads/imagens/`. O print nº 01 (finanças de obras) está em `fora-de-contexto/`.
+
 ## 7. Suporte e Instagram
 - **Doc Suporte** (9 p.): suporte exclusivamente por e-mail (rodapé e políticas), WhatsApp × e-mail, princípios de um bom e-mail, IA para tradução/comunicação, reembolsos e devoluções.
 - **doc-instagram.html**: arquivo vazio (0 bytes) no original.

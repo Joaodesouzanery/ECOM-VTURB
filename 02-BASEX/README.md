@@ -6,6 +6,7 @@ Tudo o que foi enviado, organizado. Veja o [INDEX.md](INDEX.md) para o resumo de
 |---|---|
 | `originais/` | Arquivos exatamente como recebidos (PDFs, Bid Cap .md/.html, `doc-instagram.html`, 5 temas Shopify em .zip) |
 | `playbooks/` | Os 3 playbooks oficiais (Suporte, Instagram Europa, Primeira Venda) |
+| `mapas-mentais-meta-ads/` | 44 prints de mapas mentais de Meta Ads + transcrição e análise |
 | `texto/` | Versão em texto (.md) de cada PDF, para busca e para o Claude ler. Os 2 slides em imagem foram transcritos à mão |
 | `sistema/SistemaBaseX/` | O sistema completo descompactado (520 arquivos): **é o vault do Obsidian** |
 
