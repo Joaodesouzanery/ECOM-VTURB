@@ -1,0 +1,27 @@
+# Manual da operação – mapa de tudo
+
+Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, playbooks, ECOM, mapas mentais de Meta Ads e os 177 vídeos da VTURB) num fluxo único: do primeiro dia até a escala. Cada afirmação aponta o arquivo de origem. O que **não** está nos arquivos aparece marcado como **estimativa externa**.
+
+| # | Arquivo | Para que serve |
+|---|---|---|
+| 1 | [01-visao-geral.md](01-visao-geral.md) | O modelo de negócio, a equação do preço e o fluxo de ponta a ponta |
+| 2 | [02-repositorio-e-obsidian.md](02-repositorio-e-obsidian.md) | Como funcionam o repositório, o sistema BaseX, o Obsidian e o Claude |
+| 3 | [03-fases-e-tarefas.md](03-fases-e-tarefas.md) | Roteiro por fase com tarefas: nicho, marca, loja, fornecedor, criativos e edição de vídeo, Instagram, Meta Ads, testes, escala, suporte |
+| 4 | [04-custos-e-prazos.md](04-custos-e-prazos.md) | **Quanto custa e quanto tempo leva para iniciar** (3 cenários) |
+| 5 | [05-formulas-e-metricas.md](05-formulas-e-metricas.md) | Fórmulas, metas numéricas e glossário |
+| 6 | [06-riscos-e-contradicoes.md](06-riscos-e-contradicoes.md) | Práticas arriscadas, contradições entre fontes e lacunas |
+
+**Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).
+**Conferência do ECOM:** [../03-ECOM/cobertura.md](../03-ECOM/cobertura.md) · **Mapas de Meta Ads:** [../02-BASEX/mapas-mentais-meta-ads/analise.md](../02-BASEX/mapas-mentais-meta-ads/analise.md).
+
+## Resumo em 10 linhas
+1. O modelo é **dropshipping de marca** para a Europa: anúncio (Meta/Google) → loja Shopify → fornecedor que despacha → você paga o fornecedor depois que o cliente paga.
+2. Não se vende produto, vende-se **prioridade de gasto**: marca, experiência e oferta, em nichos "commodity" (vestuário, acessórios) com preço um degrau abaixo das marcas conhecidas.
+3. O preço fecha na **equação do ticket**: 30% anúncio + 10% taxas + 30–35% custo com frete + 25–30% margem ⇒ preço ≈ custo × 2,86 a 3,33.
+4. Começa-se em **inglês** com uma rede de países (UK/EUA, depois FR/DE/ES).
+5. O trabalho pesado de pesquisa, marca, loja e copy é feito **com o Claude** dentro do vault do Obsidian (SistemaBaseX).
+6. Antes de gastar em anúncios: **site pronto, pixel, Instagram com 24 posts e 10 dias de aquecimento** da conta.
+7. Testa-se em "campanhas gaveta" (imagens e vídeos) com orçamento mínimo e regras de corte.
+8. Só se **escala quando o funil está 100%** (conversão 1–2%, 10–20% de carrinho) e sempre contra o **CPA máximo** (ponto de empate).
+9. O suporte é só por e-mail, com 9 templates e metas de chargeback < 2%.
+10. Custo para começar: de **≈ R$ 2.000–3.000** (enxuto) a **≈ R$ 5.400–6.800** (recomendado) no primeiro mês e meio, mais a reserva de caixa; tempo: **6 a 8 semanas** até a primeira escala (ver [04](04-custos-e-prazos.md)).

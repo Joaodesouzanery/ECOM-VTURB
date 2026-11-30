@@ -3,6 +3,7 @@
 Repositório privado com tudo organizado em quatro áreas. Pode ser aberto no **Obsidian** (abra a pasta como vault) e consultado pelo Claude (skills em `.claude/skills/`).
 
 ```
+00-MANUAL/      MANUAL DA OPERAÇÃO: visão geral, fases/tarefas, custos e prazos, fórmulas, riscos (comece por aqui)
 01-VTURB/        Canal do YouTube @vturb (2023–2026)
   transcricoes/AAAA/<vídeo>/   transcrição + resumo (todos os 177 vídeos) por vídeo
   temas/  convidados/          páginas-hub com [[links]] (alimentam o grafo)
@@ -17,7 +18,7 @@ ferramentas/     baixar.py (YouTube) e indexar.py (índices e grafo)
                  basex-conhecimento, marketing-conhecimento
 ```
 
-Comece por: [01-VTURB/INDEX.md](01-VTURB/INDEX.md) · [02-BASEX/INDEX.md](02-BASEX/INDEX.md) · [03-ECOM/INDEX.md](03-ECOM/INDEX.md) · [04-MARKETING/README.md](04-MARKETING/README.md)
+Comece por: **[00-MANUAL/README.md](00-MANUAL/README.md)** · [01-VTURB/INDEX.md](01-VTURB/INDEX.md) · [02-BASEX/INDEX.md](02-BASEX/INDEX.md) · [03-ECOM/INDEX.md](03-ECOM/INDEX.md) · [04-MARKETING/README.md](04-MARKETING/README.md)
 
 ## Atualizar os vídeos (rodar no Mac, na raiz do repositório)
 ```bash

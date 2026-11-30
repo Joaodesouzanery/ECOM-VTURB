@@ -10,3 +10,5 @@ Export de uma página do Notion. PDF original: `ECOM.pdf`; texto integral: [ecom
 6. **Site, suporte e e-mail** (Zoho, domínio, Shopify, Klaviyo).
 7. **Skills e agentes de e-commerce** (análise de produto 1688/Alibaba, Google Trends, gerenciador de anúncios, vídeo, copy/hooks, métricas do Meta).
 8. **Anotações pessoais e de outros trabalhos** (pendências, contatos, financeiro, links de Instagram): incluídas no PDF e no texto, a pedido do usuário. Repositório privado.
+
+**Conferência de cobertura ('temos tudo?'):** [cobertura.md](cobertura.md).
