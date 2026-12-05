@@ -14,6 +14,9 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 8 | [08-fornecedores-e-operacao.md](08-fornecedores-e-operacao.md) | **Fornecedores, cotação (mensagens prontas), pedidos, frete, reembolso e suporte** |
 | 9 | [09-criativos-copy-e-video.md](09-criativos-copy-e-video.md) | **Criativos, copy, edição de vídeo, UGC, influenciadores, Instagram e testes** |
 | 10 | [10-fluxograma-geral.md](10-fluxograma-geral.md) | **Fluxograma mestre** com portões go/no-go e linha do tempo |
+| 11 | [11-skills-e-automacao.md](11-skills-e-automacao.md) | **Skills e agentes** a usar/criar |
+| 12 | [12-mineracao-propria.md](12-mineracao-propria.md) | **Minerador BaseX 360°, backup e versão própria** |
+| — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).
 **Conferência do ECOM:** [../03-ECOM/cobertura.md](../03-ECOM/cobertura.md) · **Mapas de Meta Ads:** [../02-BASEX/mapas-mentais-meta-ads/analise.md](../02-BASEX/mapas-mentais-meta-ads/analise.md).

@@ -4,3 +4,4 @@ processados.txt
 .obsidian/workspace*.json
 .obsidian/cache
 .obsidian/appearance.json
+.rag/chunks.jsonl

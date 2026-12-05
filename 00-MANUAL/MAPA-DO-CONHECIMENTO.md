@@ -1,0 +1,21 @@
+# Mapa do conhecimento (roteador: pergunta → onde está)
+
+**Modo rápido:** `python ferramentas/construir_indice.py` e depois `python .rag/busca.py "pergunta" -k 6` (ver skill `operacao-consulta`). Abaixo, o mapa manual.
+
+| Quero saber sobre… | Leia primeiro | Detalhe / fonte bruta |
+|---|---|---|
+| Visão do modelo, equação do ticket | `01-visao-geral.md` | `05-formulas-e-metricas.md` |
+| Fases, tarefas, ordem | `03-fases-e-tarefas.md`, `10-fluxograma-geral.md` | — |
+| Custos, prazos, capital | `04-custos-e-prazos.md` | `lacunas/` |
+| Escolher nicho/produto | `07-produtos.md` | `fontes/fatos-produtos-nicho.md`, `02-BASEX/sistema/.../03. Skills/87, 86, 136, 137` |
+| Fornecedor, cotação, pedido, suporte | `08-fornecedores-e-operacao.md` | `fontes/fatos-fornecedores-logistica.md`, `02-BASEX/playbooks/` |
+| Criativos, hooks, ângulos, formatos, copy, vídeo, UGC | `09-criativos-copy-e-video.md` | `fontes/fatos-criativos-copy-video.md`, `01-VTURB/temas/Criativos e creators.md`, `Copy.md` |
+| Instagram | `09` (seção Instagram) | `02-BASEX/playbooks/Instagram Europa` |
+| Configurar Meta, testes, escala, bid cap, métricas | `02-BASEX/mapas-mentais-meta-ads/analise.md`, `05-formulas-e-metricas.md` | `02-BASEX/originais/Bid Cap Sem Mistério`, `01-VTURB/temas/Tráfego pago.md`, `Escala e faturamento.md` |
+| Minerar lojas/anúncios (acervo, Ad Library) | `12-mineracao-propria.md` | `02-BASEX/repositorio-mineracao/`, skill 113/136/137 |
+| Skills e automação | `11-skills-e-automacao.md` | `02-BASEX/sistema/SistemaBaseX/03. Skills/` |
+| Riscos, contradições, lacunas | `06-riscos-e-contradicoes.md` | `lacunas/` |
+| ECOM (Notion) | `03-ECOM/cobertura.md` | `03-ECOM/ecom.md` |
+| Vídeos VTURB (177) | `01-VTURB/INDEX.md`, `01-VTURB/temas/` | `conhecimento/AAAA.md`, resumos `*-resumo.md` |
+| Guias por assunto | `guias/` | — |
+| O que está/não está no repo | `COBERTURA-GERAL.md` | — |

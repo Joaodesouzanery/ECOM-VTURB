@@ -1,0 +1,2 @@
+# Guias por assunto
+[criativos-hooks-angulos-formatos](criativos-hooks-angulos-formatos.md) · [producao-e-edicao](producao-e-edicao.md) · [distribuicao-e-testes](distribuicao-e-testes.md) · [configuracao-meta](configuracao-meta.md) · [metricas-e-escala](metricas-e-escala.md) · [precificacao](precificacao.md) · [produtos-e-nicho](produtos-e-nicho.md) · [fornecedores-e-operacao](fornecedores-e-operacao.md)
