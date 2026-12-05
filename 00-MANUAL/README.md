@@ -32,3 +32,6 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 8. Só se **escala quando o funil está 100%** (conversão 1–2%, 10–20% de carrinho) e sempre contra o **CPA máximo** (ponto de empate).
 9. O suporte é só por e-mail, com 9 templates e metas de chargeback < 2%.
 10. Custo para começar: de **≈ R$ 2.000–3.000** (enxuto) a **≈ R$ 5.400–6.800** (recomendado) no primeiro mês e meio, mais a reserva de caixa; tempo: **6 a 8 semanas** até a primeira escala (ver [04](04-custos-e-prazos.md)).
+
+## Lacunas (análise externa, com fontes)
+[iva-oss-ddp](lacunas/iva-oss-ddp.md) · [capital-de-giro](lacunas/capital-de-giro.md) · [trocar-de-fornecedor](lacunas/trocar-de-fornecedor.md) · [custo-de-creators](lacunas/custo-de-creators.md) — marcadas `[externo, não do curso]`; confirmar com contador/advogado.
