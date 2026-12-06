@@ -65,3 +65,13 @@ flowchart TD
     BX --> SYS[Vault SistemaBaseX<br/>no Obsidian + Ambiente Claude]
     SYS --> OP[Sua operação: lojas, criativos, anúncios]
 ```
+
+## 2.6 Obsidian ↔ GitHub ↔ Claude (sincronização)
+O vault **é** a pasta do repositório clonada no Mac. Para o que você escreve no Obsidian chegar aqui, e o que escrevo aqui chegar ao Obsidian:
+1. Obsidian → Configurações → Plugins da comunidade → ativar → Procurar **Obsidian Git** → Instalar → Ativar.
+2. Nas opções do plugin: *Pull on startup* ligado; *Auto pull interval* 10 min; *Auto commit-and-sync interval* 15 min (faz commit + pull + push). Branch: `claude/awesome-fermat-amq9xk` (ou `main` se unirmos).
+3. Fluxo: eu faço commit/push aqui → o plugin traz para o Obsidian em minutos; você escreve notas → o plugin envia → eu faço `git pull` e leio.
+4. Sem plugin: no terminal, `git pull` (trazer) e `git add -A && git commit -m "notas" && git push` (enviar).
+Alternativas: Obsidian Sync (pago) ou iCloud não versionam nem falam com o GitHub; o Git é a escolha.
+Cuidados: não guardar segredos no vault; evitar editar o mesmo arquivo nos dois lados ao mesmo tempo (conflito).
+Para consultar: no Claude Code, abra a pasta do repo e use a skill `operacao-consulta`.

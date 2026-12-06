@@ -16,6 +16,7 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 10 | [10-fluxograma-geral.md](10-fluxograma-geral.md) | **Fluxograma mestre** com portões go/no-go e linha do tempo |
 | 11 | [11-skills-e-automacao.md](11-skills-e-automacao.md) | **Skills e agentes** a usar/criar |
 | 12 | [12-mineracao-propria.md](12-mineracao-propria.md) | **Minerador BaseX 360°, backup e versão própria** |
+| 13 | [13-ferramentas.md](13-ferramentas.md) | **Ferramentas e como rodar** |
 | — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).
