@@ -5,3 +5,5 @@ processados.txt
 .obsidian/cache
 .obsidian/appearance.json
 .rag/chunks.jsonl
+.env
+04-MINERACAO/*/*.csv
