@@ -983,3 +983,131 @@ Se não tiver, daí eh, paciência. E se quiseres ajudar-nos aqui no podcast, o 
 E depois dá-nos essa moral, porque, pá, o conteúdo aqui vai chegar a mais pessoas e vou conseguir trazer ainda mais convidados para se sentarem aqui na cadeira aqui que está o Xisto e depois entrevistá-lo, passar um conteúdo agradável para vocês. Então, se quer ajudar nós, fazemos isso daí, tá? Eu te agradeço. Eh, e mano, Termino sempre o podcast do Veturb. Já viste algum até ao fim, mano? 
 
 Já, mano.
+
+## Descrição do vídeo
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde139
+
+--
+
+Victor Xisto começou a vender na internet com apenas 12 anos. Hoje, é referência em Low Ticket e escala múltiplos 6 dígitos por dia vendendo produtos de R$17 e R$27.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele faturou mais de R$10 milhões no digital antes dos 20 anos.
+- Por que low ticket no Brasil ainda é um mar azul (enquanto todo mundo corre para a gringa).
+- Os segredos para criar um funil de low ticket que realmente vende.
+- Como criar um produto low ticket em 1 dia usando IA (do zero).
+- O formato de criativo que mais funciona hoje para produtos baratos.
+- Como ele fez R$189 mil em um único dia vendendo um produto de R$17.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Livro “Ask.”: https://www.amazon.com.br/Ask-Counterintuitive-Formula-Discover-Customers/dp/1939447720
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Victor Xisto no Instagram: https://www.instagram.com/x1sto/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:06 Como ele faturou mais de R$10 milhões no digital
+
+00:15:57 Mentalidade do sucesso
+
+00:30:50 Personalidade no digital
+
+00:49:27 Ingressando no mercado Low Ticket 
+
+01:01:39 Anúncio
+
+01:03:08 Criando um funil low ticket na prática
+
+01:20:21 Criativos no Low Ticket 
+
+01:32:44 Como estruturar o Quiz
+
+01:58:31 Anúncio
+
+01:59:14 Elaborando o tráfego do Quiz
+
+02:12:05 Escala do produto
+
+02:35:22 Encerramento
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

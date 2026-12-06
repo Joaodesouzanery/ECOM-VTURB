@@ -35,3 +35,78 @@ com.br escreve Turbo lá tá E daí lê ou então vai lá ao vurb lá clica edit
 000 no mês a pedir dinheiro no semáforo percebeste real mano real o gajo a gente pensava que o gajo morava na rua assim porra o gajo mora num sobrado vive numa casa tem carro tem família o rapaz viaja porque a dele é pedir dinheiro no semáforo sim e cara e é doido como isso atira para a cara das pessoas que porra tipo para tu começares basta vontade, não é se se se tu não tiveres Ego e tiveres vontade consegues começar pá quando o yui me disse mano eu tirava de isso aí mano De 10 a 15 conto e é no sinal a vender acho que era Jujuba Paçoca é e tipo el ia lá tal daí comprava um bocadinho daí vendia tal e depois tem as técnicas percebe Tipo ó ele viu que dava para aumentar o ticket médio vender só Jujuba por 10 conos vendia C cinco ao mesmo tempo e a partir daí ele viste que davas uma grana fodida eu disse caralho mano a sério mesmo que isso é possível isto é real e daí ele ter falado não é e daí depois passou a ser afiliado na gringa tal enfim vou trazer el aqui no podcast PR contar história é fixe bom demais bom demais mas mano é o nosso tempo aqui ele está a encerrar daí eu gostaria de fazer umas perguntas finais aí para ti e a partir daí vamos fazer um encerramento aqui daí vamos encerrar o nosso podcast e é o seguinte o o que é que tu achas tá que aliás as perguntinhas finais aí o que é que tu achas que hoje em dia estamos aqui no dia não sei quando é que vai ser esse podcast Tá mas agora dia 27 de novembro de 2023 e o que é que tu achas que hoje outra vez nos próximos sei lá se meses que são boas oportunidades paraas pessoas que estão eh a entrar no digital depois elas conseguirem como tu disseste ganhar dinheiro qual é que tu achas que é a coisa correta ali o caminho correto que as As pessoas deveriam começar [Música] hã pá primeira coisa valor sempre sempre sempre tudo o que for fazer Gere valor porque sem isso não vai conseguir fazer nada do restante Existem algumas tendências que estamos a ver hoje na internet que está a atuar muito bem principalmente para quem está começando agora que é você apanhar profissões que normalmente não são conhecidas então por exemplo o gestor de-mail marketing o lacho que veio aqui gravou acho que é uma profissão que que está a crescer para caramba é gestor de automação ou outra coisa está a crescer PR caramba também dá o t lará ensina esta parada o arquiteto de funil que eu ensino que é arquitetar funis para as pessoas Portanto são profissões pouco conhecidas hoje mas que todos os grandes players precisam todo o grande Player precisa de automação precisa de email precisa de funil Portanto, isso é uma coisa e Existem certas profissões que se você trabalhar tem uma maior probabilidade de ter dinheiro por exemplo marketing médico é um local que se consegue começar nesta área cara é você vai conseguir com toda a certeza é advocacia é dinheiro eles TM, não é É então é precisamente esse o motivo porque se vender um produto de 8.000 para um médico é pagável enquanto que se levar qualquer outra profissão vai ter que vender por r$ 800 por exemplo então é diferente é discrepante, não é entre um e outro é o negócio de tu empurrares o carro do do Elon almíscar do médico ou do pescador né aí não consegues empurrar o do Elon musk tu empurra do médico isso aí V ó há uma uma paragem aqui que aconteceu com alguns mentorados meus que vou vou contar aqui que é a mudança de perspectiva dois casos bem emblemáticos tinha um um mentorado meu que que ele criou um produto ensinando as pessoas a processar o vizinho barulhento caralho tás a gozar mano tô a falar certo falando certo tip o nome do produto era eraa meu vizinho barulhento pá que bicho engraçado o objetivo do produto era te dar o passo a passo para que possa ir no fórum e processar o teu vizinho que faz barulho e faz farra era esse o produto dele só que não conseguia escalar Tipo ele vendia por r$ 300 fazia não vou lembrar o valor mas fazia cerca de 15.000 por mês R 20.000 por mês e tal R 300 o produto mas ele não conseguia passar disa aí pá que produto genial mano Adorei este produto ele deve ter-se incomodado com o vizinho dele para criar aquilo ali cara por pensou cara que merda minha vida mas vou lucrar com isso aqui e ele era advogado Pá isso é que é interessante Então ele sabia o passo a passo para o gajo ganhar o processo aí ele chegou até mim e disse Mateus eu quero escalar só que não estou a conseguir captar mais pessoas e nem estou a conseguir subir o valor do produto eu disse cara como assim não está a conseguir a gente foi olhar para o tráfego o tráfego era bom as taxas estava boa e tal percebemos que o problema estava no valor do produto porque tipo não batia lá o CPM que ele pagava para anunciar e tal por pelos R 300 que ele cobrava lá no seu produto porque ele dava suporte a umas coisas assim disse pá vamos subir o valor do produto Então disse não Mateus não dá porque se subirmos o valor do produto as pessoas pegam no advogado e paga ao advogado a pessoa não tem que ir lá e aprender não preciso de ir lá aprender o processo ir ao fórum fazer e tal incomodar-me não levo o advogado advogado faz-me então não pode ser mais que R 300 disse pá que bo como é que dá para nós resolvermos isto aqui eu parti a cabeça uns dois dias pá recorda uma semana a quebrar a cabeça e tal depois lembro-me que eu cheguei para ele na na outra semana com a solução ideal para a maior parte de produtos que você acha que não há forma de escalar na questão do valor eu disse cara em vez de tu vender às pessoas que a pessoa tem que aprender o processo aprender a a a processar o vizinho para conseguir ganhar o dinheiro vai transformar o o seu produto numa profissão Vai formar profissionais o que é que isso quer dizer que em vez de você vender para pessoa vais vender a tua fórmula de ganhar estes processos para os advogados Então sabe como fazer os as pessoas ganharem o processo Vende-se isso ao advogado o advogado tem dinheiro para pagar mais e para ele tem apelo financeiro porque se ele aprende esta fórmula ele aplica com os clientes ele ganha mais já se vender à pessoa final não depois passou de vender o produto dele de R 300 para para 3.000 simplesmente porque ele deu uma volta do barco o produto é o mesmo é a mesma coisa só mudei para quem que eu vou vender cara que loucura do Cacete isto lá mano e funcionou isso aí funcionou funcionou e outro um outro caso bem legal também é do eh do cão portado meas mentorados são os melhores né Car cão portado cão portado é um treino para ensinar o cão adestrar treino de cachão de cães o cão portado ele vendia-o às pessoas e ele vendia às pessoas o gajo não pagava mais que R 300 lá pelo produto dele porque também pá ninguém vai pagar mais porque se tiver de pagar mais no produto contrato um treinador para o meu cão a ideia é a mesma em vez de ele vender PR as pessoas ele mudou a sua profissão para uma para mudou o produto do mesmo para uma formação de profissionais é um profissionalizante depois ensino as pessoas a se tornarem treinadores então da ele passou a vender de Tipo R 300 para 3.
 
 000 também porque o gajo aprendia conseguia treinar os cães e arranjar um novo serviço então tudo o que tem apelo financeiro é melhor do que o apelo direto paraas pessoas finais então é uma das dicas que deixo para a malta aí também pá que interessante isto É de facto é é o nicho de ganhar dinheiro é um dos maiores nichos aí tudo o que conseguires fazer para as pessoas ganharem dinheiro dá bom mas isso do advogado achei muito doido mano ISO nunca vi tá eu estou 10 anos no mercado digital isto é porra imagina tu ensinas o advogada como ganhar processo para de vizinho barulhento que vizinho barulhento muito louco já não doera el ensinar pras pessoas finais né certo Isso é que é bizarro sim Maravilha e e Pá o que é que tu e daí assim fazendo um o eh o contrário disso, não é O que é que tu acha que as pessoas não devem fazer o que que que elas não devem começar fazer tá eh eu acho que não se deve começar a vender porcaria pela internet tem toda a ver que eu falei antes mas é a mesma coisa do lado invertido, né Uhum Então pá se tu vende um PLR hoje a grande hipótese de você vender um mau PLR é é existe uma percentagem gigante de você tá a vender uma um produto que não funciona então não que a estratégia de LR não seja boa a estratégia é muito boa mas a forma como é utilizada é horrível entregável é gozado O entregável é gozado na maior parte das vezes ou o gajo é assim vejo gente a ensinar cara pega o chat GPT E cria um produto para vender PR as pessoas meu nem tem noção pode matar uma pessoa desta maneira percebe há há gente que eu conheço gajo que comprou lá umas pessoas compraram lá uns produtos de de recura de diabetes e tal o gajo tinha diabetes real assim e aconteceu a gente morrer por conta disso porque o produto ensinava baixar diabete lá e não não resolvia Então tem que ter cuidado com isso e a estratégia é muito boa mas desde que te US da forma correta por exemplo há um colega meu que ele contrata professores para escreverem os plrs então tipo ah ele vai escrever é para escrever ebook então tipo ele paga à malta quant diz PLR está a querer dizer ebook out tu quer dizer que a pessoa comprou de facto aí os direitos do produto é então o PLR é que você compra o direito de revenda de um produto certo só que normalmente os produtos que compra ou são maus produtos mal feitos por pessoas que simplesmente estão a fazer para revender porque cara quem que vai fazer um produto para lhe revender comprar e revender depois não faz sentido uhum e ou crias um chat GPT lá como a malta faz f Ezinho ali e já era e vende não não presta nada disso funciona a melhor forma que tem é comprar o direito de revenda mesmo assim tipo tens um colega meu que ele paga professores para desenvolver os produtos só que ele paga tipo ah vou-te pagar r$ 500 cria o produto e o produto é 1000 eu vendo Uhum Então é uma maneira que ele tem porque os profissionais criaram então ah vou criar um e-book de nutrição de dieta por exemplo ele pagou uma nutricionista a nutricionista cria o e-book para ele ele paga-lhe lá uns R 1.00 R 2000 pega no produto e agora ele pode vender este produto que tem a certeza que funciona porque foi criado pelo nutricionista então é uma das formas de você utilizar esta estratégia que funcione mas deixe de vender mau produto porcaria para as pessoas porque isso não funciona parae de vender farinha às pessoas também se vende produto de farinha Não faça isso e acho que é isso pá ponto principal é não vender coisas más não faça merda então não faz a merda é ess é resum para de fazer merda pá eh bom queria agradecer-te por teres comparecido aqui no nosso podcast e o que que tu achaste achasse interessante Ô é bom demais pá gostar mais conversar e poder estar a passar um pouquinho da experiência PR malta tomar uma Maguinha do vtube também néha boa cara limpar aqui o mais aguado do que as outras mas bom rapaz queria te agradecer por ter saído lá da não vou falar tua cidade aqui mas enfim longe é saí lá pah foi um prazer aqui do interior lá do do do enfim onde tu moro e daí é deixa o deixa uma mensagem ao pessoal lá e diz o teu Instagram também PR eles te seguirem lá bom quem não me segue ainda é d Dias Mat m no Instagram você pode procurar também funil de vendas Mateus Dias no YouTube que me vais encontrar e a mensagem que te quero deixar é tudo parece impossível até que seja feito então muitas vezes as coisas que lhe parecem impossíveis até que faça vai parecer que é impossível mas depois de o fazer você percebe que dá e que vai vai trazer muito resultado para si por longo prazo por longo prazo e por um por um bom tempo então fique com esta mensagem eu também continuo a acreditar que existem mais pessoas boas do que pessoas más neste mundo abraço existem cara Sem dúvida alguma existem só que os media só mostra-nos as unes porque dá mais clique dá mais audiência pá é outra vez tá Obrigado por tu apareceres aí ó pessoal vai aparecer no Instagram aí está o aliás O Instagram não vai aparecer aqui no no podcast do btu o Instagram aqui do Mateus então Sigam o Mateus lá eh Tu tens alguma coisa aberta de de de formação de de curso hoje em dia ou como é que está o normalment negócio na verdade assim no momento em que estamos aqui agora tem uma formação aberta que é esta que eu falei mas ela encerra amanhã por isso não vai dar tempo para a Malta entrar prente então acompanhe-me no YouTube eventualmente faço desafios lá para malta participar e usem o vurp principalmente se for para fazer op cel É isso aí é boa eh ess esse é um um bom ponto do podcast também aqui para nós anotar tá Anota isso aí partilha e pessoal isto aí tá de feedback aqui em baixo comenta aqui o que é que vocês encontraram para podermos melhorar comenta o que achaste interessante e o que e mais importante também o que tu não gostou para podermos não fazer eh ou então se não gostaste e foi uma coisa que eu gostei daí vou fazer de qualquer maneira aí é tanto faz não não forod assim não pode exprimir-se D tua opinião só que o podcast é o meu quem manda sou eu percebi não é vocês mas têm a a a opção de de opinar tal e está tudo certo quero que opinem e pá é isso mano É É Então pessoal valeu Cuidem-se aí e Até mais falou até mais
+
+## Descrição do vídeo
+
+Mateus Dias começou no mercado digital em 2009 e é especialista em funil de vendas. Ele já faturou múltiplos 7 dígitos e tem o maior canal no Youtube sobre funil de marketing focado em infoprodutos do Brasil.
+
+E neste episódio de Segredos da Escala, ele abriu o jogo e compartilhou suas estratégias para ter resultados de forma consistente. Dá só uma olhada no que ele entregou:
+
+- Por que ele não indica tráfego pago para iniciantes.
+
+- A metodologia de 4 passos para criar conteúdo e gerar tráfego orgânico para o seu negócio.
+
+- O simples ajuste que aumenta em 400% a conversão do funil.
+
+- A estratégia do “carrinho de mercado” para criar um order bump com 40% de conversão.
+
+- O que é uma escada de valor e como construir cada degrau dela.
+
+- Como cobrar 10x mais caro pelo seu produto sem fazer nenhuma alteração nele.
+
+E muito mais!
+
+Acesse o conteúdo exclusivo falado no episódio:
+https://tplshare.com/_1NDwuK
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: 
+
+https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde22
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Mateus no Instagram: https://www.instagram.com/ddiasmatt/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA  
+
+----------
+
+Assista também:
+
+O Passo a Passo Que Me Permitiu Investir 7D no Youtube Ads
+
+https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Ele Já Recuperou +8 Dígitos Em Vendas
+
+https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Ele Ganha de 40 a 50 Mil Reais Para Escrever um Único Vídeo de Vendas
+
+https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Como Ela Fez 13 Milhões em Vendas Pelo WhatsApp? 
+
+https://www.youtube.com/watch?v=ZsMxJ5K4Imc
+
+Ele Fez Múltiplos 8 Dígitos Em Nichos Inexplorados Sem Mostrar o Rosto
+
+https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Mãe milionária: ela fez múltiplos 7D em 8 meses trabalhando nas madrugadas
+
+https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+De Afiliado a Produtor Multimilionário: Como Ele Fez Mais de 9D no Digital?
+
+https://youtu.be/S14ocOWxseM
+
+---------
+ 
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

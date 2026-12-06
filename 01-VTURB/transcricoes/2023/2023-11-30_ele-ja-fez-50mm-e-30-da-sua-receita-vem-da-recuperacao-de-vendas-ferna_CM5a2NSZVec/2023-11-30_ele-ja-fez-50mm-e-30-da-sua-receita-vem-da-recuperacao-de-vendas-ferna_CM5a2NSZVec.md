@@ -717,3 +717,75 @@ Com tudo o que eu passei aqui, é, não é um assunto tanto para principiante, m
 É, já sei o meu amigo que ganhou, vou tirar uma foto, vou enviar-lhe. Isso aí. Espetáculo? Mas pá, brigadão. Pessoal, mais um episódio de Segredos da Escala, hein? 
 
 Valeu lá. E até mais, falou.
+
+## Descrição do vídeo
+
+Fernando Nogueira está no mercado digital desde de 2015 e, durante esses anos, trabalhou com tudo o que você pode imaginar. Ele já fez lançamentos no Brasil e no exterior, vendeu nutracêuticos, softwares e, atualmente, vende infoprodutos ao redor do mundo.
+
+No total, ele já faturou mais de 50 milhões na internet!
+
+E neste episódio de Segredos da Escala, ele compartilha suas estratégias para ter tanto sucesso e nunca deixar a peteca cair. Dá só uma olhada em tudo que ele entregou:
+
+- O seu segredo para se manter relevante e tendo resultados depois de tantos anos no mercado.
+
+- Como ele usa tendências para criar ofertas matadoras.
+
+- Qual ele considera ser a próxima onda do marketing digital e como aproveitar essa oportunidade antes de todo mundo.
+
+- O “pacote diamante” que ele sempre usa como upsell e que dá até 60% de conversão.
+
+- O seu funil de email infinito que transforma o “lixo” em grana e que paga todo o custo da sua operação.
+
+E muito mais!
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: 
+
+https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde18
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Fernando Nogueira no Instagram: @nogueiradas
+
+Siga o perfil do João Campos no Instagram: @joaoesdc
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA  
+
+----------
+
+Assista também:
+
+O Passo a Passo Que Me Permitiu Investir 7D no Youtube Ads
+
+https://www.youtube.com/watch?v=bTt1ZBLB3xc&ab_channel=VTurb
+
+Ele Já Recuperou +8 Dígitos Em Vendas
+
+https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Ele Ganha de 40 a 50 Mil Reais Para Escrever um Único Vídeo de Vendas
+
+https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Como Ela Fez 13 Milhões em Vendas Pelo WhatsApp? 
+
+https://www.youtube.com/watch?v=ZsMxJ5K4Imc
+
+Ele Fez Múltiplos 8 Dígitos Em Nichos Inexplorados Sem Mostrar o Rosto
+
+https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Mãe milionária: ela fez múltiplos 7D em 8 meses trabalhando nas madrugadas
+
+https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+De Afiliado a Produtor Multimilionário: Como Ele Fez Mais de 9D no Digital?
+
+https://youtu.be/S14ocOWxseM
+
+---------
+ 
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

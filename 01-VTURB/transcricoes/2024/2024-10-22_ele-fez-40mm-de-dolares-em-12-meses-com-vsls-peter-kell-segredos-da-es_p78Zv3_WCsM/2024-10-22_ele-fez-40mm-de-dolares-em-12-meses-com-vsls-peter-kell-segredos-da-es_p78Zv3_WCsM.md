@@ -189,3 +189,101 @@ Você entendeu meu inglês? Está tudo bem para você? Ah, meu inglês é ótimo
 Então, sim, eu quero entrevistar mais pessoas. Já o entrevistei, ao Jason Flin, ao Stefan Georgi e a um tipo chamado Jared da TNT Media. Ele é um grande magnata dos media, ou algo do género. Sim, ele é simpático. Mas é, provavelmente no próximo ano irei aos EUA gravar ao vivo. 
 
 encontrar Ok?
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde65
+
+______
+
+Peter Kell é referência mundial quando o assunto é VSL. Afinal, ele já teve parceria com o Jon Benson, fez 40MM de dólares em 1 ano com seus VSLs e, hoje, é diretor de VSL na Mindvalley (simplesmente a maior anunciante de VSLs do mundo!).
+
+E nesse episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Seu processo completo para criar alguns dos VSLs mais escalados do mundo.
+- Como ele usou a lei da atração para conquistar a vida que sempre sonhou ter.
+- A tarefa que todo copywriter precisa fazer diariamente para escrever VSLs imbatíveis.
+- O segredo para encontrar mecanismos únicos que vendem milhões.
+- Como ele cria leads que prendem as pessoas no VSL até o fim.
+
+E é claro: muito, muito mais!
+
+_______
+
+Links do Episódio:
+
+Site da Genius: https://www.genius.ai/
+
+Livro “Psyco-Cybernetics”: https://www.amazon.com.br/Psycho-Cybernetics-Maxwell-Maltz/dp/0671700758
+
+Livro “The New Psycho-Cybernetics”: https://www.amazon.com.br/New-Psycho-Cybernetics-Original-Science-Self-Improvement/dp/0735202850
+
+Livro “The Power Of Awareness”: https://www.amazon.com.br/Power-Awareness-Neville/dp/0399162666
+
+Site Backstage: https://www.backstage.com/
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+___
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Peter Kell no Instagram: https://www.instagram.com/peterkell/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+____
+
+Assista também:
+
+Investindo 60K/Dia Em Native Ads
+
+https://www.youtube.com/watch?v=LyVVWy8IYzo
+
+Ela Já Recrutou Times Para +600 Negócios Digitais
+
+https://www.youtube.com/watch?v=A2UPNo7ECuM
+
+Usando Espionagem Avançada Para Escalar No Digital
+
+https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+O Passo A Passo Para Crescer No Youtube (100% Orgânico)
+
+https://www.youtube.com/watch?v=TA6Pp9Je0BM
+
+Criando Copies Milionárias Com IA
+
+https://www.youtube.com/watch?v=Jbp5wm_SkA4
+
+O Ex-Militar Que Fatura 8D/Mês No Digital
+
+https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Ela Criou Narrativas Que Fizeram +45MM
+
+https://www.youtube.com/watch?v=fBaX4ixKkFo
+
+____
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+____
+
+Guia do Episódio 
+00:00:00 Introdução
+00:05:46 A melhor forma de aprender Copywriting 
+00:11:04 Psicocibernética (Reprogramação da autoimagem para o sucesso)
+00:16:49 Livros sobre manifestar/criar a própria realidade 
+00:18:41 Como construir um negócio sustentável de Direct Response
+00:24:41 Os desafios da Genius.AI
+00:28:02 O primeiro passo para criar um VSL de sucesso
+00:30:38 O argumento de ''causa raíz'' funciona em todos os nichos?
+00:33:28 O segundo passo para criar uma VSL de sucesso 
+00:37:19 O terceiro passo para criar uma VSL de sucesso
+00:39:09 Como encontrar um bom mecanismo único 
+00:46:05 O processo do Peter para escrever anúncios 
+00:48:18 Como otimizar VSL's 
+00:51:26 Os benefícios da Genius.AI
+00:57:23 Recados finais

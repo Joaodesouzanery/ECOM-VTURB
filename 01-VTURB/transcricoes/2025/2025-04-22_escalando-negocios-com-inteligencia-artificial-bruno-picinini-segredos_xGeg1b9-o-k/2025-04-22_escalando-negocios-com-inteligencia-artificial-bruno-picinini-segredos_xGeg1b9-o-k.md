@@ -843,3 +843,126 @@ Que agradeço. Eh, pessoal, este foi mais um episódio do podcast Segredos da Es
 Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? 
 
 Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+_________________
+
+Bruno Picinini largou a arquitetura para entrar no mercado digital e conseguir trabalhar enquanto viajava pelo mundo. Desde então, já visitou 71 países, escreveu 2 bestsellers, faturou mais de 8 dígitos na internet e se tornou o 1º advisor de IA do Brasil.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Por que ele acha que todo mundo deveria viajar sozinho pelo menos 1 vez na vida.
+- Como ele escreveu um best seller em apenas 1 semana.
+- O que fazer para não ficar para trás quando o assunto é inteligência artificial.
+- Como criar anúncios do zero usando IA.
+- Como o mercado de infoprodutos está sendo afetado pela IA (e como sair por cima).
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde91
+
+_________
+
+Links do Episódio:
+
+Livro “Trabalhe 4 Horas Por Semana”: https://www.amazon.com.br/Trabalhe-4-Horas-por-Semana/dp/8542211561
+
+Site da arOS: https://gp.aros.com.br/
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Blog do Bruno: https://www.empreendedor-digital.com/
+
+Livro “Nação Dopamina”: https://www.amazon.com.br/Na%C3%A7%C3%A3o-dopamina-excesso-deixando-infelizes/dp/6586551714
+
+Livro “Férias Sem Fim”: https://www.amazon.com.br/F%C3%A9rias-sem-fim-conquiste-financeira/dp/8545201435
+
+Livro “The Great CEO Within”: https://www.amazon.com.br/Great-CEO-Within-Tactical-Building/dp/0578599287
+
+Livro “Gestão de Alta Performance”: https://www.amazon.com.br/Gest%C3%A3o-Alta-Performance-gerenciar-resultados/dp/855717358X
+
+Livro “Gerente Minuto”: https://www.amazon.com.br/gerente-minuto-Kenneth-Blanchard/dp/8501021792
+
+Livro “The Fabric of Reality”: https://www.amazon.com.br/Fabric-Reality-David-Deutsch/dp/0670876224
+
+Livro “The Beginning of Infinity”:  https://www.amazon.com.br/Beginning-Infinity-Explanations-Transform-World/dp/0143121359
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Bruno no Instagram: https://www.instagram.com/brunopicinini/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Fez +55MM Unindo Lançamentos e Perpétuos
+
+https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Como Ele Fez +150MM Em 6 Meses Com Nutra Nos EUA?
+
+https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Escalando Uma Agência De Marketing Na Prática (Com IA!)
+
+https://www.youtube.com/watch?v=alJWeBccCdo
+
+Ele Já Fez 272 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=mhesugiHNAU
+
+Segredos Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Segredos Para Escalar Um Negócio Digital Com Lucro (No Automático!)
+
+https://www.youtube.com/watch?v=FZCocJsO1X0
+
+Como Ela Faz 1.500 Vendas Por Dia No Perpétuo?
+
+https://www.youtube.com/watch?v=tu-BnCnt3HU
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:03:19 Trajetória do Bruno
+
+00:17:53 Por que viajar sozinho é importante
+
+00:30:10 Como ele criou um best-seller
+
+00:39:38 O momento “eureka” com IA
+
+00:45:47 Não existe emprego a salvo
+
+00:47:53 Os primeiros passos para entender a IA
+
+00:58:20 IA aplicada a negócios
+
+01:14:22 Ferramentas de IA e os diferenciais do arOS
+
+02:02:07 O futuro do marketing com IA
+
+02:09:46 Como “alugar” o cérebro do Bruno
+
+02:12:32 Conhecimento é o caminho
+
+02:27:27 Recados finais
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

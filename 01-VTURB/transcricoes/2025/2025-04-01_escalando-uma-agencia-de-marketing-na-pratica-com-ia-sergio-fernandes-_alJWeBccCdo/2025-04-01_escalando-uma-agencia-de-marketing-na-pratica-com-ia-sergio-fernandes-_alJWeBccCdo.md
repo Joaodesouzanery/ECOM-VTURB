@@ -785,3 +785,101 @@ Mas isso é importante para tu conseguires chegar onde queres. Boa e este foi ma
 Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós e se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? 
 
 Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+___________________
+
+Sérgio Fernandes é CEO e cofundador da Baseworks (antiga Copybase), empresa pioneira em IA para marketing no Brasil. Antes disso, ele possuía uma agência de marketing e atendeu grandes clientes, como Melissa, Mormaii e Americanas.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- O passo a passo para escalar uma agência de marketing do R$0 até R$400 mil por mês.
+
+- A forma mais simples de implementar IA na sua equipe de marketing.
+
+- Qual a melhor rede social para iniciantes na produção de conteúdo (não é a que você está pensando!)
+
+- Como montar um time de vendas da forma certa.
+
+- Os dois melhores canais de aquisição de clientes para agências de marketing.
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde88
+
+_________
+
+Links do Episódio:
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Livro “Traction”: https://www.amazon.com.br/Traction-Startup-Achieve-Explosive-Customer/dp/1591848369
+
+Site da Baseworks: https://www.baseworks.com.br/
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Sérgio no Instagram: instagram.com/eusergiofernandes/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Já Fez 272 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=mhesugiHNAU
+
+Segredos Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Segredos Para Escalar Um Negócio Digital Com Lucro (No Automático!)
+
+https://www.youtube.com/watch?v=FZCocJsO1X0
+
+Como Ela Faz 1.500 Vendas Por Dia No Perpétuo?
+
+https://www.youtube.com/watch?v=tu-BnCnt3HU
+
+Ele Fez 7D/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Ele Trackeou +100MM De Dólares Em Apenas 1 Ano
+
+https://www.youtube.com/watch?v=0sB3ia6LIVM
+
+Dobrando A Conversão De Um Vídeo De Vendas Na Prática
+
+https://www.youtube.com/watch?v=AqzF_M2mM04
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+00:03:53 Resumo da História do Sérgio no Digital
+00:17:07 Como Escolher O Negócio Certo
+00:22:21 Dia Média Perfeito
+00:29:24 Escalando Agência de Marketing Para 50K/Mês
+00:35:28 Dicas de Produção de Conteúdo
+00:45:27 Escalando Agência de Marketing Para 100K/Mês
+00:57:25 Escalando Agência de Marketing Para 200K/Mês
+01:03:58 Escalando Agência de Marketing Para 400K/Mês
+01:19:31 Como funciona a Baseworks
+01:43:15 Escalando a Baseworks
+02:00:54 Recados Finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

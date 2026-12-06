@@ -831,3 +831,126 @@ Se estás num restaurante com a tua mulher e o prato dela vem errado, sabes o qu
 Pessoal, o Instagram do Ferini vai aparecer no ecrã pela última vez. Sigam-no lá. às 17h, beleza? Então, cuidem-se e até à próxima! Malta, muito obrigado por terem assistido a mais um episódio do Scaling Secrets. 
 
 Se gostaram do programa, não se esqueçam de gostar deste episódio e de subscrever o canal VTurb para receberem os próximos episódios no vosso feed. Segredos para vocês espreitarem.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde176
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Fellipe Ferini é especialista em Direct Response Global e já faturou milhões vendendo infoprodutos para fora do Brasil. Hoje, seu foco é ajudar outras pessoas a escalarem no mercado internacional. Ao todo, seus alunos já ultrapassaram 1 bilhão de dólares em faturamento.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele já ajudou mais de 200 pessoas a fazerem o primeiro milhão online.
+- Os 4 idiomas que ele considera mais promissores para vender infoprodutos globalmente.
+- Os “dark countries” onde ele já viu ROAS de 20x.
+- Como usar IA para adaptar ofertas e criativos para outros idiomas.
+- O setup mínimo de equipe para começar a vender infoprodutos globalmente.
+- O que os alunos que já fizeram 7, 8, 9 e até 10 dígitos têm em comum.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Livro “Formador De Heróis”: https://www.amazon.com.br/Formador-Her%C3%B3is-Dave-Ferguson/dp/856515842X
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “A Bola De Neve”: https://www.amazon.com.br/dp/8575424408
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Fellipe Ferini no Instagram: https://www.instagram.com/fellipeferini/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Ele Criou A VSL Que Fez 40 Milhões Em 8 Meses (Infoproduto)
+
+https://www.youtube.com/watch?v=ljJVJDw_2s4
+
+O Funil Inevitável Que Fez 40MM Em 8 Meses Com 1 Expert
+
+https://www.youtube.com/watch?v=Pet_ODNts04
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2520s
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:09:11 Por que me tornei mentor
+
+00:22:05 Alunos que escalam x Alunos que desistem
+
+00:30:42 Os três níveis de networking 
+
+00:51:02 Como descobri o DR global 
+
+00:58:57 Anúncio
+
+00:59:51 Vale a pena internacionalizar?
+
+01:12:55 O passo a passo para traduzir e adaptar a oferta 
+
+01:38:35 Da operação solo ao squad internacional
+
+01:52:53 Anúncio
+
+01:53:33 Os 4 idiomas para vender infoprodutos globalmente
+
+01:57:41 O conceito de dark countries 
+
+02:27:23 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

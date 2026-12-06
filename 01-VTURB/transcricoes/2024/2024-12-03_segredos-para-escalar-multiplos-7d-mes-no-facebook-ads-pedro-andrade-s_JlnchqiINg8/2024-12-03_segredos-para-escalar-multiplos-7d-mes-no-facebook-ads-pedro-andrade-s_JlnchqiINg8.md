@@ -33,3 +33,101 @@ diria que 90% das Ofertas hoje em dia não aguenta Escalão vertical Ah pois É 
 8 ou mais el pode performar ainda depois ali isso mas mesmo que ela esteja abaixo se ela não tiver-te a dar prejuízo no volume geral pensando no lucro e não no ras vai est a ganhar mais dinheiro porque vai est a investir mais então Ah aquele negócio O ros de 1,5 investindo 200.000 e um ros de 1,8 investindo 80 o 1,5 é melhor jogas o jogo do lucro mas assim ó só para ver se percebi eh Então esta primeira otimização ela é crucial esta do 10x porque se a se se a campanha passar disso a segunda, não é Essa é a segunda primira não go não costumo mexer mas mas o que é que é optimização então já que tu não mexes Por que que é uma otimização Porque só vai olhar as campanhas porque senão o vagabundo vai vai buscar e vai olhar só 10 horas da manhã e gestor de est tem de cuidar cedo Percebeu Tá beleza então vou vou aceitar na segunda ali olhei para ali mano é a campanha aqui está a bater o meu Rose aqui que quero o meu Rose mínimo ideal 10x nela pau é maravilha isto depois que ela se ela bater o ras mínimo ideal às 10 da manhã ali na na segunda ção do dia é esta campanha vai ir comigo até ao final do dia provavelmente e vou ficar diminuindo ali e se não bater o o ros mínimo ideal vai estar a descer de 30 em 30 de 2 em 2 horas até acabar o dia isto A não ser que ela tenha saído muito do seu RZ mínimo ideal sei lá El já está com 1.3 pá is é pausa Porque aí já não é uma uma campanha que ela mostrou que já não vai recuperar uhum porque quando vai ter essa recuperação já na próxima na próxima otimização já mostra que ela está a sair mais volume de venda Hum e qual que qual que é esse critério para tipo para saber que a campanha não vai recuperar em primeiro lugar cara você você ela começa sempre a diminuir o ras tu diminui os 30% o ras desce ainda mais o ras cai ainda mais exatamente tu diminuis 30 cai ainda mais depois matas-a então tipo sei lá Digamos que depois de duas otimizações que é um período de 4 horas não é que a gente faz du du horas depois de duas otimizações caiu Mat ela meu irmão eu ia ser um puta gestor de tráfego bicho exato mano sua cabeç é totalmente analítica p cá Engenheiro mano aí vou-te dizer a parada tá cpio é a mesma coisa Ah é ainda mais analíticas do bobear a mesma coisa é matemática Está um show de bola percebi Man Então acho que a pessoal já apanhou a a paragem da otimização diária, né otimização diária é isso já percebi Man é o trade do Direct response só falta uma coisa mano que eu quero perceber aqui isto aqui tudo tá eh Pelo que percebi é naquela estrutura do CBO 151 sim então para cada criativo validado eu vou ter 20 campanhas se eu tenho cinco criativos vou ter que ter cinco contas para meter 20 campanhas e com cada criativa ali está correto isso não está assim esta é uma forma e eu acredito que seja a forma mais ideal que é você individualizar os criativos só que este exige muito caixa é e organização e estrutura de contingência Então o que eu recomendo a malta fazer que funciona também é É nessa fase aí colocar todos os criativos validados dentro deste CBO Hum então aí já não tem a obrigatoriedade mais de rodar com 151 por exemplo você se validou três criativos você roda 153 deixa o Facebook distribuir entendeu se o criativo passou então da eh da pré-calculada e fica só nesta brincadeira de sobe orçamento e 10 sobe 10 ISO exatamente e isto tudo que estamos a falar na escala vertical está então beleza funcionou a minha escala vertical aumentei o orçamento continuou funcionando a oferta beleza Ah isto é a vertical mano isso é a vertical encontrei que era horizontal porque tem Ah não pensei que era um pouco do na verdade é horizontal a otimização de área da horizontal é só pausar e deixar a campanha não tem todo esse esse trade assim mas depois já não é bom tá vamos vamos seguir aqui ó só para nós não perder o raciocínio porque tipo assim beleza segir fizeste isso daí e não deu certo vamos falar assim não pá eu aumento o orçamento a oferta não vende mais nada já não vai partir paraa horizontal vais fazer o que eu chamo de teste de teto orçamental por Pode ser que o que está a matar aa a sua oferta é são os 10x é o aumento de 10x E depois que que eu faço beleza não resultou hoje segunda-feira soltei a Minha Minha Escala pô a oferta amanheceu muito boa hoje dois já na primeira otimização aumentei o orçamento prejuízo que que vai fazer no dia seguinte vai diminuir 30% desses 10x ou seja em vez de aumentar 10x vai aumentar apenas sete então uma campanha que estava com 600 vai aumentá-la em sete vezes então em vez de 6.000 você você colocaria quanto que dá pá sou péssimo matemática qual é a conta desculpa 6 x 7 6 x 7 7 x 5 35 42 4200 em vez de 6.000 sim para que encontre o seu teto de orçamento da da da escala vertical Então beleza diminuiu 30% pá mesmo assim não deu bom mano sete vezes aqui a oferta é morrendo para o dia seguinte diminuis mais 30% em cima do sete então em vez de aumentar sete vezes aí menos 30% aí vai dar cinco vezes um exemplo E depois beleza vais pegar nos 600 e aumentar para 3.
 
 000 fez todos os testes de orçamento Epá vais chegar uma hora que vai vai zerar não vai conseguir mais aumentar o orçamento porque vai só descendo essa essa oferta não escala verticalmente é o máximo que aguenta em termos de escala vertical escala vertical beleza Ah beleza travou no 5x aumento cinco vezes ela ainda tá a atuar pô Beleza mano é o mundo ideal assim encontra o que achou o seu té de orçamento sabe que você só pode aumentar a na segunda otimização em cinco vezes o orçamento está aí há um outro teste né calma aí calma aí deixa eu aliás tu vais dizer o que agora sobre a o horizontal não ainda no vertical Tipo pá ficou técnico PR caralho agora o conteúdo tá percebi tudo mano então assim ó e se não percebeste vais Rever essa porra aí mano que isso é importante é pá beleza Já conseguiste e encontrar os cinco as cinco vezes que fala tu encontraste uma uma informação muito importante que é o quê o Facebook mostrou-te que podes aumentar as campanhas em cinco vezes o orçamento que ela tiver agora o que vai testar é o seu orçamento inicial do dia hum Ou seja quer escalar muito irmão você não vai começar com 600 Já viu que a sua oferta aguenta escala vertical Então por que que em inv de começar o dia com 600 não se começa com 1000 com 2.000 porque a ali em vez de ser 5 xz 600 vai ser 5 xz 2000 vais aumentar aquela campanha para 10 caralho só que aquilo ali precisas ficar deho noutra coisa quando se aumenta o orçamento para começar o dia tem que ver como é que são s as vendas da madrugada porque se a oferta não vende nada de madrugada vai acordar com prejuízo monstro que lhe não vai conseguir recuperar durante o dia e aí talvez não seja o mundo ideal não dá para programar para começar às 6 da manhã pá dá mas depois a distribuição de orçamento vai ser um pouco diferente pode ser fica meio zoado zoado tá então precisas sempre de ficar de olho nisso pô a oferta não vendeu de madrugada estou com prejuízo gigantesco mano mantém os 600 ali entendeu começa com orçamento mais baixo e confia na escala vertical pah muito interessante isto aqui gostei Estou a aprender bastante Parabéns mano estou a gostar muito do podcast boa valeu tá gostando pessoal Você tá gostando comenta aqui em baixo aí deixa o teu like depois tá podcast alro nível hein fiz o rapaz revelar as coisas aqui tá então tá top e posso perguntar uma coisa sobre isso pode Lógico pá tu disseste que a gente já começa no 10x está para nós já chegar a escalar está na ignorância aí eu não sei pá tipo eu tá nesse teu processo aí tu disseste beleza se não funcionar vamos 30% este 10x Então passa de 10 para 7 para 5 e tal até tu bater o teu tecto Por que que em vez de tu fazer isso e já meter o 10x porquê que tu não começas de baixo e vais subindo para para tu daí Porque daí tipo em teoria tu Ira poupar dinheiro sabes tu ias tu ias perder um pouco de escala Uhum mas e se a tua oferta não for tão boa assim tudo bem porque daí emz tu começa com 2x depois com 3S qu CCO lá Ah chegou cinco pus sete deu mau Beleza o meu tecto é cinco Este é só uma maneira que achei mais Car cara é mais inteligente até que na verdade uhum porque é que eu disse eu estou considerando que eu alguém que tem caixa né a pess para dar uma queimada ali gan no timing a pess Tem sim acho que é isso aí é se o gajo ele está é que depende da empresa tu disseste tu falaste real se o pá ele quer escala mano pô minha empresa fatura que é porque trabalhas só com gajo foda né carim sim geralmente o pessoal tem caixa e é hoje como eu f da oferta própria tenho um bocadinho mais de caixa para queimar faço desta forma porque eu ganho ali um tempo é mas epá gala isso aí que o João disse tem total sentido ok comecem com sei lá 2x 4x 6x em vez de 10 e decrescente é se o pá não tem caixa aí tu queres escalar isso é fixe porque a partir daí tu vais T tu vais tu vês o teu teu at de orçamento sem perder dinheiro sim sabes tu vê tipo sempre com lucro se fizeres o contrato tu vais perder Grana só que depois Tu perdes velocidade e depois você se Tom uma empresa de sete dígitos mês ali ou sei lá múltiplo se tu queres velocidade o que é necessário tá porque há ali uma empresa que porra sei lá a BH depois essas porras aí é oferta para caralho mano é pessoal da Six por exemplo ah 20 ofertas no mês pá essa essa pessoal eles T que colocar a oferta em escala o mais rapidamente possível é para o resto da passadeira andar entendeu mas pá é pro pro pro marketeer comum vamos falar assim da forma como estás falando faz muito mais sentido é Eu eu Achei interessante esta fórmula que eu falei mas esta outra mas a lógica é a mesma, não é M A ideia é mesmo essa e cara é muito fixe este negócio mano pô se e tem tem duas variáveis, não é tem a variável do teu orçamento Inicial e ele já ser maior porque quando tu do duplicar ele sim mano o Facebook já vai responder de maneira diferente mano é como se o Facebook ele fosse um animal selvagem tá ligado tem quear ele tem que ficar tipo é tipo ó faz tal coisa meio que tu fica ali é a dar os estímulos ali para ele sabe para ele fazer o que tu queres às vezes ele não faz aí no outro dia tu muda o estímulo sim pá é é igual eu digo mano é um trade só que um trade que tu tem acesso aos dados do mercado é como se soubesse o Facebook entrega-lhe quando aquela ação vai cair por exemplo ou seja ele deixa de vender o seu ras vai cair é a altura de você diminuir o orçamento sim muito bom então tem que encarar a optimização diária por isso que é tão diferente do e-commerce o e-commerce não existe isso mano pá e-commerce eu subir uma campanha lá já analisá-la depois de S Dias acabou-se deix al é entendeu então Resposta direta é o é a Liga dos Campeões do do do meso tráfego muito bom mano muito bom Eh pá e como é que funciona aliás eh eu percebi aqui a parte da optimização diária é só que na parte da estrutura de escala que tu disseste eu acho que eu não percebi bem mano isso daí eu não sei se chegaste a falar sobre isso e eu não apanhei direito aham mas a gente estava a falar aqui na estrutura de CBO, certo CBO e há alturas que tu escalas também com com abo ou com aquele advent a gente disse que tem que fazer esse teste de estrutura de escala como é que é É se assim se quiser adicionar este teste de estrutura na no na pré-ca te pode então em vez de você duplicar em cinco cbos Você pode você vai trabalhar com seis campanhas onde vão ser duas e CBO duas BO e duas advanta de mais Hum portanto Eh neste caso eu fiz todo o a explicação aqui como se tivesse dado lucro em CBO então eu estou a partir do princípio que aquela que aquela oferta funciona em CBO sim então já estou a enviar para escar em CBO e posteriormente eu poderia fazer o teste de estrutura mas se quer matar essa variável de vez fazer a escala de PR Já com o teste de estrutura e depois no abo que eu sei que o pessoal vai perguntar isso que eles perguntam sempre por exemplo no CBO começou com R 600 e três conjuntos por exemplo no abo vais fazer os mesmos R 600 só que vai dividir os R 600 por conjunto então cada conjunto vai ter R 200 para todas as campanhas trabalhar com o mesmo orçamento percebe E depois há um ponto importante aqui as campanhas advanta demais otimizam de forma diferente então geralmente nos primeiros TRS qu dias pô é prejuízo na certo elas não vendem demoram mais tempo a otimizar então e vai olhar para fazer o teste durante e 7 dias mas talvez seja interessante em três dias já vai ver uma diferença assim brutal entre o o CBO e o abo A não ser que a oferta seja muito boa mano aí podes ter um cenário que ela vende em todas as estruturas está ligado mas já há algum tempo que não pego uma ofertinha desta para rodar ideé isto é o ideal mas deixa-me dar-te a minha oferta do VCL lá para tu veres É então mas assim e geralmente vai dar uma nos primeiros três dias já viu uma diferença de lucro Assim considerável entre o abo e o CBO Uhum Então vamos supor que o CBO foi campeão já descarta o o abo do teste de estrutura e fica apenas entre o CBO e o Advantage mais pelo resto do S dias e o que vejo acontecer é que quando o Advantage mais vai ser melhor vai dar-se melhor nesses dias a partir a partir do terceiro quarto dia ele começa a vender muito e ele começa a a a passar o CBO em questão de lucro só que ele demorou três dias a apanhar tração então por isso é que não se pode matar ele antes porque tem que deixar o adianta dem maisis rodar os sete dias para que tenha um teste bem fidedigno assim Uhum Então só por causa dessa optimização do Advantage mais que é diferente lá beleza validou essa essa essa questão aqui da estrutura é só replicar esta escala ali que eu disse que ali é a mesma coisa percebi a diferença é que vai replicar a escala na estrutura campeão ou o CBO ou AB adanta demasiado mas as mesmas 20 campanhas show de bola independentemente da estrutura e cara que aqui né tu disseste é escala vertical porque estamos a subir orçamento apesar de termos várias campanhas ainda é vertical o que é que é horiz vão ser 100 campanhas ou como é que é cara horizontal e estamos a partir do pressuposto que a oferta foi validada então se não funcionou em horizontal ela vai funcionar em vertical ela vai funcionar em horizontal a horizontal Vai necessitar de lateralizar ainda mais o número de campanhas por é para que atinja o mesmo nível de escala da vertical que precisa de mais mais campanhas e mais contas, não é, aqui entra o jogo de contingência Vai precisar lateralizar este e tanto em número de campanha dentro daquela conta como em número de contas Então se por exemplo para escala vertical para que atinja um volume de negócios de uma escala de sei lá 150 200 C num dia tu precisava de três contas na escala eh horizontal para que possa bater essa mesma este mesmo nível de escala vai precisar de 10 contas e os gringos rodam muito assim têm Este costume de rodar com muita conta eh e depois qual que é qual que é a otimização diária na na escala horizontal ela ela vais largar ali várias contas na segunda otimização ao
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde71
+
+_____
+
+Pedro Andrade é um dos maiores gestores de tráfego para direct response do mercado. Ele já administrou mais de 35 milhões de reais em anúncios e criou a maior comunidade de tráfego direto focada em Facebook Ads do mundo.
+
+E nesse episódio do Segredos da Escala, o Pedro abriu o jogo e falou sobre:
+
+- Por que os gestores de tráfego possuem uma vantagem desleal no mercado americano;
+
+- Os 3 pilares para escalar múltiplos 7D/mês no Facebook Ads;
+
+- Como produzir criativos campeões sem ser um bom copywriter;
+
+- A estrutura de teste de criativos capaz de validar o dobro de ads e economizar até 40% de orçamento;
+
+- O que é o teste de teto de orçamento e como ele pode salvar a sua escala.
+
+E é claro: muito, muito mais!
+
+__________
+
+Links do Episódio:
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Lucas Rêgo: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Curso de Upsell (necessário estar logado na sua conta VTurb): https://segredos-da-escala.memberkit.com.br/
+
+Livro “Como Mentir com Estatística”: https://www.amazon.com.br/Como-Mentir-Estat%C3%ADstica-Darrell-Huff/dp/858057952X
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Pedro no Instagram: https://www.instagram.com/opedrohandrade/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Inteligência Artificial: A Verdade Sobre O Fim Dos Empregos
+
+https://www.youtube.com/watch?v=foH_huKTegc
+
+Ele Escala 7D/Mês Com Funil De Marketing E Comercial
+
+https://www.youtube.com/watch?v=8jScDKuq048
+
+Ele Fez Múltiplos 8D Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=Cfqs9KZmhWQ
+
+Ele Fatura 7D/Dia No Mercado Americano
+
+https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Como Ele Vendeu +350.000 Infoprodutos No Perpétuo?
+
+https://www.youtube.com/watch?v=uaDWP7ElJEo
+
+Ele Fez 40MM De Dólares Em 12 Meses Com VSLs
+
+https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Investindo 60K/Dia Em Native Ads
+
+https://www.youtube.com/watch?v=LyVVWy8IYzo
+
+________________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+
+________________
+
+Guia do Episódio:
+
+00:00:00 Introdução
+00:07:32 O melhor mercado para gestores
+00:22:05 A melhor escola de tráfego
+00:31:02 Como fechar parcerias 
+00:37:20 A importância do tráfego
+01:05:19 Os 3 pilares da metodologia de tráfego do Pedro
+01:06:25 Pilar 1: Teste de criativos
+01:59:49 Pilar 2: Pré-escala
+02:39:48 Pilar 3: Escala com otimização diária
+03:11:01 Variação de criativos
+03:17:09 Recados finais

@@ -1075,3 +1075,140 @@ Então pessoalação está algures aí. Tá. Eu vou falar vai aparecer um anúnc
 Então, se te interessas por isso, é um material bastante giro. E se tu já és cliente, pá, este material já tá libertado para ti. É só tu ires lá à Academy, lá em materiais exclusivos e pronto, já vais encontrar esse conteúdo lá, já vai conseguir ficar por dentro lá de todo o processo que a Paula utiliza para treinar os copyrights dela e também quais os anúncios ali que ela usa para se inspirar e eventualmente modelar para criar novos anúncios. Então, pá, se tu ainda não é cliente, clica aqui no primeiro link da descrição para daí tu tornar-se cliente e tu poder desbloquear esse material aí da Paola. Beleza? 
 
 Mas agora aí de volta ao episódio da Paula. Pá, deixa-me perguntar-te então uma última coisa ou talvez uma penúltima, não sei. Vamos ver o que vai sair aí. Mas eu percebi a tua rotina e eu queria perceber agora sobre os teus
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso A Bíblia Dos Ads Da Paola 👉 https://mkt.vturb.com/a-biblia-dos-ads-paola-barbosa-yt/
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde163
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Paola Barbosa decidiu trocar o marketing de conteúdo pelo Direct Response. Em apenas 6 meses, saiu de copywriter júnior para Head de Ads de uma das maiores operações de nutra do Brasil.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e entregou o ouro:
+
+- Por que trabalhar menos fez ela sair de copywriter júnior para Head de Ads em apenas 6 meses.
+- O processo exato que ela usou para criar um criativo unicórnio que vende há quase um ano.
+- A tabela de modelagem que ela usa para bater o controle de qualquer anúncio.
+- O “hack do corpo” que sempre funciona nos hooks dos criativos.
+- O maior erro de mentalidade que impede copywriters talentosos de acertarem anúncios.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Tiago Filemon (#161): https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Episódio da Angélica: https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Episódio do Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Xisto: https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio da Luisa Velozo: https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Episódio do Rafael Milagre: https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Livro “Quebrando O Hábito De Ser Você Mesmo”: https://www.amazon.com.br/Quebrando-H%C3%A1bito-Ser-Voc%C3%AA-Mesmo/dp/8568014321
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Livro “Something Amazing Is About To Happen”: https://www.amazon.com.br/Something-Amazing-About-Happen-Manifestation/dp/B0DMS55NHN
+
+Livro “Como Se Tornar Sobrenatural”: https://www.amazon.com.br/Como-tornar-sobrenatural-realizando-extraordin%C3%A1rio/dp/655047051X
+
+Livro “Psicocibernética”: https://www.amazon.com.br/Psicocibern%C3%A9tica-Maxwell-Maltz/dp/655047227X
+
+Livro “Pense e Enriqueça”: https://www.amazon.com.br/Pense-enrique%C3%A7a-Napoleon-Hill/dp/8546501467
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Paola no Instagram: https://www.instagram.com/barbosapaola/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:06:14 Marketing De Conteúdo X DR
+00:14:43 De Jr Para Head Em 6 Meses
+00:35:38 Processo De Criação De Anúncios
+01:12:32 Anúncio
+01:13:21 Criativo Unicórnio
+01:26:13 Modelagem Entre Nichos
+01:33:55 Formatos De Criativos
+01:50:52 Anúncio
+01:51:37 Evolução Como Líder e Gerenciamento Do Time
+02:18:15 Rotina Atual Como Head De Ads
+02:41:51 Anúncio
+02:43:37 Mentalidade 
+03:06:48 Recados Finais
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

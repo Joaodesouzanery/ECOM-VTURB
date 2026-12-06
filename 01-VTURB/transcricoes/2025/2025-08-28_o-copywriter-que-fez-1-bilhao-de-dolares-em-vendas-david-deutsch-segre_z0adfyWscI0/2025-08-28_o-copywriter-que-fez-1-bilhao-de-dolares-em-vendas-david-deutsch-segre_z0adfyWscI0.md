@@ -361,3 +361,129 @@ Devo dizer, tipo, "a comida é ótima" ou "o ambiente é ótimo" ou "é isto e a
 Sim. Sim. E quando se lê os textos de Gary Halbert e Gary Benzinga, percebe-se que eles têm essa naturalidade .  Claro, concordo plenamente. Sim, isso é incrível. 
 
 Bem, David, muito obrigado.  E pessoal, este foi mais um podcast, mais um podcast do V. Espero que gostem e até breve. Episódio anterior.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde113
+
+---
+
+David Deutsch é copywriter há 4 décadas e foi treinado pelo lendário David Ogilvy. Ao todo, ajudou a gerar mais de 1 bilhão de dólares em vendas para os seus clientes.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- O motivo surpreendente pelo qual ele nunca começa seu processo de copy pela pesquisa.
+- Como descobrir os desejos mais profundos do seu prospect (e usar isso para deixar sua copy irresistível).
+- Por que assistir stand ups pode ser a forma mais inesperada e eficaz de melhorar sua copy.
+- O jeito certo de revisar sua copy para que ela seja impossível de ignorar.
+- Quais livros ler para se tornar um bom copywriter rápido (nenhum deles é sobre copywriting!).
+
+E muito, muito mais!
+
+---
+
+Links do Episódio:
+
+Livro “Face It”: https://www.amazon.com.br/Face-English-Vivian-Diller-Ph-d-ebook/dp/B003X4LEMI
+
+Livro “The 16-Word Sales Letter”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Livro “A Tale Of Two Cities”: https://www.amazon.com.br/Tale-Two-Cities-Charles-Dickens/dp/0141439602
+
+Livro “Win Your Case”: https://www.amazon.com.br/Win-Your-Case-Persuade-Prevail-Every-ebook/dp/B003JH8M2E
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-eugene-m-schwartz/dp/0998503509
+
+Livro “The Brilliance Breakthrough”: https://www.amazon.com.br/Brilliance-Breakthrough-Write-People-Forget/dp/0963868403
+
+Livro “How To Argue And Win Every Time”: https://www.amazon.com.br/How-Argue-Win-Every-Time/dp/0312144776
+
+Livro “Screenplay”: https://www.amazon.com.br/Screenplay-Foundations-Screenwriting-Syd-Field/dp/0385339038
+
+Livro “Save The Cat!”:  https://www.amazon.com.br/Save-Cat-Last-Screenwriting-Youll/dp/1932907009
+
+Livro “Influence: The Psychology of Persuasion”: https://www.amazon.com.br/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650
+
+Livro“The True Believer”: https://www.amazon.com.br/True-Believer-Thoughts-Movements-Perennial-ebook/dp/B003TO5838
+
+Site do David: https://speakingofwriting.com/
+
+---
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do David no Instagram: https://www.instagram.com/david.deutsch/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+---
+
+Assista também:
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+
+https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+---
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:12 Quem é David Deutsch
+
+00:05:56 Elementos mais importantes da copy
+
+00:12:13 Descobrindo os desejos da persona
+
+00:22:19 Anúncio
+
+00:22:58 Importância do pitch
+
+00:31:24 Adições na copy 
+
+00:46:23 Anúncio
+
+00:46:57 Processo de revisão
+
+00:52:45 Leituras que você deve fazer
+
+00:59:10 Como melhorar sua copy
+
+01:01:40 Avisos finais
+
+---
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

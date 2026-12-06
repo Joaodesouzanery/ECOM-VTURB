@@ -1163,3 +1163,129 @@ E, cara, eu sempre encerro o podcast VTurb dando ao convidado um momento para di
 trabalho árduo a longo prazo e consistência. Muitas pessoas que já participaram neste podcast provavelmente partilharam este conselho . No final do dia, o que distingue uma pessoa da outra é que uma realmente põe em prática, enquanto a outra não. podemos chegar a mais pessoas e continuar a criar este conteúdo para vocês de forma totalmente gratuita. Yago, muito obrigado, pá. 
 
 perderá nenhum conteúdo que lhe trazemos. Isto é muito importante para nós. E se o fizer, prometo que continuarei a trazer os melhores convidados para partilhar conteúdo excelente consigo.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde180
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Yago Martins é empreendedor há quase 20 anos. Hoje, é cofundador do Viver de IA, empresa que atingiu R$100 milhões em faturamento em apenas 17 meses.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele construiu uma empresa de IA que faturou R$ 100 milhões em apenas 17 meses.
+- Por que construir uma empresa de verdade é muito diferente de simplesmente ganhar dinheiro.
+- Como ele usa IA para atender 2.000 leads por dia e reduzir em quase 90% o custo com atendimento.
+- Por que demitir a pessoa que mais entrega do seu time pode ser a decisão certa.
+- O agente de IA que toda empresa deveria implementar para escalar vendas e reduzir custos.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Rafael Milagre: https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Livro “What You Do Is Who You Are”: https://www.amazon.com.br/What-You-Do-Who-Are/dp/0062871331
+
+Livro “The Book Of Elon”: https://www.amazon.com.br/Book-Elon-Guide-Purpose-Success/dp/154455074X
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Yago no Instagram: https://www.instagram.com/ocanaldoyago/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+A Fórmula Dos Criativos Que Vendem Milhões
+
+https://www.youtube.com/watch?v=2FMHhCHrOig
+
+Lucrando 4MM/Mês Com Infoprodutos (Apenas 1 Expert!)
+
+https://www.youtube.com/watch?v=dRvvQv8-g7g
+
+O Casal Que Faz 1MM/Dia Vendendo Na Gringa
+
+https://www.youtube.com/watch?v=UteIP-F0FFs
+
+Ele É Especialista Em DR Global E Seus Alunos Fizeram Bilhões
+
+https://www.youtube.com/watch?v=Pd3v9VSUlg8
+
+Ele Criou A VSL Que Fez 40 Milhões Em 8 Meses (Infoproduto)
+
+https://www.youtube.com/watch?v=ljJVJDw_2s4
+
+O Funil Inevitável Que Fez 40MM Em 8 Meses Com 1 Expert
+
+https://www.youtube.com/watch?v=Pet_ODNts04
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:05:50 Como bater metas agressivas
+
+00:20:43 História da sociedade
+
+00:39:34 Por que levamos o Viver de IA pro B2B
+
+00:45:01 Como construir uma cultura forte na empresa
+
+00:48:06 Anúncio
+
+01:06:00 Os rituais, as demissões por cultura e a transparência estratégica
+
+01:34:19 Anúncio
+
+01:35:38 Como foi o começo do time comercial da Viverde
+
+01:41:04 O hack do "media for equity" 
+
+01:53:01 Por que o fundador precisa dominar o core do negócio
+
+01:58:29 Como nasceu o modelo de call coletiva
+
+02:18:03 Como usar métricas para achar o gargalo certo
+
+02:34:00 Quando contratar um CEO pra empresa
+
+02:47:25 Onde vale a pena colocar IA no negócio
+
+03:04:46 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

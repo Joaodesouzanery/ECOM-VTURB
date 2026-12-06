@@ -1117,3 +1117,157 @@ Se você gostou, clique nessa setinha aqui embaixo, ok? Renata, nossa editora, v
 Vejo você na próxima terça-feira às 17h. Obrigado por assistir. Malta, muito obrigado por terem assistido a mais um episódio de Scaling Secrets. Se gostou do programa, não se esqueça de gostar deste episódio e de subscrever o canal VTurb para receber os próximos episódios no seu feed. Isto significa muito para nós, e se se inscrever, prometo continuar a trazer os principais líderes do setor para partilhar consigo insights de alto nível, ok? 
 
 E se quiserem ver mais episódios, vou deixar aqui no ecrã os links para dois episódios do Scaling Secrets para poderem espreitar. Clique neles e veja, vale a pena. Um grande abraço e até à próxima!
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde177
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Reinaldo Medeiros e Bruna Campolina decidiram apostar no digital para construir uma vida diferente para a família. Hoje, vendem nutracêuticos nos Estados Unidos e já chegaram a R$1 milhão por dia de faturamento.
+
+E neste episódio do Segredos da Escala, eles abriram o jogo e entregaram o ouro:
+
+- Como fizeram R$1,7M em 3 meses com a primeira VSL para o infoproduto que criaram (sem equipe!).
+- Como construíram uma operação de Nutra nos EUA que já escalou R$200 milhões.
+- O diferencial de uma VSL capaz de fazer R$1M/dia.
+- Como conseguem testar até 150 criativos em um único dia.
+- Como usam microleads para recuperar VSLs que pararam de escalar.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio da Eduarda Medina: https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “O Segredo”: https://www.amazon.com.br/Segredo-Rhonda-Byrne/dp/8543101964
+
+Episódio do Jon Benson: https://www.youtube.com/watch?v=icryHLwikKw
+
+Episódio do Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Livro “The New Psycho-Cybernetics”: https://www.amazon.com.br/New-Psycho-Cybernetics-Original-Science-Self-Improvement/dp/0735202850
+
+Episódio do Elton Cipriano (#044): https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Episódio do Elton Cipriano (#130): https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Episódio do Higor Neves (#009): https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Episódio do Higor Neves (#073): https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Livro “Sonho Grande”: https://www.amazon.com.br/Sonho-grande-Cristiane-Correa/dp/8575429108
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio do Ícaro: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Episódio do Anthony Carreiro (#170): https://www.youtube.com/watch?v=3h6YsOiXvIk
+
+Episódio do Marcelo Ornelas: https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Episódio do Guilherme Campos: https://www.youtube.com/watch?v=LyVVWy8IYzo
+
+Livro “Traction”: https://www.amazon.com.br/Traction-Get-Grip-Your-Business/dp/1936661837
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Reinaldo no Instagram: https://www.instagram.com/eureinaldomedeiros/
+
+Siga o perfil da Bruna no Instagram: https://www.instagram.com/eubrunacampolina/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Ele É Especialista Em DR Global E Seus Alunos Fizeram Bilhões
+
+https://www.youtube.com/watch?v=Pd3v9VSUlg8
+
+Ele Criou A VSL Que Fez 40 Milhões Em 8 Meses (Infoproduto)
+
+https://www.youtube.com/watch?v=ljJVJDw_2s4
+
+O Funil Inevitável Que Fez 40MM Em 8 Meses Com 1 Expert
+
+https://www.youtube.com/watch?v=Pet_ODNts04
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:08:01 Início da trajetória
+
+00:47:02 Como fizeram R$1,7M com a primeira VSL
+
+01:03:09 Anúncio
+
+01:03:48 Montando uma equipe na prática
+
+01:07:14 A técnica do dia médio perfeito
+
+01:23:19 Do infoproduto ao Nutra nos Estados Unidos
+
+01:52:53 O diferencial de uma VSL capaz de fazer R$1M/dia
+
+01:59:05 Anúncio
+
+02:00:08 O gancho da banana e a montagem do time
+
+02:26:26 Skills necessárias para o sucesso
+
+02:49:34 A estrutura e os rituais da operação
+
+03:04:40 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

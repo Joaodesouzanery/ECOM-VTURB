@@ -1099,3 +1099,136 @@ Que que está a sorrir aí? Acertei na veia, Apanhei a veia. Há pretensões, te
 Então a gente tem que hoje interno, mas ainda não é um produto, não é? Porque vai ser um produto, não sei, não sei. Talvez sim, talvez não. Depende do da dor do mercado, não é? Se a gente vê que é uma dor muito latente, seria isso que a UTM faz, certo? 
 
 Ou
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde149
+
+--
+
+Wellington Costa e Lucas Canavarro são as mentes por trás de uma operação que já faturou mais de 50 milhões no mercado digital. Juntos, desenvolveram um sistema de automação de tráfego capaz de subir até 200 campanhas em menos de 3 minutos.
+
+E neste episódio do Segredos da Escala, eles abriram o jogo e entregaram o ouro:
+
+- O que é a “escala baiana” e por que ela está por trás das operações que mais faturam hoje.
+- Como eles conseguem subir até 200 campanhas em apenas 3 minutos no Facebook.
+- O ajuste que reduz o imposto no Meta Ads (e aumenta sua margem).
+- Como eles escalaram até 1M/dia sem sofrer com plágios da concorrência.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Livro “Pai Rico, Pai Pobre”: https://www.amazon.com.br/Pai-rico-pai-pobre-anos/dp/8550801488
+
+Livro “Poor Charlie's Almanack”: https://www.amazon.com.br/Poor-Charlies-Almanack-Essential-Charles/dp/1953953239
+
+Livro “Investindo Em Ações No Longo Prazo”: https://www.amazon.com.br/Investindo-A%C3%A7%C3%B5es-Longo-Prazo-Indispens%C3%A1vel/dp/8582602812
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Livro “Poder Sem Limites”: https://www.amazon.com.br/Poder-sem-limites-Tony-Robbins/dp/8546500452
+
+Episódio da Eduarda Medina: https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+Episódio do Elton Cipriano (#044): https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Episódio do Elton Cipriano (#130): https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Episódio do Santiago: https://www.youtube.com/watch?v=svkzg8It6nA
+
+Site Direct Ads: https://directads.ai/
+
+Livro “Trabalhe 4 Horas Por Semana”: https://www.amazon.com.br/Trabalhe-horas-por-semana-Edi%C3%A7%C3%A3o/dp/8542236319
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Wellington no Instagram: https://www.instagram.com/_owellcosta/
+
+Siga o perfil do Lucas no Instagram: https://www.instagram.com/olucascanavarro/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:05:48 Trajetória do Wellington 
+00:33:03 Como nasceu a parceria entre Wellington e Lucas 
+00:41:02 Como fazer boas contratações
+01:05:08 Gestão de pessoas
+01:12:40 Anúncio
+01:13:25 Profissionalização e crescimento da operação
+01:33:05 Evolução do time de tráfego e automações
+01:51:08 Anúncio
+01:51:56 Escala baiana (1-50-1)
+02:00:49 Anti-spy e aprovação de criativos
+02:07:02 Estratégia para lançar SaaS de sucesso
+02:34:17 Contas de anúncio e redução de imposto
+02:45:32 Como criar sistemas que rodam sem você
+02:50:51 Recados finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

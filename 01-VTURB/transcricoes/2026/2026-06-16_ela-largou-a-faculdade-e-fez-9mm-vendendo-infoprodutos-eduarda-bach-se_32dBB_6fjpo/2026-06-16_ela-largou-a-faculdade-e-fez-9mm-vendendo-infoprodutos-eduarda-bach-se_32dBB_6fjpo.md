@@ -1007,3 +1007,131 @@ Obrigado a si. Muito obrigado você aí por est assistindo-nos. E este aqui foi 
 Valeu, pá. Muito obrigado aí por ter assistido aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb, para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? 
 
 E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde160
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Eduarda Bach largou a faculdade de Engenharia Química para apostar no digital. Hoje, já faturou mais de R$9 milhões com infoprodutos no mercado global.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e entregou o ouro:
+
+- O framework que permitiu que ela tivesse resultado em praticamente todos os mercados que decidiu explorar.
+- Como ela montou do zero uma operação de infoprodutos que já gerou mais de R$9 milhões em faturamento.
+- Os 3 pilares que ela altera ao modelar uma VSL para aumentar as chances de escala (sem precisar reinventar a oferta).
+- A ferramenta de IA que praticamente eliminou as reprovações de criativos da operação dela.
+- Como ela escala um mesmo infoproduto para diversos idiomas e mercados ao redor do mundo.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Livro “Trabalhe 4 Horas Por Semana”: https://www.amazon.com.br/Trabalhe-4-Horas-por-Semana/dp/8542211561
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+The White Rabbit: https://thewhiterabbit.app/
+
+Maskai: maskai.co
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Eduarda no Instagram: https://www.instagram.com/eduardabach/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:01:40 Apresentação da Eduarda Bach
+
+00:04:32 Trajetória no mercado digital
+
+00:05:22 Primeiros resultados e mentalidade
+
+00:07:00 Por que começou com dropshipping
+
+00:10:05 Gestão de tráfego e cursos
+
+00:12:28 Conselho para quem está começando
+
+00:20:13 Como dominar nichos do digital
+
+00:31:07 Operação de infoprodutos globais
+
+00:37:41 Primeiro produto e resultado de R$ 500k
+
+00:43:43 Como modelar VSLs e criativos
+
+01:07:14 Como encontrar ofertas vencedoras
+
+01:23:05 Estrutura de funil e upsells
+
+01:41:24 Estratégia de tráfego e escala
+
+02:13:59 Contingência e aprovação de anúncios
+
+02:32:39 Mercado educacional e encerramento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

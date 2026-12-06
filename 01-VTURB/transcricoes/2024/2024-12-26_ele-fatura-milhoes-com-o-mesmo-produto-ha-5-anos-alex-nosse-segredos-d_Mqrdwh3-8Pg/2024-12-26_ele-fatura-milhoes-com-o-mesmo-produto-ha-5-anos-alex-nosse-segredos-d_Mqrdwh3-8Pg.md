@@ -17,3 +17,116 @@ hoje há gente que vê criativos escalad diss Simos no no YouTube por exemplo e 
 000 daí da o que que eu fazia no final no final da Consultoria eh 120.000 Como assim 120.000 seis calls caralho daí eu ficava com um gajo tipo acompanhando alguns meses percebe E daí F irmão cobraste 120.000 Sim caralho mano mas daí fiquei tipo o preço tá rico então fiquei vários fiquei vários meses a acompanhar a operação aí foi um gajo que fez essa essa dos 120 tá ligado porque não queria vender a ideia é que eu não queria vender daí eu vendi uma e a outra fiz um era uma operação que eu que eu gostei tanto eu Gostei de tantas pessoas da operação que eu em vez de cobrar e os 100.000 de diferença no no epsel no final da Consultoria ali cobrei a percentagem portanto era 3% do volume de negócios para eu ficar eh acompanhar fazendo mesmo trabalho da mentoria ali e a partir daí fiquei um tempo com os Car ali acabou que o projeto dos gajo não não não escalou Mudaram de nicho foram para outro nicho mas eh foi bastante giro assim a experiência de de ser como que um consultor da empresa ali sabe é vou ver se vai dar certo não sei se vai dar mas enfim houve um rapaz que ele fez este programa e daí e pá num teste de autoplay tá autoplay só aquela imagenzinha ali por mais idiota que pareça mano e eu não sabia disso ok só soube depois que ele testou ele aumentou a conversão do mesmo em 62% mano Caraca Man 6 é tipo é a diferença de faturar 100.
 
 000 e faturar 162.000 tá ligado antes gastavas 50.000 faturava 100 tá ligado agora tu vai gastar os mesmos 50 e vai faturar 162 pelo que na versão um sobrava 50 na versão do vai sobrar 11 é exatamente então tipo surreal mano tá ligado com com a imagem do autoplay e a partir daí eu falei caralho mano este negócio aqui é um puta ponto de alavancagem sabes um puta ponto a primeira pessoa que me abriu os olhos para isso foi o Rockenbach mano o Mateus há Mateus é brabo hein é ele Eu lembro-me que eu disse ah mano testa aut Play e tal da eu passei lá um para ele depois ele testou daí ele enviou-me o link lá do do teste chaba ele disse caralho mano olha só isto aqui ali eu vi assim eu disse não mas não pode ser Man Tipo isso aqui a a deve ser só uma flutuação ali os dados devem tipo aproximar-se pois não deve aumentar tanto assim mas ele falou não mano já tem relevância estatística daí eu calculei de facto tinha Sabe daí eu disse caralho e a partir daí comecei a recomendar este testes AB estou a ver é um padrão dos gajos que mais escala eles fazem muito test AB certo claro ro é um os melhores clientes os nossos também os rapazes que fazem tem ali um podcast com ele tá pessoal vai aparecer no ecrã aí do do Mateus mas é sem sem dúvida mano mas enfim autoplay headline também fundo do vídeo o vídeo que aparece atrás do autoplay variáveis ​​muito importantes aí depois disso daí Lead aí é depois disso daí provavelmente é história mas eu nunca testo bem depois é mecanismo daí depois vai seguindo, não é o que acontece e pá o que mais funcionou para mim está para vocês testarem lá foi o contrário é do teu Pelo que percebi que em termos de de e caudal do Funil ali nos testes que fizemos sempre funcionou melhor tu carregares os potes por baixo da página é e daí a pessoa clicava D já ia para o checkout tá ligado antes punha um botãozinho que a pessoa clicava e ia para uma página daí com o para a pessoa escolher só que depois que eu pus os pots por baixo Daí foi muito melhor virou é muito melhor não mas foi melhor assim tipo saá 15% percebi e daí virou o nosso controlo a gente ficou a rodar Isto infinito sabe portanto não sei se talvez tenha tem uma variável ali que é a cop, não é talvez a tua cop tenha sido muito melhor que a minha e a pessoa já estava demasiado quente para comprar e e como a minha cópia às vezes não não era tão boa acho que a página de vendas qualificava pode ser porque a a minha página de vendas ela passava muita credibilidade sabe tinha muita prova social real na página sabe e dava muita confiança eu acho que não não passava essa confiança toda que passavas provavelmente no vídeo de vendas é o contrário, não é ou então a minha página de v que era mau pode ser também pode ser mas uma coisa que aprendi mano é que a real é que consegues saber eh se aquele teste ali é uma coisa que influencia Então pá eu nunca vi eh alguém me diz mano Lead não influencia Lead influencia se fazes uma li zoada a tua conversão vai baixar se ela pode baixar pode subir também só que o teste AB ele é único para cada funil E depois o teste que funcionou no meu funil não vai necessariamente funcionar no teu que funcionou no nicho um não necessariamente vai funcionar no nicho dois então Eh por muito tempo, ok eu tinha esse processo na minha operação que depois de a oferta ela ser validada eh tinha esa de criação de oferta né então ah pesquisa tal tal a fora passava ali na esteirinha ali aí entrava ali um mecanismo saía um vsl com cinco liad 10 criativo lá tal para testarmos aí fazer passadeira ali pau na máquina ali para o negócio andar depois que validou que que que é o oferta foi feita e validou tipo gastou Grand no tráfego funcionou a gente levava aquele cdzinho lá pá nap usava o trelo mano há anos isso aí tá depois pegava no czin e tinha uma automação que a gente punha na coluna que era tipo validado ali daquela coluna copiado para uma para um outro quadro do trelo para uma outra coluna lá que era o quadro daí que fosse passadeira de otimização que fazíamos a passadeira de testes daí que fosse testar lid testar toda esta porra lá então todas as ofertas a gente fazia os mesmos testes não tinha tipo ah este autoplay aqui é autoplay validado não a gente testava sempre de novo porque para cada oferta nós encontrava ali autoplay diferentes muitas vezes o mesmo autop ganhava tá muitas vezes e assim como a mesma página ganhava só que eventualmente não e a nós seguimos o processo Porque nós queria tirar o máximo possível de cada cêntimo da oferta que a gente fazia sabe fixe é fixe mas cara Maravilha eh mano já percebi tá não não tem mais nenhum Pilar certo este foi o último Pilar pá esse aí era o o final mesmo lá final Maravilha mano e é isso que o pessoal quer, não é tipo Constância eu acho que fazer dinheiro muito dinheiro e rápido também é bom Principalmente quando está a começar mas se fizeres dinheiro muito rápido e gastar esse dinheiro muito rápido Tu vais voltar para estaca zero Portanto acho que o pessoal quer fazer muito dinheiro e continuar fazer dinheiro durante muito tempo eu acho que este é o principal sabe e tem o negócio de Se provar com tempo, não é No início quando eu eu falava sobre isso de Talvez o primeiro podcast nosso tenha sido aquele há um ano ou talvez um pouco mais não um pouco menos mano o vetorb ele não deu um ano de Podcast ainda não deve ter sido uns 10 meses mas enfim quando eu comecei no Instagram a falar de Tipo o que eu falo hoje era eu a falar, não é eu tava um ano no mercado dois anos no mercado hoje estou cinco fo fazer cin anos no mercado então é um outro período de tempo que continua a funcionar o que eu aquilo em que eu acredito sabe Uhum E talvez eu V eu vá melhorar isso com tempo provavelmente eu eu vou melhorar isso com tempo mas acho que há coisas que nunca muda sabes Sem dúvida mano e é o pá que ele lucra 500.000 por mês durante dois meses ele vai ter 1 milhão o gajo que lucra 100.000 durante 2 anos vai ter R milhões 400 então o jogo és tu ter ter Constância ali o tempo ele é amigo de quem é faz as coisas correctas verdade Aí se tu se tu fazes as coisas correctas o tempo ele é teu amigo se tu faz merda mano fica a aprontar aí a gente está fodida o tempo é o teu inimigo percebeste E é fixe o teu tempo ao teu favor e o dinheiro também o tem vezes que a gente faz dinheiro muito fácil, não é tipo acertei aqui um negócio que tu nem imaginava e tu fazes dinheiro muito fácil mas perder é sempre muito mais fácil do que tu ganhes então há muita gente que eu vi que acertou umas ofertas uns info produto naquela onda que estava toda a gente escalando fez muito dinheiro e desapareceu pá Claro sabe o pessoal Gastou todo o dinheiro em em balada em coisa de luxo e tal e hoje não consegue fazer mais sabe é o foco do gajo mudou o foco do gajo antes era fazer dinheiro a partir daí quando ele fez o foco dele era gastar a partir daí ele foi gastar o dinheiro e a partir daí ele ele não se atualizou porque eu principalmente o nosso mercado de venda pela internet ele está sempre a atualizar-se Daí se tu desfocares um pouco pá tu ferras-te sabes tu ruim depois tomar boas decisões com o dinheiro eu por exemplo sempre comprei desde o primeiro Dino que fiz comprei imóvel sabe e eu vejo que foi só meter um potezinho 911 para brincar, não é É foi foi aquele é no meio do caminho pus o mas foi calculado eu já tinha apartamento quando comprei o foi daí pago-te Sobrou um troco aqui mas aquele poste Eu vendi e comprei tudo de móvel mano uhum tipo hoje ando com Corolla 2015 Percebeu Uhum E daqui a pouco quero comprar outro mas dis pá o meu foco Tá total em imóveis mano Estou com uns Imóveis tipo muito brab eu digo-te sempre disso, né Daqui a pouco o Jão vai começar a comprar imóveis aí pessoalo é vamos ver ainda estou a refletir é eu quero comprar esse porte aí mano é massa É massa eu quero comprar acho para o ano acho que tenho uma meta na minha cabeça que é aquele Magic Number, certo que a gente tem de faturação mensal de recorrência a hora que eu bater esse número vou comprar já tá definido quero comprar uma GT3 GT3 é caralho o GT3 é da Mercedes não não pá é a é a porte mais top que há é 3 911 apenas que paulada é é 2 TR a hora que bate este este valor que eu estou que eu acho que não tardará muito quant C Valim essa merda aí mano Ah não faço ideia mas é muito massa tás maluco mano mas eu eu acho que as as pessoas nem sabem o que é tá ligado se o gajo vê um 9111 normalzinho um 911 paira ele vai tipo foda ah mas é nível de consciência, não é Tipo quando o gajo vai o gajo vai criando nível de consciência à medida que o gajo vai gastando assim o gajo vai vendo Ah o gajo olha o Ferrari ah tudo lixar daqui a pouco o gajo começa a ter nível de con tipo relógio assim eu olho para mim é é tudo relógio mas talvez daqui a uns anos esteja no no nível que eu ten a coleção de relógio devo saber a especificidade de cada tipo de relógio percebe então o gajo vai adquirindo esse nível de consciência aí principalmente em relação ao valor sim sem dúvida que é é Bom enfim quero apanhar uma cen mano uma cen c p tá ligado Acho acho acho muito top mano porque da eu posso lá para R queimar de boa tal mas ao mesmo tempo Sei lá pá é é bom estes carros mano eu tinha uma macan também ela era muito top muito top uhum qu eu gosto o meu comp não se compara com o k ah o teu é o RS Q3 é top top é dá para caralho 400 cavalos ali de fábrica se mexer vai PR acho que é 600 Vai tranquilo dá para fazer muita coisa nestes caros Dá para brincar É mas eu não quero fazer isso não coisa para me matar M Audio era fixe eu tinha um áudio TT lá andava para caraças é aquele do Júnior aquele azul não é é igual só que o meu era fechado não era descapotável, certo sim mas o do Júnior era muito louco, não é este é ó pessoal o gajo tinha um Audi TT Stage 4 se não sei que porra ele fez pah eu sei que tipo o carro a turbina dele era um negócio assim ó não tu tu andava de com a porta aberta a hora que tu pisavas ficava tipo aando assim pá era muito forte o dele era doid o dele sei lá devia haver uns não sei quantos cavalos mas o meu acho que tinha metade sabem mas vai aparecer aí no ecrã pessoal o podcast do Júnior ivanowski também aparece aí ó daí quem quiser ver aí tá tá aí este é doido este é maluco Ô e uma das pessoas mais boa onda do mercado pá Júnior é né mano é mas mano e o que que achaste do podcast gostaste cara muito top mais uma vez ter vindo aí foi um prazer de novo partilha um conhecimento Zinho aí e pá queria te agradecer tá pelo teu tempo junto PR bem na boa, né tu já aqui em Floripa sou eu o pessoal mandou assim ah vou vou fazer os trâmites aqui para tu vires para o Podcast eu Eu disse Relaxa eu vou para lá vou de cá é geralmente o a gente é dá Hotel né porra toda daí tem tem gente que vem lá da Bahia mano lá de longe lá do norte lá da puta que pariu lá aí pá o gajo apanha sei lá é funciona é uns é uns cinco dias o pá tem que reservar para vi ficar aqui gravar voltar coisa acho que dá sei ali umas 8 horas de voo porque ele vai para São Paulo primeiro a partir daí tem que apanhar ligação Depois vir para cá valorizem o podcast aí do pessoal que vem de longe é valorizem e o meu também, não é, estou de perto mas o conteúdo fui bravo é valorizem todos tá façam isso mas pá queria te agradecer tá po ter aparecido aqui eh eu anotei aqui tá tu falaste do do do script que vais fornecer ao pessoal aliás se o pessoal quiser tornar-se teu cliente lá e barra eventualmente Ou só pegar no script ou conhecer mais cara só só me chama no Instagram manda mensagem lá diz que V do podcast do vtube Eu até faço uma Call com vocês para mostrar como é que funciona como instalar e a pessoal toca bala eu mando script ou se a demanda ficar muito gigante eu gravo um vídeo PR para vos enviar certinho estando isso pá vai vocês vão conseguir aplicar o que aqui disse apesar de ser algo técnico que eu partilho ecrã e tal dá para aplicar muito fácil tá é o teu instag qual que é mesmo é Alex noos só Alex noos mesmo isto @ Alex no tá e pessoal vai aparecer ali no ecrã está @alex o teu Cler tem O Instagram também não tem é thewi Rabbit P app vai aparecer aí no Instagram no no no ecrã também aí thewi Rabbit P app o coelho branco pessoal Olha que nome doido pá o coelho branco bicho este nome é top mano Mano vais ver as as prémios que vai ser ser uma viagem Man é vai ser de outra dimensão mano mas mano e queria te agradecer tá pelo teu tempo aqui e pessoal tu que tás em casa aí tá que que vais fazer aqui se gostaste do podcast tira um print disto aqui tá marca gente lá no Instagram marca é o vurb marca o Alex tá marca também o coelho branco aí o The White habbit vai aparecer aí os arrobas aí no ecrã aí que isso aí ajuda nós a crescer o canal mais pessoas conhecem Aqui quanto mais o canal cresce consequentemente consigo trazer convidados e que são mais populares aí que eventualmente V vão dar bola aos gente não que o Alex não seja T não é qualquer um não é a gente já tem convidados bastante interessantes mas a gente consegue ter mais relevância para ti pá enfim só tem a ganhar com isso também se inscreve aqui em baixo tá tu não perde nada com a ao inscrever-se muito pelo contrário só tem a ganhar porque vais receber os vídeos aí com mais prioridade aí no teu YouTube também vamos crescer mais que vai dar os convidados como eu já disse então pá se me quiseres ajudar agradeço tá se não quiser também se quiser ficar a ver faz lá o que quiseres mas eh para o teu bem tá aí eu acho que que vale a pena para o meu também ganhamos juntos, né um negócio lá onde nós os dois crescemos e pah eh antes de encerrar o podcast eu queria que deses uns recados finais aí para a malta digam alguma coisa ai que sei lá alguma dica alguma lição alguma reflexão ou quiser xingar o pessoal lá também faz o tu quiseres aí tens um tempo al cara o principal que falamos hoje foi você ter pessoas boas ao seu lado ou se estivesse sozinho procurasse uma pessoa boa para eventualmente encontrar pessoas boas para te complementar segundo tu proteger as suas ofertas testar fazer muitos testes AB tá fazer muito teste AB de tudo o que faz e é isso não deixar a tua operação parar eu acho que o mais importante é o final do jogo, não é quer dizer é o caminho que vais tendo a Constância ali não ah uma partida que tu vai ali acaba ali acabou B é uma é uma guerra, não é não é só uma batalha portanto a as pessoas têm que estar todos os dias buscando a Constância e o longo prazo porque a a minha ideia nunca foi entrar no mercado fazer dinheiro rápido e desaparecer claro que queremos fazer muito dinheiro e muito rápido mas a ideia é ficar o resto da vida a trabalhar com isso e e eu tenho a certeza que vou ficar até ao resto da minha vida a trabalhar com este tomara mano Deus espectáculos Amém é Então pessoal este foi mais um episódio do podcast segredos da escala e mais uma vez Valeu pá muito obrigado aí por teres assistiu aqui a mais um episódio do segredos da escala se gostaste do episódio não se esquece tá de curtir aqui este episódio de se inscrever no canal do vurb Pr tu receberes aí mais episódios aí na tua caixa de entrada isso é muito importante para nós e se tu fizeres isso eu garanto-te tá que eu vou trazer aqui os melhores convidados para passar conteúdo PR ti beleza e se andas à procura aí mais episódios aí pr ver pá vou deixar dois episódios aqui está algures aqui da tela aqui dos Segredos Da escala PR tu ver então clica ali vê eles tá assiste também vale a pena grande abraço e até mais m
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde74
+
+____
+
+Alex Nosse já faturou múltiplos 8 dígitos no mercado digital com as suas ofertas e é fundador do The White Rabbit, considerado um dos melhores cloakers do mercado na atualidade.
+
+E nesse episódio do Segredos da Escala, o Alex abriu o jogo e falou sobre:
+
+- O segredo dos maiores players do mercado para enganar os plagiadores e protegerem suas ofertas.
+
+- Os 5 pilares para ter consistência nas vendas à longo prazo;
+
+- Como escolher bons sócios e cultivar essas relações;
+
+- Suas estratégias para aumentar a aprovação de criativos e driblar bloqueios;
+
+- Quais foram os testes A/B que mais mudaram a performance do funil dele em todos esses anos de mercado.
+
+E é claro: muito, muito mais!
+
+_____
+
+Links do Episódio:
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Alan Nicolas (#070): https://www.youtube.com/watch?v=foH_huKTegc
+
+Episódio do Higor Neves (#073): https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Episódio do Alex Nosse (#016): https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Episódio do Alan Nicolas (#026): https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio da Duda Serenine (#035): https://www.youtube.com/watch?v=ohk3mCw8hNU
+
+Episódio da Morgana Kayser (#012): https://www.youtube.com/watch?v=ZsMxJ5K4Imc
+
+Episódio do Diogo Kobata (#059): https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Felipe Ferreira (#048): https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Matheus Rockenbach (#054): https://www.youtube.com/watch?v=hfYOaG7CvKc
+
+Episódio do Junior Iwanowski (#004): https://www.youtube.com/watch?v=bdcvBZLyDqE
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Alex no Instagram: https://www.instagram.com/alexnosse/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Faz 200K/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Ele Já Fez 250MM De Dólares Com Webinários
+
+https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Segredos Para Escalar Múltiplos 7D/Mês No Facebook Ads
+
+https://www.youtube.com/watch?v=JlnchqiINg8
+
+Inteligência Artificial: A Verdade Sobre O Fim Dos Empregos
+
+https://www.youtube.com/watch?v=foH_huKTegc
+
+Ele Escala 7D/Mês Com Funil De Marketing E Comercial
+
+https://www.youtube.com/watch?v=8jScDKuq048
+
+Ele Fez Múltiplos 8D Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=Cfqs9KZmhWQ
+
+Ele Fatura 7D/Dia No Mercado Americano
+
+https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+________________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+________________
+
+Guia do Episódio
+
+00:00:00 Introdução
+00:04:28 Transição de modelo de negócio 
+00:07:38 Software do Alex 
+00:10:34 Negócios de curto vs longo prazo
+00:15:33 Diferenças entre modelo de Software e Direct Response 
+00:18:57 Motivo de lançar o The White Rabbit 
+00:26:05 Dicas pra quem quer construir um projeto de longo prazo 
+00:31:31 Planejamento e consistência  
+00:35:22 Como escolher bons sócios e cultivar essas relações
+01:06:28 Como aumentar a aprovação de criativos e evitar bloqueios
+01:41:24 Como trocar o destino da campanha e testar mais rápido 
+01:47:23 Como fazer Testes A/B da forma correta 
+01:59:52 Sobre fazer grana com constância 
+02:06:05 Como ser cliente do Alex 
+02:07:15 Recados finais

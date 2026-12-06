@@ -15,3 +15,84 @@ acho que o Nutra é muito mais muito mais viável fazer dinheiro e milhões ali 
 000 depois tipo o bilhete assim para para tu iniciar é geralmente mais ou menos assim, não é da brincadeira daí é mas depois é o que nós dizemos por isso que o que a gente faz o que a chip offers faz é tão bom para a malta que tá que tá no mercado porque ninguém quer pagar r$ 50.000 entendeu para terque de um produto assim então connosco você literalmente não tem custo vai ter os 1.000 de calção mas estes 000 de calção Quando se começar a vender o produto ele vai vai usar percebe então eu acho que é muito mais fácil e muito melhor para qualquer pessoa que que esteja a rodar produtos e são todos produtos já aprovados pelo fda e etc uma Visa é uma Visa dos Estados nidos é top então este também não tem que se preocupar entendeu enquanto você na criação do seu produto tem que passar por um outro tipo de aprovação isque e e como que faz tá PR as pessoas estão a ver aqui a gente eles querem enfim está aí pelo menos o catálogo aí é como é que funciona esse negócio aí para eles terem essas ofertas deles lá Ahã podem entrar em contacto comigo ã não sei se aparece o meu e-mail alguma coisa mas se não é Gabi o que é que tu queres deixar aí queres deixar o teu e-mail pode deixar o meu e-mail ou o meu Instagram também eu tenho M pessoal não vai enviar e-mail cara não pode Whatsapp vocês querem o meu WhatsApp vamos lá mas me WhatsApp é tá gringa tá então é mais 31 6 ou meia 5797 1649 tá vai aparecer aí no ecrã tá o Thiagão tá Thiagão por favor poota o meu número depois passo-te o meu número de novo não o Thiagão ele vai pôr ali ele é esperto ele já já apanhou aí vai chamar-te lá e daí vai dizer assim ó quero fazer a paragem do catálogo aí e tal como é que eu faço aí vais falar com ele ali vou falar com eles Depois fazemos todo o processo que expliquei agora para vocês perceberam E é super tranquilo assim acho que o que mais demora a toda a gente é a parte de criação de VCL e a parte de aprovação da oferta com as empresas que vocês não aprovação é de boa É depende muito tranquilo né Pessoal já sabem como aprovar aí os hacks de aprovação Estou a brincar desculpa aí Lucas eu acho e então assim este eu acho que é é a parte que demora um pouco mais connosco é muito mais tranquilo e eu entendo que toda a gente quer as coisas para ontem mas por favor não se esqueçam que trabalhamos com com outros equipas de outros países e que por vezes as pessoas não vão responder no fim de semana lá estarei a responder mas porque sou brasileira mais ou menos beleza não estou é Brasileiro sim só esqueceu-se como é que se fala português exatamente Eh pá o que é que tu achaste do podcast gostasse eu gostei bastante eu acho que assim fizeste várias perguntas e gostei muito delas e e me ajudou bastante também na parte da conversação é e mas eu acho que é bem tu sabe que a aula de português aqui foi R 100 não é A Hora B então assim vamos ficar Elas por Elas porque a a aula de Inglês aqui também fica 100 ó ah ah então estou a te devendo Então está a dever-me mas eu acho que eu acho que é bastante giro eu acho que o seu podcast e a sua empresa assim sinceramente assim já te conheci antes de tu abrires e eu vejo onde estás agora tu pensavas que eu era pouca merda nunca disse isso não sou eu que ignoro ela achou que eu era fraco mano não não não não não essa esse é o problema não é mas sabe que quem ficava me ignorando é ele quando eu mandava mensagem ignoro mesmo quero nem saber ignora meso agora que agora que está tudo aqui percebes Não não é mano É porque eu fico ansioso pá de olhar para o WhatsApp e pessoal que tu que ias em casa também pá não te respondes aí nada contra tu mano é que eu dei eu dei o meu WhatsApp para os G do YouTube tal como fizeste agora está Exatamente isso aí que fizeste agora tipo ó a chegar ao podcast Ah meu número é tal ali Isto aqui aparece para sei lá tipo 10.000 pessoas a fodu lá o pessoal Metralha vocês cortam essa aí tem 500 mensagens de tipo ali sabe e daí o pessoal quando vão pedir apoio vão pedir suporte o suporte do YouTube vem pedir-me aí fica acumulando mal eu não fic ansioso gente em vez de mencionarem no WhatsApp vocês podem adicionar-me no Instagram Tá bom A Gabi Loto vai aparecer aí então assim mas eu acho que assim eu acho que eu Acho muito interessante a parte do podcast que estão a fazer Especialmente porque é um chat que quer se queira quer não não é ensaiado Então vai a acontecer naturalmente então não tem como eu criar as respostas Uhum E eu acho que ajuda bastante porque há muita gente que vem vem para mim faz Call comigo e tem dúvidas tipo tem várias dúvidas porque nunca nunca rodaram produtos de nota então não sabem quais são os passos também então eu acho que isso também vai ajudar bastante toda a gente que quera que queira vir beleza e bom eh Espero que tenha gostado do podcast já dissesse que sim eh Espero que consegues muitos clientes aí tá eh enfim pessoal do Brasil aí a malta bem espertinha Então pessoal gosto muito de vocês aí estão vocês T que eh continuar o legado do do Direct resposta agora tá eu já parei agora eu sou dono muito software outro rolo mas Estou a passar a tcha para vocês aí para vocês escalarem tá então confio em vocês pah eh eu conheci-o quando ele tinha anel Life tá é faz tempo É e deixa uma um recado final para o pessoal aí de casa eu acho assim pessoal se vocês precisarem de qualquer coisa nós estamos aqui para atender ao mercado de vocês se vocês têm alguma dúvida ainda também manda-lhe mensagem para mim pode enviar-me uma mensagem é para mim não WhatsApp ele Ah e assim eu acho que se vocês estão a entrar no mercado agora a gente pode ajudar-vos com várias coisas com vários Parceiros também e se vocês precisarem de qualquer coisa eu estou aqui acho que assim Obrigada pela pelo podcast pelo convite e é isso espero ver mais brasileiros nas conferências boa isso aí é pessoal vamos lá fora para fazer volume, ok porque daí eh na na última no último evento lá tem houve uma treta lá qu ficar a saber não depois de Cont time off é houve uma treta aí pessoal quase que brigamos lá é pois é só que eu estava grande, não é pessoal estava com tipo 30 brasileiros lado eu disse não você que criou a briga não quer dizer mais ou menos é mais ou menos mas depois eu disse ah se a gente for brigar aqui estou com os miúdos aqui entendeu E daí nós nós estamos grande aqui e daí enfim daí tens que ir lá percebes PR daí fazer volume Porque depois se alguém dizer merda para nós a gente resolve é tudo brasileiro atrás de brasileiro Ok mas Pessoal este foi mais um episódio tá do podcast Segredos Da escala nunca vi o mercado faturar tanto quanto está a faturar hoje principalmente porque as pessoas estão que vão lá para fora estão a usar tráfego lá fora e cara o ticket médio Lá é muito maior então porra aqui no Brasil vais vender uma cápsula eí o teu ticket médio vai ser R 350 lá é r$ 500 R 1000 sabes depois é outro rolo e o pessoal tem muito mais dinheiro numa numa população muito maior aqui no Brasil temos 200.000 220 milhões de habitantes Aí lá nos Estados Unidos acho que é 350 milhões, não é É mas o poder de compra dos Estados Unidos comparado pod que tia do Brasil é tipo o eu vi do de fora dos Estados Unidos será cerca de 300 400 ess r$ 800 É surreal é depois é outro outro outro esquema ok então pá vale a pena então é isto pessoal se gostaram o que que tu vais fazer tá vais tirar um print disto aqui posta no teu Instagram marca o Instagram do vurb @ vet.
 
 br Marc o Instagram da Gabi qual que o teu Instagram Gabi Loto Gabi Loto g a b i l o t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t dela ali Alex chique Então pá marca lá tá para daí mais pessoas aí verem este podcast consequentemente o v cresce a gente pode trazer pessoas que são ainda maiores e para gerar aí um conteúdo para ti e cara também e lembre-se de se subscrever o canal tá isto aqui ajuda a gente PR ti não custa nada só apertando sua porra desse botão aqui em baixo não tem qualquer tipo de curso para ti Muito pelo contrário só tem vantagens que de novo vamos poder trazer pessoas ainda maiores para gerar um conteúdo ainda melhor para ti então é isso aí pessoal grande abraço aí valeu pá muito obrigado aí por teres assistido aqui fica mais um episódio segredos da escala se gostaste do episódio não te esqueças tá de curtir aqui este episódio de se subscreve o canal do vurb para tu receber aí mais episódios aí na tua caixa de entrada isso é muito importante para nós e se tu fizeres isso eu te garanto tá que vou trazer os melhores convidados aqui para passar conteúdo para ti beleza e se procuras depois mais episódios aí para ver cara vou deixar aqui dois episódios está em algum lugar aqui do ecrã aqui dos Segredos Da escala para tu veres então clica ali vê eles tá assiste também vale a pena grande abraço e mais
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde78
+
+_________
+
+Gabriela Lotto é especialista em marketing digital e já possui mais de 8 anos de experiência no mercado internacional. Hoje, trabalha na ShipOffers, onde ajuda brasileiros a venderem nutracêuticos na gringa.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e falou sobre:
+
+- O passo a passo para vender nutracêuticos em dólar;
+
+- As estratégias dos maiores players do mercado para aumentar a recompra dos seus produtos;
+
+- Por que você não deveria vender mais do mesmo no seu upsell;
+
+- Quais são os melhores países para vender na gringa.
+
+E muito, muito mais!
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil da Gabi no Instagram: https://www.instagram.com/gabilotto/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Criando VSLs Que Vendem 100K/Dia Na Prática
+
+https://www.youtube.com/watch?v=J3HKvFrOnAw
+
+Ele Já Faturou 100 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=3f1LgV4LgAY
+
+Ele Faz Múltiplos 6D/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=wSpyHDRZDgo
+
+Ele Fatura Milhões Com O Mesmo Produto Há 5 Anos
+
+https://www.youtube.com/watch?v=Mqrdwh3-8Pg
+
+Ele Faz 200K/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Ele Já Fez 250MM De Dólares Com Webinários
+
+https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Segredos Para Escalar Múltiplos 7D/Mês No Facebook Ads
+
+https://www.youtube.com/watch?v=JlnchqiINg8
+
+__________
+
+00:00:00 Introdução
+00:04:41 Conheça a convidada
+00:12:07 Redes de afiliados
+00:17:12 Direct advertising na Sam Media
+00:37:28 A importância do branding
+00:47:01 MPV de branding para nutra
+00:53:03 Jornada na ShipOffers
+01:09:11 Como começar nos EUA
+01:24:19 Como contatar a Gabriela
+01:27:22 Redes sociais da Gabi
+01:28:39 Mensagem final da Gabi
+01:29:00 Recados finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

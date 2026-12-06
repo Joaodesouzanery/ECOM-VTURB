@@ -23,3 +23,100 @@ só este produto vendeu mais de 320.000 unidades, não é Caralho bilhetes aluno
 000 porque é um público limitado, não é dependendo da sua escala E depois Raspa-se a base novamente outra forma de escalar lançamento Perpétuo né a quarta forma de você escalar é uma passadeira Então você ter outros produtos no seu rasto e na A sua escada são duas coisas ali diferentes então a passadeira é a os o funil os produtos imediato então o d de bump e o do psel E o dcell imediato a escada são outros produtos que não necessariamente estão a vender de forma imediata lembra ali do front do back e do highend que vai aumentar muito se o RTV ali baixar o seu Cac né então e e a quinta é conteúdo conteúdo orgânico fundil de conteúdo produção de conteúdo vendendo ali biológico são as cinco formas que mais utilizamos para escalar escalar é fácil quando já está validado ali quando está estruturado, não é E está a otimizar sempre escalar é uma coisa mais fácil que há entendem uhum não me deixa fazer uma pergunta sobre isto tá e eu eu quero finalizar o podcast a correr falando sobre este assunto porque eu acho que é isso que mais gera valor para as pessoas que a parte de optimização que tu esit falou que tens essa folha de cálculo e tal etc e queria fazer-te algumas perguntas sobre isto a primeira questão é o seguinte tu percebes que as variáveis elas são pendentes umas das outras por vezes eh porque assim eu não consigo por exemplo tá tipo assim ah eu vi ali e o meu CTR aqui é 2% sei lá o meu CTR aqui é 1% digamos aí se eu aumentar o meu CTR para dois aí beleza daí pá o meu funil vai pá acontecer uma magia aqui vai faturar o dobro digamos sei lá não sei se é Tá mas vai meter na plan vai dar um ABS é vai mostra só que tipo se fizeres só que se tu bot CTR para 2% não quer dizer que a tua retenção vá ser igual Pode ser que diminua porque tu vais est a jogar pessoas em teoria mais desqualificadas ali no teu funil Uhum aí tu tu tu chegas a perceber isso ou nos seus testes as suas métricas são s são independentes ou seja tu consegue alterar uma só variável e todas as outras mantêm-se constantes Porque pelo que eu eu eu vi tá só que eu não sei se se fiz mal sei lá eh que não sou muito forte ess para de optimização ok eu sempre otimizei para a conversão foda-se o meio do caminho o gajo vende mais ou menos quantas V teve no final CPA sabe lá Play rate é tanto tal mano foda-se eu só só tipo ah testa aqui criativo Lead headline acabou e e v e mas eu lembro-me que percebia que eu dizia Epá eu trocava Lead aí uma Lead tinha sei lá 25% de retenção punha outra mesma retenção 25% só que ela ia lá e vendia tipo 30% a mais deu caralho que porra é esta da sei lá aí queria eu queria perceber assim na tua experiência tu consegues tu tu vês muita e muitas vezes as variáveis ​​são e Independentes ou seja tu consegues só alterar uma só variável e todo o funil muda ou como como é que tu vês isso daí sabes dessa dessa parte de otimização boa tá isso aí isso é bem fixe Boa pergunta disseste ah tu otimizas só paraa conversão tá a diminuir CPA só que a CPA el são uma consequência de várias métricas então não diminui Cpa focando-se em diminuir o CPA porque é uma conversa vamos supor lançamento E se eu quero aumentar ali e o meu meu r tenho que ter mais pessoas na primeira CPR eu ter mais pessoas na segunda CPR e mais pessoas na terceira CPR, não é então o o meu R ali o meu resultado enfim ele vai depender de uma consequência de métricas desde o curso p leid a pessoa chegou à página e virou realmente Lead que perde pessoas ali a pessoa que entrou no grupo que perde mais pessoas a pessoa que apareceu na primeira CP então o CPA o resultado vai ser sempre uma consequência de várias métricas então Como é que se controla o resultado final controlando as métricas antecedentes a este por qu te p a média e por baixo da Média tens o qu várias coisas sempre por baixo da Média tem vários números então o Grande Lance é tu ires atrás dessa dessa mediana o que forma é que esta mediana mediana já tá dizendo mediana e vamos supor que eu tenho mediana sete quer dizer que de 10 elementos ali a média ali está a ser sete só que tenho ali 10 elementos ISS depois tem que otimizar cada um 10% é a consequência de 1% 2% Vai somando a soma disto tudo vai chegar aos 10 então para eu diminuir para eu aumentar os meus 10% aqui ou seja baixar o meu CPA neste exemplo tenho que otimizar todo o resto do Funil agora sobre a questão ali e de facto não há forma de 100% isolar uma métrica porque as outras podem influenciar o exemplo do CTR Epá vou abrir mais a boca de fun vou abrir mais pessoas ali e topo de funil não qualificado e vai diminuir aí o meu o meu play rate ou a minha retenção no Pit pode acontecer tá só que quando tu tem muito volume de dados já isso tende a diminuir um bocadinho ali quando se tem tipo Epá mais de sei lá e 50.000 100.000 Plays ali já estás com bastante volume de dado já tem um padrão de mercado ali e tem um comportamento diferente para público quente para público frio também então tendemos sempre a isolar quero estudar todo o percurso do gajo que ele é frio, não é o gajo que é quente o gajo que é inconsciente inconsciente Então temos sempre isolar através de utms lá pelas campanhas para eu ver todo o fluxo de cada um Às vezes fazemos teste só para o público quente ou só público Frio depois temos que isolar o máximo ali para conseguir ter mais controlo mas não é 100% influenciável às vezes você vai aumentar o CTR mas baixar ali alguma outra métrica aí temos que continuar a pensar pô baixou A Redenção no Pit mas o que é que eu posso fazer para melhorar Então vou lá analiso a retenção por exemplo e vou fazer um corte ali vou fazer uma nova S sabe de qualquer forma todo o problema tem uma solução se baixou vou procurar nov novas soluções sabe uhum mano e quais que são as as alavancas aí que tu Puxa que tu mais vens que aumentam a tua Play rate boa e play Rage que que vai mais aumentar hum headline a pessoa bateu com o olho na sua headline a headline ela vende o click o clicar no Play certo então headline é um rline é sub rline os dois ali o formato da sua vsl ser era vertical ser era horizontal isso aí influencia também terceiro eh o thumbnail ou aut Player e o thumbnail certo então isso aí chama a atenção meter um thumbnail tipo aqueles do YouTube isso aí aí, não é ajuda bastante e em vários testes aumentas bastante tipo de 40% que era um play rate foi para 50 55 só por causa de não tne enfim uhum e um que muito pouca gente faz que influenciou muito depois de nós testou é na CTA do criativo que é antes de chegar à série tu falares ó cque sabe mais quando chega à página é você dá play no vídeo e vê até ao fim então a pessoa já vem qu que sabe mais dá play ir ao vídeo e vê até ao final a pessoa já vem com a consciência de que pô tem um vídeo ten que dar play portanto ela já vem com uma expectativa diferente porque tu só dizes que que saber mais aí então dá este CTA aumentou bastante ali em alguns testes do Play rate Então acho que são estes Acho que são quatro, não é que eu disse Aí sim headline é sub headline formato autoplay e CTA do criativo CTA Este foi ouro Esse foi massa que interessante pá este CTA do criativo não conhecia este é bravo um teste para tu fazeres também tá é o vídeo que aparece atrás do o teu autoplay hum uhum temos lá no vtube essa essa função para tu personalizar aí tu poes não só trocar mostrar um vídeo diferente eh para aparecer ali que está dentro do teu próprio vídeo então tipo trocar o segmento que aparece ali como você também podes dizer ao teu editor para criar um vídeo completamente diferente e subir lá para aparecer atrás do teu vídeo só para fazer a pessoa clicar mais isto é bom é os gringos usam muito isso aí pá E aqui no Brasil o pessoal não usa tanto eu acho que é uma uma alavanca que o pessoal do Brasil podia usar mais sabe no caso da da autop dá para fazer isso certo quando é thumbnail estático acho que não há como, não é Aí não dá é a gente não gosta de usar muito o gif não porque pesa muito Ah é É mas isso no o o pesa no carregamento mas o eu acho que não pesa não está eu acho que o que acontece é que o gif lá ele o GT metrix lá tu Provavelmente tu usa isso para medir, não é ele não percebe que o teu vídeo Já carregou Ele pensa que aquele vídeo que está que está a carregar no player ali atrás ele ainda acha que aquilo faz parte do carregamento da página e daí no fim das contas ele Ah diz que outra página lá demorou 20 segundos a carregar mas não demorou sabe ela carregou logo só que a partir daí só que o vídeo fica a tocar ali atrás e aquele vídeo está sempre a ser baixado percebe daí eu acho que não sei a não ser que sei lá tu estejas a subir um GIF diferente bizarro Mas tu usares aqueles os templates lá do vurb e HTML sabes na verdade é até mais leve do que a tamina normal porque se fores subir uma thumbnail vais ter que meter uma imagem ali na imagem é pesada vai ser talvez algum Mega não sei e se usas um HTML é código é tipo são kbes então é no caso que eu estou a falar é quando sobe imagem mesmo criada uhum tem tem a função já tem personalizado é boa uma coisa muito gira é aquela função de aumentar a velocidade do do vídeo isto é Masso porque se põe nessas ferramentas GT métricos da vida ele vai dizer que carrega em tanto mas vai ver o vídeo carrega noutro tanto então o site carrega Em 2 segundos mas o vídeo vai carregar em três exemplo e que função ele reduz muito ali o tempo de de demora essa função lá do vub de aumentar a velocidade de carregamento algo assim ah tá tô ligado porque houve um tempo que não tinha, né sei mas mano é isso e que que tu achaste do podcast gostaste muito massa a gente foi profundo e bastante coisa isto aqui é aulas e aulas que ensina que eu faço coisa é bastante coisa ó Lucas quanto tempo que deu aí de Podcast 2:45 é deu 2:45 bastante, certo já fizesse podcast tão longo assim não não batiu recorde também não não pá tás maluco nem começar assim mano recorde é quatro horas caramba do Fernando brazão tá mete lá e ele gravou ainda mais tempo ok pessoal deu um problema na câmara que tadinho do brazão a sério ele chegou aqui 1:30 da tarde sei 8 da noite tá que ele falou falou falou falou daí o negócio e ficou meio estragado assim a câmara de tanto que ele disse Car que super aqueceu ali e a partir daí descobrimos ele voltou e gravou mas mano queria-te agradecer tá por ter e comparecido aqui e assim isto aqui tudo que nós falámos é tudo o que estás a ver aqui pá tem duas opções se tu és um Expert aí um lançador enfim ou sei lá uma pessoa que tem um funil aí de de lançamento ou qualquer coisa podes pegar isto daqui essas dicas aqui e implementar tu mesmo ou então Eh tu tens um um um uma programa de implementação um programa de implementação onde fazes esse serviço para a pessoa né exato explica ao pessoal lá que está aí de casa como é que funciona isso aí como é que eles podem eventualmente virarem os teus clientes boa até então só tinha um programa de implementação individual, não é que é basicamente a a gente senta-se com o expr E cria aí o produto a oferta o mecanismo escreve VCL entrega entregas ES creativo e tudo mais agora este mês a gente vai lançar um programa de implementação em grupo, pois então este programa de implementação em grupo e a gente vai ter lá eh vão ser seis meses mais um mês de implementação onde neste mês de implementação vai ter um implementation Day são dois dias ali comigo com o meu cop onde o primeiro dia a gente vai criar toda a questão do produto da oferta do método da Persona e no segundo dia o mecanismo avsl des criativo para já sair ali com tudo pronto com a malta e depois mais tarde vão colocar no a tem um mês para isso e depois entra no processo de seis meses de acompanhamento que são três CS ali individuais como equipa hotsite mensal comigo eh e tutoria semanal de análise de cop para analisar as copas que lhe criou e de tráfego com a equipa também portanto este é o novo que é em grupo, não é E depois vamos ter al umas 20 pessoas por turma e este mês vamos est lançando então para saber basta ir ao meu perfil ali Provavelmente o link vai est na B ​​ou pedes chamando no Direct que vou dar-lhe todas as informações Qual que é o teu Instagram Wesley Clean com m no final é só isto só isto vai aparecer aí pessoal tá o Wesley táa a olar PR esta câmara aqui que é a tua câmara tá ligado vai aparecer aí pessoal Wesley Clean tá com m não é com n não tá é @wesley Clean aí no Instagram então pá se tu sei lá tu queres que as queres que isto aqui seja implementado para ti tu podes seguir el lá Fala lá e e detalhe nem precisas ter o produto já está então vamos criar de raiz e é o único programa de implementação do mercado e o único método de você criar produto e vender perpet vai sair com tudo pronto então importa se já vende lançamento tick vai criar ali o seu produto de frontend do zero barba cabelo e bigode é T tem PR fazer é isso aí pess é Então pessoal este aqui está foi mais um episódio do podcast segredos da escala espero lá que como sempre vocês tenham gostado aqui do podcast Então é isso daí se tu gostaste cara que que tu vai fazer tu vais apanhar isto aqui tu vais tira um print disto aqui e vais partilha lá no Instagram e tu vais marcar o Wesley e também vai marcar o vurb tá @ vetur.config.js ência Então pá partilha isto aqui porque a partir daí conseguimos trazer convidados maiores aí consegue ter um nível de produção maior então pá a gente já comprou aqui por exemplo veja só este ténis aqui ó ténis Maneiro hein ol esta porra aqui ó isto aqui custa dinheiro entendeu E daí para pagar isso aqui tem que partilhar porque se não partilhar não vai ter ténis ténis é algum S diso aí então pá é caro esse ténis aqui foi a mesma mulher pessoal que fizeram isto aqui ó sabem então se vocês não partilharem não consigo fazer ténis então façam tá partilhem Vou pôr aqui em cima da luminária ó a luminária também Percebeu esta águinha do Vet aqui pensas que é barata ó Lucas é cara ou é barato a água Ó ele não sabe mas é caro mano tens que mandar fazer perceberam caro mesmo então vocês partilham tá ajuda-nos aí porque sen não ajudado aí aí vai acabar o podcast ok então ó é só fazer assim pensa em alguém que tem algum talento algum conhecimento alguma habilidade e envia para essa pessoa que vai servir exatamente para ela para este tipo de pessoa e quer rentabilizar ess a sua paixão e o seu conhecimento na internet criar um produto envia para essa pessoa ou também manda para quem não tem talento também fala ó vê estes gajos aí Estes gajos são engraçados também pode ser então Pessoal este aqui tá foi mais um episódio do podcast igreja da escala gostou faz o que eu disse partilha isto aqui tira o print marca lá Wesley marca lá o vetur lá no Instagram @wesley Clean @ vt.
 
 br espero que tenham gostado e Valeu pá muito obrigado aí por teres assistido aqui fica mais um episódio segredos da escala se gostaste do episódio não te esqueças tá de curtir aqui este episódio de se subscreve o canal do vurb para tu receber aí mais episódios aí na tua caixa de entrada isso é muito importante para nós e se tu fizeres isso eu te garanto tá que vou trazer os melhores convidados aqui para passar conteúdo para ti beleza e se procuras depois mais episódios aí para ver cara vou deixar aqui dois episódios está em algum lugar aqui do ecrã aqui dos Segredos Da escala para tu veres então clica ali vê eles tá assiste também vale a pena grande abraço e até mais l
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde66
+___________
+
+Wesley Cleam começou no mercado digital com apenas 12 anos. Hoje, é especialista em infoprodutos e escala no perpétuo. Com a sua agência, Enkra, ele já faturou mais de 30 milhões e ajudou a vender mais de 350 mil infoprodutos.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- O método 10 P’s que ele usou para criar e vender +350.000 infoprodutos.
+
+- 4 pilares que um perpétuo que vende 7D/mês precisa ter.
+
+- O passo a passo completo e validado que ele usa para criar VSL’s.
+
+- Como aumentar a play rate do VSL fazendo uma simples alteração no CTA do seu criativo.
+
+- O cronograma de otimização que permite que seus perpétuos batam ROAS 4.
+
+E muito, muito mais!
+________________
+
+Links do Episódio:
+
+Episódio do Matheus Rockenbach: https://www.youtube.com/watch?v=hfYOaG7CvKc
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Livro “Pai Rico, Pai Pobre”: https://www.amazon.com.br/Pai-rico-pai-pobre-anos/dp/8550801488
+
+Livro “Mais Esperto Que O Diabo”: https://www.amazon.com.br/Mais-esperto-que-Diabo-liberdade/dp/8568014003
+
+Episódio do Fernando Brasão: https://www.youtube.com/watch?v=C9Q1_B9RdcA
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Wesley no Instagram: https://www.instagram.com/wesleycleam/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+________________
+
+Assista também:
+
+Ele Fez 40MM De Dólares Em 12 Meses Com VSLs
+
+https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Investindo 60K/Dia Em Native Ads
+
+https://www.youtube.com/watch?v=LyVVWy8IYzo
+
+Ela Já Recrutou Times Para +600 Negócios Digitais
+
+https://www.youtube.com/watch?v=A2UPNo7ECuM
+
+Usando Espionagem Avançada Para Escalar No Digital
+
+https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+O Passo A Passo Para Crescer No Youtube (100% Orgânico)
+
+https://www.youtube.com/watch?v=TA6Pp9Je0BM
+
+Criando Copies Milionárias Com IA
+
+https://www.youtube.com/watch?v=Jbp5wm_SkA4
+
+O Ex-Militar Que Fatura 8D/Mês No Digital
+
+https://www.youtube.com/watch?v=BbhJn8NXRso
+
+____
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram
+
+____
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:05:09 História do convidado
+00:22:47 Vantagens de trabalhar com Perpétuo
+00:25:02 O que é ''delay'' (para público de lançamento)
+00:28:12 Outras vantagens do Perpétuo
+00:35:55 VSL para lançamentos
+00:41:36 Por que Perpétuo é mais seguro do que lançamento
+00:42:41 Os 5 pilares de um perpétuo que vende
+00:52:20 O que é o ''Método 10 P's''
+00:56:31 Como aplicar o método na prática
+02:11:00 Processo pra criar um VSL
+02:17:58 O 'Quarteto Fantástico' do Perpétuo
+02:25:22 Como otimizar
+02:35:15 Como contratar o serviço do Wesley
+02:37:44 Recados finais

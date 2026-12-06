@@ -851,3 +851,143 @@ E pá, é isso daí. Portanto, este foi mais um episódio do Segredo da Escala. 
 Valeu, malta. Pá, muito obrigado aí por teres assistiu aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? 
 
 E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+_____________
+
+Artur Ribas começou sua jornada empreendedora com apenas 15 anos. E, depois de faturar mais de 200 milhões com o marketing direto, ele fundou a Kiwify, uma das maiores plataformas de vendas de produtos digitais do Brasil.
+
+E neste episódio do Segredos da Escala, o Artur entregou o ouro e falou sobre:
+
+- Por que trabalhar apenas quando quer é o segredo dele para ter um negócio sustentável.
+
+- Quais estratégias ele usou para escalar a Kiwify.
+
+- Como funciona seu processo de tomada de decisão.
+
+- Por que ele não consome livros que foram lançados recentemente (e também: a lista de livros favoritos do Artur que você precisa ler o quanto antes!)
+
+- O seu processo de duas etapas para ter boas ideias.
+
+E muito, muito mais!
+
+_________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde97
+
+_________
+
+Links do Episódio:
+
+Episódio do João no Kiwicast: https://www.youtube.com/watch?v=h12W5tAloZE
+
+Episódio do Marinho Gomes no Kiwicast: https://www.youtube.com/watch?v=4h_6lNGMv1Y
+
+Livro “A Few Lessons for Investors and Managers”: https://www.amazon.com/Lessons-Investors-Managers-Warren-Buffett/dp/1578647452
+
+Livro “Who”: https://www.amazon.com.br/Who-Method-English-Geoff-Smart-ebook/dp/B001EL6RWY
+
+Livro “Seeking Wisdom”: https://www.amazon.com/Seeking-Wisdom-Darwin-Munger-3rd/dp/1578644283
+
+Site Lindy Book: https://lindybook.com/
+
+Livro “The Great CEO Within”: https://www.amazon.com/Great-CEO-Within-Tactical-Building-ebook/dp/B07ZLGQZYC
+
+Livro “Gestão de Alta Performance”: https://www.amazon.com.br/Gest%C3%A3o-Alta-Performance-gerenciar-resultados/dp/855717358X
+
+Livro “Gerente Minuto”: https://www.amazon.com.br/gerente-minuto-Kenneth-Blanchard/dp/8501021792
+
+Biografia do Elon Musk: https://www.amazon.com.br/Elon-Musk-Walter-Isaacson/dp/6555606452
+
+Livro Liftoff: https://www.amazon.com/Liftoff-Desperate-Early-Launched-SpaceX/dp/0062979973
+
+Livro Reentry: https://www.amazon.com/Reentry-SpaceX-Reusable-Rockets-Launched-ebook/dp/B0CS8WZRNJ
+
+Episódio do Bruno Simantob: https://www.youtube.com/watch?v=FopJTaK9CuY
+
+Livro “Sonho Grande”: https://www.amazon.com.br/Sonho-grande-Cristiane-Correa/dp/8575429108
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Artur no Instagram: https://www.instagram.com/artur.ribas.br/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+O Ex-Vendedor De Plano De Saúde Que Fez +100MM No Digital
+
+https://www.youtube.com/watch?v=3xpIbFWP04E
+
+O Copywriter Que Fez +200MM Em Vendas
+
+https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Escalando Produtos High Ticket No Perpétuo
+
+https://www.youtube.com/watch?v=ArlNB_5wZGs
+
+Do Absoluto Zero A Multimilionária Aos 24 Anos
+
+https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+Ele É O Primeiro Produtor De Nutra Global Do Brasil E Já Vendeu +200MM
+
+https://www.youtube.com/watch?v=mx70hfeBqRg
+
+Escalando Negócios Com Inteligência Artificial
+
+https://www.youtube.com/watch?v=xGeg1b9-o-k
+
+Ele Fez +55MM Unindo Lançamentos e Perpétuos
+
+https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:03:55 Por que o Artur está saindo dos bastidores?
+
+00:06:50 Não sou disciplinado (e isso é ótimo!)
+
+00:12:25 Qual o melhor modelo de negócio?
+
+00:23:31 Primeiros passos para escalar a Kiwify
+
+00:39:41 O segredo do sucesso da Kiwify
+
+00:47:56 Como criar um produto excelente
+
+00:51:31 Kiwicast e time de marketing
+
+01:05:08 Competição de faturamento e apostas assimétricas 
+
+01:16:11 Por que consumir conteúdos antigos 
+
+01:25:18 Estratégia x Execução
+
+01:32:53 Founder mode
+
+01:52:40 Como manter a barra de excelência alta
+
+02:02:00 Criação de times de alta performance
+
+02:13:59 O poder de tomar a decisão certa
+
+02:18:35 Recados finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -977,3 +977,140 @@ E aqui nos comentários vai estar o link do LinkedIn também, caso tu queira ent
 Há uma malta fazendo isso forte, inclusive. É, ó, a dica que te vou dar, ok? Se se incomodar, ok? Porque às vezes eu já recebi este feedback que, tipo, o gajo fez CTA aqui e encheu de mensagem e o cara não conseguiu acompanhar. Eh, se pessoal, se é a dica que eu dou, tá? 
 
 Vai lá ao Instagram e escreve lá V no Instagram, no LinkedInita VTurb. Se vier automação, depois segue-se a automação. Se não vier, depois tu segues normal, porque eu não
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde147
+
+--
+
+Gabriel Medeiros é o brasileiro por trás de algumas das maiores operações de direct response dos Estados Unidos. Já liderou o time de aquisição da VShred e hoje lidera a aquisição da Performance Golf, duas empresas que faturam mais de 9 dígitos de dólares por ano.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele ajudou a escalar a VShred para 300 milhões de dólares por ano (sem rodar testes A/B).
+- O tipo de funil que domina o direct response nos EUA hoje.
+- Como grandes operações desbloqueiam novos canais de aquisição.
+- O framework de tráfego que o permite investir até 100 mil dólares por dia em uma campanha.
+- O pequeno ajuste no Meta que aumenta a performance das campanhas (e que quase ninguém no Brasil está fazendo).
+- O hook que mais funciona em criativos no mercado americano.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Livro “Delivering Happiiness”: https://www.amazon.com.br/Delivering-Happiness-Profits-Passion-Purpose/dp/0446576220
+
+Livro “Elon Musk”: https://www.amazon.com.br/Elon-Musk-Walter-Isaacson/dp/6555606452
+
+Episódio do Thiago ROAS: https://www.youtube.com/watch?v=qj04cUeaRAw
+
+Episódio da Gabi Lotto: https://www.youtube.com/watch?v=5iruAaYg6j0
+
+Episódio do Brian Kurtz: https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Livro “Overdeliver”: https://www.amazon.com.br/Overdeliver-Business-Lifetime-Response-Marketing/dp/1401956750
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony Carreiro: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Gabriel no LinkedIn: https://www.linkedin.com/in/gabrielgpmedeiros/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:24 Trajetória do Gabriel 
+
+00:21:38 O maior ponto de sucesso na carreira
+
+00:31:36 Estrutura de Remarketing
+
+00:58:20 Anúncio
+
+00:59:04 Evolução na VShred
+
+01:32:34 A importância do relacionamento 
+
+01:56:25 Anúncio 
+
+01:57:15 Estruturando a equipe 
+
+02:08:45 O ajuste no Meta que aumenta a performance das campanhas
+
+02:37:13 Como a VShred cresceu no mercado
+
+02:50:40 Futuro do mercado americano
+
+02:57:28 Encerramento 
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

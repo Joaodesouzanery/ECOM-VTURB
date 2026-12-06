@@ -907,3 +907,144 @@ Ah, com certeza, com certeza. Pá, pior que eu acho que também é, ok? Se se po
 Qual que é a pessoa que tu gostarias de ter aqui a abrir os números, as estratégias, os bastidores da operação dela? Se tu sabes quem que é essa pessoa, pá, nós criámos um formulário que ele é super rápido e está aqui na descrição para que possa indicar essa pessoa aí para nós. Basta um minuto para tu preencher e depois, pá, vais colocar o nome da pessoa ali, vamos estudar essa pessoa, ver como é que podemos encaixar e eventualmente aí, se fizer sentido, vamos trazer essa pessoa aqui para o podcast para fazer esta entrevista lá e gerar esse conteúdo lá para ti que estás em casa. Então, pá, se tu tens aí uma pessoa que tu achas que vale a pena entrevistar, vai ali à descrição, coloca o nome dela que vai ajudar-nos aí a saber qual o tipo de conteúdo que vale a pena criar para ti, beleza? Mas então, vamos lá ao podcast, mano. 
 
 Parte técnica de ads, ok? Como que estes gajos vão fazer os anúncios de facto? Porque podemos ter o melhor sistema de gestão do mundo, reunião para
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde171
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Matheus Lourenço ajuda experts a escalar usando funis de VSL para público frio. E, neste episódio do Segredos da Escala, revelou os segredos por trás dos criativos para infoprodutos que vendem mais de 1 milhão por mês.
+
+Dá só uma olhada no ouro que ele entregou:
+
+- Por que 95% do mercado enxerga criativos da forma errada.
+- Como ele estruturou um setor de criativos que levou a operação para 200K/dia de faturamento.
+- Os 5 elementos presentes em todos os criativos que já venderam 7 dígitos.
+- As 3 levas de criativos que ele usa para validar, manter e escalar anúncios vencedores.
+- Por que testar vários hooks para o mesmo criativo pode estar matando seus resultados.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Matheus sobre VSL: https://www.youtube.com/watch?v=qohJceyapS0
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Tiago Filemon (#161): https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Episódio do Hugo e Derlan: https://www.youtube.com/watch?v=wJincuVXxxc
+
+Episódio do Gabriel Figueiredo: https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Alan Nicholas (#026): https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio do Alef: https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Mapa Mental: https://whimsical.com/matheus-workspace2452/angulos-de-copy-628jkFVdSEBBMzgtDbWYKe 
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Matheus no Instagram: https://www.instagram.com/matheuslourenco._/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2520s
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:07:07 Diferença entre criativo white e Black
+
+00:14:39 Como ele estruturou um setor de criativos
+
+00:27:36 O papel do especialista na criação de criativos
+
+00:44:57 Como montar o MVP do setor de criativos
+
+00:59:36 A esteira criativa e a rotina de entregas
+
+01:19:26 Anúncio
+
+01:20:29 Rotina do copywriter e o pulso do mercado
+
+02:12:32 Como funciona a repescagem de criativos
+
+02:37:28 Anúncio
+
+02:38:16 O elemento formato e os formatos virais
+
+03:04:47 Como criar o gancho perfeito
+
+03:32:48 Anúncio
+
+03:33:48 Principais elementos de um criativo
+
+04:24:15 Fechamento 
+
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

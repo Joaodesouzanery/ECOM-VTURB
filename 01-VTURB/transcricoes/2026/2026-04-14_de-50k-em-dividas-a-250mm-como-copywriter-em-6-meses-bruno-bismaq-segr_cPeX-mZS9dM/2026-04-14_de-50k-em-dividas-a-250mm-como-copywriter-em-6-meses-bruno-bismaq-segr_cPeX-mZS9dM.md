@@ -895,3 +895,130 @@ Eh, então é um criativo, pá, bem expandido. Eh, então não há uma regra ass
 A A Angélica disse que vocês usam bastante. Usamos demais em história, em criativo. Tem os criativos de história lá nosso com demais. Tem aquele do converte, esse converte-se. Puta, há aquele do de aumento peniano. 
 
 Deve conhecer do cara que
+
+## Descrição do vídeo
+
+Desbloquei Seu Acesso Ao Swipe De Provas Midiáticas Do Bruno 👉 https://mkt.vturb.com/provas-midiaticas-bruno-bismak-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde151
+
+--
+
+Em junho de 2024, com mais de R$50 mil em dívidas, Bruno Bismaq decidiu largar o CLT para se tornar copywriter júnior. Apenas 4 meses depois, escreveu uma oferta que vendeu mais de R$250 milhões. Hoje, é copy chief em uma das maiores operações de marketing direto do Brasil.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- O passo a passo completo que ele segue para construir VSLs que escalam milhões.
+- O swipe de provas midiáticas que virou o maior diferencial das VSLs dele (e como montar o seu).
+- Os 12 elementos que as leads que mais escalam têm em comum.
+- O ajuste simples que pode levar uma oferta de 100K/dia para 1M/dia.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Documento de pesquisa do João: https://docs.google.com/document/d/1lEWgAv0Xzb1swn0GW0N60Z5l_c2JUvByuQa6CxXwMCs/edit?tab=t.0#heading=h.9cpbzmpbqmi6
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Lucas Ramos: https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “A carta de vendas de 16 palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Rafael Pires: https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Episódio da Luísa Velozo: https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Bruno Bismaq no Instagram: [](https://www.instagram.com/covolamm/)https://www.instagram.com/bbismaq/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://youtu.be/TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+--
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:04:09 Trajetória do Bruno no mercado digital
+00:09:43 Como aprender copywriting lendo VSLs
+00:17:52 Diferença entre cursos iniciais e nível avançado de copy
+00:29:34 Trabalhar em operação ou montar a própria
+00:43:04 Processo de pesquisa para criar VSLs
+00:51:19 Mineração de provas mediáticas e super estruturas
+01:09:17 Anúncio
+01:10:01 Importância da crença do público no mecanismo
+01:24:11 Briefing da oferta
+01:51:46 Formato da VSL e definição de leads por plataforma
+02:06:13 Anúncio
+02:06:58 Construção da tese de marketing
+02:22:32 Product Buildup e uso de provas mediáticas
+02:36:30 Bloco de oferta e otimização do pitch
+02:56:52 Como escrever leads de alta conversão
+03:20:39 Mensagem final e encerramento
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

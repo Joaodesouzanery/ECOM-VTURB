@@ -375,3 +375,114 @@ Tudo bem. Pedro, vai aparecer no ecrã, pessoal. Por isso, se gostou do podcast,
 Por isso, basta dizer nos comentários. E Pier, muito obrigado por estar aqui.  Valeu, pá. Obrigado por me receberem. Estou entusiasmado. 
 
 Estou entusiasmado para fazer isso pessoalmente. Sim, vamos . Estrangeiro
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde117
+
+--
+
+Peter Tzemis criou e vendeu sua primeira empresa milionária quando tinha apenas 21 anos. Hoje, está à frente da Pup Labs, marca de suplementos naturais que vem conquistando o mercado pet nos EUA.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Como ele ainda descobre oceanos azuis nos EUA e fatura milhões com eles todos os anos.
+- Por que o tráfego orgânico pode ser a sua maior arma para baratear o tráfego pago.
+- O seu segredo para sempre sair na frente de 95% do mercado.
+- O passo a passo para construir marcas duradouras ao invés de viver preso a ofertas passageiras.
+- Por que ele está há 5 anos sem ler nenhum livro (e ainda assim escala empresas milionárias!).
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Livro “Overdeliver”: https://www.amazon.com.br/Overdeliver-Costruire-business-giocando-marketing/dp/8894386554
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Blog do Peter: https://beatyourcontrol.com/
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Peter no Instagram: https://www.instagram.com/petertzemis/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+
+https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:02:52 Quem é Peter
+
+00:06:26 Processo de criação da empresas
+
+00:14:20 Transformando um negócio em uma marca
+
+00:20:28 Criando uma mensagem de vendas
+
+00:22:15 Anúncio
+
+00:22:57 Segundo passo para criar uma carta de vendas
+
+00:34:33 Aumentando a conversão da VSL 
+
+00:42:43 Construindo o backend
+
+00:46:16 Anúncio
+
+00:46:43 Desafios do backend 
+
+00:57:20 Redes Sociais do Peter 
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

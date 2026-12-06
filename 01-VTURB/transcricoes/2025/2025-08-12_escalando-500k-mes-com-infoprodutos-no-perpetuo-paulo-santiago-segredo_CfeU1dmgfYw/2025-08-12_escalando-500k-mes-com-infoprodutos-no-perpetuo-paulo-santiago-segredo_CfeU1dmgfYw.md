@@ -1029,3 +1029,153 @@ Portanto, é é um e e João, eu acho sinceramente, pá, que hoje falando da a m
 Entendi. Pá, pelo que eu percebi, então, ok, de tudo o que a gente falou aqui agora, nas quase 3 horas ali de podcast que estamos a falar, o primeiro passo, ok, que fizeste para te diferenciar para para tu te tornares um produtor eh escalado, digamos, ok? foi tu fazeres o teu VSL, antes, tu eras afiliado ali orgânico, tal, depois fizeste isso, depois descobriste, caramba, velho, porra, bateu aqui na na testa. Putz, dá para ter mais produtos. Depois tu começaste a criar esses outros produtos e depois tu falou sobre a mudança de formato de subir e descer. 
 
 E depois tu disseste que uma outra coisa para tu escalar ainda mais foi tu começares a ter as equipas, delegar as coisas que não importam tanto, neste caso foi suporte. E depois instalaste o time comercial, que
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde108
+
+Desbloqueie seu acesso à aula do Diogo Kobata sobre criativos aqui 👉 https://mkt.vturb.com/aula-diogo-kobata-yt/
+
+________________
+
+Paulo Santiago largou uma carreira estável no Exército para entrar no mercado digital. Hoje, fatura 500 mil todos os meses vendendo infoprodutos no perpétuo e ensina iniciantes a construírem seu primeiro negócio online.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- A estratégia mais simples para começar no digital (foi assim que ele fez seus primeiros 100 mil de faturamento!)
+- O segredo para escalar 500k/mês com infoprodutos no perpétuo (com pouco esforço!).
+- Como criar seu primeiro VSL e porque usar o RMBC pode ser uma péssima ideia para infoprodutores.
+- Como ele faz lançamentos extremamente lucrativos sem fazer nenhum investimento.
+- Quais foram os livros de marketing que mudaram o jogo para ele.
+- Como gerar 6 dígitos de lucro mensal apenas com time de vendas.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Livro “Fator de Enriquecimento”: https://www.amazon.com.br/Fator-enriquecimento-poderosa-enriquec%C3%AA-lo-objetivos/dp/8545201273
+
+Canal do Paulo: https://www.youtube.com/@PauloSantiagoPro
+
+Livro “Previsivelmente Irracional”: https://www.amazon.com.br/Previsivelmente-irracional-Dan-Ariely/dp/854310999X
+
+Episódio do Thiago Boeira: https://www.youtube.com/watch?v=xWgbTnntGY4
+
+Episódio do Caio Calderaro: https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+Episódio da Ana Neves: https://www.youtube.com/watch?v=tu-BnCnt3HU
+
+Livro “Expert Secrets”: https://www.amazon.com.br/Expert-Secrets-Segredos-Experts-portugu%C3%AAs/dp/B0CYFLRT8M
+
+Livro “Dotcom Secrets”: https://www.amazon.com.br/Segredos-PontoCom-Secrets-Russell-Brunson/dp/6585564081
+
+Livro “Traffic Secrets”: https://www.amazon.com.br/Traffic-Secrets-Segredos-tr%C3%A1fego-Russell/dp/B0CYG1V9BL
+
+Episódio do Jason Fladlien: https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Livro “One To Many”: https://www.amazon.com.br/One-Many-Webinar-Success-English-ebook/dp/B07D935862
+
+Livro “Ultimate Sales Letter”: https://www.amazon.com.br/Ultimate-Sales-Letter-4Th-Customers-ebook/dp/B004J35JFU
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Episódio do Julio Mulati: https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Episódio do Mateus Dias: https://www.youtube.com/watch?v=c_usaRCj0O4
+
+Livro “12 Months To $1 Million”: https://www.amazon.com.br/12-Months-Million-Seven-Figure-Entrepreneur/dp/1948836955
+
+Livro “Spin Selling”: https://www.amazon.com.br/SPIN-Selling-English-Neil-Rackham-ebook/dp/B06XB35VCH
+
+Livro “O Gerente Eficaz”: https://www.amazon.com.br/Gestor-Eficaz-revista-atualizada-ampliada-ebook/dp/B073DM4HR2
+
+Livro “O Verdadeiro Poder”: https://www.amazon.com.br/verdadeiro-Poder-Vicente-Falconi-ebook/dp/B085Z9YW81
+
+Episódio Micha e Pedro: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+Livro “O Poder Sem Limites”: https://www.amazon.com.br/Poder-sem-limites-ci%C3%AAncia-sucesso-ebook/dp/B07641N34C
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Paulo no Instagram: https://www.instagram.com/paulosantiagopro/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+Escalando 9D/Mês No Mercado Americano
+
+https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Ele Fez +500MM Com A Queima Diária (Veja Como!)
+
+https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+A Copywriter Que Já Fez +25MM Em Vendas
+
+https://www.youtube.com/watch?v=LO-kTzkkeTg
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:26 História do Paulo
+
+00:15:33 Abandone o medo 
+
+00:31:37 Como faturar como afiliado
+
+00:41:59 Anúncio 
+
+00:43:04 Como fiz para ter resultado no digital
+
+00:57:59 Rotina de afiliado de autoridade
+
+01:12:48 Aprendizados como produtor de conteúdo
+
+01:23:24 Como criar seu primeiro VSL
+
+01:54:18 Anúncio
+
+01:55:08 Montando um negócio como infoprodutor 
+
+02:09:02 Estratégias de vendas
+
+02:33:05 Como montar o time de vendas 
+
+02:48:20 O segredo para escalar 500k/mês com infoprodutos 
+
+02:55:14 Avisos finais
+
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

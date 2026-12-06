@@ -985,3 +985,134 @@ Hum. E depois também temos um pouco de um teto orçamental, depende da fase, ma
 Humum. E hoje, até hoje, assim, todas as nossas escalas de sete disos no dia foram desta forma, foram com várias contas ali. Eu nunca cheguei a fazer, inclusive, 500.000 no dia com uma só conta. Acho que cheguei a fazer 400.
 
 000 no dia com várias contas assim e depois deu para fazer múltiplo sete dígitos, percebe? Uhum. Interessante. E tu, Lucas? Pá, é um bocado parecido assim, tipo, a
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso À Aula Do Diogo Kobata Sobre Criativos Aqui 👉 https://mkt.vturb.com/aula-diogo-kobata-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde120
+
+--
+
+Lucas Rêgo, Sarah Lima e Denis Pereira são três dos maiores especialistas em Youtube Ads do Brasil e sabem melhor do que ninguém os segredos para escalar nessa mídia.
+
+E neste episódio do Segredos da Escala, eles entregaram o ouro:
+
+- Quais são os nichos que morreram no Youtube Ads (e qual o melhor nicho para escalar hoje).
+- A técnica do aquecimento complexo para evitar que sua conta seja derrubada.
+- Por que as contas caem (e o que fazer para reativá-las rapidamente).
+- Como montar e gerir uma equipe de tráfego para não travar sua operação.
+- Por que fazer teste de criativos no Youtube é um erro.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio Mesa Redonda sobre Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Marcio Araujo: https://www.youtube.com/watch?v=hluHnZ5fA2U
+
+Episódio do Arthur PC: https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Sarah no Instagram: https://www.instagram.com/sarahlblima/
+
+Siga o perfil do Denis no Instagram: https://www.instagram.com/denispereiram_/
+
+Siga o perfil do Lucas no Instagram: https://www.instagram.com/lucazrego/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:23 Como começar a rodar no Youtube
+
+00:13:48 Parâmetros e recomendações da conta
+
+00:28:54 Detalhes para farmar contas
+
+00:38:06 Importância do Networking
+
+00:58:10 Anúncio 
+
+00:58:56 O que observar ao criar uma conta
+
+01:08:22 Aquecimento simples x Aquecimento complexo
+
+01:28:19 Nichos que morreram
+
+01:40:05 Tipos de lances de campanha
+
+01:58:22 Explanando números de conversões
+
+02:24:41 Anúncio
+
+02:25:31 Como escalar no Youtube Ads
+
+02:48:46 Gestão de time de tráfego
+
+03:09:55 Desafios da gestão
+
+03:45:56 Avaliações do time
+
+04:00:33 Cultura de empresa
+
+04:19:32 Recados finais
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

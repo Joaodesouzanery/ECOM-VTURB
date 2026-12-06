@@ -29,3 +29,116 @@ o Brasil está muito à frente dos Estados Unidos no tráfego directo assim ó m
 000 no dia Dias normais sabe Ah E depois há nichos mais escaláveis, não é esta malta do 1 Milhão no dia emagrecimento algo fodido tipo um produto nosso faz 300k no dia tipo uma dor menor no nicho da saúde Ah porra portanto é é absurdo este nível porque a pessoal ficou bom vendendo infoproduto tiquetes mais pequenos fomos ao mercado menos sofisticado mais capitalista e com conversões muito maiores e nós estando os melhores ali porque o Brasil está muito mais à frente dos Estados Unidos em relação ao tráfego directo mas o que que tu achas que tem em comum boa o que que tem comum por sabermos que somos os melhores por saber que cara é esta super produção é este modelo de funil de copo de criativo que está a dar bom eu vou botar ultra velocidade e ultra intensidade pá a gente testa coisa de 15 a 20 criativos por dia, todos os dias os que validam cara a gente apanha essas hooks E estas copies E depois a gente cria Clones delas Como assim esta cop validou nós pegamos e trocamos a Hook essa hul que validou a gente coloca uma outra Hook antes ou seja vamos criando combinações e variações daquilo que já funcionou porque quando se pega num criativo de um minuto e troca-se os primeiros 5 segundos é como se fosse um criativo novo só trocamos Hook esse criativo validou porque tem a Hook boa e a cop boa vou lá e coloco uma outra Hook nesse mesmo corpo de cop que validou é tipo assim eu tenho uma camisola branca e preta e calções azul amarelo e verde Quantas combinações diferentes tem t-shirt branca calções Verde t-shirt branca calções vermelho t-shirt preta calções vermelhos eu vou criando estes Clones por isso que vês nas ferramentas de espionagem 500 criativos ativos e os criativos são todos iguais a copia deles é igual e depois eu ponho uma mulher branca uma mulher negra mulher cabelo black power mulher cabelo ruivo eu ponho várias coisas diferentes a falar a mesma cópia lá quando dá bom eu levo essa mesma cpia e boto uma hul diferente aí tá ligado eu crio um monte de Clones de criativos todos iguais ali e vou volumiza este volume de faturação é muita escala criativo para caraças um monte de teste a correr um monte de campanha a correr e muito dinheiro sendo investido E depois o produto do outro lado tá cus conversão de pino 3% 4% você escala mais rápido por causa disso, portanto, essa intensidade este medo de meter dinheiro mesmo de escalar está a fazer com que tenhamos muito mais resultado E depois isso exige também mentalidade sabe o gajo faz 10.000 no dia I está feliz e Ah não vou meter mais porque o meu Roy vai cair P Como assim pá é melhor teres um Roy de dois fazendo tipo 500.000 no dia do que hoy 10 ã investir no 1000 Epá isso pá Igão isto aqui é mesmo fodido a conversão é absurda estou com o Roy de 10 pus 1000 voltou 10.000 Que merda vamos baixar este Roy está muito alto investe mais dinheiro porque a margem está muito alta Beleza então esta malta pegou a informação privilegiada comigo, não é e a aí aplicou Sem questionar aplicou com velocidade sabe E depois viu os resultados e escalou aproveitou este timing têm a urgência e e a noção de que esta é a bola da vez isto é algo fodido E depois não não espera vamos trabalhar vamos focar vamos ganhar dinheiro vamos resolver a vida cara maravilha queria te agradecer tá pelo teu tempo aqui no podcast tamos juntos por tu enfim seres o embaixador aí dessa nova oportunidade aí que está Está a vir e pessoal Realmente acho ok que esta que é a maior Pelo menos eu eu João a maior oportunidade que já vi hoje no é hoje não na história do do mercado digital em termos de volume de negócios não sei o que é que vai acontecer tá se vai melhorar se vai diminuir se vai acontecer o que eu sei é o que está a acontecer agora e que o pessoal está a ficar podre de rico tá e tem gente assim ó que sei lá pá porra o gajo faturar 2 milhões num dia lá sabe 1 milhão e meio até uma milha no dia me de céu tipo até uma milha como se fosse loucura e aquilo que eu disse sobre o jogo, né tipo este gajo tá numa Porche tá num Ferrari ele masterizou todos os os conceitos Se entrares num Chevet por estar na melhor estratégia vais fazer só 100.000 no dia sabe tipo é é são números são números Absurdos Eu sei só que se fos iniciante vais fazer três vendas no dia três vendas no dia de um bilhete de 200 tipo caralho é muita Granda sa mais 100.
 
 000 é é é loucura então se investir no mercado certo epá realmente né pá é três vendinhas né sim pá pá eu queria alguém não quer comprar o vurb Não mano para daí eu fazer essa porra aí tipo $94 $9 2242 Deixa-me tirar o WhatsApp aqui onde está boa aqui Cinthia Qual que é o teu ticket aí o ticket médio é de $50 tás maluco mano vamos-nos foder depois vai rolando aí para baixo tipo loucura tá caralho é tu tás mesmo rico parabéns uma vez que domina o tráfego direto tu fazes muito dinheiro porque sabes como vender Ah e quando isso sofisticar o meu irmão tipo o PLR Demorou uns 5 anos da forma que era feito para sofisticar sabe e ainda hoje temos resultado com info produtos com super produção então assim quando quando chega Óbvio quando chegar isso vamos descobrir a nova forma porque as pessoas vão sempre comprar Enquanto Tiver dores vamos vender e se precisar de começar a criar conteúdo para criar audiência e fazer tráfego direto vamos fazer não precisou não chegou a esse nível ainda porque vamos sempre vender Porque a gente masterizou cop masterizou tráfego chamamos a atenção das pessoas o fri éesse atenção nutrição conversão atrai as pessoas tráfego direto nutre com a cop e vende ali por uma percentagem dessas pessoas que agora é extremamente elevada pelo nível de sofisticação mais baixo connosco fazendo copes mais avançadas Maravilha mano tamos juntos demais segue no Instagram que faço muito conteúdo técnico sempre fui o gajo do conteúdo mesmo nos podcast que há por aí que têm muito ouro basicamente tipo um minutinho de história Este aqui foi um dos que eu mais contei da minha vida e tal acho que é importante muita gente aqui não me conhece mas é conteúdo técnico faço acho que Live uma vez por semana enfim gosto de trocar ideia abrir o telemóvel lá e falar ah muito conteúdo técnico sempre fui conhecido como este tipo do conteúdo porque pá muita gente ensina por aí e nunca subiu uma conta de anúncio nunca fez uma linha de cop eu sempre fui o copyr da minha operação eu escrevi cop de vários nichos sempre subi conta de anúncio contingência eu domino todas as micro etapas do Funil e por isso é que eu gosto de fazer conteúdo técnico para a malta realmente entender porque começas por fazer tudo eu comecei por fazer tudo hoje tenho mais de 30 pessoas na equipa fixas fora freelancer Mas demorei a chegar a este nível eu precisei realmente masterizar e fazer tudo para delegar tudo e depois hoje ter uma vida de liberdade qual que o teu Instagram Igão Igor Neves com h o @ é Neves igor sublinhar Igor com H meter o Igor Neves lá vais encontrar vai aparecer no ecrã tá pessoal é para vocês acompanharem mais as redes sociais lá do do Igão tens YouTube também não criei recentemente agora fiz dois vídeos tipo um tour na a minha casa nova tem um filme do meu casamento mas vou começar a produzir com tem um Talk com a cin é muito fixe vou começar a produzir conteúdo aí para o YouTube é malta É neste formato mais vivido e tal acho que é bem bem divertido eu, eu gosto mas cara outra vez obrigado tá pessoal vai aparecer o Instagram do Igão mais uma vez aí no ecrã se gostaste do podcast o que é que vais fazer tira um print aqui do podcast tá E depois partilhas isso aqui lá no Instagram e depois marcas o Instagram do Igão que vai aparecer aqui no ecrã e tu marcas o Instagram do vur também o Instagram do Igão é Neves igor sublinhar Neves igor sublinhar Igor com H E também o Instagram do vurb tá é vet.br então vai aparecer os @ ela tira um print marca-nos lá tá porque daí mais pessoas vão ver o podcast mais pessoas vão aparecer aqui e depois consequentemente vamos crescer mais e a partir daí vamos poder trazer mais convidados tal podcast vai ficar mais porreiro e enfim para ti não tem nenhum tipo de curo para isso, não é só tu fazeres estudei eh agradeço ok e cara obrigado por teu comparecer eu queria eh deixar-te queria dar-te uma uma última palavra aí tá para tu sei lá manda uma mensagem que queiras aí pr para a audiência do vurb aí boa para o mundo aí da internet Fala aí para a internet alguma coisa que eles queiram saber boa vamos lá conhecimento liberta bicho se você ficar bom no negócio se fizer aquilo que a maioria das pessoas não está disposta a fazer que é estudar aprender vais ter muito resultado estatisticamente falando as pessoas são preguiçosas são burras E depois não se esforçam o mínimo para aprender e depois se tu fizeres o que tá no teu controlo que é estudar vai ter muito resultado o resultado que não tem tá atrás daquilo que ainda não sabe está atrás do preço que não paga das decisões corajosas que ainda não tomou só que se tiver a clareza de que são estas coisas que te vão levar pro próximo nível pode tomar estas decisões desconfortáveis ​​fazer mesmo que doa porque lá à frente a conta Fecha os se resultados vêm se estudar e fazer acontecer Boa beleza Este foi mais um episódio pessoal do podcast segredos da escala e Valeu estamos juntos pá muito obrigado lá por ter assistido aqui mais um episódio segredos da escala se gostaste do episódio não te esqueças est de desfrutar aqui deste episódio de se subscrever o canal do vurb Pr tu receber depois mais episódios aí na tua caixa de entrada isso é muito importante para gente e se fizeres isso eu garanto-te tá que eu vou trazer os melhores convidados aqui para passar conteúdo para ti beleza e se procuras aí mais episódios aí para ver pá vou deixar dois episódios aqui está em algum lugar aqui do ecrã aqui dos Segredos Da escala para tu veres então clica ali vê eles tá assiste também vale a pena grande abraço e até mais i
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde73
+___________
+
+Higor Neves já faturou mais de 8 dígitos vendendo infoprodutos sem aparecer no mercado brasileiro. Hoje, no entanto, seu foco principal é na venda de nutracêuticos nos Estados Unidos, onde faz múltiplos 6 dígitos por dia.
+
+E neste episódio do Segredos da Escala, o Higor abriu o jogo e falou sobre:
+
+- O processo de 3 fases para vender nos EUA e escalar muito nesse mercado;
+
+- Como criar infoprodutos de extrema qualidade com IA gastando pouco;
+
+- O segredo para criar leads que prendem as pessoas no VSL até o fim;
+
+- As diferentes formas de sofisticar um VSL (sem criar novos mecanismos!);
+
+- Como ele cria “clones de criativos” para conseguir testar mais de 500 criativos no mês.
+
+E é claro: muito, muito mais!
+
+__________
+
+Links do Episódio:
+
+Episódio anterior do Higor Neves: https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Episódio do Gustavo Menezes: https://www.youtube.com/watch?v=aJ4o-FSi5aU
+
+Episódio da Eduarda Medina: https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+Episódio do Felipe Ferreira: https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Elton Cipriano: https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Episódio do Alex Nosse: https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Alex Gunoe: https://www.youtube.com/watch?v=UU9d5E2XTLg
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Higor no Instagram: https://www.instagram.com/neveshigor_/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Já Fez 250MM De Dólares Com Webinários
+
+https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Segredos Para Escalar Múltiplos 7D/Mês No Facebook Ads
+
+https://www.youtube.com/watch?v=JlnchqiINg8
+
+Inteligência Artificial: A Verdade Sobre O Fim Dos Empregos
+
+https://www.youtube.com/watch?v=foH_huKTegc
+
+Ele Escala 7D/Mês Com Funil De Marketing E Comercial
+
+https://www.youtube.com/watch?v=8jScDKuq048
+
+Ele Fez Múltiplos 8D Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=Cfqs9KZmhWQ
+
+Ele Fatura 7D/Dia No Mercado Americano
+
+https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Como Ele Vendeu +350.000 Infoprodutos No Perpétuo?
+
+https://www.youtube.com/watch?v=uaDWP7ElJEo
+
+________________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+
+________________
+
+Guia do Episódio 
+
+00:00:00 Introdução
+00:04:26 Quem é Higor Neves 
+00:15:30 0s desafios da jornada no digital 
+00:25:12 Como trilhar esse caminho 
+00:39:23 O que fez a diferença no resultado do Higor 
+00:51:42 O ''mantra'' do tráfego direto 
+00:55:18 Sofisticação do mercado 
+01:10:59 Porquê começar agora 
+01:18:53 Estratégia para vender nos EUA
+01:23:36 Higor entrega o ouro
+01:30:03 Em quais ofertas focar 
+01:36:13 Quanto investir em superprodução
+01:48:59 80/20 de copy 
+02:00:22 Como ser um bom copy sem estudar copy 
+02:07:12 O 80/20 do tráfego 
+02:12:37 Requisitos pra vender nutra 
+02:23:10 Onde encontrar produtos validados pra vender 
+02:32:31 Como estar à frente do mercado
+02:38:08 Agradecimentos 
+02:41:47 Redes sociais do Higor 
+02:43:24 Mensagem final

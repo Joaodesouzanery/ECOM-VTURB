@@ -1227,3 +1227,149 @@ Umas três horas e cinquenta minutos. Então, pessoal, é isso. Esse foi mais um
 Até breve. Obrigado. Ei, muito obrigado por assistir a mais um episódio do Scaling Secrets. Se você gostou deste episódio, não se esqueça de curtir aqui e se inscrever no canal da VTurb para receber mais episódios diretamente na sua caixa de entrada. Isso é muito importante para nós. 
 
 E se você fizer isso, eu garanto: vou trazer os melhores convidados que eu conseguir encontrar para trazer conteúdo de qualidade, ok? E se você quiser assistir a mais episódios, vou deixar dois episódios aqui, em algum lugar na tela, do Scaling Secrets, para vocês. Confira! Então clique nesses links e assista aos episódios também, vale a pena. Obrigado por assistir e até breve.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde173
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Braz Cardoso começou a escrever VSLs milionárias para experts em 2022. Uma delas já bateu 9 dígitos de faturamento e continua vendendo quase 4 anos depois. Atualmente, ele tem seu próprio negócio de infoprodutos, que lucra 7 dígitos por mês.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele estruturou um ecossistema que gera 1 milhão de lucro todos os meses.
+- Os 3 pilares para criar conteúdo que escala e potencializa suas VSLs.
+- Por que entregar menos no produto pode gerar mais resultado.
+- O erro fatal que os infoprodutores cometem ao produzir VSLs.
+- Como funciona a estratégia de ascensão que leva o cliente de um produto de entrada a uma consultoria de mais de R$100 mil.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio Mesa Redonda Funil Perpétuo: https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Episódio do André CIA: https://www.youtube.com/watch?v=Jbp5wm_SkA4
+
+Livro “A Carta De Vendas De 16 Palavras”:  https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM/
+
+Documento Sobre Bullets: https://drive.google.com/file/d/1PZ0ZcbiSqZN5rErl0BYBEv8qPP64zDSn/view
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Gustavo Cezar: https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio do Diogo Ramalho: https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Episódio do Paulo Sanches: https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Episódio do Bruno Bismaq: https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Ruy: https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Curso Gratuito Low Ticket & Mini-VSLs: https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Episódio da Elida: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Episódio da Gimena: https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+Episódio da Ana Neves: https://www.youtube.com/watch?v=tu-BnCnt3HU
+
+Episódio do Matuta: https://www.youtube.com/watch?v=8jScDKuq048
+
+Livro “The Mom Test”: https://www.amazon.com.br/Teste-M%C3%A3e-conversar-clientes-descobrir-ebook/dp/B07QM7ZS7Q
+
+Livro “The Goal”: https://www.amazon.com.br/Goal-Process-Ongoing-Improvement/dp/0884271951
+
+Episódio do Jason Fladlien: https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Livro “One To Many”: https://www.amazon.com.br/One-Many-Webinar-Success-English-ebook/dp/B07D935862
+
+Livro “Experts Secrets”: https://www.amazon.com.br/Expert-Secrets-Underground-Converting-Customers-ebook/dp/B085BT8V5P
+
+Perfil da Diandra no Instagram: https://www.instagram.com/segueadi/
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Braz no Instagram: https://www.instagram.com/brazzcardoso/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:08:33 Da expulsão na USP ao primeiro VSL de 7 dígitos
+
+00:15:08 Como escrever uma boa VSL
+
+00:39:00 A escala no Instituto Experience e o perfil ideal pra escrever VSL
+
+01:10:58 Anúncio
+
+01:12:04 O poder do canal orgânico
+
+01:22:06 Como estruturar conteúdo com copy 
+
+01:41:34 A esteira de produtos e os canais de venda do programa de aceleração
+
+01:59:44 Anúncio
+
+02:00:16 Montando um time comercial de SDR e closer
+
+02:15:03 Por que entregar menos no produto pode gerar mais resultado
+
+02:47:53 O funil que maximiza o lucro no backend
+
+02:59:58 Construindo um posicionamento para cobrar mais caro
+
+03:17:07 Fechamento 
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

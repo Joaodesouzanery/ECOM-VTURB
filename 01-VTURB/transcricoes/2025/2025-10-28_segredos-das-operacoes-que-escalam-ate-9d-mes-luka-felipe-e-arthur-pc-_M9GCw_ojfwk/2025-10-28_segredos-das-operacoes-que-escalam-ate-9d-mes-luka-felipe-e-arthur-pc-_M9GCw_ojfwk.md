@@ -871,3 +871,172 @@ Havia um tipo que se calava. [risos] Portanto, mas eh eu não vejo essa divisão
 Assim ela além de escrever as peças de VSL e de e de Eds, ela é responsável por treinar os copies juniores e os copies que estão abaixo dela para escrever EDS, mas muito mais por uma questão de ela teve mais resultado, ela teoricamente por ter mais resultado tem mais conhecimento do que as outras pessoas e acabámos por colocá-la como benchmark ali máximo para treinar os outros, percebe? Mas esta divisão hoje ela, como já disse, não é formalizada. Uhum. Uhum. Interessante, mano. 
 
 Uma coisa que eu estou a ver muito no podcast é a divisão sectorizada e daí a pessoa, a
+
+## Descrição do vídeo
+
+Desbloqueie seu acesso à aula do Felipe Ferreira aqui 👉 https://mkt.vturb.com/aula-felipe-ferreira-yt
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde127
+
+--
+
+Arthur PC, Luka Cristovão e Felipe Ferreira são donos de três das maiores empresas de direct response do país e sabem melhor do que ninguém os segredos para escalar uma operação até 9 dígitos por mês.
+
+E neste episódio do Segredos da Escala, eles entregaram o ouro:
+
+- As 2 habilidades que todo dono de operação precisa dominar (ou a empresa quebra).
+- Como estruturar times de copy, edição e tráfego que produzem em escala sem perder qualidade.
+- O modelo de produção inspirado no Spotify que elimina gargalos e aumenta drasticamente a produtividade do time.
+- Como criar um modelo de comissionamento que motiva o time sem matar a margem do dono da operação.
+- Por que contratar copywriters prontos pode custar caro (e quando treinar do zero é mais lucrativo).
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Ale e do Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Livro “What You Do Is Who You Are”: https://www.amazon.com.br/What-You-Do-Who-Are/dp/0062871331
+
+Livro “Pride In Performance”: https://www.amazon.com/Schwab-Pride-Performance-Keep-Going/dp/0892881518
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio do Elton Cipriano: https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Livro “Elon Musk”: https://www.amazon.com.br/Elon-Musk-Walter-Isaacson/dp/6555606452
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Episódio do Davi e Paulo: https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio do Denis Pereira: https:/[www.youtube.com/watch?v=bTt1ZBLB3xc](http://www.youtube.com/watch?v=bTt1ZBLB3xc)
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Arthur PC (#083): https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Episódio do Arthur PC (#103): https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Luka no Instagram: https://www.instagram.com/lukacristovao/
+
+Siga o perfil do Arthur PC no Instagram: https://www.instagram.com/arthurpc_/
+
+Siga o perfil do Felipe no Instagram: https://www.instagram.com/felipeferreirac_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:10 Primeiras contratações
+
+00:18:58 Desafios contratuais 
+
+00:29:04 Comissionar ou não a equipe? 
+
+00:38:07 Formas de incentivar o time 
+
+01:00:16 Avaliação de performance
+
+01:23:36 Como e quando demitir um profissional 
+
+01:32:58 Anúncio
+
+01:33:44 Contratar sênior ou treinar alguém?
+
+01:51:33 Distribuição de responsabilidades
+
+02:08:05 Construindo o time de copy
+
+02:32:14 Anúncio
+
+02:33:45 Aprendendo copy na prática
+
+02:54:36 Esteira de produção x modelo de squad
+
+03:16:30 O modelo de produção inspirado no Spotify 
+
+03:20:40 Bonificação do time
+
+03:46:05 Como achar bons líderes
+
+03:58:50 Bons perfis de contratação
+
+04:09:58 Cadência ideal de reuniões 
+
+04:16:04 Agradecimentos
+
+04:21:54 Encerramento
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

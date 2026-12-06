@@ -619,3 +619,95 @@ E pessoal, este foi mais um episódio, ok, dos Segredos da Escala. Ah, mais uma 
 Continuo mandando mensagens para ele. Ele não me respondia, então mandei mensagem para a filha dele. Descobri quem era a filha dele.  Enviei mensagens para ela e ela disse: "Ele não está interessado." E eles não vão me vender El Gringo Alex. 
 
 Então eu disse El Gringo Alex G. Ok.  Alex El Gringo Alex G episódio episódio este episódio no canal episódios los mejores conteúdo episódios episódios Então clique Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde49
+
+—
+
+Alex Gunoe é a pessoa certa para se falar quando o assunto é migrar para o mercado americano. Além de sua vasta experiência em marketing direto, atualmente, ele trabalha com produção de nutracêuticos nos Estados Unidos e consegue ajudar as pessoas a expandirem internacionalmente.
+
+E neste episódio do Segredos da Escala, ele nos contou mais sobre como funciona o mercado americano e como qualquer um pode ganhar muito dinheiro lá também. Dá só uma olhada no ouro que foi entregue:
+
+- Qual o esporte que as pessoas mais bem sucedidas do mundo praticam e como ele pode te ajudar a ter mais foco.
+
+- A estratégia que o Alex usa para fazer um networking que realmente abre portas de forma mais natural.
+
+- Por que o mercado brasileiro é um oceano azul e o que você precisa fazer para se proteger dos tubarões americanos que estão a caminho.
+
+- Por que os maiores players do mercado americano sempre tentam fazer o cliente gastar o mínimo possível na oferta de frontend.
+
+- E o passo a passo para migrar para o mercado americano: funil mvp completo, os melhores produtos para vender e dicas de como receber o pagamento sem perder muito dinheiro na conversão.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Podcast do Lex Fridman: https://www.youtube.com/@lexfridman
+
+Episódio do Thiago Lucena: https://www.youtube.com/watch?v=jfYDIc9oQpc
+
+Guia completo para entrar no mercado americano: https://elgringoalex.com/vturb
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Alex no Instagram: https://www.instagram.com/elgringoalexg/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Como Ele Fez +27MM Vendendo Infoprodutos Sem Aparecer?
+
+https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Da Roça A +8D Vendendo Infoprodutos No Exterior
+
+https://www.youtube.com/watch?v=hluHnZ5fA2U
+
+Fazendo Criativos Que Vendem Milhões Na Prática
+
+https://www.youtube.com/watch?v=iuBPODaMz7s
+
+De 2MM Em Dívidas Para +20MM Faturados Com Marketing Direto
+
+https://www.youtube.com/watch?v=R3JxJVz2qC8
+
+A Estrutura De VSL Que Já Vendeu +70MM Em 1 Ano
+
+https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Fazendo 7 Dígitos De Lucro Com Ascensão De Clientes
+
+https://www.youtube.com/watch?v=JF2oC44lBG8
+
+Investindo +15MM Em Native Ads
+
+https://www.youtube.com/watch?v=MiKloPf9-To
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+
+--
+
+Guia do Episódio:
+
+00:00:00 Introdução
+00:05:11 História do Alex
+00:12:27 Academia e primeiro contato com marketing
+00:21:26 Experiência na Digistore24
+00:31:02 Como fazer networking
+00:47:15 Segredos dos maiores players dos EUA
+01:10:51 Como funciona a Eagle Labs
+01:24:49 Passo a passo para vender nos EUA
+01:52:58 Recados finais

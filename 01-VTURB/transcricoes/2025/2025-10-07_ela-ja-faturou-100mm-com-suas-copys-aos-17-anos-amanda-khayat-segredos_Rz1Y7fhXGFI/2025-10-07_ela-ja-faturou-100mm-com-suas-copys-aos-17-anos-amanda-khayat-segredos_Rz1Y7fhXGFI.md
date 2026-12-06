@@ -1147,3 +1147,138 @@ De resto daí é com ele. É. Saquei. Entendi. E quão importante que tu achas q
 Ela é muito importante. Tanto é que nós isto tá tá até no o teu método, não é? O o gancho visual e escrito. Vai ter controlo. É. 
 
 E essas outras partes aí que tu falou, há alguma delas que tu achas que é essencial? A pessoa tipo, ó, tu não
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso À Bíblia Dos Hooks Da Amanda 👉 https://mkt.vturb.com/biblia-dos-hooks-yt/
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde123
+
+--
+
+Amanda Khayat largou o ensino médio aos 15 anos para se tornar copywriter. Hoje, aos 17 anos, é uma das maiores referências em anúncios no Brasil e já vendeu mais de 100 milhões com as suas copys.
+
+E neste episódio do Segredos da Escala, ela entregou o ouro:
+
+- O passo a passo do método “Twenty Five” para escrever anúncios que vendem 8 dígitos.
+- Por que fazer pesquisa no TikTok pode ser um erro fatal para o seu anúncio.
+- As 7 alavancas que ela usa para bater o controle de um anúncio.
+- Como usar a “frase de aterrissagem” e o “disparo de dopamina” para capturar a atenção e não deixar o público escapar.
+- Por que ela é contra usar IA para escrever anúncios (e o que prefere fazer no lugar).
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Gabriel Fogaça: https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+Episódio Mesa Redonda Sobre Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Amanda no Instagram: https://www.instagram.com/amandakhayat/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:07 História da Amanda 
+
+00:25:08 Como fazer networking e treinar a mente
+
+00:31:14 Como a Amanda entrou no mercado
+
+00:37:05 Anúncio
+
+00:38:37 Habilidades no mercado
+
+00:48:44 Como usar a “frase de aterrissagem” 
+
+00:55:32 Como usar o “disparo de dopamina”
+
+01:11:26 Método Twenty Five
+
+01:20:14 7 alavancas para bater o controle 
+
+01:29:46 Ganchos visuais na copy
+
+01:50:39 Como fazer o fechamento da copy
+
+02:00:57 Como é meu processo de escrita
+
+02:15:50 Porque você não deveria usar IA
+
+02:18:48 Anúncio
+
+02:19:37 Quantidade x qualidade de anúncios
+
+02:43:28 Recados finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

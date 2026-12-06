@@ -995,3 +995,147 @@ Eh, existe alguma coisa diferente a mais, algum comentário sobre essa parte de 
 em vídeo, em vídeo, a pessoa falar, gravar, que é outra coisa que é mais difícil tu fazeres só com quiz, depoimento em vídeo, porque vai ter de ter de qualquer maneira, um vídeo, pois, tem que ter um vídeo. Eh, então, já que está a correr com mini VCL, utiliza também em depoimento, em vídeo, ali, dá para abusar um pouquinho disso aí. Acho bom. Boa. É, e talvez o o PSP, não é, que se calhar tu não chegou a testar, nós prolongamos um pouquinho o póspit ali. 
 
 Eu acho que é um é um teste giro também para fazer. O facto de utilizar mini facilita o teste de
+
+## Descrição do vídeo
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde159
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Davi Meurer, Kauê Pugliesi e Slender são três das maiores referências em Low Ticket no Brasil. E nesse episódio do Segredos da Escala, eles compartilharam o passo a passo para criar, validar e escalar um Low Ticket que faz até R$100 mil por dia.
+
+Dá só uma olhada no ouro que eles entregaram:
+
+- Por que o low ticket pode ser mais lucrativo que Nutra (mesmo faturando menos).
+- O que eles fariam hoje para criar uma oferta low ticket do zero.
+- Como criar um produto low ticket em 1 dia usando IA.
+- O método FHC para criar nomes chiclete que aumentam a conversão de uma oferta.
+- Por que eles estão apostando em experts e usando duas mini-VSLs no mesmo funil.
+- As perguntas que aparecem em praticamente todos os quizzes vencedores.
+- Como transformar um único criativo validado em 10 novos anúncios vencedores.
+- As 3 otimizações simples que podem aumentar o faturamento do funil em até 15%.
+- A estratégia de tráfego que reduziu em mais da metade o custo de teste de criativos.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Davi e Paulo: https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Episódio do Gabriel Medeiros: https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Livro “Poor Charlie's Almanack”: https://www.amazon.com.br/Poor-Charlies-Almanack-Essential-Charles/dp/1953953239
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio do Édipo: https://www.youtube.com/watch?v=aSFAve1klsc
+
+Episódio do Matheus Beirão: https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+Livro “Ideias Que Colam”: https://www.amazon.com.br/Ideias-que-Colam-algumas-ideias/dp/8550803669
+
+Episódio do Lucas Ramos: https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Episódio da Elida Dias: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Episódio do Kaue e Boaz: https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+Episódio do Thiago ROAS: https://www.youtube.com/watch?v=qj04cUeaRAw
+
+Episódio Mesa Redonda Funil Perpétuo: https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Episódio do Matheus Sanfer: https://www.youtube.com/watch?v=JF2oC44lBG8
+
+Episódio do Matheus Lourenço: https://www.youtube.com/watch?v=qohJceyapS0
+
+Livro “A Carta De Vendas De 16 Palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio Mesa Redonda de Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio do Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio da Angélica: https://www.youtube.com/watch?v=ccdmYIGYob0
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Davi no Instagram: https://www.instagram.com/davifmeurer/
+
+Siga o perfil do Kauê no Instagram: https://www.instagram.com/kauepugliesi/
+
+Siga o perfil do Slender no Instagram: https://www.instagram.com/slender.ads/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+
+–
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:03:32 Por que fazer low ticket
+00:11:17 Low ticket como modelo de aquisição
+00:18:00 Tipos de entregável
+00:30:00 Como criar produtos que vendem
+00:44:00 Nome chiclete e validação de oferta
+00:58:52 Método one pager e one belief
+01:14:35 Expert real no low ticket
+01:31:27 Como montar o funil de quiz
+01:48:10 Anúncio
+01:49:01 Estrutura e otimizações do quiz
+02:28:51 Modelagem e hacks de conversão
+02:32:23 Dois mini VSLs
+03:06:36 Criativos e variação de lead
+03:25:00 Validação de oferta e tráfego
+04:23:59 Backend upsell e recorrência
+05:03:00 Encerramento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

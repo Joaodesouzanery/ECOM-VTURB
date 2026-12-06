@@ -767,3 +767,73 @@ Se não gostou, está na boa, comente aí também. Comenta porque não gostou. �
 É que a partir daí no próximo eu já Exatamente. É melhor, mano. Tamo junto. Jun, mano. Valeu. 
 
 Obrigadão. E é por aí. Falou. M.
+
+## Descrição do vídeo
+
+Alex Nosse é fundador do Hustle Minds e tem um dos melhores times de recuperação de vendas do Brasil, que atende clientes como Kayky Janiszewski, Higor Neves e até mesmo Maíra Cardi.
+
+No total, eles já recuperaram mais de 8 dígitos em vendas!
+
+E neste episódio de Segredos da Escala, Alex contou quais foram os principais fatores que o fizeram ter tanto sucesso no digital. Dá só uma olhada em tudo o que compartilhou:
+
+- Como ele aumentou em 80% o faturamento da empresa que trabalhava usando a rede de pesquisa do Google.
+
+- Como ele conseguiu fazer 360 mil de lucro em uma Black Friday apenas usando SMS.
+
+- Os segredos que ele usa para recuperar milhões em vendas para seus clientes.
+
+- Como ele fundou o Hustle Minds, uma das maiores comunidades de marketing direto do Brasil.
+
+- Qual o principal erro que os iniciantes no digital cometem e como driblar ele.
+
+E muito mais!
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: 
+
+https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde16
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Alex Nosse no Instagram: @alexnosse
+
+Siga o perfil do Hustle Minds no Instagram: @hustleminds.pro
+
+Siga o perfil do João Campos no Instagram: @joaoesdc
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA 
+
+----------
+
+Assista também:
+
+Ele Ganha de 40 a 50 Mil Reais Para Escrever um Único Vídeo de Vendas
+
+https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Eles Largaram a Engenharia Aeronáutica e Fizeram + R$60 MM no Digital
+
+https://www.youtube.com/watch?v=YYb4cPZks_s
+
+Como Ela Fez 13 Milhões em Vendas Pelo WhatsApp? 
+
+https://www.youtube.com/watch?v=ZsMxJ5K4Imc
+
+Ele Fez Múltiplos 8 Dígitos Em Nichos Inexplorados Sem Mostrar o Rosto
+
+https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Mãe milionária: ela fez múltiplos 7D em 8 meses trabalhando nas madrugadas
+
+https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+De Afiliado a Produtor Multimilionário: Como Ele Fez Mais de 9D no Digital?
+
+https://youtu.be/S14ocOWxseM
+
+---------
+ 
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

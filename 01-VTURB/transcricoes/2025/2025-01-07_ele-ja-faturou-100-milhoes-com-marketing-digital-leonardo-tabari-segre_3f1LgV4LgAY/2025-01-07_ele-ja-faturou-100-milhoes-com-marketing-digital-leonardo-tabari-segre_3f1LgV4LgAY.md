@@ -65,3 +65,103 @@ Há alunos que estão a fazer 150 160.000 A cada 15 dias só com meteórico só 
 000 que nós gastamos Mas e o 75 tem todas as outras coisas que nós entrega durante o ano a equipa trabalhar é todo todos estes custos Uhum mas é uma margem de lucro muito boa Ticket alto certo sim você considerar perto dos outros produtos cara cara High bilhete é lindo não imagino éé imagino deve ser uma coisa surreal assim eu eu nunca trabalhei com isso pá não é bom demasiado trabalhar com High ticket porque é muito mais fácil na estamos com 35 no mastermind na mentoria estamos com 112 ativos Uhum Então conseguimos ter uma margem muito elevada quanto tempo que dura uma mentoria destas mais ou menos um ano uma mentoria de um ano é antes entregávamos pela metade do preço durante 6 meses uhum era metade do preço Durava 6 meses só que o o que que acontece é muito difícil a pessoa ter um resultado que ela diz nossa Mudei a minha vida em 6 meses se meses ela aprendeu o que que ela tinha que fazer e está começar a escalar não é uma coisa estalou o dedo já deu resultado é um ou outro que acontece isso A grande maioria só vê ali o resultado mesmo da mentoria para o sétimo oitavo nono mês e depois chega com um ano ela renova a mentoria porque ela já ganhou dinheiro que tinha que ganhar aí ela renova a mentoria ou vai pro mastermind e passou de 1 Milhão no ano quando o faz em se meses a taxa de renovação é muito baixa porque a pessoa ainda está no jogo da escala ela fala pá eu vou e continuar aqui quando eu ganhar um dinheiro eu volto Só que nunca volta Porque já já descolou então quando se faz de um ano a pessoa continua e continua e continuando E depois vai fortalecer no grupo fazem amigos lá dentro e depois continua é um jogo de de LTV também o High ticket uhum e e e como é que é assim tu tu disseste que tem um encontro são dois encontros que fazem são três encontros de dois dias por ano presencial Saquei três encontros e daí a pessoa basicamente lá faz o networking e tal na mentoria pessoal do nível dela então ela consegue toda a gente já fatura mais de 1 milhão então toda a gente julgando no mesmo jogo e que daí na na na mentoria do M mem e a mentoria não tem conta a mentoria não tem um encontro fazemos um evento presencial que é um bónus que dou Uhum que é uma vez por ano que é o encontro que fazemos a renovação da mentoria também Saquei e daí eh em termos de entregue então pelo que eu estou a perceber tá é como se os os teus treinos a pessoa ela vai apanhar e vai aplicar por ela própria contudo caso ela queira ajuda para ela aplicar então onde tu seguras mais a mão da pessoa ali sim ela vai para esses High tickets aí de 30.000 ET que é a mentoria que é o que faz todos os domingos é uma mentoria podia est a cobrar um High ticket é é podia é viu Pessoal vocês estão descal a minha oferta aí pá Vocês pegaram mas at que não sei né mano para mim para mim 997 já era caro sabe Daí chegou para mim não c quanto os gajos ganharam pro tá lá cara muita dinheiro Pois é é muita Aí perguntam vocês para el pagaria r$ 3.000 valeria a pena eles Com certeza pá Tomara estar eu não sei eu acho que este público do o marketing direto é tudo mesquinho sabes acho que temos o escorpião no bolso mas não sei pode ser mas se dá resultado Eles pagam é é a questão da confiança o High ticket é um jogo de confiança se eles Confiam que vai gerar o resultado para eles pagam uhum se não tem a confiança dele não vão pagar não adianta sim é não isso daí o pessoal tem Sem dúvida alguma confia paga é cara muito bom tá tá L Obrigado por tu partilhe aqui o podcast Então pá que que achaste do podcast pá incrível viu gost de verdade desculpem os outros podcast que participei mas foi o melhor até agora ah obrigado valeu que bom gostei bastante tá aprendi bastante é interessante, não é porque às vezes vem aqui um gajo que ele diz uma coisa que eu já sei e a partir daí consigo debater e tal mas aqui não sabia nada esta paragem de conteúdo assim a gente é bastante fraco nisso acho que a Nicole já deve ter comprado tá o turbo Express e Turbo estratégia turbo estratégia é que tem tanto Turbo pá Master turbo turbo não sei o quê Tal estratégia facilitar e confunde é e daí e não só confunde porque acabei de de tipo entrar não Eng não cheguei nem engajar só falei ó compra is aí ela mandou-me o link ali mas pá queria agradecer-te Ok eu vou aplicar o o a o te a tua o teu funil de conteúdo com as camadas aqui e tal c0 C1 C2 C3 etc e pr para nós tentarmos alavancar ali a marca do vtu Então queria agradecer-te estás a querer ou não eu não sei se tu percebeste mas tu acabaste de de me dar uma mentoria e cara como a gente sabe, não é pessoal não é barato sim não sei quanto é que foi aqui que ele pagou aqui que que seria aqui o custo aqui não sei fazendo uma conta aí talvez usar uns R 4.000 não sei 3.000 uns 5.
 
 000 pelo menos não é É uns 5.000 é então enfim mentoria de R 5.000 para vocês aí de borla aí está espero que tenham gostado e cara eh para as pessoas tá que gostariam de aprender aí contigo e tal eu sei que eu comprei a a estratégia o estratégia turbo e a estratégia Turbo certo estratégia Turbo vês agora já sei comprei a a estratégia Turbo aqui o que é que tu recomenda PR as pessoas que viram este aqui que querem aprofundar mais aplicar alguma coisa já começaria por este aí que que eu comecei ou começaria num menor ou maior o que é que tu achas que que é o negócio assim pr para a malta começar se já entrou para o mundo digital já sabes cara minha vida agora é no digital quero fazer isso funcionar entra na estratégia Turbo que vai vai ser para ti se ainda tás na dúvida Ah não sei se vou mexer com isto da internet tá em cima do muro vai para a distribuição Turbo que é mais baratinho pelo menos para si saber se tem jeito para a internet ou não então é basicamente isto se vai se estás na dúvida vai para a distribuição se já se decidiu pelo mundo do digital vai para a estratégia Maravilha e daí para de facto ter acesso ao link checkout etc onde é que é vai no meu Direct no @ leotar t ri o meu nome é coi no final Leo tabari vai lá ao meu directo e escreve ras só escrever ras lá r o a s lá que vai haver uma automação a trabalhar que vai colocar-te num grupo que vais participar provavelmente ou no meteórico ou de uma aula de que vou fazer a boa venda e se quiser também só envia no Direct assim ah quero comprar que com certeza vou encaminhar para a equipe de comercial equipa comercial e eles vão-te mandem o link direto boa então pessoal o Instagram é Léo tabari tá vai aparecer aí no ecrã mais uma vez se tiver interesse a emem enfim aprender mais aprofundar a estratégia de conteúdos e tal crescer o teu negócio se um com produtor um Expert Eh pá é o que eu estou fazendo ok eu como eu disse e não é brincadeira não tá eu realmente eu se te mostro depois disse à Nicole para ela comprar já deve ter comprado e a Turbo estratégia então pá se é uma coisa que te interessa manda bala aí tá eu sei que aprendi bastante eu estava a conversar lá com o Léo no almoço também eu acho que há uma pessoa fiável se is não fosse eu não falaria eu não fal falia mal de ti mas eu ia falar ó vocês sabem lá e tal mas eu acho que vale a pena por isso recomendo e pessoal é isto ok este foi mais um episódio do podcast segredos da escala se tu gostaste do podcast o que é que vais fazer vais tirar um print disto aqui tu publicas lá no teu Instagram Stories e depois marcas o vurb marca O Leo tá @ vet.br @le tabai com Ino final e depois tu identifica-me também @jan isdc que é Eduardo Souza de Campos o meu nome aí então marca nós lá está E que depois Isto aqui vai chegar mais pessoas nos vão ajudar a atingir mais pessoas aí é como o L sabe lá ok aliás nem sei se este é o melhor CTA ok eu estou a fazer porque este é o CTA aí pessoal partilhem os Stories aí então pá faz isso daí tá isso aí vai ajudar-nos a mais pessoas daí o podcast vai crescer isso vai ser bom para ti Isto vai tornar o nosso podcast mais mais atrativo para novos convidados e l eu queria que deixasses uma última mensagem o pessoal de casa aí pá alguma coisa quiser falar aí pode falar o que tu quiseres o segredo digital é é é difícil é difícil gerar resultados mas se for consistente continua fazer e fazer não tem como resultado no vim o normal gente normal é um ano um ano você a trabalhar muito para começar a ter resultado mas depois torna-se muito mais fácil porque o dinheiro compra tempo compra facilidade compra tudo um ano começa a virar o jogo começa a ganhar dinheiro a sua vida vai melhorar Com certeza boa Léo detalhe tá eu demorei 3 anos depois 2014 só alguém dia 2017 mas começ em 2014 mas pessoal é isso aí tá Então esse foi mais um episódio de segredos da escala se tu gostaste comenta aqui em baixo deixa o teu like subscreve o canal tira o print marca lá o Léo marca o vetur marca eu posta no teu Instagram tá vai ajudar a gente grande abraço e Valeu Falou pá muito obrigado lá por ter assistido aqui mais um episódio segredos da escala se gostaste do episódio não te esqueças tá de desfrutar aqui deste episódio de se subscreve o canal do vurb para tu receber aí mais episódios aí na tua caixa entrada isso é muito importante para nós e se tu fizeres isso eu te garanto tá que vou trazer os melhores convidados aqui para passar conteúdo para ti beleza e se is tás à procura aí mais episódios aí para ver pá eu vou deixar aqui dois episódios está em algum lugar aqui do ecrã aqui dos Segredos Da escala para tu veres então clica ali vê eles tá assiste também vale a pena grande abraço e até mais
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde76
+
+_________
+
+Leonardo Tabari já faturou mais de 100 milhões no mercado digital e é criador da Estratégia Turbo, metodologia que ajuda experts, estrategistas, lançadores e coprodutores a escalarem com ROAS acima de 5.
+
+E nesse episódio do Segredos da Escala, ele entregou o ouro e falou sobre:
+
+- As estratégias de perpétuo que vão ajudar seus lançamentos a terem 100% de lucro;
+
+- Como usar os conteúdo C1, C2 e C3 para sempre ter seguidores prontos para comprar o seu produto e alcançar ROAS +5;
+
+- Por que é bom ter haters (e como se aproveitar deles!);
+
+- O que são os ciclos turbo e como usá-los para atingir os 7 dígitos de faturamento;
+
+- Por que você deveria usar o botão impulsionar ao invés do gerenciador de anúncios.
+
+E é claro: muito, muito mais!
+
+________
+
+Links do Episódio:
+
+Episódio do Cadu Neiva: https://www.youtube.com/watch?v=QsKik-GvTlM
+
+Episódio do André CIA: https://www.youtube.com/watch?v=Jbp5wm_SkA4
+
+Episódio da Eduarda Medina: https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Jason Fladlien: https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Livro “One To Many”: https://www.amazon.com.br/One-Many-Webinar-Success-English-ebook/dp/B07D935862
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=iuBPODaMz7s
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Leo no Instagram: https://www.instagram.com/leotabari/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Faz Múltiplos 6D/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=wSpyHDRZDgo
+
+Ele Fatura Milhões Com O Mesmo Produto Há 5 Anos
+
+https://www.youtube.com/watch?v=Mqrdwh3-8Pg
+
+Ele Faz 200K/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Ele Já Fez 250MM De Dólares Com Webinários
+
+https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Segredos Para Escalar Múltiplos 7D/Mês No Facebook Ads
+
+https://www.youtube.com/watch?v=JlnchqiINg8
+
+Inteligência Artificial: A Verdade Sobre O Fim Dos Empregos
+
+https://www.youtube.com/watch?v=foH_huKTegc
+
+Ele Escala 7D/Mês Com Funil De Marketing E Comercial
+
+https://www.youtube.com/watch?v=8jScDKuq048
+
+________________
+
+Guia do Episódio 
+00:00:00 Introdução
+00:03:58 Quem é Leonardo Tabari
+00:10:34 Lançamento x Perpétuo 
+00:15:00 O gargalo dos lançamentos 
+00:18:03 Focar em um ou mais especialistas? 
+00:23:55 Como ''escalar'' um especialista 
+00:31:56 Framework Turbo (C1, C2 e C3)
+01:35:43 Conheça os ''ciclos turbo'' 
+02:16:01 Dica de webinário 
+02:25:45 Mentoria vs curso
+02:33:49 Qual curso escolher
+02:35:59 Recados finais 
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

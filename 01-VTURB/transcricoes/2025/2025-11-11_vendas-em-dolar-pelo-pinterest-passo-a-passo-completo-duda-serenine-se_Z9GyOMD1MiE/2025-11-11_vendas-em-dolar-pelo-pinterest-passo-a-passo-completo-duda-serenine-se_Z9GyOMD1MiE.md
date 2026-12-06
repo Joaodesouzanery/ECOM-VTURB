@@ -943,3 +943,123 @@ Terceira. Cada vez a ficar melhor. Boa, [gargalhada] boa. Pessoal, este foi mais
 Muito obrigado lá por ter assistiu aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós e se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. 
 
 Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso Ao PDF Com Criativos Que Vendem Em Dólar No Pinterest 👉 https://mkt.vturb.com/pdf-criativos-pinterest-yt/ 
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde129
+
+--
+
+Duda Serenine é a maior referência em vendas pelo Pinterest do Brasil. Ela já faturou 8 dígitos nessa plataforma pouco explorada e ensina como qualquer um pode começar do zero e faturar em real e em dólar por lá.
+
+E neste episódio do Segredos da Escala, ela entregou o ouro:
+
+- O que toda mulher precisa dominar para ter resultados reais no digital (mesmo começando do zero).
+- Por que o Pinterest é uma das plataformas mais lucrativas e menos concorridas para vender hoje.
+- Como transformar o Pinterest na sua máquina de vendas em dólar (sem precisar aparecer ou ter audiência).
+- O segredo para escolher as melhores ofertas para se afiliar e vender na gringa.
+- Os formatos de anúncios que estão vendendo absurdamente bem no Pinterest hoje.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Matheus Mota: https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Primeiro episódio da Duda no Segredos da Escala: https://www.youtube.com/watch?v=ohk3mCw8hNU
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Duda no Instagram: https://www.instagram.com/dudaaserenine/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:20 Comunidade feminina no mkt
+
+00:15:06 Diferencial das mulheres no mercado
+
+00:31:12 Como vender em dólar no Pinterest
+
+00:39:29 Diferenciais do Pinterest
+
+00:59:49 Anúncio
+
+01:00:18 Formatos de criativos
+
+01:32:06 Como migrar conteúdos de outras redes sociais
+
+01:43:03 Como transformar o Pinterest na sua máquina de vendas em dólar
+
+01:46:16 Anúncio
+
+01:47:05 Tráfego x Orgânico 
+
+02:06:26 Conteúdo com IA
+
+02:13:26 Considerações finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

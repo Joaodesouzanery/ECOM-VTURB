@@ -965,3 +965,118 @@ Bom, muito bom. Depois resolva o que tem dentro do seu coração, que depois o r
 Tamo junto, pá. Muito obrigado lá por ter assistido aqui mais um episódio de Segredo da Escala. Se gostaste do episódio, não te esquece, ok, de curtir aqui este episódio, de subscrever o canal do Veturb para receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós e se fizeres isso, eu garanto-te, ok, que eu vou trazer os melhores convidados aqui para passar-te conteúdo, beleza? E se andas à procura aí mais episódios aí para assistir, pá, vou deixar dois episódios aqui, ok? 
 
 Algures aqui da tela aqui do segredo da escala para tu ver. Então, clica ali, vê-os, ok? Vê também, vale a pena. Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+_________________
+
+Álvaro Ezequiel foi o primeiro produtor de nutracêuticos global do Brasil e também o primeiro a escalar múltiplos 8 dígitos nesse mercado. Hoje, ele acumula mais de 200 milhões em vendas.
+
+E nesse episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Por que, apesar de ser produtor, ele ainda roda ofertas como afiliado no mercado americano até hoje.
+
+- O ajuste besta que fez um dos seus criativos vender 7 milhões.
+
+- Por que campanhas ABO são melhores para iniciantes no digital.
+
+- A técnica do “VSL frankestein” para aumentar a conversão.
+
+- Por que ele não tem copywriter na operação e como ele cria copys que escalam milhões usando IA.
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde92
+
+_________
+
+Links do Episódio:
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Filipe Santana: https://www.youtube.com/watch?v=566ufym8SmY
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio do Gabriel Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Thiago Lucena: https://www.youtube.com/watch?v=jfYDIc9oQpc
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio do Matheus Rockenbach: https://www.youtube.com/watch?v=hfYOaG7CvKc
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Álvaro no Instagram: https://www.instagram.com/alvaroezequiel_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Escalando Negócios Com Inteligência Artificial
+
+https://www.youtube.com/watch?v=xGeg1b9-o-k
+
+Ele Fez +55MM Unindo Lançamentos e Perpétuos
+
+https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Como Ele Fez +150MM Em 6 Meses Com Nutra Nos EUA?
+
+https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Escalando Uma Agência De Marketing Na Prática (Com IA!)
+
+https://www.youtube.com/watch?v=alJWeBccCdo
+
+Ele Já Fez 272 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=mhesugiHNAU
+
+Segredos Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Segredos Para Escalar Um Negócio Digital Com Lucro (No Automático!)
+
+https://www.youtube.com/watch?v=FZCocJsO1X0
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:05:35 Como o Álvaro iniciou no digital
+
+00:10:55 Afiliação na gringa
+
+00:48:03 Estrutura completa de tráfego
+
+01:13:30 Dicas para criativos
+
+01:37:18 Fazendo copy com IA
+
+01:58:00 Plágio
+
+02:05:42 Recados finais
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

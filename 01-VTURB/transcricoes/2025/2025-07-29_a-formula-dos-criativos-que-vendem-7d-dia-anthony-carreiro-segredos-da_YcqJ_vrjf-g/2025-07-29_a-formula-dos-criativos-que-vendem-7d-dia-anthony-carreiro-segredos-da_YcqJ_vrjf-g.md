@@ -801,3 +801,125 @@ Se não é cliente do Bet cliente, ok? Para daí tu dares dinheiro para mim, eu 
 Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, tá? Que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? 
 
 Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Acesse O Swipe File Com +1.000 Anúncios Do Anthony 👇
+
+Teste O VTurb Por 14 Dias Grátis E Leve 15% OFF Nos 2 Primeiros Meses: https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde105
+
+_________
+
+Anthony Carreiro é um dos maiores copywriters para anúncios do mercado. Seu processo de anúncios já gerou mais de 1 bilhão em vendas e é usado pelas maiores empresas de direct response.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- O que são anúncios de previsibilidade e anúncios de escala (e como criar cada um deles).
+- O processo de 4 etapas para bater o controle de qualquer anúncio.
+- A técnica do “CTA Express” que o permite criar anúncios campeões de até 5 minutos.
+- Quais são os hooks visuais que mais funcionam hoje no mercado americano.
+- Como o time dele usa IA para criar 200 anúncios por dia (e encontrar toda semana um criativo que fatura R$1 milhão por dia!).
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Episódio Mesa Redonda (Diogo, Derick e Samuel): https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Arthur PC (1): https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Episódio do Arthur PC (2): https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Livro “Sonho Grande”: https://www.amazon.com.br/Sonho-grande-Cristiane-Correa/dp/8575429108
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Hytallo Soares: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Anthony no Instagram: https://www.instagram.com/anthonycarreiro_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+Escalando 9D/Mês No Mercado Americano
+
+https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Ele Fez +500MM Com A Queima Diária (Veja Como!)
+
+https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+A Copywriter Que Já Fez +25MM Em Vendas
+
+Eles Fizeram 1 Bilhão Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=61XTw1pfDXc
+
+O Afiliado Que Ficou MILIONÁRIO Com Google Ads (Veja Como Ele Fez!)
+
+https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+3 Pilares Para Escalar Com Lucro E Liberdade No Digital
+
+https://www.youtube.com/watch?v=tvUEn2XTuuo
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:31 Como ele migrou para criativos
+
+00:09:46 Habilidades de um bom copywriter
+
+00:20:43 Anúncio de previsibilidade x anúncio de escala
+
+00:31:33 Técnica do CTA Express
+
+00:39:45 Pesquisa de criativo
+
+00:50:58 Anúncio
+
+00:52:05 Hook de criativo
+
+01:05:57 Segredo de um bom anúncio
+
+01:28:33 Anúncio
+
+01:29:30 Hooks visuais 
+
+01:35:47 Lateralizar criativos
+
+01:49:27 O erro do copywriter
+
+02:00:30 Anúncio
+
+02:01:38 IA na operação
+
+02:12:21 Avisos finais 
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

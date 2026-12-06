@@ -519,3 +519,110 @@ Devo continuar com a pós-graduação. Devo continuar com blá blá blá. Mas sa
 você.  É para isso que está aqui na Terra.  Se não o fizer, vai olhar para trás quando tiver 80 anos e pensar: "Porque raio não fiz isto?" Por isso, já sabem, corram atrás do que querem, pessoal. Essa é a minha mensagem.  
 
 Essa é uma grande mensagem, pá. Obrigado por isso.  Então, este foi mais um podcast em vídeo e obrigado por ouvir. Estrangeiro
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde109
+
+Desbloqueie seu acesso à aula do Derick aqui 👉 https://mkt.vturb.com/aula-derick-yt
+
+_______________
+
+Ning Li é copywriter há quase uma década. Ele já escreveu para gigantes como a Agora, foi copy coach do Copy Accelerator e treinou centenas de copywriters. Hoje, é copy chief na Paleohacks, uma empresa multimilionária no nicho de saúde.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Como ele descobre se uma VSL vai funcionar antes mesmo de colocar qualquer anúncio no ar.
+- O “triângulo da pesquisa” que gera ideias milionárias de VSLs.
+- Por que a IA vai engolir copywriters iniciantes e o que você precisa fazer para não ser substituído.
+- O passo a passo completo que ele segue para criar ofertas que vendem como água.
+- O tipo de lead que mais funciona hoje no nicho de saúde.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-eugene-m-schwartz/dp/0998503509
+
+Livro “The Ultimate Sales Letter”: https://www.amazon.com.br/Ultimate-Sales-Letter-Attract-Customers/dp/1440511411
+
+Site Swiped: https://swiped.co/
+
+Livro “Face It”: https://www.amazon.com.br/Face-Women-Really-Their-Change/dp/1401925413
+
+Site The Ad Money Machine: https://admoneymachine.com/
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Ning Li no Instagram: https://www.instagram.com/wordsfordollars/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+Escalando 9D/Mês No Mercado Americano
+
+https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Ele Fez +500MM Com A Queima Diária (Veja Como!)
+
+https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:25 História do Ning Li
+
+00:05:20 Como testo VSLs
+
+00:16:10 Meu processo de pesquisa
+
+00:27:00 Pesquisa de público
+
+00:40:21 Meu processo de escrita
+
+00:47:04 Pesquisa de mercado
+
+00:59:49 Anúncio
+
+01:00:35 Evoluções nas VSLS
+
+01:12:48 Processo de escrita da copy
+
+01:26:00 Mensagem final
+
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

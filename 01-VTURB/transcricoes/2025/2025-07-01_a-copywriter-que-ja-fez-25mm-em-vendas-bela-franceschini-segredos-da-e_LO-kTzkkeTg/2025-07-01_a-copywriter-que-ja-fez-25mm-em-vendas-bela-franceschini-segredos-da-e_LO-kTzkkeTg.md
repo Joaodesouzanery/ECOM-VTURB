@@ -1167,3 +1167,132 @@ E, pá, é por aí. Assim, um grande abraço e obrigado. Obrigada. Pá, muito ob
 Isso é muito importante para nós. E se tu fizeres isso, eu garanto-te, ok, que eu vou trazer aqui os melhores convidados para te passar conteúdo, beleza? E se procuras aí mais episódios aí para assistir, pá, vou deixar dois episódios aqui, ok? Em algum lugar aqui do ecrã aqui do segredo da escala para tu veres. Então, clica ali, vê-os, tá? 
 
 Vê também, vale a pena. Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde101
+
+_________
+
+Bela Franceschini é copywriter desde 2020. De lá para cá, ela já gerou mais de 25 milhões em vendas com as suas palavras. Hoje, atua na formação de copywriters e ajuda empresários a criarem uma comunicação que vende.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e falou sobre:
+
+- Como ela criou uma copy que vendeu 200 mil em apenas 17 minutos.
+- O exercício que todos que desejam se tornar bons copywriters deveriam fazer.
+- Quais foram os livros mais influentes que ela já leu.
+- Por que tirar uma soneca de 20 minutos pode transformar a sua copy.
+- O segredo para escrever uma oferta extremamente sexy.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Episódio da Helena: https://www.youtube.com/watch?v=qMuqkAE2PPE
+
+Livro “Dotcom Secrets”: https://www.amazon.com.br/SEGREDOS-DOTCOM-Tradu%C3%A7%C3%A3o-Dotcom-Secrets-ebook/dp/B0C8QH8DV3
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Livro “The Big Black Book”: https://www.amazon.com.br/Big-Black-Book-U/dp/0887230199
+
+Episódio do Gabriel Fogaça: https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+Livro “Face It”: https://www.amazon.com.br/Face-English-Vivian-Diller-Ph-d-ebook/dp/B003X4LEMI
+
+Livro “A Technique for Producing Ideas”: https://www.amazon.com.br/Technique-Producing-Advertising-Classics-Library-ebook/dp/B004ISL4E6
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio da Eduarda Medina: https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Episódio do Leo Tabari: https://www.youtube.com/watch?v=3f1LgV4LgAY
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Bela no Instagram: https://www.instagram.com/belafranceschini/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+Eles Fizeram 1 Bilhão Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=61XTw1pfDXc
+
+O Afiliado Que Ficou MILIONÁRIO Com Google Ads (Veja Como Ele Fez!)
+
+https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+3 Pilares Para Escalar Com Lucro E Liberdade No Digital
+
+https://www.youtube.com/watch?v=tvUEn2XTuuo
+
+Como Escalei A Kiwify (Trabalhando Só Quando Tenho Vontade!)
+
+https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+O Ex-Vendedor De Plano De Saúde Que Fez +100MM No Digital
+
+https://www.youtube.com/watch?v=3xpIbFWP04E
+
+O Copywriter Que Fez +200MM Em Vendas
+
+https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Escalando Produtos High Ticket No Perpétuo
+
+https://www.youtube.com/watch?v=ArlNB_5wZGs
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:43 História da Bela
+
+00:18:43 Como se tornar bom em copy
+
+00:28:06 Nível de Consciência x Nível de Sofisticação
+
+00:43:08 Os diferentes mercados de copy 
+
+00:55:43 O que você precisa ter para ser valorizado no mercado 
+
+01:07:09 O segredo para escrever uma oferta sexy.
+
+01:15:50 Anúncio
+
+01:16:50 O maior hack para escrever uma carta de vendas
+
+01:33:37 Tire uma soneca e transforme a sua copy 
+
+01:44:47 Passo a passo da pesquisa de produto
+
+02:09:52 Anúncio
+
+02:11:17 Etapas do processo de escrita
+
+02:46:01 Copywriter de conteúdo x copywriter de campanha
+
+02:53:53 Recados Finais
+
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

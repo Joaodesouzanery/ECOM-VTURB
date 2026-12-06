@@ -949,3 +949,152 @@ Então, imagina onde é que vais estar, sabes? Então, isso é muito giro. Parab
 E daí assim, se tu queres trabalhar com Elton, eh, ok, está aí o convite. E cara, eh, no podcast, a última coisa que eu faço eh, [pigarreia] é dar um tempo para o convidado dizer alguma coisa para audiência do Veturb. Aí alguns falam de Deus, sei lá, de motivação, cada um fala alguma coisa. Vem de curso, uns vêm de curso. É. 
 
 [risos] E agora? Agora vou fazer
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso A Aula Exclusiva Do Elton Aqui 👉 https://mkt.vturb.com/aula-elton-cipriano-yt
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde130
+
+--
+
+Elton Cipriano começou no mercado digital com apenas 16 anos. Hoje, aos 21 anos, vende nutracêuticos nos EUA e já acumula múltiplos 9 dígitos de faturamento.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- O segredo para escolher os sócios certos (e evitar parcerias que destroem o negócio).
+- Afiliado x Produtor: qual o melhor caminho para começar a vender no mercado americano hoje.
+- Como ele usa IA para contratar melhor (e montar um time de alta performance).
+- Quanto os maiores players que vendem nutra nos EUA realmente lucram por mês.
+- Como ele usa OKRs para transformar metas em resultados reais.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “Gestão de Alta Performance”: https://www.amazon.com.br/Gest%C3%A3o-Alta-Performance-gerenciar-resultados/dp/855717358X
+
+Episódio do Arthur PC (#083): https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Episódio do Arthur PC (#103): https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio do Alan Nicolas: https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio do Alex Gunoe: https://www.youtube.com/watch?v=UU9d5E2XTLg
+
+Livro “Sonho Grande”: https://www.amazon.com.br/Sonho-grande-Cristiane-Correa/dp/8575429108
+
+Episódio do Matheus Rockenbach: https://www.youtube.com/watch?v=hfYOaG7CvKc
+
+Livro “The Goal”: https://www.amazon.com.br/Goal-Process-Ongoing-Improvement/dp/0884271951
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Elton no Instagram: https://www.instagram.com/elton.cipriano/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+--
+
+Guia do Episódio 👇
+
+
+00:00:00 Introdução
+
+00:03:38 Importância do networking natural
+
+00:14:03 Migração de Info para nutra
+
+00:21:04 Como escolher bons sócios 
+
+00:34:20 Evolução da operação
+
+00:41:20 Afiliado x Produtor
+
+00:55:04 Anúncio
+
+00:55:46 Faturamento e lucro
+
+01:00:39 Processo de evolução da empresa
+
+01:09:47 Processo de contratação 
+
+01:33:28 Anúncio
+
+01:34:59 Gestão da empresa
+
+01:51:15 Como usar OKRs
+
+02:13:02 Estratégias de execução
+
+02:16:45 Anúncio 
+
+02:17:45 Processos de RH
+
+02:38:58 Encerramento
+
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

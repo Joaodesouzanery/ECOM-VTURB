@@ -1029,3 +1029,118 @@ Então, nós estamos a colocar esse esse este terceiro ponto de aquisição que 
 É, sem dúvida. Uhum. Mano, isso aí que me estás a falando, ok? Pelo que percebi, cada especialista ele tem o seu o seu a sua forma de monetização, o teu funil, ok? Eh, isso daí depende da personalidade do perito no que que ele é bom. 
 
 Por isso que eu entendi. Então, pá, a Joyce, pelo que me disseste, pá, ela boa para caralho de conteúdo. Então, mano, estás bom em conteúdo?
+
+## Descrição do vídeo
+
+Teste O VTurb Por 14 Dias Grátis E Ainda Leve 15% OFF Nos 2 Primeiros Meses: https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde106
+
+________________
+
+Marcelo Távora é uma das maiores referências em marketing digital do país. Ele já fez milhões vendendo até curso de jardinagem. Hoje, é sócio-fundador da VK Metrics e da VK Digital, uma das maiores agências de lançamento do Brasil.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Como ele fez mais de 20 milhões em 3 anos vendendo curso de jardinagem.
+- O melhor jeito de começar a fazer dinheiro na internet (mesmo que você não saiba nada de tráfego e copy!)
+- A estratégia de engajamento que pode mudar a performance de um lançamento da água para o vinho.
+- O que ele aprendeu depois de quebrar algumas sociedades e os 5 pontos para observar antes de escolher um sócio.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Episódio do Marco Burgin: https://www.youtube.com/watch?v=TA6Pp9Je0BM
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Episódio do Leandro Ferrari: https://www.youtube.com/watch?v=3xpIbFWP04E
+
+Episódio do Alan Nicolas (1): https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio do Alan Nicolas (2): https://www.youtube.com/watch?v=foH_huKTegc
+
+Episódio do Julio Mulati: https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Site da VK Metrics: https://vkdigital.com.br/vk-metrics/
+
+Vídeo “Dobrando A Conversão De Um Vídeo De Vendas Na Prática”: https://www.youtube.com/watch?v=AqzF_M2mM04
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Marcelo no Instagram: https://www.instagram.com/marceloatavora/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+Escalando 9D/Mês No Mercado Americano
+
+https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Ele Fez +500MM Com A Queima Diária (Veja Como!)
+
+https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+A Copywriter Que Já Fez +25MM Em Vendas
+
+Eles Fizeram 1 Bilhão Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=61XTw1pfDXc
+
+O Afiliado Que Ficou MILIONÁRIO Com Google Ads (Veja Como Ele Fez!)
+
+https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:01 História do Marcelo
+
+00:27:49 Como aprendi sobre tráfego pago
+
+00:44:50 Migrando para lançamentos 
+
+01:03:11 Anúncio
+
+01:04:11 A estratégia de lançamento
+
+01:32:34 Como produzir conteúdo
+
+01:37:55 Lógica do Youtube
+
+01:59:36 Hacks de lançar experts
+
+02:04:03 Como fiz milhões com curso de jardinagem
+
+02:14:20 Anúncio 
+
+02:15:23 O que aprendi com sociedades
+
+02:25:15 Sugestão para quem quer ter sócio 
+
+02:49:47 Porque fundei a VK Metrics
+
+03:14:18 Avisos finais 
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

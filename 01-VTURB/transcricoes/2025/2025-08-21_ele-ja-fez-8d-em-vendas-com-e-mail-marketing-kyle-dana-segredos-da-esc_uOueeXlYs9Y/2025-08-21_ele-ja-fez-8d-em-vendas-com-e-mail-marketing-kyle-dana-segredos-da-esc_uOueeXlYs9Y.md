@@ -359,3 +359,100 @@ Por isso, acredito que o e-mail é realmente a chave para a rentabilidade. Porta
 Portanto, se é um fornecedor, podemos não só ajudá-lo a melhorar as suas conversões, como também trabalhamos com alguns dos maiores super afiliados que o podem ajudar a obter mais tráfego e mais vendas. E se é um afiliado, temos milhares de produtos com uma conversão muito elevada em praticamente todos os nichos imagináveis. Por isso, sim, não hesite em contactar-me, seja para assuntos relacionados com a Digi Store ou marketing por e-mail. Adoro falar com outras pessoas do setor, mesmo que seja apenas para pedir ajuda. Tenho sempre o prazer de oferecer ajuda e orientação sempre que posso.  
 
 Incrível. Este foi mais um podcast e até breve.  para Gabbras.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde111
+
+_______________
+
+Kyle Dana é especialista em e-mail marketing e diretor de Estratégia Digital e Crescimento na Digistore24. Ele já gerou mais de 8 dígitos em vendas com campanhas de e-mail para os maiores anunciantes de nutracêuticos do mercado.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- As duas listas que toda operação precisa criar para vender mais no e-mail marketing.
+- Por que e-mails “feios” vendem muito mais do que layouts elaborados.
+- Os tipos de títulos que quase sempre garantem altas taxas de abertura.
+- Como usar e-mail marketing para validar ângulos para seus criativos.
+- Os segredos para garantir que seus e-mails caiam direto na caixa de entrada.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Site da Digistore24: https://www.digistore24.com/
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Kyle no Instagram: https://www.instagram.com/thekyledana/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+****https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:43 Quem é Kyle
+
+00:06:34 Maneiras de produzir e-mail marketing
+
+00:14:01 Como construir as listas
+
+00:21:57 Campanhas de e-mail
+
+00:30:44 Anúncio
+
+00:31:40 Como fazer seu e-mail parecer novo
+
+00:40:09 Relacionamento com o cliente
+
+00:51:00 Garantindo que seu e-mail será entregue 
+
+00:59:31 Anúncio
+
+01:00:04 Taxas de entregabilidade 
+
+01:09:20 Mensagem final
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

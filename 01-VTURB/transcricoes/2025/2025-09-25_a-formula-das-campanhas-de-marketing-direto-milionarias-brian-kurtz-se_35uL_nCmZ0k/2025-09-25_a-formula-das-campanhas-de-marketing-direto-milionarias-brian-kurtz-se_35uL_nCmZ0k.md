@@ -397,3 +397,116 @@ E não há nada melhor no mundo do que ver outras pessoas a multiplicarem-se com
 Imagino que vão legendar em português, mas sabem, é para todos, não só para os brasileiros, mas especialmente para os brasileiros, porque estão numa trajetória de crescimento tão incrível que tudo o que falámos nesta entrevista se aplica a esse crescimento. Não são coisas que se tenha de fazer ou que se deva fazer.  Não acredito em "deverias", mas incorpore muitas dessas coisas na sua maneira de pensar sobre o seu negócio, o seu marketing, a sua escrita publicitária, seja lá o que faça. Por isso, sim, vão em frente e multipliquem-se.  Ok, muito obrigada pela mensagem do Brian. 
 
 Por isso, agora, pessoal, vão em frente e multipliquem-se. Este foi mais um episódio do podcast V e vemo-nos no próximo. Estrangeiro
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde121
+
+--
+
+Brian Kurtz dedicou mais de quatro décadas ao marketing direto. Na Boardroom Inc, onde esteve por 34 anos, não só trabalhou com os copywriters mais lendários do mundo, como também foi responsável pelo envio de quase 2 bilhões de malas diretas.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Como ele ajudou a Boardroom a saltar de 5 para mais de 150 milhões de dólares em receita.
+- A característica que todos os maiores copywriters da história têm em comum (e que você precisa desenvolver para chegar no topo).
+- O framework das 4 caixas que faz seu público sentir que você está em todos os lugares, mesmo sem estar.
+- As lições eternas do marketing direto que todo copywriter moderno precisa dominar.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Livro “Breakthough Advertising”: https://www.amazon.com/Breakthrough-Advertising-Eugene-M-Schwartz/dp/0887232981
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Livro “Overdeliver”: https://www.amazon.com.br/Overdeliver-Business-Lifetime-Response-Marketing-ebook/dp/B07FLZH6S1
+
+Livro “Get Everything You Can Out of All You've Got”: https://www.amazon.com/Getting-Everything-You-Can-Youve/dp/0312284543
+
+Livro “Successful Direct Marketing Methods”: https://www.amazon.com/Successful-Direct-Marketing-Methods-Stone/dp/0071458298
+
+Site do Brian: https://www.briankurtz.net/
+
+Livro “The Advertising Solution”: https://www.amazon.com.br/Advertising-Solution-Influence-Prospects-Multiply/dp/1599185962
+
+Livro “Scientific Advertising”: https://www.amazon.com.br/Scientific-Advertising-Claude-Hopkins/dp/1603866361
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:20 Quem é Brian Kurtz
+
+00:17:20 Meus conselhos para quem ingressa no mercado
+
+00:31:43 Anúncio
+
+00:32:38 Como se preparar para ser um bom copy
+
+00:46:02 As lições eternas do marketing direto
+
+01:06:18 Anúncio
+
+01:06:54  Importância dos mentores
+
+01:13:19 Como aprender com o Brian 
+
+01:20:16 Recados finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -1117,3 +1117,117 @@ Eu vou desprivar lá que está privado, mas eu vou vou libertar lá. Ele vai lib
 Ele disse para mandar um monte de coisa no direct dele, ok? eh, pedindo coisas que ele disse no podcast que eu já esqueci o que que era, mas acho que era um briefing. Eu posso até deixar depois no no sublink lá na na minha própria bill, o pessoal entra, já acede ali de boa. Fechou? Fechou? 
 
 Entra aí, Diogo Gomes SP aparecer ali no ecrã ali. Fechou? E mano, eh, obrigado pelo teu
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+_________________
+
+Diogo Gomes é copy chief do Grupo Instituto Experience, uma das maiores operações de marketing direto da América Latina. No total, ele já gerou mais de 200 milhões com as suas copies!
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Os 3 princípios de copywriting que o fizeram faturar +200MM com as suas palavras.
+- Quais são os livros que todo copywriter precisa ler.
+- O simples ajuste na oferta do VSL que pode aumentar em 60% a conversão.
+- Como usar superestrutura para implantar ideias na cabeça das pessoas de forma fácil.
+- A estratégia do “pós-pitch infinito” para converter até mesmo os leads mais indecisos.
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde95
+
+_________
+
+Links do Episódio:
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “Roube Como Um Artista”: https://www.amazon.com.br/Roube-como-artista-dicas-criatividade-ebook/dp/B00EJN2NHM
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Livro “Breakthough Advertising”: https://www.amazon.com/Breakthrough-Advertising-Eugene-M-Schwartz/dp/0887232981
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Diogo no Instagram: https://www.instagram.com/diogogomessp/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Do Absoluto Zero A Multimilionária Aos 24 Anos
+
+https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+Ele É O Primeiro Produtor De Nutra Global Do Brasil E Já Vendeu +200MM
+
+https://www.youtube.com/watch?v=mx70hfeBqRg
+
+Escalando Negócios Com Inteligência Artificial
+
+https://www.youtube.com/watch?v=xGeg1b9-o-k
+
+Ele Fez +55MM Unindo Lançamentos e Perpétuos
+
+https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Como Ele Fez +150MM Em 6 Meses Com Nutra Nos EUA?
+
+https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Escalando Uma Agência De Marketing Na Prática (Com IA!)
+
+https://www.youtube.com/watch?v=alJWeBccCdo
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:03:22 História e conquistas do Diogo
+
+00:12:19 Segredos para ser um bom copywriter
+
+00:38:51 O passo a passo do Diogo para criar copy
+
+01:10:27 Leads
+
+01:18:52 Storytelling
+
+01:30:45 Tese de marketing
+
+02:16:18 Product Buildup
+
+02:19:30 Fechamento
+
+02:33:54 Nome chiclete, superestrutura e pergunta paradoxal
+
+02:48:10 Dicas de produção e edição de VSL
+
+02:57:00 Os meninos do direct
+
+03:01:58 Recados finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

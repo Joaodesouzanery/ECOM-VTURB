@@ -983,3 +983,149 @@ Portanto, é a mesma coisa lá, pá. Se eu sei que as pessoas já acreditam no c
 E mais uma coisa que ele diz é que quando consegues gerar uma emoção positiva nas pessoas, ou seja, ah, eu estou libertando, fazendo-a libertar dopamina, é melhor porque vais ter menos chne depois na tua empresa, porque o rapaz não se vai sentir mal por comprar o teu produto. E depois por isso ele vai conseguir, ele vai, enfim, ter mais hipóteses de de se manter ali engajado e comprar de novo e, enfim, só que a partir daí é outro jogo, não é? É mais marca, mais outra paragem que difere um pouco da Uhum. Uhum. é coisa. 
 
 Portanto, eu acho que é interessante nós primeiro percebermos estes os princípios gerais que está falando, pá, beleza, quero escrever uma cópia igual ao Mark, certo? Mas a tua empresa é uma empresa que faz que tem o modelo de resposta da ClickBank, de cópia da ClickBank. Tu acha que vai correr bem ou vai correr mal? A princípio se a princípio, a princípio vai correr mal. Assim, por exemplo, eh, mas dá para tu dá para tu aí que está a tendência é tu
+
+## Descrição do vídeo
+
+Teste o VTurb Por 14 Dias Grátis E Acesse O Material Exclusivo Do João Melz 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde110
+
+Desbloqueie seu acesso à aula do Derick aqui 👉 https://mkt.vturb.com/aula-derick-yt
+
+---
+
+João Melz largou a carreira de dentista para se tornar copywriter. Hoje, trabalha para uma das maiores operações de direct response do país e já gerou mais de 9 dígitos de faturamento com as suas palavras.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Qual o livro que todo copywriter deveria ler (mais de uma vez!).
+- Como saber se sua big idea vai vender antes mesmo de lançar o VSL.
+- Por que estudar copywriting pode ser uma má escolha se o seu objetivo é fazer dinheiro rápido.
+- Como usar arquétipos para encontrar o público que mais converte para o seu VSL.
+- O segredo para escrever leads excepcionais para VSLs.
+
+E muito, muito mais!
+
+---
+
+Links do Episódio:
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Hytallo Soares: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Episódio do Tiago Filemon (sobre VSLs): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (sobre criativos): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Site Swipe Offers: https://swipeoffers.com.br/
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Site The Ad Money Machine: https://admoneymachine.com/
+
+Episódio do Arthur PC: https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Episódio do Felipe Ferreira: https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio do Jon Benson: https://www.youtube.com/watch?v=icryHLwikKw
+
+Episódio da Eduarda Medina: https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+Episódio do Anthony Carreiro: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio Mesa Redonda Sobre VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Livro “The Robert Collier Letter Book”: https://www.amazon.com.br/Robert-Collier-Letter-Book/dp/1607964570
+
+Livro “The 16-Word Sales Letter”:  https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “E5 Method”:  https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Episódio do Fernando Brasão: https://www.youtube.com/watch?v=C9Q1_B9RdcA
+
+Episódio do Matheus Matuta: https://www.youtube.com/watch?v=8jScDKuq048
+
+---
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do João Melz no Instagram: https://www.instagram.com/joao.melz/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+---
+
+Assista também:
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+Escalando 9D/Mês No Mercado Americano
+
+https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+---
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:05 História do João
+
+00:24:00 Estudos de copy
+
+00:40:11 Caminho rápido para copy
+
+00:50:02 Meu processo de escrita
+
+00:59:10 Anúncio 
+
+01:00:23 Criando uma VSL 
+
+01:22:47 Psicologia na copy
+
+02:02:13 Anúncio
+
+02:03:02 As fórmulas das VSLs
+
+02:30:00 Usando os arquétipos
+
+02:51:04 Escrevendo a VSL
+
+03:20:22 Revisando o texto 
+
+03:36:30 O segredo para escrever leads
+
+03:59:09 Encerramento 
+
+---
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

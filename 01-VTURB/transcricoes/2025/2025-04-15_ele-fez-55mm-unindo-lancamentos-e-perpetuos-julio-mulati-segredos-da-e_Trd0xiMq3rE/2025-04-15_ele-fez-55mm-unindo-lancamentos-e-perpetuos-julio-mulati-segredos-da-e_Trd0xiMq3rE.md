@@ -1017,3 +1017,108 @@ Portanto, enfim, e é por aí. Grande abraço e obrigado, pá. Muito obrigado a�
 Que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? E se isso procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? Vê também, vale a pena. 
 
 Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+___________________
+
+Julio Mulati é fundador da Megafone Digital, uma das 15 maiores agências da Hotmart. Eles já faturaram mais de 55 milhões de reais unindo perpétuos e lançamentos.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Quais são os grandes desafios dos lançamentos (e como driblar cada um deles!)
+- Sua metodologia completa para plugar perpétuos em lançamentos e lucrar muito mais.
+- O livro que todos os líderes deveriam ler.
+- O processo de 10 etapas que ele segue para criar todos os seus VSLs.
+- A métrica “esquecida” que ele sempre analisa em seus criativos.
+- O simples ajuste que pode dobrar a conversão de um vídeo de vendas.
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde90
+
+_________
+
+Links do Episódio:
+
+Livro “What You Do Is Who You Are”: https://www.amazon.com.br/What-You-Do-Who-Are/dp/0062871331
+
+Episódio do Alan Nicolas: https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Micha Menezes: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Julio no Instagram: https://www.instagram.com/juliomulati/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Como Ele Fez +150MM Em 6 Meses Com Nutra Nos EUA?
+
+https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Escalando Uma Agência De Marketing Na Prática (Com IA!)
+
+https://www.youtube.com/watch?v=alJWeBccCdo
+
+Ele Já Fez 272 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=mhesugiHNAU
+
+Segredos Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Segredos Para Escalar Um Negócio Digital Com Lucro (No Automático!)
+
+https://www.youtube.com/watch?v=FZCocJsO1X0
+
+Como Ela Faz 1.500 Vendas Por Dia No Perpétuo?
+
+https://www.youtube.com/watch?v=tu-BnCnt3HU
+
+Ele Fez 7D/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+00:03:52 História do Julio
+00:08:55 Lançamentos: negociação, estrutura e problemas
+00:24:20 O segredo do sucesso da Megafone 
+01:02:10 Infoprodutos: o segredo para vender muito
+01:27:47 Plugando perpétuos em lançamentos
+02:13:57 Por que lançamento é tão popular
+02:22:27 Como criar um funil de VSL
+02:39:27 Recados finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

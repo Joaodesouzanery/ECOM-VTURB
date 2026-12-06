@@ -1049,3 +1049,131 @@ Que eu fale, eu lembro-me que pensei, eu disse: "Caramba, será que tomei a deci
 E aí chegou o vagabundo, depois do nada vagabundo entrou no mercado 2024 ali, eh, e pumba, rebentou, pá, o meu deve, mano, o Guilherme K. Um abraço aí para o Gui, eh, do da Pareto lá, mano. Pensa num bicho boca mole assim, ó, que só fazia merda no Bomberman, mano. Cansei de cansei de dar-lhe um pau no Bomberman. Ele sabe disso. 
 
 Sofria, sofria. E daí? E ele esteve um tempão a fazer lançamento, um tempão lançando o Pedrinho, o Zezinho, tal. E depois, pá, hoje ele é um dos maiores
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde168
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Luan Chendes já liderou o tráfego de algumas das maiores operações do mercado digital brasileiro. Ao longo da carreira, passou por operações de nomes como Pablo Marçal e Renato Cariani, além da BHEver, onde participou da gestão de mais de R$3 milhões investidos em mídia em um único dia.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Por que testar 5 hooks para o mesmo criativo pode estar destruindo os seus resultados.
+- O modelo de campanha que mais escala no Meta Ads hoje.
+- A mentalidade ofensiva que o fez escalar algumas das maiores operações do mercado digital.
+- O processo que o permitiu escalar R$4,7 milhões em um único dia no Meta Ads.
+- Os 3 pilares que diferenciam um profissional comum de quem lidera grandes operações.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Livro “Sonho Grande”: https://www.amazon.com.br/dp/8575429108
+
+Livro “The Book of Elon”: https://www.amazon.com.br/Book-Elon-Guide-Purpose-Success/dp/154455074X
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Gabriel Medeiros: https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Episódio do Matheus Lourenço: https://www.youtube.com/watch?v=qohJceyapS0
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Luan no Instagram: https://www.instagram.com/luanchendes/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+–
+
+Guia do Episódio 👇
+
+0:00:00 Introdução
+
+00:07:07 Do kiosque na praia à saída de casa aos 15 anos
+
+00:29:36 Como fui contratado pelo Pablo Marçal
+
+00:46:53  A mentalidade que me fez escalar no digital
+
+01:13:37 Anúncio 
+
+01:14:39 Lançamentos de 100 milhões e o diferencial do Pablo Marçal
+
+01:32:04 Saída da PLX e chegada na BH
+
+01:39:08 Diferentes tipos de tráfego 
+
+01:51:56 Processos que fizeram a BH escalar
+
+02:36:35 Anúncio
+
+02:37:25 Porque virei afiliado
+
+02:47:47 A onda do Nutra e estratégias de tráfego atuais
+
+03:07:07 Qual o futuro do mercado?
+
+03:23:01 Encerramento 
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

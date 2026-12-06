@@ -1031,3 +1031,140 @@ E lembre-se, o seu sucesso é inevitável. Boa, boa demais. E pessoal, este foi 
 Muito obrigado lá por ter assistido aqui a mais um episódio de Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, tá? Que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? 
 
 E se tu procuras aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde165
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Enquanto a maioria faz coprodução no Brasil, Nicholas Fonseca decidiu construir sua operação nos Estados Unidos. Hoje, ajuda experts americanos a vender produtos de até 20 mil dólares usando um funil ainda pouco conhecido por aqui: o funil de ligação com VSL.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Por que o funil de ligação com VSL é o melhor modelo para vender high ticket hoje.
+- Como encontrar experts americanos pequenos que faturam mais do que influenciadores com milhares de seguidores.
+- O processo completo que ele usa para transformar uma VSL em uma máquina de agendamento de reuniões qualificadas.
+- Como ele usa IA para criar VSLs inteiras (sem precisar escrever copy do zero).
+- Como brasileiros podem fazer coprodução com experts americanos e receber em dólar.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Site da Iclosed: https://www.iclosed.io/
+
+Episódio da Cami Figueira: https://www.youtube.com/watch?v=ArlNB_5wZGs
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio da Luisa: https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Episódio da Angélica: https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Episódio da Amanda: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio da Paola: https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Livro “$100 Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-Saying/dp/1737475758
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-Schwartz-original-portugu%C3%AAs/dp/6585564456
+
+Episódio do Icaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Episódio do Brian Kurtz: https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Nicholas no Instagram: [](https://www.instagram.com/vicentelimagt/)https://www.instagram.com/nicholasfnsc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:15 Ingresso no mercado americano
+
+00:18:36 Por que o funil de ligação com VSL é o melhor modelo 
+
+00:32:00 Características de um bom expert 
+
+00:41:00 Estrutura da VSL ou página de vendas
+
+01:05:30 Anúncio
+
+01:06:30 Processo completo da copy 
+
+01:31:32 Como usar formulário da forma certa
+
+01:57:20 Anúncio
+
+01:58:25 Como brasileiros podem fazer coprodução 
+
+02:22:55 Encerramento 
+
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

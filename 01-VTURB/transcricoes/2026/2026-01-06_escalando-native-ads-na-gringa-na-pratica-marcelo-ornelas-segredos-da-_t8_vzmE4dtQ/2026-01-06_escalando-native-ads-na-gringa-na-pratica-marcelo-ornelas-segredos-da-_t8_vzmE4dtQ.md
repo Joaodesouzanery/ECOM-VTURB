@@ -1081,3 +1081,165 @@ Quem manda quem quem quem te vai mandar isso aí vai ser o teu gerente. Isto é,
 Então se tiveres com uns ads muito bons ali, clickbaites, necessariamente pode baixar um pouco o seu bid, querer pagar mais um bocadinho, sabe? Uhum. Seu, se seu for mau, car não, vai ter que aumentar um pouco o seu build para ele competir no leilão. Eu soube, pá, não sei se é verdade, mas de certa forma o cálculo era uma coisa mais ou menos assim, que se o teu O CTR é muito elevado, eh, meio que o tabula ele paga quando ele imprime o teu anúncio lá no publisher. Portanto, tipo, ah, ele pagou aqui tantos para para imprimir o anúncio pro lá lá no na CNN aqui no Yahoo. 
 
 Só que se o anúncio aparece lá e ninguém clica no anúncio, não consegue cobrar a X. Isso. Então, por isso é que ele quer anúncio de CTR mais elevado, porque sempre quando ele mostra alguém clica, pode cobrar de X, tás ligado?
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso Ao Swipe File Exclusivo Do Marcelo 👉 https://mkt.vturb.com/swipe-file-de-native-ads-yt/ 
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde137
+
+--
+
+Marcelo Ornelas entrou no mercado digital durante a pandemia e se especializou em Native Ads. Após passar por gigantes como a Dr. Nature, hoje escala sua operação no mercado americano e já soma mais de 30 milhões investidos nessa fonte de tráfego.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Os segredos para investir até múltiplos 7D/mês em Native Ads.
+- Os 3 tipos de anúncios que quase sempre funcionam em Native Ads (e quando usar cada um)
+- O framework de 4 passos para otimizar advertoriais e escalar com consistência.
+- Como criar criativos campeões usando IA.
+- Como aprovar campanhas em até 20 minutos usando a nova feature do Taboola
+- Qual é o nicho que mais escala hoje em Native Ads na gringa.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Lista de Publishers Taboola: https://docs.google.com/document/d/1Bw3AWWOiDSWupsr6vJaBEgY8M-4LYtBjsagnAQnwOx8/edit?usp=drive_link
+
+Swipe de Headlines Golden Hippo:
+
+https://drive.google.com/file/d/1o2X-SzkuzvONa3NrKYfWafbPDGLTKQhF/view?usp=drive_link
+
+Documento da Agora sobre advertoriais: https://drive.google.com/file/d/1vV-j02lcKkW0muvNmLfCNrmPqoTA4Rur/view?usp=sharing 
+
+Livro “Poor Charlie's Almanack”: https://www.amazon.com.br/Poor-Charlies-Almanack-Charles-Expanded/dp/1578645018
+
+Livro “Gerente Minuto”: https://www.amazon.com.br/gerente-minuto-Kenneth-Blanchard/dp/8501021792
+
+Livro “Gestão de Alta Performance”: https://www.amazon.com.br/Gest%C3%A3o-Alta-Performance-gerenciar-resultados/dp/855717358X
+
+Livro “Maestria”: https://www.amazon.com.br/Maestria-Robert-Greene/dp/8575429817
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Livro “The Great CEO Within”: https://www.amazon.com.br/Great-CEO-Within-Tactical-Building/dp/0578599287
+
+Episódio do Linecker: https://www.youtube.com/watch?v=0sB3ia6LIVM
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio do Diogo Ramalho: https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Episódio do Kaio Larroque: https://www.youtube.com/watch?v=MiKloPf9-To
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Marcelo no Instagram: [](https://www.instagram.com/diogogomessp/)https://www.instagram.com/marcelo.ornellas/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:28 Conheça Marcelo Ornelas
+
+00:16:15 Como ingressou no mercado de Native Ads
+
+00:32:54 Experiência na Dr. Nature
+
+00:48:40 Como ingressar no mercado de Native Ads
+
+01:04:09 Trackeamento na prática 
+
+01:19:19 Anúncio 
+
+01:19:57 VSL para Nature
+
+01:31:40 Como criar criativos campeões usando IA
+
+01:54:39 Tudo sobre headlines
+
+02:13:45 Anúncio
+
+02:14:30 4 passos para otimizar advertoriais
+
+02:26:37 Proporção de anúncios para Native Ads
+
+02:50:29 Processo de validação 
+
+02:56:58 Estrutura de orçamento 
+
+03:22:19 Encerramento
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

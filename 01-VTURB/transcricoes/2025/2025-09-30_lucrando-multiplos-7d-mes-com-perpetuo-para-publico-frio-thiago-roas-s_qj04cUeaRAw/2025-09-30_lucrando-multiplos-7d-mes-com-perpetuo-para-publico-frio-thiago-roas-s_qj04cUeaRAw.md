@@ -1089,3 +1089,145 @@ Hum. E é feita a oferta deste ui, isso é muito bom. E faz um pico de vendas br
 É isso é mesmo roubado. Brutal, mano. E depois, se performou muito bem, deixa gravado. Pode rodar o funil de webinar gravado, mas para recuperar da cara, estou a bater 15% de conversão de Opel. Você vai, você vai passar de 15 para 30 com esta recuperação. 
 
 Sim. Depois começa-se a ver a coisa escalar
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso Ao Material Exclusivo Do Thiago 👉 https://mkt.vturb.com/aula-thiago-roas-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde122
+
+--
+
+Thiago ROAS saiu de uma dívida de meio milhão para se tornar um dos maiores experts em funis perpétuos para público frio no Brasil. Hoje, ajuda experts a escalarem a escalarem 7 dígitos por mês em nichos white.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Como um funil de conversão para público frio pode literalmente mudar sua vida em apenas 30 dias.
+- Os 3 pilares que ele usa para lucrar até R$3 milhões por mês (mesmo sem backend).
+- Por que a métrica mais importante do tráfego pago não é o ROAS (e qual é a que realmente importa).
+- Os nichos rejeitados que podem render múltiplos 7 dígitos de lucro todos os meses.
+- A IA secreta que ele usa para criar VSLs poderosas (não é o ChatGPT!).
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Episódio do Alan Nicolas: https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Micha Menezes: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+Episódio do Higor Neves (#009): https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Episódio do Higor Neves (#073): https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Episódio Mesa Redonda Sobre Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio do Gabriel Fogaça: https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio Mesa Redonda Sobre Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Livro “One To Many”: https://www.amazon.com.br/One-Many-Webinar-Success-English-ebook/dp/B07D935862
+
+Episódio do Jason Fladlien: https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Livro “Expert Secrets”: https://www.amazon.com.br/Segredos-dos-Experts-Expert-Secrets/dp/6585564073
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Thiago no Instagram: https://www.instagram.com/thiago.roas/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:46 História do Thiago no perpétuo 
+
+00:09:00 O que é funil de autoridade
+
+00:29:13 Nichos com mais potencial 
+
+00:49:30 Anúncio
+
+00:50:24 Precificando o produto
+
+00:59:00 O jogo do formato criativo 
+
+01:15:20 IAs para VSL 
+
+01:34:26 Anúncio
+
+01:41:52 Métrica mais importante do tráfego
+
+01:54:56 Como aplicar um funil de upsell
+
+02:04:56 Como escolher produto de order bump
+
+02:28:04 Anúncio
+
+02:28:35 Definindo limite de custo
+
+02:57:51 Recados finais 
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

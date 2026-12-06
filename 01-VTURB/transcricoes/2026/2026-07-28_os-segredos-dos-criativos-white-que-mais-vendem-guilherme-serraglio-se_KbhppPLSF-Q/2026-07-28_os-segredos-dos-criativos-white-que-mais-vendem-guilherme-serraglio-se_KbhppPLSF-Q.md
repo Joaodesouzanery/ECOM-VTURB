@@ -925,3 +925,141 @@ Exato. E pode-se falar muito mais do que isso. É, mano, eu sei bem. Então, vej
 Só que isso está a acontecer também. Então este pessoal que, pá, vende VSL, que vende estratégia de low ticket, está muito focado no na estratégia de criação do produto, de funil, de passadeira, e o criativo continua a ser não negligenciado, mas tipo não dá uma atenção devida, não tanto como deveria ser. É, não tanto como deveria. Então, tipo, pá, os gajos só dizem, não, modelo que está a funcionar e é isso, mas não é só isso aí. Portanto, como a gente viu, há muitas outras coisas que dá para fazer. 
 
 Então eu me eu vejo-me nessa posição de, pá, entregar ao pessoal que precisam para conseguir fazer criativos que realmente escalam e que
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso Aula Exclusiva Do Guilherme 👉 https://mkt.vturb.com/aula-guilherme-serraglio-yt
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde166
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Guilherme Serraglio é especialista em criativos white e ajuda infoprodutores a dobrarem o ROI fazendo anúncios que não parecem anúncios. Ao todo, já gerou mais de R$20 milhões em vendas com suas copys.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Os 3 pilares que todo criativo white precisa ter para converter.
+- O "perfil espião" que revela os anúncios que realmente estão funcionando para a concorrência.
+- O formato de criativo que mais vende hoje na operação dele e dos seus clientes.
+- Como transformar tendências e assuntos virais em criativos que continuam vendendo por meses.
+- O hack simples no final do criativo que pode disparar o CTR dos anúncios.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Livro “Traffic Secrets”: https://www.amazon.com.br/Traffic-Secrets-Underground-Playbook-Customers
+
+Livro “Dotcom Secrets”: https://www.amazon.com.br/Dotcom-Secrets-Underground-Playbook-Growing
+
+Livro “Experts Secrets”: https://www.amazon.com.br/Expert-Secrets-Underground-Converting-Customers
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Matheus Lourenço: https://www.youtube.com/watch?v=qohJceyapS0
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio da Luisa: https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Episódio da Angélica: https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio da Amanda: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Hugo e Derlan: https://www.youtube.com/watch?v=wJincuVXxxc
+
+IA Typeless: https://www.typeless.com/
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Guilherme no Instagram: https://www.instagram.com/gui.serraglio/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:01 De bastidores a Expert 
+
+00:22:13 A estrutura dos criativos no funil 
+
+00:42:00 Usando IA na pesquisa 
+
+00:54:07 O "perfil espião" que revela os anúncios  
+
+01:12:19 Anúncio
+
+01:12:54 Passo a passo dos criativos
+
+01:32:58 Visual ou narrativo: qual mais importante?
+
+01:52:19 Diferença dos criativos 
+
+02:18:15 Anúncio
+
+02:19:22 Como melhorar o CTR dos criativos 
+
+02:38:55 Encerramento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

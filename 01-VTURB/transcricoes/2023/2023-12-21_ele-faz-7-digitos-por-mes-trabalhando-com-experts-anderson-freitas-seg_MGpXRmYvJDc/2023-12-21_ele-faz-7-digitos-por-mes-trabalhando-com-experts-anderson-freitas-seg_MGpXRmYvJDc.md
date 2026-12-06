@@ -27,3 +27,75 @@ mil Ui que no Perpétuo é como é que era este produto ali era um produto de de
 000 R 30.000 pá vais-te lixar um monte meu vai ser difícil vais ter que falar com um monte de gente no WhatsApp mas tu vais juntar esse dinheiro também também não sai gastar né É para juntar dinheiro aí sim depois disso que vês outra possibilidade de criar o teu produto sei lá daí vais pensar noutra escala percebe mas eu acho que o caminho tem que ser este isto aqui muito bom pá eh Eu geralmente não ouço essa dica aí do do tráfego para WhatsApp se afiliado ouço muito tráfego para negócio local mas tráfego para WhatsApp Realmente parece melhor, não é tu tu não lida tanto com clientes como de ser fixo é fixe gostei tipo assim ó tráfego para o negócio local também é uma boa só que eu acho que não é tão fácil como a a malta vende sim entende e também tipo tens que ter um conhecimento já prévio para tu poderes vender esse serviço então às vezes vais ter que comprar já um curso ou tipo até tu consegues talvez só com o Youtube aprender ali mas eu prefiro porque é que é a experiência minha né Eu vendi sandes mas pá Pô prefiro vender sandes vender paçoca ali para juntar uma graninha e e a malta eles acham que tipo assim ó tu ganhar R 1 50 cêntimos R 2 lá por por venda Epá eu vendia uma sandes eu ganhava R 2,50 no início por sandes que eu vendia pensam que este pouquinho não se torna muito mas cara isso na escala meu tu vendes todos os dias pô se tu vends um 10 Sandu todos os dias vais ver quanto é que vai vai dar final do mês mano dá um dinheirão sim e e e a malta não tem essa mentalidade ela pensa Tipo pá V vender uma paçoca de 50 por R 1 real vou ganhar 50 cêntimos mas elas não têm noção quantas as elas podem vender por dia que num mês vai dar um valor muito elevado É não sabe da escala, não é tem uma tem uma soma que esse zero ah calculando Quanto que o mendingo ele ganha a pedir esmola no sinaleiro Mano dá R 4 R 5000 por mês caramba se o mendingo ele usasse aquilo como profissão tipo assim a minha profissão é de dinheiro e ele juntasse tipo ele não gastasse com bebida cois assim que a gente sabe que muitos o gastam realmente juntasse aquele dinheiro final do mês el ia ganhar R 4 R 5.000 que loucura mano que loucura isto é real meu SIM não acredito acredito e é tipo é doideira e a malta não tem essa ideia e eu só só virou Issa chave na minha cabeça quando comecei a vender este sandes Eu vendi ali todos os dias pô final do mês ganhava mais do que um salário mínimo sim sim rapaz muito fixe e olha só a minha segunda pergunta é para nós encerrar tu já deste uma dica do que que tu achas que a pessoa deve fazer porém não só isso que a pessoa vai precisar para ela entrar no digital eventualmente ter ter ali determinados resultados porque muitas vezes a gente não é que a gente não sabe o que fazer até ten uma ideia do que fazer e tal mas tu acabas cometendo erros e daí Muitas vezes os os erros atrapalham-te Relaxa P de boa o erro o erro atrapalha-te acontece alguma coisa e daí eu queria saber de ti qual que tu achas que é o principal erro que as pessoas cometem no início para que daí as pessoas não cometerem isso e consigam chegar mais depressa aí no sucesso Ah meu acho que na verdade vai haver vai haver erros meu o gajo vai cometer tipo assim cada um vai entrar de uma forma diferente na internet sim tipo entrei a ver vídeo no YouTube outro vai entrar por por indicação de um amigo cada um vai entrar de uma forma diferente só que a grande questão é não existir aquela paragem que pô tu tens que antes de tu iniciares Tu já tens que ter a decisão feita na tua cabeça e tipo assim no meu caso era eu comprar uma casa um carro porque queria casar e ter um filho cedo então para eu casar e ter um filho eu tinha de ter uma casa e um carro o mínimo tá ligado eu queria pôr ir no mercado e poder comprar o que eu quisesse então esse era o meu objetivo e já tinha tomado a decisão que de alguma forma ia chegar a esse objetivo não sabia como então entrei no digital de uma forma eh testei outros cursos ali comprei não deu certo beleza mas comprei um que deu-me resultados e ali eu comecei a ter resultado depois procurei outras coisas Uhum Então para o gajo que entra hoje testou uma coisa e não deu resultado cara vai para outra coisa só não pode desistir ah internet não funciona sem dú não pá Só não encontrou o que vai correr bem para ti sim sim sem dúvida Pá isso é muito real se tu desistires Tu perdes é se tu não desistir é uma questão de tempo é uma questão de tempo é porque se a tua hipótese de sucesso é 1% só vamos dizer que tu és pá tu que tás a ver aí tu és um animal um imbecil um cavalo um burro cara mesmo se tu fores isso ainda consegues ter sucesso mano porque é só tu não desistires vai ter um gajo muito mais inteligente que tu que nasceste numa família muito mais rica que tu tem todas as oportunidades que o gajo desiste É e daí ele não consegue sendo que a tua oportunidade se a tua hipótese de sucesso é de 1% É só tu criar 100 negócios que daí aquele um que tu criaste que deu certo vai pagar por todos os outros só tem de acertar uma única vez só que é o que tu precisa essa pegada cara até tem um exemplo disso tem uma uma vez um amigo meu do digital ele ele entrou naquela mentoria que eu disse que eu que eu vendi pro pros alunos que entraram na segunda turma do curso que eu lá entrei do Júnior vendi-lhe uma mentoria de R 1.000 na altura Epá passei tudo que eu sabia Para ele pá fiquei vários dias ali a falar no WhatsApp mandando áudio ensinando a falar mano muda isto por aquilo não sei quê só que não teve resultado naquele momento e ele não percebia porque é que me culpou disse ah a tua mentoria não valeu a pena não sei quê e E depois eu disse-lhe mano o que eu te ensinei tu ainda tens o conhecimento eu o só tenho de saber que agora tu não teve resultado mas se tu continuares se tu realmente eh perceber o que eu te ensinei e continuar firme e procurando outras formas de de procurar o de ter o resultado vais ter resultado é questão de tempo sim depois na na hora tipo ele até ficou chateado comigo e não sei o quê aí depois de acho um ano passou uns meses um tempão ele veio e mostrou um print de um volume de negócios de 400.000 um mês Car e a agradecer-me mano muito obrigado pá a nossa desculpa por ter falado aquilo para ti não sei o quê mano mas olha só aquilo que tu me ensinaste Ah foi muito importante para mim mas pá eu consegui aqui então tipo foi uma questão de tempo meu Sim sim e e cara a vida é assim meu Sem dúvida Então hoje mudou a vida dele e vive do digital hoje sim é só não pode desistir pá eventualmente no no digital também tá que os riscos não são tão elevados se tu errar Perdes pouco se acertares tu ganha muito tu é muito bom é uma oportunidade assimétrica não é que nem sei lá vai fazer uma construtora Tem que criar 10 empresas de construção para acertar uma aí não, né porra criar uma construtora é difícil mas tu lanças a tua campanha o custo é baixo Pá tu podes errar tu podes dar esse luxo e a malta também Eles não conseguem perceber isso, não é meu Epá eu estive três quro meses na faculdade só que foi o suficiente para eu gastar uns 10.
 
 000 lá o meu é e tem pessoal que fica 5 anos mano gasta sei lá meu gasta um carro de luxo numa faculdade é uma loucura e Eles não conseguem comparar isto Tipo pá aqui eu investi um monte não tive resultado e aqui investi um pouco e posso mudar a minha vida sim sem dúvida Sem dúvida mano queria agradecer tá ficamos provavelmente umas Du horas ali no podcast não Eu é que agradeço obrigado pelo convite está muito obrigado por tu ter participado aqui no do nosso podcast e pessoal este foi mais um episódio tá do podcast segredos da escala se tu gostaste se achaste interessante comenta aí o que que tu o que que tu gostou o que que tu achaste interessante se não gostou e quiser ter uma crítica construtiva Daí pode colocar aí se não gostou e se l não tem crítica construtiva a partir daí é só parar de ver aí é mas enfim o direito é todo teu e segue lá o vetur no Instagram vai aparecer aqui no ecrã e Anderson diz qual qual que é o teu Instagram aí pá para o pessoal te seguir é é Under Freitas com 2 f só cuida com os fakes aí é Ander Freitas vai vai aparecer aqui no ecrã tá o oficial pode ficar descansado já pensou se o editor metesse o fake aí era fodido certo mas vai ser o oficial aqui ok pessoal podem pode confiar ó deixa-me fazer-te uma pergunta eh tu tu tens mentoria hoje PR as pessoas conseguirem eh aprender contigo tu falaste que tinha ali aquele produto que estava a começar mas isso está aberto como é que é É pá hoje neste momento está tudo fechado meu é não hoje hoje a malta se for lá no meu Instagram é só para me acompanhar mesmo e esperar pela oportunidade porque não não tem nada a ver bom pessoal de qualquer forma vão lá ao Instagram do Anderson porque este podcast quando ele sair é possível que já tenhas alguma coisinha lá é daí confere lá tá eh e gente é isto daí tamo juntos e fiquem ligados a no próximo episódio Falou até mais valeu Anderson Obrigado pessoal
+
+## Descrição do vídeo
+
+Anderson Freitas é especialista em tráfego e já está no mercado digital há cinco anos. Ele começou trabalhando como afiliado. Hoje, no entanto, o seu foco é criar bons produtos em parceria com experts. E isso permite que ele faça 7 dígitos por mês!
+
+E neste episódio de Segredos da Escala, o Anderson nos contou seus segredos para faturar tão alto no digital. Dá só uma olhada no ouro que ele entregou:
+
+- O funil que fez ele ganhar 1 milhão como afiliado.
+
+- Qual ele considera a melhor forma de começar no digital.
+
+- O segredo para escolher um bom expert e quais são suas táticas de negociação.
+
+- Como ele faz 7 dígitos por mês sem saber escrever copy.
+
+- Como usar conteúdos virais para produzir criativos campeões.
+
+- A técnica que ele usa para se diferenciar no mercado apesar de vender a mesma coisa que todo mundo.
+
+E muito mais!
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: 
+
+https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde21
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Anderson no Instagram: https://www.instagram.com/anderfreiitas/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA  
+
+----------
+
+Assista também:
+
+O Passo a Passo Que Me Permitiu Investir 7D no Youtube Ads
+
+https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Ele Já Recuperou +8 Dígitos Em Vendas
+
+https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Ele Ganha de 40 a 50 Mil Reais Para Escrever um Único Vídeo de Vendas
+
+https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Como Ela Fez 13 Milhões em Vendas Pelo WhatsApp? 
+
+https://www.youtube.com/watch?v=ZsMxJ5K4Imc
+
+Ele Fez Múltiplos 8 Dígitos Em Nichos Inexplorados Sem Mostrar o Rosto
+
+https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Mãe milionária: ela fez múltiplos 7D em 8 meses trabalhando nas madrugadas
+
+https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+De Afiliado a Produtor Multimilionário: Como Ele Fez Mais de 9D no Digital?
+
+https://youtu.be/S14ocOWxseM
+
+---------
+ 
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

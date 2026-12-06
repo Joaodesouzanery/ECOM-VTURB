@@ -847,3 +847,141 @@ Entendi. Há dias em que, pá, ele vai assim, há dias que vai gastar e o TikTok
 Temos corrido assim lá no Facebook, funciona demais. E a lógica disto aí dele não gastar nos dias é a mesma lógica do shopping, não é? Então, tipo, no domingo as pessoas estão em casa, vai toda a gente no shopping, então aquele dia ali ele tem mais oportunidades. E é o lance de aceitar quando o criativo não gasta ali na Smart, que teoricamente ele não vai ser bom. No Facebook tem funcionado muito, ok? 
 
 Até o rapaz que a gente trouxe lá, o Alan. Um abraço pró O Alan também, é o gajo no Brasil que tá masterizando essa paragem do Bitcap aí. Ele está a liderar essa parada. A galera un gozam tal, mas os gringos, os americanos só têm escalado assim e traz uma estabilidade absurda, constância absurda para operação, CPA estável e funciona e é real funciona mesmo. Tipo assim, mas o Henrique, então, pelo que eu percebi, mano, o enquanto o Anacleto ele faz este passeio de estar a duplicar não sei o quê e tal, fazendo o day trade, fazendo o modelo lá de tráfego que vem muito da escola do Facebook e se alguém quiser perceber isto aqui mais, ok pessoal, novamente tens o podcast da Saraiva, este que vai aparecer no ecrã, e tem um também com o Pedro Andrade, um podcast individual com ele, que ele falou bastante sobre isso aqui, sobre este processo, que eu acredito que eh se tu vê este podcast que vai aparecer Aí talvez te possa dar alguns insightes,
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde145
+
+--
+
+Henrique Paixão, Jefferson Anacleto e João Lucas são três dos maiores especialistas em Tik Tok Ads do Brasil e sabem melhor do que ninguém os segredos para escalar milhões nessa fonte de tráfego pouco explorada.
+
+E neste episódio do Segredos da Escala, eles abriram o jogo e entregaram o ouro:
+
+- Por que tanto players iniciantes quanto grandes operações deveriam começar a anunciar no Tik Tok o quanto antes.
+- As diferenças que realmente importam entre TikTok, Meta e YouTube.
+- Os hacks de edição que aumentam suas chances de aprovação no TikTok.
+- As principais ferramentas de espionagem para encontrar anúncios vencedores no TikTok
+- O passo a passo completo de validação e escala no TikTok Ads.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Alex Nosse (#016): https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Episódio do Alex Nosse (#074): https://www.youtube.com/watch?v=Mqrdwh3-8Pg
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Denis Pereira: https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio do Iuri Meira: https://www.youtube.com/watch?v=H0Z6q2c-iUw
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Henrique Paixão no Instagram:https://www.instagram.com/henriqpaixao/
+
+Siga o perfil do Jefferson Anacleto no Instagram: https://www.instagram.com/anacle.to/
+
+Siga o perfil do João Lucas no Instagram: https://www.instagram.com/joaolucas_pb/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:43 Geral sobre o TikTok
+
+00:15:00 Diferenças de  TikTok, Meta e YouTube
+
+00:33:48 Segredos do Tik Tok
+
+00:57:22 Anúncio
+
+00:58:09 Métricas do TikTok
+
+01:20:21 Teste de criativos
+
+01:50:10 Processo completo de validação e escala no TikTok Ads
+
+02:06:50 Anúncio
+
+02:07:23 Testes de validação
+
+02:42:14 Otimização de campanha 
+
+02:57:06 Encerramento
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

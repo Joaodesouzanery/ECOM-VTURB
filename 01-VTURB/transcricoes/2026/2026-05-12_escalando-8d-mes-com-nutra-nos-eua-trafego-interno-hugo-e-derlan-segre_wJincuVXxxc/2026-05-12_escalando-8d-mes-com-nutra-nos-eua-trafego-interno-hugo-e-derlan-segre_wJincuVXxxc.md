@@ -981,3 +981,125 @@ Por que que vocês fizeram isso? Foi só para ganhar de mais dinheiro mesmo? Voc
 Explica um pouco mais sobre isso aí. [suspirando] Hoje o mercado ele está muito prostituído, tipo, pá, eu dou-te um CPA, mas tu se vira com a sua oferta, mas quando se acha uma oferta já não é sua, é de todos os afiliados. Então acho que isso atrapalha muito o afiliado a a construir uma escala ali do tipo, pá, eu tenho todo o trabalho de de conseguir uma VSL e depois quando finalmente encontro outras pessoas vão competir comigo, não é? Então a gente acabou vamos dizer assim, se retraindo um pouco do do mercado e não expor-se tanto e começar a produzir esse mais internamente. Uhum. 
 
 Uhum. hoje em dia, ok, há esse meio que esta divisão entre o pessoal do marketing direto, eh, nutra global, no caso, não é, que é o que nós estamos a falar aqui, onde uma parte da malta vira produtor e outra parte e daí, no caso passa a produtor e só lida com a oferta e o back endos que é no modelo que os gringos já operavam. Pá, eu lembro-me que papo de dois anos
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde155
+
+–
+
+Hugo Santos e Derlan Lima são as mentes por trás da Black Shark, empresa de marketing direto que já bateu múltiplos 9 dígitos de faturamento e que roda com alta previsibilidade.
+
+E nesse episódio do Segredos da Escala, eles abriram o jogo e entregaram o ouro:
+
+- O processo que eles usam para transformar pessoas “comuns” em talentos de alta performance.
+- Como eles conseguem produzir até 1.000 novos criativos por semana (com apenas 4 copywriters!).
+- A estratégia de Bid Cap por trás de mais de 15.000 anúncios ativos simultaneamente
+- O sistema de bonificação que aumentou drasticamente a produtividade do time de copywriters e editores.
+- As automações mais valiosas para operações de marketing direto hoje
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio da Gabi Lotto: https://www.youtube.com/watch?v=5iruAaYg6j0
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Rubens Araujo: https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio Mesa Redonda Tik Tok Ads: https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Hardcover-Bevelin/dp/1578644283
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Hugo no Instagram: https://www.instagram.com/hugovisantos/
+
+Siga o perfil do Derlan no Instagram: https://www.instagram.com/derlanlima/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:03:44 Apresentação da Black Shark
+00:07:03 Origem da sociedade entre Hugo e Derlan
+00:09:04 Início da operação e primeiras contratações
+00:15:04 Como construir relacionamentos no mercado internacional
+00:25:37 Eventos e conferências para networking global
+00:32:30 Escala para os primeiros 100k por mês
+00:44:31 Volume de criativos e estratégia de Bid Cap
+01:06:00 Ciclo semanal de relatórios e gestão de criativos
+01:14:15 Anúncio
+01:21:57 Esteira de produção de VSLs
+01:44:32 Sistema de bonificação e incentivos da equipe
+01:54:00 Transição de afiliado para produtor
+02:30:11 Anúncio
+02:31:00 Automações e ferramentas internas
+03:15:41 Programa de afiliados da Black Shark
+03:35:00 Encerramento
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

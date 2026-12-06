@@ -237,3 +237,97 @@ Aparecerá aqui na tela e também estará na descrição. Então, você pode sim
 E é isso aí, John. E, cara, muito obrigado. E você não tem a menor ideia de como eu sou seu fã . E sim, quero dizer, Ver, esta coisa aqui, a minha empresa só existe porque teve esta ideia louca de tipo, ei, vamos transformar cada palavra numa manchete, cada frase numa manchete. E se isso acontecesse? 
 
 É um pouco louco como estas coisas se podem acumular com o tempo. melhor. Então, obrigado por isso. E é isso, pá.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde107
+
+Desbloqueie seu acesso à aula do Diogo Kobata sobre criativos aqui 👉 https://mkt.vturb.com/aula-diogo-kobata-yt/
+
+________________
+
+Jon Benson é o criador do VSL, autor best-seller e fundador da BNSN, uma IA sem prompts que cria copys de alta conversão. Ao todo, ele já gerou mais de 1 bilhão de dólares em vendas com os seus VSLs.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Como ele criou o VSL e gerou mais de 1 bilhão de dólares em vendas com esse formato.
+- As 3 partes mais importantes de um VSL de alta conversão.
+- O jeito mais simples de fazer sua oferta parecer única (mesmo quando seu produto é igual ao dos concorrentes).
+- Como ter ideias infinitas de leads para o seu VSL em poucos segundos.
+- Por que a maioria das pessoas está usando IA do jeito errado nos VSLs.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+IA do Jon Benson: https://bnsn.ai/
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Jon Benson no Instagram: https://www.instagram.com/itsjonbenson/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+Escalando 9D/Mês No Mercado Americano
+
+https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Ele Fez +500MM Com A Queima Diária (Veja Como!)
+
+https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+A Copywriter Que Já Fez +25MM Em Vendas
+
+Eles Fizeram 1 Bilhão Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=61XTw1pfDXc
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:30 O processo de criação da VSL
+
+00:12:37 Atualizações ao longo dos anos
+
+00:22:00 As partes mais importantes da VSL
+
+00:29:27 Anúncio 
+
+00:31:00 A forma mais rápida de ter um gancho
+
+00:42:38 Anúncio
+
+00:43:12 Adicionando IA no processo 
+
+00:51:30 Avisos finais
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

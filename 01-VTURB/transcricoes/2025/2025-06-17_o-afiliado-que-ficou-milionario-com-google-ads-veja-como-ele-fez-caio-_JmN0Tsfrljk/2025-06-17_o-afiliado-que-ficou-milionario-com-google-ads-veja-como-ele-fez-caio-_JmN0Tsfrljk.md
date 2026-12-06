@@ -1109,3 +1109,124 @@ Essa pesquisa, ela está em que momento? Que é que eu posso trazer para ela? E 
 É, enfim. Eu acho que é interessante assim, se testares a próxima vez que eu convidar-te, tu conta-me o que aconteceu, porque eu acho que que que pode dar bom, percebe? Porque o gajo, tipo, ele não vai est pronto para receber direto a compra de produto, ele vai estar a querer ser convencido e depois dás opções para ele, ele próprio se vai qualificar porque ele vai falar: "Caramba, eu quero perder gordura na barriga, pá. Ah, não, pá, eu preciso perder gordura aqui. Ah, eu preciso perder rápido. 
 
 Ah, não, quero perder mais demorado, mas com saúde, percebe? E depois tu, tipo, distribui ali, pá, funcionava bem, ok? Quando eu rodava isso daí, só que era só remarketing dos os meus produtos.
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde99
+
+---
+
+Caio Calderaro é especialista em Google Ads para afiliados. Ele faturou mais de 30 milhões no digital e já ajudou mais de 30 mil alunos a receberem comissões milionárias em real e em dólar.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Por que você, provavelmente, deveria abandonar a sua roda de amigos.
+- Como você pode ter uma renda de até 70K/mês trabalhando apenas 1 hora por dia.
+- O passo a passo para vender em dólar e ganhar 5x mais anunciando no mercado americano.
+- O segredo para encontrar as palavras chaves certas para anunciar.
+- Quais são os erros clássicos dos afiliados e como driblar cada um deles.
+
+E muito, muito mais!
+
+---
+
+Links do Episódio:
+
+Episódio do Hytallo: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Livro “Os Segredos da Mente Milionária”:
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Livro “Desperte Seu Gigante Interior”: https://www.amazon.com.br/Desperte-Gigante-Interior-Anthony-Robbins/dp/8576842408
+
+Livro “Hábitos Atômicos”: https://www.amazon.com.br/H%C3%A1bitos-At%C3%B4micos-M%C3%A9todo-Comprovado-Livrar/dp/8550807567
+
+Livro “O Poder do Hábito”: https://www.amazon.com.br/poder-do-h%C3%A1bito-Charles-Duhigg/dp/8539004119
+
+Livro “Something Amazing Is About To Happen”: https://www.amazon.com.br/Something-Amazing-About-Happen-Manifestation/dp/B0DMS55NHN
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Livro “Cinco Minutos Por Dia”: https://www.amazon.com.br/Cinco-minutos-por-dia-di%C3%A1rio/dp/8543106745
+
+Canal do Caio: https://www.youtube.com/@CaioCalderaro
+
+---
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Caio no Instagram: https://www.instagram.com/caiocalderaro/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+---
+
+Assista também:
+
+3 Pilares Para Escalar Com Lucro E Liberdade No Digital
+
+https://www.youtube.com/watch?v=tvUEn2XTuuo
+
+Como Escalei A Kiwify (Trabalhando Só Quando Tenho Vontade!)
+
+https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+O Ex-Vendedor De Plano De Saúde Que Fez +100MM No Digital
+
+https://www.youtube.com/watch?v=3xpIbFWP04E
+
+O Copywriter Que Fez +200MM Em Vendas
+
+https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Escalando Produtos High Ticket No Perpétuo
+
+https://www.youtube.com/watch?v=ArlNB_5wZGs
+
+Do Absoluto Zero A Multimilionária Aos 24 Anos
+
+https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+Ele É O Primeiro Produtor De Nutra Global Do Brasil E Já Vendeu +200MM
+
+https://www.youtube.com/watch?v=mx70hfeBqRg
+
+---
+
+Guia do Episódio
+
+00:00:00 Introdução
+
+00:03:36 História do Caio
+
+00:13:19 Como fazer da sua vida um funil para o sucesso
+
+00:47:40 Exercícios para mudar o mindset
+
+01:10:46 Como superar o medo e tomar decisões
+
+01:14:09 Anúncio
+
+01:15:05 Por que você deveria abandonar a sua roda de amigos
+
+01:34:36 Como vender no Google como afiliado
+
+01:42:09 O passo a passo para vender em dólar 
+
+01:54:50 Anúncio
+
+01:55:20 Diferenças entre rodar anúncio Brasil x EUA
+
+02:13:09 Os principais erros dos filiados
+
+02:44:47 Recados Finais
+
+
+---
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -881,3 +881,162 @@ Se quiser, certo? Se não quiser, se quiser mandar os gajos, disse isso aí, nã
 Eh, há uma frase que quando eu estava lá no meu quarto no Mato Grosso, eh, eu ouvi o Corrado Adolfo a dizer que é: "O o dinheiro está na sua capacidade de pensar". Uhum. E refletindo sobre aquilo, falei: "Como consigo aumentar a minha capacidade de pensar? como consigo pensar melhor, ter um sentido crítico maior, avaliar melhor as decisões. Assim, independentemente do estágio que você esteja ou que esteja a iniciar ou até mesmo que se tiver muito avançado, consegue sempre aumentar esta sua capacidade de pensamento, de processar informação, de julgar os cenários, etc. 
 
 Então, essa é a minha sugestão. Procure aumentar a sua capacidade de pensamento. Procure e isso vem com livros, vem com conversas, vem com viagens, vem com muita coisa, porque se não fazer mais dinheiro com isso, ainda assim vai ser mais interessante, vai ser mais rico de uma forma ou de outra, que eu acho que este
+
+## Descrição do vídeo
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde134
+
+--
+
+Guilherme Karkling deixou seu emprego na Polícia Civil para entrar no mercado digital. Hoje, lidera uma operação que roda em 5 fontes de tráfego diferentes e fatura múltiplos 7 dígitos todos os meses.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Como ele escala múltiplos 7 dígitos (e às vezes até 8D/mês) rodando em 5 fontes de tráfego ao mesmo tempo.
+- Por que conhecer mais de 27 países mudou completamente sua vida e alavancou seus resultados no digital.
+- Como ele conseguiu escalar absurdamente no Tik Tok.
+- Qual a melhor oportunidade do digital para iniciantes hoje (e por que não é ser afiliado).
+- A realidade que ninguém te conta sobre vender nutra nos Estados Unidos.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Livro “The Artist's Way Morning Pages Journal”: https://www.amazon.com.br/Artists-Way-Morning-Pages-Journal/dp/0874778867
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Munger-English-ebook/dp/B0FB9G2VVK
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “Essencialismo”: https://www.amazon.com.br/Essencialismo-Greg-Mckeown/dp/8543102146
+
+Livro “Princípios”: https://www.amazon.com.br/Princ%C3%ADpios-Ray-Dalio/dp/8551003429
+
+Livro “Os Segredos da Mente Milionária”: https://www.amazon.com.br/segredos-mente-milion%C3%A1ria-Harv-Eker/dp/8575422391
+
+Livro “Pai Rico, Pai Pobre”: https://www.amazon.com.br/Pai-rico-pai-pobre-anos/dp/8550801488
+
+Livro “Sonho Grande”: https://www.amazon.com.br/Sonho-grande-Cristiane-Correa/dp/8575429108
+
+Livro “O Alquimista”: https://www.amazon.com.br/alquimista-Paulo-Coelho/dp/8584390677
+
+Livro “Trabalhe 4 Horas Por Semana”: https://www.amazon.com.br/Trabalhe-4-Horas-por-Semana/dp/8542211561
+
+Episódio do Marcio Araujo: https://www.youtube.com/watch?v=hluHnZ5fA2U
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Felipe Ferreira (#048): https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Felipe Ferreira (#089): https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio do Paulo Gulluzian: https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Thiago ROAS: https://www.youtube.com/watch?v=qj04cUeaRAw
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony Carreiro: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Guilherme no Instagram: https://www.instagram.com/guikarkling/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+--
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:07 Conhecendo o Guilherme
+
+00:08:47 Por que conhecer países muda completamente a vida
+
+00:19:23 Como ter clareza dos pensamentos 
+
+00:24:26 Indicações de livros
+
+00:51:33 Oportunidades do digital
+
+00:53:35 Anúncio
+
+00:55:05 Migração de mercados 
+
+01:11:15 Importância dos eventos 
+
+01:33:44 Estrutura da empresa 
+
+02:04:09 Anúncio 
+
+02:04:54 Como escalar uma estrutura flexível 
+
+02:19:56 Margens de contribuição
+
+02:40:50 Mercado de Nutra 
+
+02:50:08 Avisos finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

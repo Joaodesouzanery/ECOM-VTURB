@@ -1071,3 +1071,159 @@ Portanto, para mim, assim, até tinha esquecido da pergunta que tinha feito ante
 É. E é e é engraçado, não é? Tu tu deduz as coisas através do que vês no mundo. Mas está garantido já, certo? Porque, por exemplo, se um vídeo se tornou viral, garante-me que deu certo já com os números. 
 
 Não preciso eu de gastar o meu dinheiro para testar, para ver se vai dar certo. Ele já está garantido que ele escalou. Há um princípio aí no em copyright,
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso Ao Playbook “VSL Que Faz R$200K Por Dia” Da Elida 👉 https://mkt.vturb.com/playbook-vsl-elida-yt/
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde146 
+
+--
+
+Elida Dias cresceu na periferia e viu no digital uma chance de mudar de vida. Hoje, aos 25 anos, acumula mais de 20 milhões faturados e lucra um milhão e meio por mês com o seu funil de lucro infinito.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e entregou o ouro:
+
+- A estrutura completa do funil de lucro infinito que já gerou R$195 mil de lucro em um único dia.
+- Como vender infoprodutos de R$2 mil no Brasil com tráfego direto.
+- O webinário gravado que já colocou 6D/dia de lucro no bolso.
+- Por que o BBB fatura bilhões e como aplicar a mesma lógica no seu funil.
+- Como ela cria VSL e criativos que escalam por meses sem saturar (mesmo sem ser copywriter).
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio da Luana Carolina: https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio do Diogo Gomes (#095): https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Diogo Ramalho: https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “Expert Secrets”: https://www.amazon.com.br/Expert-Secrets-Underground-Converting-Customers/dp/1788178564
+
+Episódio do Matheus Matuta: https://www.youtube.com/watch?v=8jScDKuq048
+
+Livro “Como Fazer Amigos E Influenciar Pessoas”: https://www.amazon.com.br/Como-fazer-amigos-influenciar-pessoas/dp/8543111242
+
+Episódio do Leandro Ferrari: https://www.youtube.com/watch?v=3xpIbFWP04E
+
+Episódio do Hytallo Soares: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Curso gratuito de Upsell (necessário estar logado na sua conta VTurb): https://segredos-da-escala.memberkit.com.br/209960-segredos-do-upsell
+
+Participe do lançamento da Elida: https://elidadias.com.br/o-novo-jogo/
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Elida no Instagram: https://www.instagram.com/elidadiasv/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:26 Uma das maiores oportunidades do digital
+
+00:27:14 Faturamento x Lucro
+
+00:38:13 História da Elida 
+
+00:54:24 Anúncio
+
+00:55:20 Estruturando o funil de lucro infinito 
+
+01:23:05 O webinário gravado que já colocou 6D/dia de lucro
+
+01:53:39 Anúncio
+
+01:54:26 Planejamento de conteúdo 
+
+02:21:43 Por que o BBB fatura bilhões
+
+02:41:41 Características da VSL
+
+02:54:39 Outros formatos de funis
+
+03:10:04 Encerramento 
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

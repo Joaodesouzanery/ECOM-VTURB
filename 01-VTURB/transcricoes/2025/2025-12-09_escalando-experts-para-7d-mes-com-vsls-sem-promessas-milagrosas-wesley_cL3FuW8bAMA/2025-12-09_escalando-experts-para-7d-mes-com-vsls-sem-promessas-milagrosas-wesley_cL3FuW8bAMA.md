@@ -959,3 +959,163 @@ Era de curcuma, certo? É, mas depois se apanhares aquela lead, tu consegue adap
 Foi justamente espiando e testando o que funciona para mim. Então, hoje tenho cinco formatos, que é um de história, é um de eh história de terror, depois tem de promessa, aí tem de identificação. Eu eu não sou tão templateiro como vocês, certo? Eu sou muito mais no feeling ali. Templateiros. 
 
 Pois, há pleiteiro. Os gajos tem plate para
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde133
+
+--
+
+Wesley Cleam, Keeps e Braz Cardoso são três grandes referências em perpétuo no mercado digital e sabem melhor do que ninguém os segredos para escalar qualquer expert para múltiplos 6 e até mesmo 7 dígitos por mês usando VSLs para público frio.
+
+E neste episódio do Segredos da Escala, eles entregaram o ouro:
+
+- Por que direct response para experts ainda é um mercado inexplorado (e como entrar nele antes de todo mundo).
+- Os 10 pontos que você precisa acertar para criar um infoproduto capaz de vender 7D/mês em tráfego frio.
+- Como escrever uma VSL poderosa respondendo apenas 4 perguntas.
+- Quais são os formatos de VSL que mais funcionam hoje.
+- Como usar sinopses da Amazon para criar mecanismos únicos irresistíveis.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Lista de Elementos de Prova do João Campos: https://docs.google.com/document/d/1vNwWwr3WbgbsF92sSygbHMfuTOKckH1KcajwgX8WDNM/edit?usp=sharing
+
+Episódio do Wesley: https://www.youtube.com/watch?v=uaDWP7ElJEo
+
+Episódio do Thiago ROAS: https://www.youtube.com/watch?v=qj04cUeaRAw
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Micha e Pedro: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Episódio do Higor Neves: https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Episódio do Hytallo Soares: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Livro “A Carta De Vendas de 16 Palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio da Helena de Guide: https://www.youtube.com/watch?v=qMuqkAE2PPE
+
+Livro “Scientific Advertising”: https://www.amazon.com.br/Scientific-Advertising-Claude-Hopkins/dp/1603866361
+
+Livro “Salve o Gato”: https://www.amazon.com.br/Salve-Gato-Blake-Snyder/dp/6585564189
+
+Livro “7 Powers”: https://www.amazon.com.br/7-Powers-Foundations-Business-Strategy/dp/0998116319
+
+Livro “Roube Como Um Artista”: https://www.amazon.com.br/Roube-Artista-Dicas-Sobre-Criatividade/dp/8532528422
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Livro “Face It”: https://www.amazon.com.br/Face-English-Vivian-Diller-Ph-d-ebook/dp/B003X4LEMI
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Wesley no Instagram: https://www.instagram.com/wesleycleam/
+
+Siga o perfil do Braz no Instagram: https://www.instagram.com/brazzcardoso/
+
+Siga o perfil do Keeps no Instagram: https://www.instagram.com/imkeeps/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:06:43 Como ingressaram nesse mercado
+
+00:16:43 Lançamento x VSLs 
+
+00:36:38 Começando a criar o produto
+
+00:53:19 Inserindo a One Belief 
+
+01:24:00 Formatos do produto
+
+01:39:39 Anúncio
+
+01:40:08 Passo a passo da criação do VSL 
+
+02:12:20 Como escrever uma VSL respondendo 4 perguntas
+
+02:40:26 Anúncio 
+
+02:41:06 A história na VSL
+
+02:56:00 Como usar sinopses da Amazon  
+
+03:02:14 Estruturando uma oferta
+
+03:17:23 Quais são os formatos de VSL que mais funcionam
+
+03:23:19 Encerramento 
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -1081,3 +1081,166 @@ Por isso é que eu o nome até era esse, tá ligado? Renova 31, que fiz o nome c
 O pessoal falava: "Eu sou colágeneno". E a partir daí eu disse: "Olha, o meu é colagénio para a pele". Uhum. Muito idiota, velho. Muito idiota. 
 
 Mas acho que foi um grande, acho que não, foi um grande diferencial. Foda.
+
+## Descrição do vídeo
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde138
+
+--
+
+Rafael Pires de Lima entrou no mercado digital há apenas 2 anos e hoje é Copy Chief da Astron, operação que faturou nove dígitos em um único mês. Ao todo, já gerou mais de 600 milhões em faturamento com suas copies.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Por que ser afiliado de nutra na gringa é a maior oportunidade para quem quer fazer muito dinheiro em 2026.
+- O processo exato de copy que ele segue para criar ofertas vencedoras na gringa.
+- Os padrões que se repetem entre os top afiliados (e como você pode replicar cada um deles).
+- Como criar leads que dão uma vantagem injusta para afiliados na gringa.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Gabriel Figueiredo: https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Site Gary Bencivenga: https://marketingmaxims.com/maxims/list
+
+Livro “Psicocibernética”: https://www.amazon.com.br/Psicocibern%C3%A9tica-Maxwell-Maltz/dp/655047227X
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio Mesa Redonda Facebook Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio Felipe Ferreira (#048): https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio Felipe Ferreira (#089): https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Episódio do André Victor: https://www.youtube.com/watch?v=Cfqs9KZmhWQ
+
+Episódio do Mateus Moreira: https://www.youtube.com/watch?v=wSpyHDRZDgo
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Diogo Kobata:https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Livro “Ciência da Publicidade”: https://www.amazon.com.br/ci%C3%AAncia-publicidade-Claude-C-Hopkins/dp/6580136227
+
+Livro “Face It”: https://www.amazon.com.br/Face-English-Vivian-Diller-Ph-d-ebook/dp/B003X4LEMI
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio do Marcelo Ornelas: https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Episódio do Diogo Arnold: https://www.youtube.com/watch?v=lDbq8xNDskI
+
+Livro “The Boron Letters”: https://www.amazon.com.br/Boron-Letters-English-Gary-Halbert-ebook/dp/B00BMWEFR4
+
+Site Halbertising: https://halbertising.com/
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Rafael no Instagram: https://www.instagram.com/orafacopy/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:39 Faturamento do mercado
+
+00:10:07 Conceitos de copy
+
+00:43:02 Como me tornei Copy Chief da Astron
+
+00:53:19 Anúncio
+
+00:54:12 Meu processo de escrita
+
+01:11:06 Como criar lead
+
+01:36:04 A maior oportunidade para fazer muito dinheiro em 2026
+
+01:51:23 A importância da edição 
+
+02:16:47 Anúncio
+
+02:17:33 Leads diferentes
+
+02:25:35 Dicas de Swipe
+
+02:35:09 Princípios imutáveis da copy
+
+02:39:06 Fechamento
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

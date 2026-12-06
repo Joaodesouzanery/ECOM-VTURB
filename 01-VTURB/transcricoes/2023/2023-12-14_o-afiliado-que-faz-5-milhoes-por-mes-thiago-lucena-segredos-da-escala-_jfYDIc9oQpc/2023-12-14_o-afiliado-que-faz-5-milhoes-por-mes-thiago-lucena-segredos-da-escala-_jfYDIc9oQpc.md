@@ -37,3 +37,108 @@ acredito sinceramente que o gajo consegue acumular 100.000 de caixa com esta bri
 000 Então imagina estou acertando três contas destas só é tu teres volumizar a conta sabes lá isso vai isso vai implicar necessariamente que tu vais ter que ter uma estrutura Empresarial um pouquinho mais robusta para aguentar isto porque só tudo não vai conseguir subir tudo isto da a gente foi obrigado a vestir meio que a camisola de empresário e falar temos que contratar a as pessoas têm que processualizar algumas coisas temos que ter um processo de criação de criativos porque todo o mundo pode elevar o mesmo criativo a gente vai ter que fazer ligeiras alterações pro para fonte de tráfego não entender que estamos a subir várias contas porque nenhuma fonte de tráfego gosta disso porque tal como quando as pessoas estavam falando, não é, existe uma teoria de que o quê o o algoritmo do Facebook tendência do Facebook ela sabe quem é o público comprador está lá no o público de fundo de funil que nós chamamos sabe o pessoal está apto para comprar estas pessoas já compraram outras vezes ou seja o Pixel de pusas já acendeu para aquela pessoa então o Facebook já sabe que aquela pessoa é um público comprador só que ele não pode entregar-lhe esse público para uma conta só ou para conta sei lá do anunciante que mais gasta e tem de ser entre aspas democrático toda a gente tem que ter acesso a este público então o algoritmo dele é ingente suficiente para distribuir esse público certo então com uma conta só tu vais sofrer de um uma pequena parcela desse público se tu tiver várias contas Tu vais srir de várias parcelas desse público daí tu vais burlar um pouco esse essa essa democracia do Facebook porque vais extrair esse público à força vais fazer Ah tu não me vais dar numa conta só ok então vou com 50 contas sabes da ele vai ser obrigado a trazer-te esse público entendeu porque o Facebook ele quer que tu vendas ele quer que tanto o grande anunciante que investe R 100.000 por dia venda sei lá 100$ 100.000 se lá deve haver gente que investe quanto o gajo que está a falar com as suas campanhas com R R 20000 ele vai entregar uma outra conversão para este rapaz também para este gajo se incentivar este gajo se entusiasmar e começar a investir mais e tentar escalar o negócio dele percebeu ou seja ele tem ele ele ele ele tem interesse por estes dois tipos de pessoa ele não pode desprezar o tipo que tem pouco dinheiro ele tem de manter esse cara também por isso é que subir campanha com. vais vender se subir com r$ 50.000 tu vais vender também percebes depois tem que encontrar o equilíbrio entre este e o equilíbrio entre Isto é para nós hoje em dia falando em números investir entre R 10 a R 20.
 
 000 por conta e lateralizar isto tá e quando a gente lateraliza a gente apanha um criativo vencedor muda ali matografico a mesma coisa em várias contas ele não vai derrubar à primeira mas quando ele derrubar ele vai derrubar tudo uma vez só e vai rejeitar todos os teus anúncios e vai ser um dia em que o teu volume de negócios vai lá para baixo e identificámos que de uma em uma semana a escalava de pá quando chegava a meio da semana caía todos o nosso faturamento sa sair sei lá sair de 40 50 cadol para se cadol aí as pessoas diziam caralho Isso não pode acontecer porque a ISO no final do mês vai baixar muito a nossa média e na média a gente tem que estar para cima, não é, então o que vamos fazer é todo o final de semana renovamos todo o nosso anúncio percebe a gente pega lá todos os nossos anúncios renova tudo mesmo que o Facebook aa não nos passou a lima já começa a subir novo anúncio que é mesmo anúncio que está a funcionar só que com uma nova cara cinematografia e voz e a gente também Muda alguma coisa no tempo do anúncio ali fazemos um anúncio mais longo mais curto enfim na Essência ele continua mesmo tá o chagão tenho várias perguntas aí pr te fazer tá antes disso de de começar nas perguntas de processo só deixa fazer uma pergunta referente ao ao vsl ali que tu falou que Aliás o vsl não a forma como tu sobes o vsl porque tu disseste que tu que que as contas são como ofertas então tu está constantemente a subir novas contas porque eventualmente uma conta não funciona e outra conta funciona muito bem Beleza para o gajo que tá sei lá começando aí sendo afilado como que ele vai-se lá saber se é a conta ou se é o vsl porque sei lá vamos dizer se ele subiu numa conta vai que apanhou a conta má mas se ele subir em 10 pode ser que duas sejam boas então ele vai ter de subir em 10 ou há alguma outra forma de tu fazer essa validação antes ou como é que como é que tu vês isso não tem como infelizmente ele vai ter que o testar não vai poder desistir de uma coisa tão rápido, ok, isso aí é uma coisa até que que vais aprender por exemplo estudar Física Matemática Estas coisas não podes desistir de um caminho de uma solução muito rápida sabe tipo muita gente e eh eh perde-se nisso Às vezes o gajo tinha uma boa conversão na mão dele mas não testou no suficiente não insistiu naquilo tá E também há um limite para isso tu não podes estar insistindo pro resto da vida Dea coisa por exemplo diria que hoje em dia o o nosso teste é até cinco contas sabe testado em cinco contas ali eh por exemplo no início da nossa operação eram três gestores de tráfego a correr eu o o meu sócio e o nosso principal gestor de tráfico hoje em dia que é o Glen está então era eu o Álvaro e e o Glen ali rodando o seu nome é Len Glen Glen incluindo coisa em comum todos são mentorados do ítulo basicamente sou só o mentorado que vou apanhando os outros mentorados vou colocando na equipa percebe o Ito é o meu filtro ali e treinou todo o mundo pessoal entra no mastermind eu digo ó vem rodar comigo aí o gajo vem percebeu boa daí daí eu pego gente já treinada gente com a mentalidade certa e tal este tipo de coisa uhum daí o subia nós três então a gente tinha uma um parâmetro muito melhor para saber que que estava a funcionar percebe então tipo já deu para entender que o negócio não és tu sozinho és sempre tu e mais alguns sabem e é importante que sejas tu e mais outros rodando a conta porque se for beleza eu podia ser eu a correr três contas de anúncio Só que não é a mesma coisa que de três pessoas a rodar não é a mesma coisa tu vais tu vais cansar tu não vais tu não vais analisar bem vais te perder no meio das métricas vai ser muita coisa para tu analisares Talvez tu não vai ter o controlo de emocional de caramba estou a levar prejuízo em três contas entendeu e outra para rodar coisa americana assim tipo afiliado americano pá é tipo no mínimo 500 pilas por dia ali sabe que é a tua comissão média ó Tipo às vezes o gajo gasta 200 quer desistir é demasiado Cido para desistir sabe então tipo eu conheço pessoas que estavam com uma oferta boa na mão e por estar a gastar pouco sabe quer fazer venda com R 100 R 200 não D não virou a cabeça para isso e é larga uma oferta de mão que podia ter dado muito dinheiro a ela sabe então Mas qual que desculpa pode falar não é que eu rodaria entre três a cinco contas três a cinco contas quas aí com quantos anúncios ali mais ou menos estrutura de campanha setup de campanhas Hoje em dia temos um setup de campanha bem Redondo toda a gente sobe muito semelhante sabe que é uma e o setup é o seguinte 1 10 TR que é um uma campanha 10 conjuntos três anúncios estes três anúncios se for em fase de validação de anúncios são três anúncios totalmente distintos um do outro se já tiver em fase de otimização é um criativo e duas variações do criativo que deste criativo aqui que está funcionando que é variação é assim do gancho ou o próprio gancho entendeu então ok essa parte fechou e tu Vais Multiplicar esta campanha por 10 Então tu seres 10 campanhas desta caralho é E tu vais são 10 campanhas aliás uma campanha daí com 10 conjuntos cada conjunto vai ter três anúncios depois tu vai apanhar e tu vais multiplicar por caralho muita coisa vai vai duplicar por
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde20   
+______
+
+Thiago Lucena começou no mercado digital em 2020 e, atualmente, trabalha como afiliado na gringa. Com suas estratégias certeiras e as comissões altíssimas que recebe, ele chega a faturar 5 milhões por mês!
+
+E neste episódio do Segredos da Escala, ele mostra como qualquer um pode entrar nesse mercado e lucrar alto também. Dá só uma olhada em tudo o que ele entregou:
+
+- A “trava de vídeo” que ele usava nos seus VSL’s para aumentar a conversão.
+
+- O passo a passo para fazer 100 mil dólares por mês como afiliado.
+
+- Como se proteger do plágio na gringa.
+
+- As duas maneiras que existem de se afiliar a ofertas gringas.
+
+- Como selecionar as melhores ofertas para se afiliar.
+
+- Sua estratégia de lateralização para nunca sair por baixo no leilão do Facebook.
+
+E muito mais!
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: 
+
+https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde20
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Thiago no Instagram: https://www.instagram.com/thiaggolucena/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA  
+
+----------
+
+Assista também:
+
+O Passo a Passo Que Me Permitiu Investir 7D no Youtube Ads
+
+https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Ele Já Recuperou +8 Dígitos Em Vendas
+
+https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Ele Ganha de 40 a 50 Mil Reais Para Escrever um Único Vídeo de Vendas
+
+https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Como Ela Fez 13 Milhões em Vendas Pelo WhatsApp? 
+
+https://www.youtube.com/watch?v=ZsMxJ5K4Imc
+
+Ele Fez Múltiplos 8 Dígitos Em Nichos Inexplorados Sem Mostrar o Rosto
+
+https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Mãe milionária: ela fez múltiplos 7D em 8 meses trabalhando nas madrugadas
+
+https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+De Afiliado a Produtor Multimilionário: Como Ele Fez Mais de 9D no Digital?
+
+https://youtu.be/S14ocOWxseM
+
+---------
+ 
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+
+______
+
+Guia:
+
+00:00:00 Introdução
+00:02:01 Faturamento e dificuldades
+00:05:42 A importância de respeitar a conversão da oferta
+00:14:18 O problema de ser guru
+00:18:19 Como tudo começou
+00:25:40 PLR
+00:38:13 Por que não entrar para o digital
+00:41:03 Afiliado X Produtor
+00:54:30 Vendendo Latam
+01:01:04 Teste A/B e renovação de ofertas
+01:25:23 Pesquisa e construção de mecanismo
+01:30:33 Quanto ganha um afiliado na gringa
+01:34:33 Melhores plataformas
+01:40:39 Como escolher ofertas para se afiliar
+01:45:04 Espionagem
+01:58:44 Modelagem de ofertas
+02:05:37 VSL e Funil “Frankenstein”
+02:13:53 Princípio de Pareto
+02:21:38 Tráfego e contingência 
+02:36:18 Setup de campanhas
+02:40:17 Cloaker e erros para não cometer
+02:43:21 Escala
+02:47:11 Conta em dólar
+02:50:13 Como fazer 100k de caixa
+02:53:04 Recados Finais

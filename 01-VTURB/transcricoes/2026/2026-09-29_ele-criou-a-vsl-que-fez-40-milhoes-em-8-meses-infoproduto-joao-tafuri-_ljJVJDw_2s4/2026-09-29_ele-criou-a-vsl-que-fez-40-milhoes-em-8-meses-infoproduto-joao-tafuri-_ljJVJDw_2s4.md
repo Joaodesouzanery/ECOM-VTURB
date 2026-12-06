@@ -1235,3 +1235,142 @@ Assim pode mudar a sua realidade, a do seu negócio, da sua família, o seu rend
 Eu até espero por ti. Então, 1... Dois... Três... Clicou? Obrigado por clicar. Caso contrário, tudo bem. Mas, por favor, clique. Não custa nada. 
 
 E vemo-nos na próxima terça-feira, às 17h. Cuide-se e obrigado por assistir. Olá... muito obrigado por terem assistido a mais um episódio de Scaling Secrets. Se gostou, não se esqueça de gostar deste episódio e de subscrever o canal VTurb para receber mais episódios na sua caixa de entrada, combinado? Isto significa muito para nós, e se o fizer, prometo que continuarei a trazer os melhores convidados para aqui para oferecer o melhor conteúdo, combinado? E se estiver à procura de mais episódios para ver... Vou deixar dois episódios de Scaling Secrets aqui no ecrã, algures, para que possa clicar e vê-los. Por isso, vá em frente, clique num dos episódios que vir e dê uma vista de olhos, ok? Vale a pena. Cuide-se e até à próxima.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde175
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+Lista de Espera do Evento “A Estrutura” 👉 https://lp.plugu.com.br/vturb-tafuri
+
+–
+
+Depois de anos vivendo os altos e baixos dos lançamentos, João Vítor Tafuri decidiu apostar no Direct Response com VSL. Hoje, está por trás de uma das ofertas de infoprodutos mais escaladas do mercado, que faturou mais de 40 milhões em 2026.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele construiu a VSL para infoproduto que fez mais de R$40 milhões em apenas 8 meses.
+- O melhor formato de criativo para escalar em 2026 (e que funciona 99% das vezes!).
+- A equação que ele usa para criar ofertas capazes de escalar para múltiplos 8 dígitos.
+- Como ele cria “leads universais” que funcionam para diferentes públicos.
+- O upsell que aumentou em 40% o ticket médio da operação.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Gustavo Lopes: https://www.youtube.com/watch?v=Pet_ODNts04
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Livro “A Carta de Vendas de 16 Palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio Mesa Redonda TikTok: https://www.youtube.com/watch?v=o1oFtiENuTo
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do João Vítor no Instagram: https://www.instagram.com/joaovitortaf/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+O Funil Inevitável Que Fez 40MM Em 8 Meses Com 1 Expert
+
+https://www.youtube.com/watch?v=Pet_ODNts04
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2520s
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+ 00:04:21 Como nasceu o Sistema Singapura
+
+ 00:19:27 A VSL que fez mais de R$40 milhões
+
+ 00:38:35 Anúncio
+
+ 00:39:11 A equação de valor do Hormozi e o pacote mínimo de uma oferta
+
+ 00:47:01 Mapeando o mecanismo do problema 
+
+ 01:13:03 Aplicando a mesma fórmula no nicho de criação de conteúdo
+
+ 01:31:34 Narrando a VSL completa e por que a história não é jornada do herói
+
+ 01:41:00 Como criar “leads universais”
+
+ 02:02:04 Anúncio
+
+ 02:03:09 A fórmula de lead das 16 palavras e a densidade psicológica
+
+02:33:00 O melhor formato de criativo para escalar em 2026
+
+ 03:07:00 Anúncio
+
+ 03:08:00 Como criar as copys validadas que viram criativo em massa
+
+ 03:22:00 O upsell que aumentou em 40% o ticket médio da operação
+
+ 03:38:00 Testando formato de VSL e a velocidade ideal de reprodução
+
+ 03:52:00 Fechamento
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

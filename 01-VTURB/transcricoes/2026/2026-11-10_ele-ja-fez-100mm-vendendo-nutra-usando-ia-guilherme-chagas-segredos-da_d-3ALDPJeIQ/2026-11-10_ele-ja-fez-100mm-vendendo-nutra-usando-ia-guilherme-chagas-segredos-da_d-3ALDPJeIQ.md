@@ -699,3 +699,148 @@ Eles agendam uma ligação diretamente comigo. É isto. E, pessoal, se querem tr
 Pessoal, este foi mais um episódio do podcast Scaling Secrets. Se você gostou... Então deixe um like, ok? E inscreva-se. Isso ajudará o podcast a crescer. Não te custa nada, ok? Basta clicar no botão que aparece abaixo. 
 
 Renata, coloque um tutorial na tela sobre como se inscrever e curtir. Talvez você saiba, mas se não, está lá. Façam-no para que o podcast cresça e possamos trazer mais pessoas para entrevistar... E criar mais conteúdo gratuito para vocês. para partilhar conteúdo consigo, combinado? E se estiver à procura de mais episódios para ver, dois episódios de Scaling Secrets vão aparecer algures no ecrã para si.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde181
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Guilherme Chagas começou no mercado digital com apenas 15 anos e já faturou mais de 100 milhões de reais com nutra. Hoje, usa inteligência artificial para automatizar processos e multiplicar a produtividade da sua operação.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Por que ele não precisa mais contratar copywriters juniores (e como a IA mudou o setor de copy).
+- Como ele faturava R$40 mil por dia em um nicho completamente subestimado.
+- Por que deixar seus funcionários ociosos pode ser o segredo para aumentar a produtividade.
+- Como ele estruturou agentes de IA para escrever, revisar e traduzir copies dentro da empresa.
+- O método que ele usa para testar anúncios sem gastar um centavo em tráfego pago.
+- Como um único copywriter consegue produzir 50 anúncios por dia com IA.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Checklist de Pesquisa do João Campos: https://docs.google.com/document/d/1lEWgAv0Xzb1swn0GW0N60Z5l_c2JUvByuQa6CxXwMCs/edit?tab=t.0#heading=h.9cpbzmpbqmi6
+
+Livro “The Simple Path to Wealth”: https://www.amazon.com.br/Simple-Path-Wealth-Financial-Independence/dp/B0BQT36XWJ
+
+Livro “Princípios”: https://www.amazon.com.br/Princ%C3%ADpios-Ray-Dalio-ebook/dp/B07F7NBK1S
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Tiago Filemon (#161): https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Livro “The Goal”: https://www.amazon.com.br/Goal-Process-Ongoing-Improvement-Anniversary-ebook/dp/B0DFD2C9F9
+
+Livro “Who: The A Method For Hiring”: https://www.amazon.com.br/Who-Method-English-Geoff-Smart-ebook/dp/B001EL6RWY
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Rafael Milagre: https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Guilherme no Instagram: https://www.instagram.com/guicchagas/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+De R$0 A R$100 Milhões Com IA Em Apenas 17 Meses
+
+https://www.youtube.com/watch?v=1jLkq8Xw-g4
+
+A Fórmula Dos Criativos Que Vendem Milhões
+
+https://www.youtube.com/watch?v=2FMHhCHrOig
+
+Lucrando 4MM/Mês Com Infoprodutos (Apenas 1 Expert!)
+
+https://www.youtube.com/watch?v=dRvvQv8-g7g
+
+O Casal Que Faz 1MM/Dia Vendendo Na Gringa
+
+https://www.youtube.com/watch?v=UteIP-F0FFs
+
+Ele É Especialista Em DR Global E Seus Alunos Fizeram Bilhões
+
+https://www.youtube.com/watch?v=Pd3v9VSUlg8
+
+Ele Criou A VSL Que Fez 40 Milhões Em 8 Meses (Infoproduto)
+
+https://www.youtube.com/watch?v=ljJVJDw_2s4
+
+O Funil Inevitável Que Fez 40MM Em 8 Meses Com 1 Expert
+
+https://www.youtube.com/watch?v=Pet_ODNts04
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:06:17 História como empreendedor
+
+00:31:04 Como escolher um bom sócio para o negócio
+
+00:41:54 Como estruturar o RH e contratar para escalar
+
+01:03:32 Anúncio
+
+01:04:24 Método de contratação e promoção de líderes
+
+01:18:02 Por que você precisa entender de copy
+
+01:26:07 Como a IA mudou o setor de copy
+
+01:47:49 O agente de IA que testa anúncios sem gastar tráfego
+
+01:57:16 Anúncio
+
+01:58:03 MVP de automação de copy 
+
+02:12:48 Como automatizar tráfego, edição e suporte com IA
+
+02:38:59 Como aumentar o lucro na operação
+
+02:51:51 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

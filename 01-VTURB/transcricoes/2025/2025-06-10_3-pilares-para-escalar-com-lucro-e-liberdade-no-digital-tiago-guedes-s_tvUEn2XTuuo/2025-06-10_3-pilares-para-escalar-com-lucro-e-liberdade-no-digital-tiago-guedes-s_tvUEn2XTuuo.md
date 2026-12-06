@@ -1197,3 +1197,133 @@ Que que houve?" Tipo assim, porque vocês estão a melhorar, cara. A gente gosta
 Hum. Tá. Portanto, vou muito na linha de que e a minha vida pessoal, não é, ela comanda profissional, só que uma boa parte da minha a satisfação pessoal vem da minha vida profissional. Portanto, isso é muito importante de vocês perceberem o que vocês curtem. E pá, foca-te muito em coisas que o o dinheiro não compra, pá. 
 
 O shape, o o dinheiro não compra, a relação, o dinheiro não compra. e uma empresa do caraças. Quer dizer, até para o dinheiro comprar,
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde98
+
+_____________
+
+Tiago Guedes é especialista em engenharia de negócios e fundador da Antiescola, a única escola de gestão 100% voltada para infoprodutores. Ao todo, ele já ajudou a libertar mais de 200 empreendedores da prisão operacional de seus negócios.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Quais são os 3 pilares para escalar com lucro e liberdade no digital.
+
+- Por que negócios digitais NÃO devem ter meta de faturamento.
+
+- Os melhores livros sobre gestão que o Tiago já leu.
+
+- Por que você precisa ser deliberadamente ruim em alguma coisa.
+
+- A reunião que todo empreendedor que quer sair da operação precisa fazer.
+
+E muito, muito mais!
+
+___________
+
+Links do Episódio:
+
+Pauta das Weeklys do Tiago: https://antiescola.com.br/weekly/
+
+Livro “The Goal”: https://www.amazon.com.br/Goal-Process-Ongoing-Improvement/dp/0884271951
+
+Livro “Só Pode Ser Brincadeira, Sr. Feynman!”: https://www.amazon.com.br/Pode-Ser-Brincadeira-Sr-Feynman/dp/8551004840
+
+Livro “Six Easy Pieces”: https://www.amazon.com.br/Six-Easy-Pieces-Essentials-Explained/dp/0465025277
+
+Episódio do Micha Menezes: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Livro “Poor Charlie's Almanack”: https://www.amazon.com.br/Poor-Charlies-Almanack-Charles-Expanded/dp/1578645018
+
+Livro “Descubra Seus Pontos Fortes 2.0”: https://www.amazon.com.br/Descubra-seus-pontos-fortes-2-0/dp/854310775X
+
+Livro “Traction”: https://www.amazon.com.br/Traction-Startup-Achieve-Explosive-Customer/dp/1591848369
+
+Livro “Você É O Que Você Faz”: https://www.amazon.com.br/Voc%C3%AA-que-voc%C3%AA-faz-cultura/dp/6586016479
+
+Livro “Scaling Up”: https://www.amazon.com.br/Scaling-Up-Escalando-seu-Neg%C3%B3cio/dp/8583394830
+
+Livro “O Mito Do Empreendedor”: https://www.amazon.com.br/Mito-do-Empreendedor-Michael-Gerber/dp/8576765594
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Tiago no Instagram: https://www.instagram.com/t.s.guedes/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Como Escalei A Kiwify (Trabalhando Só Quando Tenho Vontade!)
+
+https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+O Ex-Vendedor De Plano De Saúde Que Fez +100MM No Digital
+
+https://www.youtube.com/watch?v=3xpIbFWP04E
+
+O Copywriter Que Fez +200MM Em Vendas
+
+https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Escalando Produtos High Ticket No Perpétuo
+
+https://www.youtube.com/watch?v=ArlNB_5wZGs
+
+Do Absoluto Zero A Multimilionária Aos 24 Anos
+
+https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+Ele É O Primeiro Produtor De Nutra Global Do Brasil E Já Vendeu +200MM
+
+https://www.youtube.com/watch?v=mx70hfeBqRg
+
+Escalando Negócios Com Inteligência Artificial
+
+https://www.youtube.com/watch?v=xGeg1b9-o-k
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:03:23 História do Tiago
+
+00:12:50 Como escalar com lucro e liberdade no digital
+
+00:52:26 Priorização de hipóteses e execução (1)
+
+01:07:52 Anúncio
+
+01:08:35 Priorização de hipóteses e execução (2)
+
+01:18:50 Vantagem competitiva
+
+01:36:27 Estrutura organizacional
+
+01:49:45 Anúncio
+
+01:50:12 Weekly: a principal reunião para tirar o dono da operação
+
+02:16:55 Microgerenciamento x Founder mode
+
+02:38:56 Cultura e liderança
+
+02:55:29 O processo é vivo!
+
+02:57:29 Como aprender mais sobre gestão
+
+03:05:20 Recados finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

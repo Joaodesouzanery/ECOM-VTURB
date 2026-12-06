@@ -947,3 +947,154 @@ Que são grupos de pessoas interessadas em assuntos específicos ou coisas espec
 Tipo uma galáxia. Haha. Sabe? Uma paragem assim. Cluster de de estrelas, certo? 
 
 É, um negócio assim, é, eu lembro-me disso. Sim. Então, qual é a ideia, certo? É, se você
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Desbloqueie Seu Acesso Ao Material Exclusivo Do Alef 👉 https://mkt.vturb.com/16-formatos-criativos-alef-marqs-yt/
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde167
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Alef Marqs é estrategista, copywriter e expert ao lado da Hanah Franklin. Insatisfeito com os resultados dos lançamentos, decidiu apostar em um funil de VSL. Hoje, lucram 7 dígitos por mês trabalhando 5x menos.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como uma única VSL fez ele abandonar os lançamentos e faturar 2,8 milhões de reais em apenas 30 dias.
+- O método EVA que ele usou para aprender Direct Response do zero e acelerar seus resultados.
+- O que é o “loop do hábito” e por que ele pode ser a chave para aumentar a retenção de qualquer VSL.
+- O motivo pelo qual eles criam apenas 10 novos anúncios por mês e ainda lucram 7 dígitos.
+- O hack dos comentários virais que ele usa para encontrar ideias de anúncios vencedores.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Episódio do Lucas Ramos: https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Episódio da Elida Dias: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Livro “Poor Charlie's Almanack”: https://www.amazon.com.br/Poor-Charlies-Almanack-Essential-Charles/dp/1953953239
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Hardcover-Bevelin/dp/157864428
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Livro “Save The Cat”: https://www.amazon.com.br/Save-Cat-Last-Screenwriting-Youll/dp/1932907009
+
+Livro “Story”: https://www.amazon.com.br/Story-subst%C3%A2ncia-estrutura-princ%C3%ADpios-escrita/dp/8560499008
+
+Livro “Storynomics”: https://www.amazon.com.br/Storynomics-Conecte-clientes-atrav%C3%A9s-storytelling/dp/B0CY2WF2YT
+
+Livro “The Robert Collier Letter Book”: https://www.amazon.com.br/Robert-Collier-Letter-Book-English-ebook/dp/B07RJK8Y1S
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Livro “Win Your Case”: https://www.amazon.com.br/Win-Your-Case-Persuade-Prevail-Every/dp/0312360673
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Alef no Instagram: https://www.instagram.com/alefmarqs/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:08:35 Da frustração no lançamento ao primeiro VSL
+
+00:16:34 Método EVA para aprender DR do zero
+
+00:30:56 Super estrutura e crenças do mercado
+
+00:43:23 Preconceito do mercado com direct response
+
+00:45:20 Anúncio
+
+00:46:07 Como usar Primeiros princípios 
+
+01:06:24 A equação do valor do Storytelling
+
+01:46:58 Gradiente lógico e decisão de mercado
+
+02:06:48 Principais estrutura e formatos de criativos
+
+02:16:05 Anúncio
+
+02:19:02 Elementos de criação de uma VSL
+
+02:46:56 Reflexões finais sobre o DR
+
+03:13:25 Encerramento
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

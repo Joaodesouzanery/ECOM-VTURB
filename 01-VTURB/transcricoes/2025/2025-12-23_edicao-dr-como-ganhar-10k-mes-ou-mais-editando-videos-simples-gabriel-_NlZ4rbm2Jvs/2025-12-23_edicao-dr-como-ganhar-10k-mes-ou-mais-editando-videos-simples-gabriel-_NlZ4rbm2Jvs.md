@@ -1107,3 +1107,137 @@ Enfim, está a começar agora editor de anúncios e de VSL. Este DSL vai editar 
 Por isso é que é importante ter dois, um de anúncio de VCL. Outro ponto, o da anúncio não tem de ser necessariamente um editor muito pica avançadão, o computador a voar, não, porque é só lip e áudio basicamente, não é? Assim o editor juniors fica mais no anúncio, o editor pleno VSL que tem um computador melhor em VSL, percebes? Uhum. Porque os dois ficarão a cada na a sua função no que é melhor. 
 
 Assim, se o O Júnior tem um mau computador, esquece, não vai de VL em s dias.
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso A Aula Exclusiva Do Gabriel Aqui 👉https://mkt.vturb.com/aula-gabriel-figueiredo-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde135
+
+--
+
+Gabriel Figueiredo é uma das maiores referências no mercado de edição para direct response. Hoje, comanda o time de edição de uma operação que escala múltiplos 8 dígitos por mês, além de formar novos talentos para o mercado.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Por que editar anúncios é a porta de entrada mais rápida (e lucrativa!) para entrar no digital hoje.
+- A técnica de “camuflagem” que qualquer editor iniciante pode usar para ser contratado imediatamente.
+- Por que pagar salário fixo alto para editores pode destruir uma operação e como evitar isso.
+- O hack da nomenclatura que faz um anúncio vender por até 3 meses seguidos em alta escala.
+- Os segredos de edição para aumentar a retenção das VSLs.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Alex Nosse (#016): https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Episódio do Alex Nosse (#074): https://www.youtube.com/watch?v=Mqrdwh3-8Pg
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Jeoacas: https://www.youtube.com/watch?v=R3JxJVz2qC8
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony Carreiro: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Livro “$100M Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-English-ebook/dp/B099QVG1H8
+
+Episódio do Elton Cipriano (#130): https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Episódio do Elton Cipriano (#044): https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Contrate um aluno da Formação Editor DR: https://studiodr.app/alunos
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Gabriel no Instagram: https://www.instagram.com/gabrielfgredo/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:05:29 A história do Gabriel
+00:16:45 Segredos para ser contratado
+00:25:24 O perfil do editor que ganha muito dinheiro e como iniciar
+00:45:10 O processo para editar criativos
+01:05:47 Anúncio
+01:06:33 Criativos: truques de edição, hooks visuais e variações
+01:51:50 Reduzindo riscos na edição 
+02:01:04 Anúncio
+02:01:50 O processo para editar VSLs
+02:30:46 Como criar e escalar um time de edição
+02:57:06 Formação Editor DR
+03:06:01 Recados finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

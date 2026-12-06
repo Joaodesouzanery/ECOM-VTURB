@@ -985,3 +985,166 @@ Então ele ele é mais difícil nesse nesse aspeto, sabe? Uhum. Eh, não tem gra
 Tu tentares, sabes, tipo, ajudar de alguma forma ali, ele ele é mais fechado. Uhum. E e pá, tu tu nunca pensaste em fazer o teu? Já já pensei, inclusive temos planos para tal. Só que, pá, como eu tenho boas negociações agora, não acredito que isso seria um 8020, uma boa alavanca a ser puxada agora neste momento do negócio, mas definitivamente é uma eh é uma boa alavancagem assim de ser feita, percebe? 
 
 É bom, é muito bom. Eu acho que é cara, sei lá, se se tu isso daí te dá mais 6% do teu volume de negócios bruto se tu és principiante, se tu negociou lá e tal e tu
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso Ao Template de FCA do Gustavo 👉 https://mkt.vturb.com/fca-gustavo-cezar-yt/
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Formulário De Afiliação 👉 https://gexcorp.com.br/forms-vturb/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde132
+
+--
+
+Gustavo Cezar largou a faculdade de Medicina para entrar para o mercado digital. Hoje, está à frente do Grupo Experience, uma das maiores empresas de marketing direto do mundo, com mais de 450 milhões já faturados.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- O funil ridiculamente simples que ele usava para faturar 600K/mês vendendo infoprodutos (e como aplicá-lo hoje).
+- Como funciona o seu processo semanal “FCA” para manter as ofertas sempre vivas e escalando.
+- Por que ele acredita que não vale mais a pena ser produtor hoje.
+- Como funciona a estrutura da sua empresa para manter um faturamento de 35 milhões por mês, com uma boa margem de lucro.
+- Sua estratégia para alcançar uma taxa de 62% de recuperação de reembolso.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Elton Cipriano: https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Episódio do Diogo Ramalho: https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Felipe Fereira: https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio do Arthur PC: https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Episódio do Hugo Nicchio: https://www.youtube.com/watch?v=3XcCDfSIT-I
+
+Episódio do Felipe Gobbi: https://www.youtube.com/watch?v=FZCocJsO1X0
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Anthony Carreiro: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Livro “7 Powers”: https://www.amazon.com.br/7-Powers-Foundations-Business-Strategy/dp/0998116300
+
+Episódio do Thiago Boeira: https://www.youtube.com/watch?v=xWgbTnntGY4
+
+Episódio do Caio Calderaro: https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+Episódio do Paulo Gulluzian: https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Gustavo no Instagram: [](https://www.instagram.com/luanacarolina.s/)https://www.instagram.com/gustavoczar/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:11 História do Gustavo
+
+00:09:00 O funil simples para faturar 600K/mês
+
+00:11:28 Anúncio 
+
+00:12:56 Importância do feedback
+
+00:23:51 Migração de Info para Nutra 
+
+00:45:16 Contratação de copywriters
+
+00:57:01 Diferenciais do Grupo Experience
+
+01:11:40 Processo de FCA
+
+01:46:23 Alcançamos a taxa de 62% de recuperação de reembolso
+
+01:58:11 Como reduzir o reembolso 
+
+02:15:19 Anúncio
+
+02:16:03 Garantindo a eficiência do call center 
+
+02:36:37 Estruturando oferta de Back End
+
+02:55:55 Recados finais
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

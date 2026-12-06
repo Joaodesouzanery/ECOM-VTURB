@@ -993,3 +993,127 @@ Que que o Advantage vai fazer? Ele vai distribuir, ele vai escolher de entre est
 Depois tem que entender isto aqui, ó. Isto aqui é o cerne do como a Andrómeda funciona em conjunto com o Advantage. Isso aqui, ó, precisa, tem dois conceitos, semelhança criativa e diversidade criativa. Similaridade criativa era o que muita gente fazia. Pegava num criativo e só trocava o hook do criativo, início do criativo. 
 
 O
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde172
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Ruy Guimarães está no mercado digital há 23 anos e  ajudou a construir grandes experts como Cátia Damasceno e Leandro Ladeira. Há 6 anos, está entre os 25 maiores infoprodutores do mundo pelo Hotmart Galaxy e já movimentou cerca de R$500 milhões.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele ajudou a criar 2 “Super Experts” capazes de furar a bolha e escalar para múltiplos 9 dígitos.
+- Os segredos do perpétuo de R$2,5 mil que vende há 6 anos.
+- Como eles fizeram a maior Black Friday da Hotmart 3 anos seguidos.
+- Como ele usa o Claude para gerenciar até 80% do trabalho que antes fazia no Gerenciador de Anúncios.
+- Por que variar apenas o hook pode estar limitando o alcance da sua operação.
+- A estratégia que fez o custo por aquisição cair 6x enquanto o volume de pessoas alcançadas aumentou 9x.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Episódio da Elida Dias: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Ruy no Instagram: https://www.instagram.com/ruyguimaraesfilho/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2520s
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:58 Criação de Super Expert 
+
+00:25:31 Diversificação de produtos e aumento do LTV
+
+01:00:54 O playbook para criar um expert do zero
+
+01:11:31 A esteira de produtos do Leandro Ladeira
+
+01:20:48 Anúncio
+
+01:21:41 Como fizemos a maior Black Friday da Hotmart
+
+02:03:32 Escalando uma mentoria para 1200 alunos
+
+02:18:05 Anúncio
+
+02:18:52 Início da IA no processo
+
+02:33:48 Andrômeda x Advantage: principais diferenças
+
+02:45:56 A métrica que mostra se o criativo saturou
+
+03:00:21 Como usar IA para gerenciar o tráfego pago
+
+03:14:53 Fechamento 
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

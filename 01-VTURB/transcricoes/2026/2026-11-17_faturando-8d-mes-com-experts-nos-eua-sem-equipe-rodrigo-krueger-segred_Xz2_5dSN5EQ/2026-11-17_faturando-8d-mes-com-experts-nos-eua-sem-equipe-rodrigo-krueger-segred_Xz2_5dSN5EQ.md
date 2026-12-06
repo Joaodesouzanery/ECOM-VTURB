@@ -1745,3 +1745,149 @@ Muito amor para vocês. Vemo-nos na terça-feira às 17h. Agradeço. Até logo. 
 Se gostou deste episódio, não se esqueça de gostar e subscrever o canal VTurb para receber todos os novos episódios diretamente no seu feed. Isto significa tudo para a nossa equipa. E se se inscrever, prometo que continuarei a trazer os melhores convidados do setor para lhe oferecer conteúdo de altíssima qualidade, combinado? E se procuras mais episódios para maratonar agora mesmo, pá, estou a colocar dois episódios de Scaling Secrets aqui no ecrã para poderes conferir. Por isso, clique ali mesmo, mergulhe de cabeça e desfrute — vale mesmo a pena dedicar o seu tempo. 
 
 Um grande abraço e até à próxima!
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde182
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Rodrigo Krueger começou no mercado digital ainda na adolescência. Foi CMO da operação de Thiago Finch por dois anos e trabalhou ao lado de Iman Gadzhi em lançamentos que movimentaram milhões de dólares. Hoje, aos 24 anos, fatura 8 dígitos por mês com experts nos Estados Unidos.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele escala 10 milhões por mês com experts nos EUA sem equipe de marketing, usando apenas IA.
+- O funil que 80% do mercado americano utiliza e que poucos brasileiros conhecem (e que pode dobrar seu faturamento!).
+- Como ele consegue uma taxa de playrate de 98% nas suas VSLs.
+- O que realmente faz o Meta entregar seu anúncio para o público certo hoje.
+- O tipo de anúncio que bate até 70% de hook rate.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Nicholas Fonseca: https://www.youtube.com/watch?v=6I1kik8UuXc
+
+Livro “Elon Musk”: https://www.amazon.com.br/Elon-Musk-Walter-Isaacson/dp/6555606452
+
+Livro “Benjamin Franklin: Uma Vida Americana”: https://www.amazon.com.br/Benjamin-Franklin-Walter-Isaacson/dp/8535926429
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “The Anthology of Balaji”: https://www.amazon.com.br/Anthology-Balaji-Technology-Building-Future/dp/1544542917
+
+Livro “The Book Of Elon”: https://www.amazon.com.br/Book-Elon-Guide-Purpose-Success/dp/154455074X
+
+Livro “$100M Offer”: https://www.amazon.com.br/100M-Offers-People-Stupid-English-ebook/dp/B099QVG1H8
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “Buy Back Your Time”: https://www.amazon.com.br/Buy-Back-Your-Time-Unstuck/dp/059342297X
+
+Episódio Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Tiago Filemon (#161): https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Livro “Sonho Grande”: https://www.amazon.com.br/Sonho-grande-Cristiane-Correa/dp/8575429108
+
+Episódio da Elida Dias: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Livro “A Arquitetura da Persuasão”: https://www.amazon.com.br/Architecture-Persuasion-Well-Constructed-Letters-English-ebook/dp/B0085MCL1Q
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Paulo Sanches: https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Diogo Ramalho: https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Episódio do Filipe Santana: https://www.youtube.com/watch?v=566ufym8SmY
+
+Episódio do Lucas Nóbrega (#077): https://www.youtube.com/watch?v=J3HKvFrOnAw
+
+Episódio do Gustavo Lopes: https://www.youtube.com/watch?v=Pet_ODNts04
+
+Episódio do “Dotcom Secrets”: https://www.amazon.com.br/dp/1630474770?lv=shuf&channelId=425&plpRedirect=mhFallback
+
+Episódio do Jason Fladlien: https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Rodrigo no Instagram: https://www.instagram.com/rodrigokrueger_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Ele Já Fez +100MM Vendendo Nutra (Usando IA)
+
+https://www.youtube.com/watch?v=d-3ALDPJeIQ
+
+De R$0 A R$100 Milhões Com IA Em Apenas 17 Meses
+
+https://www.youtube.com/watch?v=1jLkq8Xw-g4
+
+A Fórmula Dos Criativos Que Vendem Milhões
+
+https://www.youtube.com/watch?v=2FMHhCHrOig
+
+Lucrando 4MM/Mês Com Infoprodutos (Apenas 1 Expert)
+
+https://www.youtube.com/watch?v=dRvvQv8-g7g
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:09:50 Trajetória até o EUA
+
+00:39:39 Como foi trabalhar com Iman Gadzhi e Thiago Finch
+
+00:43:47 Como ele escala 10 milhões/mês com experts nos EUA
+
+00:54:05 O funil que 80% do mercado americano utiliza 
+
+01:11:59 Anúncio
+
+01:12:30 Framework para adaptar o Call Funnel americano pro Brasil
+
+02:29:05 Contratando um time de vendas do zero
+
+02:35:16 Anúncio
+
+02:37:02 Hack de VSL com IA
+
+03:16:25 Como escrever e gravar a VSL com IA sem perder a voz do expert
+
+03:40:52 Anúncio
+
+03:41:47 A rotina semanal pra criar anúncios que escalam
+
+04:56:32 Como usar o Growth Engines pra saber onde focar todo dia
+
+05:17:33 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

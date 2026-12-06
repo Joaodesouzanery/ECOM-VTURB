@@ -37,3 +37,136 @@ entrou no clube mano dos gajos que fazem 1 milhão por dia tá E assim ó deve t
 000 E depois fico direito a cia e não roda nem modela beleza só que no final não quis e assinar o contrato com isto porque tipo ah modelar um bocado vago né então pá não vou poder nem rodar no nicho percebe então basicamente ele no final não quis, não é eh tipo a não poder correr no nicho Que el queria rodar também E depois no final não paguei esses 8.000 a cópia ficou para mim ele podia rodar também e ficou por isso mesmo sim meio que mete uma parada que poderia ter sido facilmente resolvida se tivesse contrato no início percebes mas hoje em dia então tu fazes contrato com toda a gente toda a gente inclusive hoje em dia até prefiro E como que fizeste este contrato este modelo tu falou com o advogado como é que foi sim basicamente para seru advogado colocar as cláusulas lá que nós queremos entendeu eh e principalmente quando por exemplo é um gajo interno a gente normalmente pede exclusividade porque eu acredito que seja melhor que o gajo foque só na minha empresa e não queria fazer diversas filas porque é difícil alguém conseguir gerir muitos freers, certo então T é que a maioria dos freers que as pessoas vêm não têm não têm capacidade de gerir muita coisa mesmo temp tempo e mesmo assim eles querem apanhar então a gente acaba preferindo sempre trazer pessoas para trabalhar internamente do que externo ah M tu falá Pô vou testar este gajo aqui se ele for bom vou querer contratar diferente Beleza mas por exemplo ah Querer pagar Sei lá ah r000 30 40 50.000 para um gajo fazer uma cop é uma coisa que pô muita gente meio que né fazia antigamente Mas é uma coisa que hoje em dia já não não acredito que seja melhor fazer porque acredito muito que você a treinar na sua equipa você consegue ter um resultado muito mais expressivo por mais que inicialmente os os seus Cops os seus editores e tudo o mais não tenham eh muito con ento pá se lhes der as ferramentas você dá os conteúdos tipo assim ah compra o curso do fil emão e taca na mão deles e os gajos forem dedicados eles vão conseguir aprender inclusive já aconteceu com alguns casos na minha empresa entendeu Até comigo também pá eu não sabia muito de copia fui aprendendo fui evoluindo acertámos algumas boas copias percebes então por isso acaba por ser melhor tu tipo diluir esse dinheiro investindo em conhecimento de mais pessoas para mais pessoas poderem desar mais copies do que quiser pagar um valor muito elevado por uma cop Só que talvez nem vá resultar e talvez vai demorar um tempo para que testar esta e testar a próxima, certo E por lá vai perceber então por isso ho em dia a gente não não trabalha mais com este modelo já ah querer contratar freelancer eh de cop de edição e tudo mais a gente quer sempre é alguém exclusivo ah mesmo que né seja Pô vou testar este gajo aqui talvez depois contratar se ele for simpático n no trabalho dele percebi mas também se for não vai ser a esse nível de que eu pagar Sei lá r$ 50.000 numa cópia Percebes mano e qu Quais são as cláusulas que tu achas que são importantes adicionar num contrato cara é basicamente definir bem de quem é aquilo normalmente a empresa que está contratar serviço é meio que a dona, não é depois se o gajo não quiser mais prestar o serviço tipo o projeto é teu, não é basicamente ente Além disso O gajo definir pá Como é que vai ser pago, né tipo por exemplo pá se é comissão cara como que funciona esta Comissão vai ser sobre o lucro vai ser sobre o volume de negócios Ah o que que vai est a contar no lucro O que que está a descontar imposto produto não sei o quê e tal quanto mais explicar esse tipo de coisas e ficar menos tretas vai ter à frente porque os dois estão a concordar com algo específico percebes ah agora Sep se for alguém interno na sua empresa cara vai cobrar exclusividade Ah como é que vai ser pagamento que dia vai ser entendeu ou seja eh tu pensares em possíveis problemas que vão ter, não é É para de resolver isso antes percebeu quanto mais você deixar isso claro imos problemas vai ter porque afinal há pessoas que vai querer tipo assim abusar de alguma falha do contrato que fa entendeu exemplo Ah definiste para o gajo que exemplo vai ter 15 dias deido prévio E depois pá o gajo às vezes tá enrolando ali não tá a trabalhar e pô ele vai querer receber esses 15 dias ali mesmo tu trabalhares nada percebeste então outro caso que pode acontecer então você tem que se pensar para Balancear para os dois lados de forma a que não se incom acontece mesmo já me aconteceu este nego do aviso prvio aí então mano deixa eu fazer-te uma pergunta tá sobre é tipo eu percebi mais ou menos tá que à medida que vai tendo a procura para alimentar as tuas ofertas tu vais alimentando esta tua equipa tá com ess estes três pilares que são os copywriters editores e gestores de tráfego ali o que eu queria perceber é o seguinte numa escala de 1 milhão por dia como que é o dia a dia disto mano o tipo é muito criativo a correr é gestor de tráfego otimizando o dia inteiro o que que é uma operação Tá o que que é o dia a dia de uma operação de 1 milhão de por dia cara são muitas campanhas por isso tipo assim não quer dizer que vais ter feito sei lá 100 criativos num dia mas ao longo de vários dias vai ter encontrou alguns bons criativos que vai est a deixá-los rodar ali às vezes testar com mais orçamento, não é e tudo o resto então no nosso caso por exemplo um gestor de tráfic fazer trabalho no Facebook temos mais dois que tipo um acaba por ser assistente e o outro está a cuidar mais de eh tentar acertar o YouTube lá na nossa empresa entendeu então basicamente um gestor de tráfego, certo otimizando a campanha ao longo do dia, não é que nem eu falei fazendo várias otimizações diárias principalmente que está a lidar com muito dinheiro, certo para você vender 1 milhão estás a investir Tipo R 500.000 Portanto, você é você otimizar e isso ao longo do dia várias vezes, não é matando o que está mal melhorando tipo aumentando Sao do que é bom percebes tu usas o Framework de Pedro do Pedro Andrade para de tráfego não comprendo o conteúdo do mesmo não sei exatamente como é que é mas tipo basicamente o meu gestor já está bem experiente né É deve ser isso mano tem aqui um podcast tá pessoal do Pedro Andrade quem quiser dar uma vista de olhos mas ele diz bem isso aí pá eu acho que foi ele que criou esta parada de otimizar durante o dia e tal acho acho que não porque a primeira pessoa que euvi falar disto Ach foi o André Viana, não é Na altura e mas há tempo há tempo que a gente ouve disso, não é E e aí Opa e aí basicamente pá o este gestor ele vai est a analisar as campanhas doite o dia e vai fazendo as otimizações conforme for necessário depois tem aquela otimização di área a escala ade né que nem o pessoal chama e por aí fora então o trabalho de gestor é basicamente este ele subiu as campanhas do dia anterior vai otimizar ao longo do dia, não é, então para chegar a esse orçamento que nós quer tipo ah investe R 500.
 
 000 no dia por exemplo e agora do que de cop o o trabalho que foi feito feito antes é o gajo ter feito a oferta, não é que deu bom ou as ofertas, não é as pessoas terem feito as ofertas eles terem feito os criativos também, não é que pá as vezes fizeram 100 para ter sei lá 10 que estão bem interessantes que aí estão a fazer na escala e esses 10 vão ser sei lá 200 300 campanhas percebeu porque vai est duplicado ali várias vezes vai ter umas campanas muito boas outras muito mau testando em talvez cinco contas diferentes, né portanto basicamente este o trabalho e o editor de vídeo ele vai ter editado anos criativos e ss perceberam E depois vamos aumentando a equipa de acordo com uma necessidade ali tipo por exemplo tu tem os Cops estão a fazer muitos criativos ou muitos vcls e está lá no na a sua fila de tarefas não anda é senal que precisa de mais editores por exemplo ou então pá os editores estão dando conta de editar tudo o que os Cops mandam com qualidade a talvez seja uma oportunidade para você contar mais cop Percebeu agora de tráfego você identifica limites quando por exemplo pô um gajo sozinho não tá a dar conta de fazer suo sozinho tipo estás com tantas ofertas tantas campanhas para mexer que o gajo está a ficar maluco e não consegue gerir por vezes um assistente certo para ajudar al com sub campanha ou ou a ajudar com contingência de certa forma eh tu a identificar que pode contactar mais pessoas para aumentar equipa entendeu então por exemplo a quantidade de pessoas de tráfegos não é tão grande assim numa empresa, não é queem Eu disse uma pessoa meio que cuida Praticamente tudo ali é agora de editores e copies acaba por ser uma paragem que que tem que ter mais editor mais editores do que cop na empresa Porque pá o cop vai produzir vercel criativo e tal e depois precisa at malta que vai est a fazer criativo todo dia vai ter o rapaz que vai estar a estar oferta e por aí fora Entendeu Uhum saque mano tenho mais duas perguntas para te fazer tá é que enfim falaste um pouco sobre como que a operação aí tá 1 milhão dia é difícil chegar a esse patamar Eu Conheço poucas pessoas no Brasil menos de 10 tá para ser sincero e e Mano tu tá a fazer uma grana fodida aí tá pô se tu fatura 1 milhão de dia sei lá tipo se se tu tiveres 10 é temos que pensar sempre Pô a gente vai conseguir manter esta escala tal mas mano no mínimo no mínimo aí tu vai lucrar mais de 1 Milhão no mês está no mínimo Se tudo correr mal porque tipo o nível de cala muito elevado sim e E tipo E E depois vieste com esta camisa aqui tá do Fusion Matrix porque é que tu tás a fazer esta paragem também tá Aliás o que é que é isso daí que que explica ao pessoal o que que é brevemente aí basicamente é uma plataforma de traqueamento, não é tipo assim que basicamente vai trazer os dados tanto das plataformas de venda que vai ser por exemplo ah cart pand Story e tudo o resto com o Facebook ou o YouTube que estiver a correr ali depois vai unificar os dados para que o gestor de tráfego tenha uma vida mais fácil um track é basicamente Em vez dele ter que pô abrir as campanhas do Facebook analisar lá que muitas vezes também as métricas vão estar incorretas a a nossa plataforma, não é, vai unificar os dados vai trazer por exemplo Roy real ali, não é já com curso de produto já com tudo o que tipo a rebola tudo mais acontecer ou custos adicionais que lhe configurar ali para que ele consiga otimizar mais fácil entendeu então tanto automações que vamos configurar tanto informações adicionais que às vezes pô não vai est no Facebook exemplo lá se puxarmos um api do do vtube a gente consegue trazer métricas da nossa campanha de sei lá retenção do VCL por exemplo percebe então a gente vai acrescentando ali elementos para no final melhorar a nossa análise e facilitar a vida do GES de tráfego porque imagina o gajo tem que gerir 200 300 campanhas do dia é muita campanha é muita coisa depois a gente organizar até separar por produtos ali mais fácil, não é para que ele consiga ver qual é o lucro daquela oferta, não é E depois no fim o objetivo é esse facilitar vida de gestor porque é muita campanha no final Então se tá facilitando ali meio que ele está a ganhar tempo para sei lá às vezes dá atenção a outra coisa, não é E por aí fora mas e e cara qual qual que é a tua lógica tá Porquê que decidiste fazer isso aqui acrescentar isso à tua vida em vez de tu fazeres mais da tua operação de Nutra na gringa ti porque tu já lucr um monte na altura comecei nem nem pensava neste rolê de m na gringa que a gente começou isso Ah então Esso é um projeto mais longo prazo sim porque nós começou no final do ano passado porque na altura nem tinha qualquer plataforma tipo assim não conhecia muito do R track não tinha TF ainda só tinha uma plataforma aqui no no no Brasil que aí paa não era muito boa e o gajo também o pessoal né meio que plava geral né então não dava para confiar, não é E então meio que tipo não tinha uma outra alternativa no momento e começámos a desenvolver ali, não é só que pô o desenvolvimento acabou acabou por não ser tão rápido quanto esperado, certo porque Pô vai querendo adicionar aluma coisa e tal e E depois P às vezes não dá tanta atão projeto então no final eu não desenvolvi mas tipo assim contratei um Dev para desenvolver ele tá acando do projeto Então hoje em dia pá já está avançou bastante Há coisa que a gente ainda quer melhorar, não é tanto para nós poder utilizar tanto para libertar para outras pessoas antes, não é Eh mas resumo Isto é meio que tem uma pessoa trabalhando ali diariamente, não é melhorando o projeto e porque é que está querer não dar um trabalho, não é Porque é tanta coisa envolvida só para Sei lá só para resolver api do Facebook o nosso um trampa do caramba tip muitas horas muito tempo nisso percebes aí pá otimizar as campanhas ali Nossa muito muito tempo envolvido desse desenvolvedor, não é então bem que não é algo que esteja a tomar muito o meu tempo, não é É mas não tem um investimento ali que a está a fazer, não é porque no final o objetivo era ajudar a gente a otimizar das coisas da forma que a gente quer e depois pá se se alguma momento chegar F é fixe para a gente usar e mas alguém quiser usar vamos libertar percebe mas um intuito mas é algo tipo era interno pelo menos, não é de início entendi Saquei Pô eu pensei que tu tinha feito isso depois pensei que tu estava Seguindo os meus passos tá ligado que tipo tinhas ganho uma grana com oferta e falou agora vou montar um software de não acho que era mais P dor interna porque na altura como mas o v2v também então então é mais ou menos esta linha, não é porque tipo assim na época o tínhamos essa D, não é pode otimizar várias campanhas de era difíci várias contas diferentes e tal então nós queria meio que algo para unificar isto porque sei lá a única ferramenta que tinha disponível não era boa o suficiente, não é além de não confiar no no dono, né PL geral Eh aí meio que pá surgiu a ideia e pá vamos fazer parecia ser fácil mas na verdade não era tão fácil assim, não é E depois foi foi levando, não é a mesma coisa do B Mas tu mas então não há como as pessoas acederem tem atualmente se quiser pesquisar aí no Google lá o fus mrics tem lá uma página de combr é Fusion trass mc.com aí se quiser lá até tem uma parte para você escrever para que seja avisado quando nós libertarmos, né para você poder testar e mas por enquanto só a gente está a usar internamente, né porque a gente está a ajustar ali algumas coisas para ficar realmente uma ferramenta muito top e não é idealmente ter várias funcionalidades que outras ferramentas não tem que seja o objetivo, não é facilitar primeiro a nossa vida, não é que nós estamos escalando muito S muitas campanhas é para depois pensar em ajudar as outras pessoas né mano essa é uma grande forma de criar software Na minha opinião que é tipo tu resolveste o teu problema interno porque se tu tens um problema em teoria, não é outras pessoas vão ter esse mesmo problema e daí hipóteses são que tu vais poder só e criar uma paragem para ti que depois vais escalar para o mercado ali tipo assim ah pode pensar Ah mas se as Fer do mercado agora não resolve o problema pá todas sem problema exemplo Epá já usamos o r track e pá já teve momento que pá teve um erro de configuração ali por ser uma ferramenta mais complexa que nos fez ficar a perder penso que de R R 7.000 que a gente testou em tráfego que não sai em Venda tipo assim ah marcar marcavas não sei o qu mas não vendia E depois mais tarde de gastar R 7.000 Fomos ver que pá tinha um erro de configuração tá ligado porque uma ferramenta mais complexo e a a nossa ideia é tornar algo simples, certo fácil para um utilizador Lego poder otimizar as coisas ali percebes pá é muito diferente o hat track da da utmf sim é o htag extremamente mais complicado de configurar mas mas o resultado é o mesmo o que muda só é porque o hashtag é mais complexo então ele ele é um produto pior então se ele entag a mesma coisa Não mas ele tem coisas a mais por exemplo a questão do track, certo então ele meio que melhora a marcação, não é do Facebook e tudo mais e do YouTube né coisa que o tfy também não tem E aí que nós estamos a colocar a Nossa plataforma tfy não tem YouTube não só que depois qual é o o rolo tipo assim pro O Facebook traqueamento talvez não faça tipo tanta diferença porque é diferente do YouTube, não é que o YouTube cara marcar bem as conversões faz muita diferença tipo assim precisa que as conversões sejam aí marcadas para si chegar a uma inteligência da conta no Facebook pá se marcar sei lá 50% às vezes não fará assim tanta diferença a pessoal já testou também com e 100 alguma coisa para traquear e no final não vi uma diferença tipo gritante, não é no Facebook tanto é que há muita gente que escala para caramba que não usa o track usa só sei lá o tfy ou ou nada, não é E portanto não há ali algo para melhorar o track né tipo a marcação das vendas mas mesmo assim consegue escalar muito percebeste sok mano Não beleza e mano o que é que achaste do podcast achei muito fixe achasse interessante sim acho que deu para revelar muito ouro aí né pô tu gostasses de jogar FIFA comigo emocionante Né tava tava ansioso por esse momento mas também nervoso ainda agora está na H da final, não é É então exatamente pessoal ó ganhei uma tá o O Artur ganhou uma também daí vamos jogar uma agora que para decidir quem que vai ser o campeão da Taça Floripa quem que vai levar este título para casa eu a jogar em casa el que eu Visit probabilidades são que eu vou perder, tá porque nunca joguei isto aqui na verdade ele deu-me este videojogo agora tá é Coloca esta câmara aqui ó olha só pessoal videojogo aqui ó acabei de receber pode voltar paraesse aqui agora e enfim da a gente vai ver lá mas mano queria te agradecer tá por tu teres enfim dá o teu tempo aqui vi aqui e tal agradecer mano por essa PS5 que nem sei quanto é que custou mano mas agradeço-te obrigado foi porra tipo nem tenho palavras para dizer tá ligado Tipo nunca imaginei que eu ia chegar E depois dá-me um um play tá ligado E daí ganhei um um play eh mano deixa uma dica final para o pessoal depois conta alguma coisa sei lá uma mensagem para a malta aí fala aí show bom na minha visão aí malta para quem tá querendo iniciar-se no mercado começar a escalar no Jack response ou melhorar os resultados basicamente para quem está meio que sozinho ou a iniciar o 8020 vai ser cop vais fazer bons criativos boas vcls pá tem muito conteúdo sobre isso não é a gente nem escou tanto como tipo o nosso ah inclusive o nosso processo de criativos aí é outro ponto para falar não é Eh então por exemplo pá tu ser bom em criativos em VCL é uma coisa que vai fazer muita diferença na sua escala porque, sabes, estás meio que sozinho ali e tudo o resto agora se o seu objetivo é crescer e tal quer escalar por exemplo por muito mais é aí a questão que vai importar mais é tipo a equipa, não é você ter boas pessoas ali consigo e lidar com contratações é aborrecido para caralho é complicado encontrar pessoas boas é muito difícil mas pá quando se acha costuma valer a pena, não é tipo bons editores bons Cops monte de tráfego tudo isto colabora com que a sua opação funcionar bem se não tiver essas pessoas e começa a sei lá contratar deit boca cop minha boca gestor de tráfico a minha boca mano como que esperas que vai vender sei lá 1 Milhão no dia com uma equipa fraca tipo assim difícil percebeu ou ou vai fazer isso muito bem e vai formar alguma pessoa para fazer isso ou vai tentar encontrar alguém que tipo já esteja no nível bom ali para a tua empresa tá ou ela vai sei lá ao longo do tempo evoluindo então por isto que hoje em dia acabamos por preocupando-se bastante em encontrar pessoas boas ou com potencial para as treinar, certo Para que elas consigam chegar entrar no nível ali da equipa, não é Afinal pô se a gente tem alguns editores já sabem fazer direitinho para ensinar PR outra pessoa mais fácil cop mesma coisa auxilia não é o processo ali e evitar erros Então pá resume isto para você tá começando recomendo focar bastante na cópia, certo estudar queem falei analisar cópias do mercado, não é e tudo mais para poder fazer a sua e cara no momento em que começa a perceber que estás a crescer Precisando de mais gente aí é muito válido que se preocupe com quem está a contactar e que nem eu falei é difícil hoje em dia a malta é toda cansada não está para trabalhar quer ganhar dinheiro sem trabalhar, não é como alguns comentam aí mas é uma parte extremamente importante do processo mano real é faz S sentido tipo acho que daria para resumir, não é primeiro descobre o que funciona e daí tu deste aqui as dicas aqui tipo ah como iterar como combinar as peças depois de descobrir o que funciona faz mais disso e para fazer mais vai precisar de equipa faz o contrato lá se contratar a freila uhum contrata pessoas éticas aí que queram trabalhar Acho que é isso mano mas mano muito obrigado tá pessoal se tu gostou do podcast que que tu vais fazer tu vais apanhar tu vais comentar aqui em baixo é falar assim Ah gostei e tal e tu também tás vai seguir o Artur lá no no Instagram dele pá eh tu falaste tu falaste no inicio do podcast tá bem no comecinho que fazias mentoria tu não estavas a fazer, né outro a fazer estou fazendo mas depois quem tiver interesse lá pode chamar, não é mas o preço é um pouquinho mais elevado porque querendo ou não, não é a agenda está mais apertada, certo portanto para quem principalmente já tem alguma coisa a correr já teve algum resultado resultado no mercado para nós ajudá-lo a escalar ainda mais vai ser muito fácil, não é tipo assim p é o cliente ideal de certa forma mas é o nosso foco, não é Afinal Tipo que nem o João comentou a gente chegou já vender 1 Milhão no dia R 300.000 de lucro no dia, não é então ou seja não é uma paragem que o nosso tipo seja talvez não seja tão inteligente perder tempo com isso, não é mas no final para quem estás a precisar de alguma ajuda assim pô de para encaixar na agenda ali nós vai fazer o esforço mas no final o nosso foco mesmo é o tráfego direto, não é então escalar mais na Grin resumão é que é mano eu acho que vocês são muito bonzinhos tá de fazer isso aí eu tanto que eu não faria mas é porque aquele negócio pá tipo Tu compraste a minha mentoria, não é É verdade ajudou Epá e eu já não faço mais porra nenhuma disto aí então eu sou a prova lá o que é que sobra os guru lá pô os gajos que vão ensinar
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+___________
+
+Arthur Pimentel Cordeiro tem apenas 22 anos e já faturou múltiplos 8 dígitos com marketing direto. Hoje, vende nutracêuticos nos EUA e chegou a faturar mais de 1 milhão em 1 único dia.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- O passo a passo completo que ele seguiu para escalar 7 dígitos em um único dia.
+
+- Como ele usa IAs para criar vídeos de vendas para o mercado americano.
+
+- A técnica do “perfil avatarizado” para espionar a concorrência.
+
+- Qual o tipo de lead mais funciona hoje em VSLs.
+
+- O teste no bloco de oferta que aumentou em 30% o ticket médio dele.
+
+E muito, muito mais!
+
+________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde83
+
+_________
+
+Links do Episódio:
+
+Episódio do Elton Cipriano: https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Episódio do Tiago Filemon (#1): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#2): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Site do Fusion Metrics: https://www.fusion-metrics.com/
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Arthur no Instagram: https://www.instagram.com/arthurpc_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Trackeou +100MM De Dólares Em Apenas 1 Ano
+
+https://www.youtube.com/watch?v=0sB3ia6LIVM
+
+Dobrando A Conversão De Um Vídeo De Vendas Na Prática
+
+https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Ele Já Fez Múltiplos 7D Como Afiliado Nos EUA
+
+https://www.youtube.com/watch?v=xWgbTnntGY4
+
+Ele Já Fez +100MM Com Infoprodutos e Nutracêuticos
+
+https://www.youtube.com/watch?v=566ufym8SmY
+
+Segredos Para Fazer Milhões Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=5iruAaYg6j0
+
+Criando VSLs Que Vendem 100K/Dia Na Prática
+
+https://www.youtube.com/watch?v=J3HKvFrOnAw
+
+Ele Já Faturou 100 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=3f1LgV4LgAY
+
+__________
+
+Guia do Episódio
+00:00:00 Introdução
+00:03:46 Como é faturar 7D num dia? 
+00:05:06 Trajetória do Arthur
+00:09:55 Recado do João 
+00:11:04 14k aos 19 anos como programador 
+00:15:44 Dedicação: o 80/20 
+00:21:26 Jornada no Youtube
+00:25:00 10k/mês com marketing direto
+00:30:09 Dica de Facebook Ads
+00:31:24 Recado do João 
+00:34:15 Evite esses erros 
+00:38:42 Oferta de 3MM
+00:41:37 O que é MVP?
+00:46:08 O que é superprodução? 
+00:52:29 Ator(es)? IA? Cenário(s)? 
+01:00:24 Criativos 
+01:04:34 Processo de copy 
+01:11:45 Framework do Stefan Georgi 
+01:14:22 O melhor curso de Copy (dica) 
+01:18:22 Espionagem: perfil avatarizado
+01:21:28 Framework na prática
+01:24:57 Montando o quebra-cabeças do VSL
+01:34:49 Mecanismo + prova demonstrativa 
+01:39:16 Personagens e história
+01:45:42 Os 6 tipos de leads 
+01:51:36 O que fazer depois da lead?
+01:56:57 Dica sobre oferta 
+02:00:50 O processo de milhões
+02:08:24 A principal contratação 
+02:23:35 Cláusulas para contrato
+02:28:49 Fusion Metrics 
+02:35:30 Dica do Arthur 
+02:37:51 Mentoria com o Arthur
+02:40:22 Placar do FIFA
+02:40:35 Recados finais 
+__________
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

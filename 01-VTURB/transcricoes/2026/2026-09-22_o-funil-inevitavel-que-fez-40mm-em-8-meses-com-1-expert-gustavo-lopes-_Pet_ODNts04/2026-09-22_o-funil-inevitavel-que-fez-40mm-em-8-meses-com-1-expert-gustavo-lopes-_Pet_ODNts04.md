@@ -1047,3 +1047,147 @@ Você precisa se inscrever! Dê um like e, no mínimo, compartilhe este episódi
 Mas, cara, muito obrigado pelo seu tempo. Um grande abraço a todos que estão assistindo em casa. Te vejo na próxima terça-feira às 17h, e se cuide! Olá pessoal, muito obrigado por assistirem a mais um episódio de Scaling Secrets! Se você gostou desta conversa, não se esqueça de curtir este vídeo e se inscrever no canal VTurb para receber todos os novos episódios diretamente no seu feed. 
 
 Isso significa tudo para nós, e se você se inscrever, prometo continuar trazendo as mentes mais brilhantes do setor para oferecer conteúdo de altíssima qualidade para vocês, combinado? E se você está procurando por mais episódios de alto nível para maratonar agora mesmo, estou deixando dois episódios recomendados de Scaling Secrets aqui na tela. Então clique em um desses vídeos e confira — eles valem muito a pena. Com muito carinho, e até à próxima.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde174
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+Lista de Espera do Evento “A Estrutura”: https://lp.plugu.com.br/vturb-gustavo 
+
+–
+
+Gustavo Lopes construiu sua operação de infoprodutos com lançamentos, mas chegou a ficar 3 meses no vermelho. A virada veio quando passou a usar VSL na aquisição de clientes e encontrou uma nova forma de escalar sua operação. Hoje, lucra 7 dígitos por mês combinando diferentes funis no seu negócio.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- A estrutura que o fez faturar R$40MM em 8 meses com apenas 1 expert.
+- Por que VSL é o melhor funil de aquisição que existe.
+- O criativo que aumentou em 5x o faturamento dele.
+- A teoria do Tigrinho e do Monjauro para criar ofertas irresistíveis.
+- A estrutura de ascensão que transforma compradores do front-end em clientes de alto ticket.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Livro “The Book Of Elon”: https://www.amazon.com.br/Book-Elon-Guide-Purpose-Success/dp/154455074X
+
+Livro “O Almanaque De Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Episódio do Fernando Brasão: https://www.youtube.com/watch?v=C9Q1_B9RdcA
+
+Episódio do Cadu Neiva: https://www.youtube.com/watch?v=QsKik-GvTlM
+
+Livro “$100M Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-English-ebook/dp/B099QVG1H8
+
+Episódio do Alef: https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Livro “Overdeliver”: https://www.amazon.com.br/Overdeliver-Business-Lifetime-Response-Marketing-ebook/dp/B07FLZH6S1
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-Schwartz-original-portugu%C3%AAs/dp/6585564456
+
+Episódio do Brian Kurtz: https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Livro “One To Many”: https://www.amazon.com.br/One-Many-Secret-Webinar-Success/dp/1544500629
+
+Episódio do Jason Fladlien: https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+Episódio do Braz: https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Gustavo no Instagram: https://www.instagram.com/gustavolopes.os/ 
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2520s
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:06:06 Entendendo a estrutura de Funis
+
+00:12:00 Como nasceu o evento A Estrutura
+
+00:18:28 Por que o mercado de lançamento demorou pra migrar pro DR
+
+00:25:12 Matemática do funil: como usar?
+
+00:51:05 O criativo que aumentou em 5x o faturamento
+
+01:00:18 Anúncio
+
+01:01:06 Upsell, equação de valor e a oferta irresistível
+
+01:53:29 Anúncio
+
+01:54:04  Como manter o resultado sem cair
+
+02:21:11 A engrenagem completa dos múltiplos funis
+
+02:43:38 Anúncio
+
+02:44:40 Como usar o DR para turbinar um lançamento
+
+03:21:00 RFM e o comercial como lubrificação da estrutura
+
+03:48:03 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

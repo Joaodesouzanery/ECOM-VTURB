@@ -901,3 +901,124 @@ Existem pessoas que estão mais orientadas para o estímulo visual que elas vêm
 Então, trouxe ali meio que uma prova lógica. É, depois chega e vai trazer uma prova visual. É até, tipo, essa prova visual pode ser algo que a pessoa, tipo, é basicamente uma demonstração. Então, pode ser de facto uma demonstração onde vai demonstrar aquela proteína agino ou então uma demonstração onde vais dar meio que uma uma ilustração ali na prática igual da garrafa. Ou então pode ser aquela paragem de prova testável. 
 
 Loucura, mano. Eu fiz tudo aquilo ali, mas eu nem fazia ideia, tá ligado? Que que destas paragens assim, mas que interessante, não é, mano? Eh, na na prática, tipo assim, eh, tipo, a
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde100
+
+--
+
+Derick Carneiro, Diogo Gomes e Samuel Melo são 3 dos melhores copywriters da atualidade. Somados, eles já fizeram mais de 1 bilhão em vendas com os seus VSLs.
+
+E neste episódio do Segredos da Escala, eles abriram o jogo e falaram sobre:
+
+- Por que o mecanismo único não é a parte mais importante de um VSL.
+- Como usar a técnica da “Pergunta Paradoxal” e do “Nome Chiclete” para criar VSLs que vendem 9 dígitos.
+- A estratégia do “fechamento médico” para criar uma oferta extremamente poderosa.
+- O simples ajuste que fez um VSL sair de 3MM em vendas para mais de 300MM!
+- Qual é a nova onda do mercado digital e como surfar ela antes que seja tarde demais.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Checklist de pesquisa do Bencivenga: https://docs.google.com/document/d/1xOmSYT07BjzZdqwlAHOatHMbGCq9Gg86AKQgeW_Aj7U/edit?usp=sharing
+
+Documento sobre Tese de Marketing do Derick: https://docs.google.com/document/d/12SfwY2Wrkh_xeLo_oyFI-fy89ZDkxOql19JvJ4MYLCs/edit?usp=sharing
+
+Documento dissecando a copy do Lipozem: https://docs.google.com/document/d/126QDDqsWLHpF4WKFolspSk9b1JoD6EoJe1EGU8ZZ4jo/edit?usp=sharing
+
+Livro “Adams Óbvio”: https://www.amazon.com.br/Adams-%C3%93bvio-sucesso-incomum-profissional-ebook/dp/B00U81L2RQ
+
+Episódio do Felipe Ferreira: https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio do Elton Cipriano: https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Livro “Principios”: https://www.amazon.com.br/Princ%C3%ADpios-Ray-Dalio/dp/8551003429
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Derick no Instagram: https://www.instagram.com/derickcarneiroo/
+
+Siga o perfil do Diogo no Instagram: https://www.instagram.com/diogogomessp/
+
+Siga o perfil do Samuel no Instagram: https://www.instagram.com/samuelmelosl/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+O Afiliado Que Ficou MILIONÁRIO Com Google Ads (Veja Como Ele Fez!)
+
+https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+3 Pilares Para Escalar Com Lucro E Liberdade No Digital
+
+https://www.youtube.com/watch?v=tvUEn2XTuuo
+
+Como Escalei A Kiwify (Trabalhando Só Quando Tenho Vontade!)
+
+https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+O Ex-Vendedor De Plano De Saúde Que Fez +100MM No Digital
+
+https://www.youtube.com/watch?v=3xpIbFWP04E
+
+O Copywriter Que Fez +200MM Em Vendas
+
+https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Escalando Produtos High Ticket No Perpétuo
+
+https://www.youtube.com/watch?v=ArlNB_5wZGs
+
+Do Absoluto Zero A Multimilionária Aos 24 Anos
+
+https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:36 Os princípios de uma boa copy
+
+00:31:17 Anúncio
+
+00:31:19 A técnica da “Pergunta Paradoxal” e do “Nome Chiclete”
+
+00:51:58 O que faz uma copy funcionar
+
+01:09:58 Maiores tendências do mercado
+
+01:36:50 Anúncio
+
+01:37:50 A importância de dominar o inglês
+
+01:45:36 O futuro da IA para os conteúdos
+
+02:15:38 Os melhores mecanismos de copy
+
+02:40:25 Anúncio
+
+02:41:33 Use esses argumentos em uma VSL
+
+02:59:19 Esse elemento aumenta a curiosidade 
+
+03:19:33 Recados Finais
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

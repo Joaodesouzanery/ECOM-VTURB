@@ -1009,3 +1009,163 @@ Essa parte dos ganchos, acho que já não tenho nenhuma dúvida. Eh, no entanto 
 O que é que tem o que que fazem ali? Essa é a questão. Uma pergunta de milhão. É. per mais complexa de responder. 
 
 Vai, olha, para mim, epá, pensei que era mais bom. Na verdade,
+
+## Descrição do vídeo
+
+Desbloqueie Seu Acesso Ao Swipe File Secreto De Criativos Aqui: https://mkt.vturb.com/swipe-file-secreto-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde116
+
+---
+
+Bruna Campolina, Luisa Velozo e Bruna Rodrigues são três das maiores copywriters de criativos do Brasil e sabem melhor do que ninguém os segredos por trás dos anúncios que escalam 7 dígitos por dia.
+
+E neste episódio do Segredos da Escala, elas entregaram o ouro:
+
+- O caminho mais simples para se tornar um copywriter de criativos que recebe comissões de até 6 dígitos.
+- A estratégia para acertar 15x mais criativos e escalar muito mais rápido.
+- Qual o tipo de hook que faz um criativo vender 1 milhão por dia.
+- Por que remover o CTA do criativo pode ser o segredo para melhorar a performance dele.
+- A simples troca de avatar que fez um criativo saltar de 100 mil por dia para 1 milhão por dia.
+
+E muito, muito mais!
+
+---
+
+Links do Episódio:
+
+Episódio do Tiago Filemon (sobre criativos): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Tiago Filemon (sobre VSL’s): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Lucas Nóbrega: https://www.youtube.com/watch?v=J3HKvFrOnAw
+
+Episódio do Arthur PC (#83): https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Episódio do Arthur PC (#103): https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Livro “A Única Coisa”: https://www.amazon.com.br/%C3%9Anica-Coisa-surpreendentemente-resultados-extraordin%C3%A1rios/dp/6555641231
+
+Livro “As Armas Da Persuasão”: https://www.amazon.com.br/As-armas-persuas%C3%A3o-Robert-Cialdini/dp/8575428098
+
+Livro “Objeções”: https://www.amazon.com.br/Obje%C3%A7%C3%B5es-Tornar-Mestre-Ci%C3%AAncia-Superar/dp/8550803839
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Munger-English-ebook/dp/B0FB9G2VVK
+
+Livro “Previsivelmente Irracional”: https://www.amazon.com.br/Previsivelmente-irracional-Dan-Ariely/dp/854310999X
+
+Livro “Sapiens”: https://www.amazon.com.br/Sapiens-Nova-edi%C3%A7%C3%A3o-hist%C3%B3ria-humanidade/dp/8535933921
+
+Episódio Mesa Redonda - Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+---
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Bruna Campolina no Instagram: https://www.instagram.com/eubrunacampolina/
+
+Siga o perfil da Bruna Rodrigues no Instagram: https://www.instagram.com/bcr.brunaa/
+
+Siga o perfil da Luisa no Instagram: https://www.instagram.com/luisavelozo_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+---
+
+Assista também:
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+
+https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+---
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:49 Apresentações iniciais 
+
+00:11:18 Caminhos para desenvolver a copy 
+
+00:20:40 Como achar criativos para modelar 
+
+00:35:34 Por que remover o CTA do criativo
+
+00:51:43 Influência do orgânico
+
+01:12:27 Anúncio
+
+01:13:21 Modelando criativos 
+
+01:47:38 Fase de teste de um anúncio
+
+02:01:30 Análise de performance
+
+02:16:55 Anúncio 
+
+02:17:39 Tipos de Hooks 
+
+02:30:06 Ganchos visuais
+
+02:54:50 Como fazer instruções de edição
+
+03:05:00 Uso do ChatGPT
+
+03:20:57 Escrevendo criativos campeões
+
+03:40:43 Fazendo variação de criativos
+
+03:48:04 Avisos finais
+
+---
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

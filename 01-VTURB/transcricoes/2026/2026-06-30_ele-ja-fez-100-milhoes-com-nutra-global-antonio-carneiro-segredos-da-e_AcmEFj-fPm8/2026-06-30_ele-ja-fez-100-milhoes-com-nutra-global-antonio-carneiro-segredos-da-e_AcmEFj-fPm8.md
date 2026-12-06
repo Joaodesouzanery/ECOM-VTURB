@@ -895,3 +895,109 @@ Portanto, assim, obviamente, pá, conseguimos pagar CP que os maiores conseguem 
 E se escalar, vai ter um mês de exclusividade. Isso funciona para si? Se ele disser: "Não, preciso de dois meses e nós não chegarmos ao acordo não vou passar e não tem problema". Mas se chegarmos ao acordo, fechou e ele sabe que daqui, está bem? Daqui a um mês vai libertar, por isso deixa eu testar o lead, microlad para escalar e já fazer as minhas próprias, vou mudar fecho. 
 
 Aí às vezes ele próprio faz isto porque ele sabe que daqui a um mês vou passar o Vel para os outros afiliados, mas nunca vou fazer isso sem ele saber, percebe? Então, esse relacionamento transparente com o afiliado e dando inteligência de mercado para ele é muito importante. Agora, além disso também damos muita coisa de negócio também para além do CPA, que eu acho muito importante pro [risos] afiliado. Hoje em dia fazemos leva pro afiliado, nós dizemos os eds que estão
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde162
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Antonio está há mais de 12 anos no mercado digital. Ao todo, já gerenciou mais de 350 milhões de dólares em anúncios e hoje fatura mais de R$10 milhões por mês com nutra nos Estados Unidos e na Europa.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- A métrica que os americanos usam para prever exatamente quantos criativos precisam testar até encontrar um vencedor.
+- O sistema de gestão que ele trouxe dos EUA para transformar uma operação caótica em uma máquina previsível.
+- Como um funil de quiz de Pilates na Parede faturou R$5 milhões em apenas 3 meses.
+- Como ele reduziu sua carga de trabalho de 12 horas para apenas 2 horas por dia (e ainda triplicou o faturamento).
+- A estratégia simples que os top afiliados usam para vender muito mais.
+- A técnica da "carta pro futuro" que ele usa há anos para transformar metas em realidade.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Hugo e Derlan: https://www.youtube.com/watch?v=wJincuVXxxc
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio Mesa Redonda TikTok Ads: https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio do Denis Pereira: https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Episódio do Kaio Larroque: https://www.youtube.com/watch?v=MiKloPf9-To
+
+Episódio do Marcelo Ornelas: https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Livro “Scaling Up”: https://www.amazon.com.br/Scaling-Up-Escalando-seu-Neg%C3%B3cio/dp/8583394830
+
+Livro “Traction”: https://www.amazon.com.br/Traction-Grip-Your-Business-English-ebook/dp/B007QWLLV2
+
+Episódio do Hugo Nicchio: https://www.youtube.com/watch?v=3XcCDfSIT-I
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio do Gabriel Medeiros: https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Episódio do Matheus Matuta: https://www.youtube.com/watch?v=8jScDKuq048
+
+Livro “The Book Of Elon”: https://www.amazon.com.br/Book-Elon-Purpose-Success-English-ebook/dp/B0GFXKWVBK
+
+Episódio do Hytallo Soares: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio do Rafael Milagre: https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Episódio do Fernando Brasão: https://www.youtube.com/watch?v=C9Q1_B9RdcA
+
+Livro “Pense e Enriqueça”: https://www.amazon.com.br/Pense-enrique%C3%A7a-Napoleon-Hill/dp/8546501467
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Antonio no Instagram: https://www.instagram.com/antoniopedroreal/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+Guia do Episódio 👇
+
+00:00:00  Introdução
+00:04:27  Quem é Antônio Carneiro
+00:05:38  Mercado americano vs brasileiro
+00:14:33  Início com Michael Buontempo
+00:19:00  Gestão e processos dos gringos
+00:30:36  MVP de gestão e estrutura de reunião
+00:38:46  Planejamento de mídia e jornada do cliente
+00:53:10  Anúncio
+00:54:12  Profissionalização e aprendendo com os gringos
+01:05:43  Agência própria e funil high ticket
+01:25:36  Infoprodutos e pilates na parede
+01:33:58  Múltiplos negócios e delegação
+01:46:34  Indicação de convidados 
+01:47:24  Liderança cultura e processo
+02:07:49  De info para Nutra e segredos dos afiliados
+02:29:28  Anúncio
+02:30:31  Negociação de CPA
+02:35:39  Fé, propósito e exercícios práticos
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

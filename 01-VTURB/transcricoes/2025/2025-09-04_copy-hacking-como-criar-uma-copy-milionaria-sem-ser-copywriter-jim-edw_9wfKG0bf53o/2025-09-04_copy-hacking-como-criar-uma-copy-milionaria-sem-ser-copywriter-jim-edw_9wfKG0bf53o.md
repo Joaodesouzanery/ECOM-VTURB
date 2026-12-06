@@ -395,3 +395,117 @@ Se eu quisesse ficar rico, eu me lembro exatamente onde eu estava. E eu até dis
 Mas vou dizer-lhe que, independentemente do que faça, a sua capacidade de colocar palavras no papel, num ecrã, num VSL, num e-mail, num anúncio ou num conteúdo de marketing, como um vídeo do YouTube, um post no Facebook ou um post num blogue, será crucial para atingir esse objetivo. Porque, se não consegue fazer isso, ninguém vai comprar o seu produto ou serviço. É isso aí. que recomendo é aprender copy hacking, que é o atalho. Saiba quem é, saiba quem é o seu cliente ideal, saiba como montar uma grande oferta e depois concentre-se em frameworks que peguem em todas estas coisas e as transformem em algo que simplesmente lhe dê resultados. 
 
 ele fazer. Incrível.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde115
+
+---
+
+Jim Edwards vende na internet há quase 3 décadas e é autor do best-seller “Copywriting Secrets”. Nos últimos 20 anos, criou softwares de copywriting usados por mais de 100 mil pessoas no mundo todo.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Por que ele não recomenda que você se torne copywriter (e qual atalho pegar para ter resultados mais rápido).
+- Os 4 pilares do Copy Hacking para vender milhões mesmo com uma oferta medíocre.
+- A fonte inesperada onde ele descobre as dores mais profundas e reais dos seus clientes.
+- Como ele conseguiu aumentar suas vendas em 250% da noite para o dia.
+
+E muito, muito mais!
+
+---
+
+Links do Episódio:
+
+Livro “Copywriting Secrets”: https://www.amazon.com.br/Copywriting-Secrets-Everyone-Profits-English-ebook/dp/B082L4R78V
+
+Livro “Face It”:  https://www.amazon.com.br/Face-English-Vivian-Diller-Ph-d-ebook/dp/B003X4LEMI
+
+Livro “How To Create Irresistible Offers”: https://www.amazon.com.br/How-Create-Irresistible-Offers-Marketing-ebook/dp/B0085MCKTE
+
+Livro “$100M Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-English-ebook/dp/B099QVG1H8
+
+Software do Jim Edwards: https://copyandcontent.ai/
+
+---
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Jim no Instagram: https://www.instagram.com/thejimedwards/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+---
+
+Assista também:
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+
+https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+---
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:20 Quem é Jim Edwards
+
+00:08:29 Definição de Copy Hacking 
+
+00:11:14 Descobrindo gatilhos mentais 
+
+00:17:39 Destrinchando os pilares do Copy Hacking 
+
+00:22:24 Anúncio 
+
+00:23:07 Criando uma Proposta Única de Vendas
+
+00:31:36 Fonte inesperada das dores 
+
+00:43:52 Anúncio
+
+00:44:32 Ofertas na copy 
+
+00:57:30 Frameworks como blocos de construção 
+
+01:02: Avisos finais 
+
+
+---
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

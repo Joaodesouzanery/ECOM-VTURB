@@ -155,3 +155,42 @@ Se tiver um cão, ele pode ter diarreia por vezes, mas ninguém diz que não é 
 E depois, já agora, quando se faz isso, fui à Amazon, voltei à pesquisa e pensei: quais são os dois principais suplementos para cães na Amazon, nas duas categorias? Eram alergias e articulações, certo? Nada sobre fezes, digestão e todas essas outras coisas. Então, comecei a falar mais sobre alergias e articulações, certo? Mudei os mesmos produtos, mas mudei a promessa, os problemas e o mecanismo. 
 
 Então, reescrevi tudo, mas, mais uma vez, esta é a diferença entre esta oferta, que imagino que vá render, sei lá, 15 a 30 milhões no próximo ano, sabe, pode potencialmente render muito mais, e uma oferta que nunca arranca. Então, sabe? A taxa de conversão não era má na primeira oferta, provavelmente estava na média, mas eu sabia, sei que os cães são um bom nicho, sei que muitas pessoas compram. coisas para os cães deles... hum, eu sei que os suplementos para animais de estimação podem funcionar, por isso, se eu souber que o mercado está bom e a taxa de conversão não está lá, então provavelmente estou mais inclinado para... sim, tento reescrever algumas vezes, ou pelo menos uma ou duas vezes, antes de desistir completamente. Por isso, Stefan, muito obrigado pelo seu tempo aqui e espero que tenha gostado desta conversa tanto quanto eu. E sim, vou enviar-te o link do podcast e fica atento. Muito obrigado por me receberem, obrigado a todos. Certo, obrigado.
+
+## Descrição do vídeo
+
+Stefan Georgi já fez mais de 1 bilhão de dólares com as suas mensagens de vendas.
+
+Ele é criador do método RMBC e do Mastermind Copy Accelerator, e hoje ele irá te ensinar como ele faz para criar ofertas que vendem… muito!
+
+Depois de assistir, comente o que você achou.
+
+---------
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: 
+
+https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde1 
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/ 
+
+Siga o perfil do Stefan no Instagram: https://www.instagram.com/stefangeorgi/  
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+---------
+
+Guia do Episódio:
+
+00:00:00 Introdução
+00:03:20 O que o Stefan faria se fosse vender no Brasil
+00:08:17 Adaptando elementos de prova para outra cultura  
+00:11:58 Copy longa X Copy curta
+00:17:53 Adaptando mecanismos dos EUA para o Brasil
+00:20:17 Mecanismo virais
+00:27:38 Criando leads matadoras
+00:32:04 Micro Leads
+00:41:30 Otimizando o VSL
+00:46:54 Quando desistir de uma oferta?
+00:52:01 Recados finais

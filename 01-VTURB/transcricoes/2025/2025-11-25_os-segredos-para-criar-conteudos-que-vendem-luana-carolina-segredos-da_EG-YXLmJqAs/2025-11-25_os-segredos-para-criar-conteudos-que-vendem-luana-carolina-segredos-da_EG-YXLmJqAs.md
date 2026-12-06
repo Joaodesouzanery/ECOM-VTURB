@@ -865,3 +865,151 @@ Coloque um, dois colegas de confiança. Comece a gerar conteúdo só para simple
 E um dia em que sentiu um pouco mais confortável, vai criar o conteúdo e vai por sem querer postar no normal e deixar lá. Isto eu estou a dizer que é uma estratégia para quem está muito gato escaldado de criar conteúdo. É a forma mais leve, mais tranquila, aos poucos, de pequenas exposições, eh, até baseada em algumas soluções da psicologia, não é, para quem tem trauma, essas coisas, essas pequenas exposições graduais funcionam muito. É avalidado, Luana, foda-se. Eu adoro falar, não estou nem aí para nada, quero meter o maluco, quero furar a bolha, vai para o TikTok. 
 
 Ah, pois, pá, vai explodir. Eu ia perguntar-te quem para o pessoal que fez o Execução Máxima e quer mesmo fazer isso aí, quer mesmo furar a bolha, quer partir tudo, então é o TikTok, quer meter o maluco,
+
+## Descrição do vídeo
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde131
+
+--
+
+Luana Carolina começou a produzir conteúdo na internet há mais de 10 anos. De lá pra cá, fundou duas empresas, se tornou referência em estratégia digital e hoje inspira mais de 1,7 milhão de pessoas a transformarem conhecimento em liberdade.
+
+E neste episódio do Segredos da Escala, ela entregou o ouro:
+
+- Quais foram os livros que transformaram a sua vida e multiplicaram suas vendas.
+- O melhor lugar para começar a postar conteúdo hoje.
+- Os dois tipos de conteúdo que você não deve fazer se quiser construir uma comunidade fiel.
+- Como criar conteúdos impossíveis de copiar (e virar a escolha óbvia do seu nicho).
+- A ultra vantagem competitiva que todo criador precisa ter em 2025.
+- Como entrar na “camada de decisão” dos seguidores e fazer eles comprarem de você.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Hardcover-Bevelin/dp/1578644283
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “Os Sofrimentos do Jovem Werther”: https://www.amazon.com.br/Os-sofrimentos-do-jovem-Werther/dp/8582851405
+
+Livro “Drácula”: https://www.amazon.com.br/Dr%C3%A1cula-Bram-Stoker/dp/8582850050
+
+Livro “Essencialismo”: https://www.amazon.com.br/Essencialismo-Greg-Mckeown/dp/8543102146
+
+Livro “A Única Coisa”: https://www.amazon.com.br/%C3%9Anica-Coisa-surpreendentemente-resultados-extraordin%C3%A1rios/dp/6555641231
+
+Livro “A Ciência da Publicidade”: https://www.amazon.com.br/ci%C3%AAncia-publicidade-Claude-C-Hopkins/dp/6580136227
+
+Podcast do Joe Rogan com Naval Ravikant: https://www.youtube.com/watch?v=3qHkcs3kG44
+
+Livro “Thinking in Bets”: https://www.amazon.com.br/Thinking-Bets-Smarter-Decisions-English-ebook/dp/B074DG9LQF
+
+Livro “The Beginning of Infinity”: https://www.amazon.com.br/Beginning-Infinity-Explanations-Transform-World/dp/0143121359
+
+Livro “Segredos da Mente Milionária”: https://www.amazon.com.br/segredos-mente-milion%C3%A1ria-Harv-Eker/dp/8575422391
+
+Livro “Pai Rico, Pai Pobre”: https://www.amazon.com.br/Pai-rico-pai-pobre-anos/dp/8550801488
+
+Livro “A Boa Sorte”: https://www.amazon.com.br/boa-sorte-Alex-Rovira-Celma/dp/8543103258
+
+Livro “The Great Mental Models”: https://www.amazon.com.br/Great-Mental-Models-Thinking-Concepts/dp/0593719972
+
+Livro “Clear Thinking”: https://www.amazon.com.br/Clear-Thinking-Turning-Ordinary-Extraordinary-ebook/dp/B0BRMPJ8DR
+
+Livro “Breakthough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-eugene-m-schwartz/dp/0998503509
+
+Episódio do Leo Tabari: https://www.youtube.com/watch?v=3f1LgV4LgAY
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “Us and Them”: https://www.amazon.com.br/Us-Them-Identity-David-Berreby/dp/0226044653
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Luana no Instagram: https://www.instagram.com/luanacarolina.s/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:06 O gosto pela leitura
+
+00:17:55 Indicação de livros
+
+00:34:49 Como se tornar mais inteligente 
+
+00:57:51 Anúncio
+
+00:59:27 Bloqueios para postar conteúdo
+
+01:37:23 A camada de decisão do consumidor
+
+01:54:04 Os dois tipos de conteúdo que você não deve fazer
+
+02:03:50 Anúncio
+
+02:04:33 O que postar nas redes sociais
+
+02:19:57 Como descobrir as crenças da audiência 
+
+02:40:27 Pontos de identificação 
+
+02:56:00 Qualidade x quantidade de conteúdo 
+
+03:14:43 Encerramento
+
+--
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

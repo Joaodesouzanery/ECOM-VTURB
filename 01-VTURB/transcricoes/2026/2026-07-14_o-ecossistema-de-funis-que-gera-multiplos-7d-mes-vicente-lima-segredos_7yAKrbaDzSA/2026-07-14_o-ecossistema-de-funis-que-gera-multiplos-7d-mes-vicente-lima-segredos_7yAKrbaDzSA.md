@@ -1129,3 +1129,137 @@ E foi uma honra receber este convite, João. A honra é toda minha, mano. Muito 
 Até mais e valeu, pá. Muito obrigado lá por ter assistiu aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? 
 
 E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde164
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Vicente Lima começou no mercado digital aos 17 anos e já acumula múltiplos 8 dígitos de faturamento. Hoje, ajuda experts a transformar uma única oferta em um ecossistema completo de aquisição, recompra e ascensão que gera lucro desde a primeira venda.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Por que depender de apenas um funil faz os infoprodutores deixarem muito dinheiro na mesa.
+- Os 3 funis que permitem que experts lucrem desde a primeira venda e continuem monetizando o mesmo cliente por meses.
+- O erro que impede a maioria dos infoprodutores de escalar suas VSLs para o topo de funil.
+- Como transformar a área de membros em um funil de recompra praticamente automático.
+- Como ele usa lançamentos para monetização da base (e não como principal fonte de receita!).
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Leandro Ferrari: https://www.youtube.com/watch?v=3xpIbFWP04E
+
+Curso Gratuito De Low Ticket & Mini-VSLs: https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Episódio Mesa Redonda Low Ticket: https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio do Diogo Ramalho: https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Episódio do Paulo Sanches: https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Episódio do Bruno Bismaq: https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio do Denis Pereira: https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio da Elida Dias: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Livro “Poor Charlie's Almanack”: https://www.amazon.com.br/Poor-Charlies-Almanack-Charles-Expanded/dp/1578645018
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Vicente no Instagram: [](https://www.instagram.com/barbosapaola/)https://www.instagram.com/vicentelimagt/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:06:10 Do lançamento ao tráfego direto
+00:13:31 Ecossistema de funis
+00:23:55 Como escolher experts e nichos lucrativos
+00:30:32 Funis essenciais para coprodução
+00:59:35 Anúncio
+01:00:37 Funil de Aquisição
+01:41:35 Funil de Recompra
+02:13:45 Anúncio
+02:14:33 Funil de Ascensão
+02:40:30 Serviços de implementação e encerramento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -1019,3 +1019,99 @@ Obrigada. Eh, ui, vocês devem vocês devem ser muito rico, mano. Pois devem ser
 Não, muito top. Parabéns. Eh, e assim, ó, as pessoas que nos estão a ver aqui, ok, que quem quem que é o gajo que deveria entrar nesse high start aí? Tu disse que é um rapaz muito iniciante mesmo. Quanto é que ele fatura? 
 
 Quando que já
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+_________________
+
+Cami Figueira largou a advocacia para entrar de cabeça no mercado digital. Hoje, é estrategista de negócios digitais, e já ajudou a escalar grandes players, como Henrique Marinho.
+
+E neste episódio do Segredos da Escala, a ex-CEO da High Scale abriu o jogo e falou sobre:
+
+- Por que ela acredita que iniciar trabalhando em empresas pequenas é muito mais vantajoso.
+- Como ela foi de closer a CEO da High Scale.
+- A tríade do sucesso para qualquer empresário.
+- O segredo para criar uma cultura forte na sua empresa.
+- A estratégia de empilhamento de funis para vender high ticket.
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde94
+
+_________
+
+Links do Episódio:
+
+Episódio do Alan Nicolas: https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio do Matheus Matuta: https://www.youtube.com/watch?v=8jScDKuq048
+
+Livro “What You Do Is Who You Are”: https://www.amazon.com.br/What-You-Do-Who-Are/dp/0062871331
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Cami no Instagram: https://www.instagram.com/camifigueira_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Do Absoluto Zero A Multimilionária Aos 24 Anos
+
+https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+Ele É O Primeiro Produtor De Nutra Global Do Brasil E Já Vendeu +200MM
+
+https://www.youtube.com/watch?v=mx70hfeBqRg
+
+Escalando Negócios Com Inteligência Artificial
+
+https://www.youtube.com/watch?v=xGeg1b9-o-k
+
+Ele Fez +55MM Unindo Lançamentos e Perpétuos
+
+https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Como Ele Fez +150MM Em 6 Meses Com Nutra Nos EUA?
+
+https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Escalando Uma Agência De Marketing Na Prática (Com IA!)
+
+https://www.youtube.com/watch?v=alJWeBccCdo
+
+Ele Já Fez 272 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=mhesugiHNAU
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:03:42 Trajetória da Cami
+
+00:36:46 Marca: o que faz sua empresa existir 
+
+01:14:13 Vendas: o coração da empresa
+
+02:17:19 Pessoas: o motor da empresa
+
+02:39:48 Produtos e funis da High Scale 
+
+02:52:35 Recados finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

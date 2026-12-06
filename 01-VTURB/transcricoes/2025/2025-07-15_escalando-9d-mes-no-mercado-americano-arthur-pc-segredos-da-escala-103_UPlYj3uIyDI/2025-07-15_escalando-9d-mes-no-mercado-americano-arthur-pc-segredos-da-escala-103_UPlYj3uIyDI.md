@@ -857,3 +857,131 @@ Ano passado havia mais empresas a ter um faturação interessante, né? Só que 
 Então o que mais me faz sentido na minha na minha visão é se não, tipo, se ser proprietário de uma operação é uma paragem tipo super importante para si, que eu sei que para a Maria não é, por vezes a pessoa a pessoa quer ganhar mais dinheiro, entendeu? Pá, é melhor prestar serviço para alguma empresa, percebe? Por exemplo, como COP, vão ter várias empresas que vão pagar boas comissões, tá? E no caso da edição, talvez a minha que vai ser a melhor neste caso, porque há muitas que não pagam, percebe? Então, epá, se pensares, pá, um editor de vídeo ganhar R$ 200.
 
 000 no mês ou um editor de EDS a ganhar R$ 50.000 no mês, epá, é algo muito bizarro para edição, tipo assim, é algo muito fora da curva. Então, para ti que estás aí, se calhar, pá, já tem habilidade de edição e faça muito estilo você trabalhar para alguma empresa que tem uma boa comissão, ok? É claro que eu disse aqui qual foi a comissão que pagamos a editor, tá? E para que chegue a esses valores grandes, tem de haver uma escala muito
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde103
+
+
+Desbloqueie seu acesso à aula do Diogo Kobata sobre criativos aqui 👉 https://mkt.vturb.com/aula-diogo-kobata-yt
+_________
+
+Arthur PC é fundador e CEO do Grupo SIP. Atualmente, sua operação foca na venda de nutracêuticos no mercado americano e já bateram o marco de 132 milhões faturados em um único mês, sem afiliados.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Como ele escreveu em 2 dias uma oferta que já passou de 300 milhões de reais em faturamento.
+- O seu processo completo para conseguir testar cerca de 200 anúncios por dia.
+- Como funciona o seu programa de incentivos para manter a produtividade e assertividade do seu time altíssimo.
+- O segredo para fugir da concorrência no leilão do Facebook (mesmo em nichos saturados).
+- Como ganhar mais do que muitos donos de operação sendo funcionário.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Episódio anterior do Arthur: https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Episódio do Tiago Filemon (VSLs): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (criativos): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Felipe Ferreira: https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “Amp it up”: https://www.amazon.com.br/Amp-Unlocking-Hypergrowth-Expectations-Intensity/dp/1119836115
+
+Livro “Sonho Grande”: https://www.amazon.com.br/Sonho-grande-Cristiane-Correa/dp/8575429108
+
+Livro “Les Schwab Pride in Performance”: https://www.amazon.com.br/Schwab-Pride-Performance-Keep-Going/dp/0892881518
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio da Helena de Guide: https://www.youtube.com/watch?v=qMuqkAE2PPE
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Arthur no Instagram: https://www.instagram.com/arthurpc_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+Ele Fez +500MM Com A Queima Diária (Veja Como!)
+
+https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+A Copywriter Que Já Fez +25MM Em Vendas
+
+Eles Fizeram 1 Bilhão Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=61XTw1pfDXc
+
+O Afiliado Que Ficou MILIONÁRIO Com Google Ads (Veja Como Ele Fez!)
+
+https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+3 Pilares Para Escalar Com Lucro E Liberdade No Digital
+
+https://www.youtube.com/watch?v=tvUEn2XTuuo
+
+Como Escalei A Kiwify (Trabalhando Só Quando Tenho Vontade!)
+
+https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+O Ex-Vendedor De Plano De Saúde Que Fez +100MM No Digital
+
+https://www.youtube.com/watch?v=3xpIbFWP04E
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:49 Resultados do Arthur PC
+
+00:13:29 Processo de escalar ofertas
+
+00:19:19 Testando 200 anúncios/dia
+
+00:26:12 Processo de contratação do time
+
+00:35:28 Anúncio
+
+00:36:36 Atração de talentos
+
+00:47:38 As maiores comissões do mercado
+
+01:10:58 Anúncio
+
+01:12:21 Como produzimos as VSLs
+
+01:27:50 Planejamento de ofertas 
+
+01:44:55 Uso de IA na operação
+
+02:00:59 O 80/20 da VSL
+
+02:30:04 Se você está começando, escute isso
+
+02:43:54 Avisos finais
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

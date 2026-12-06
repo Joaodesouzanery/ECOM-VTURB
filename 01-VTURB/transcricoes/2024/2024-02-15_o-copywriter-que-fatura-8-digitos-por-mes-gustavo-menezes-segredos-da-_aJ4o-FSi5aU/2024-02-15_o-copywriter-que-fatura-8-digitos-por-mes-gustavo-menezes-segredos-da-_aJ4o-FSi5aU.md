@@ -1131,3 +1131,101 @@ Não, isso é uma coisa que não existe. Isso é uma coisa, pá, eu vou-te dizer
 Uhum. Eh, mas pronto, pá, beleza. E daí na parte de otimização, como que é esta est de otimização? Entra ali uma um mecanismo validado, uma oferta validada e o que que vocês trabalham em cima disso, cara? É, é basicamente lead, a parte mais importante, não é? 
 
 Eh, eventualmente a gente testa mais do que um mecanismo também, entendeu? Mas testamos mais de um mecanismo assim, eh, não com uma frequência tão grande quando nós testa leads e upscell também, funil de upscell, percebes? Ah, vamos colocar o produto tal no opcel,
+
+## Descrição do vídeo
+
+Gustavo Menezes é copywriter e começou no mercado digital em 2017. Depois de ter sucesso com suas próprias ofertas, ele decidiu juntar forças com os seus atuais sócios. E hoje, eles têm uma empresa que fatura 8 dígitos por mês!
+
+Não é à toa que foram os primeiros clientes da história a bater o marco de 50 milhões de plays no VTurb.
+
+E neste episódio de Segredos da Escala, Gustavo revelou várias das suas estratégias para ter resultados tão fora da curva. Dá só uma olhada no ouro que ele entregou:
+
+- Os 2 erros que você nunca deve cometer nas leads do seu VSL.
+
+- O segredo para escrever fascinations que tornam sua copy impossível de ser ignorada.
+
+- Por que o local onde você mora é um fator determinante para o seu sucesso.
+
+- Como usar inteligência artificial para validar um mecanismo com o mínimo de investimento possível.
+
+- O passo a passo para criar uma esteira de otimização que mantém sua oferta vendendo por anos e anos.
+
+- O que é a técnica da gradualização e como usá-la para deixar sua mensagem de vendas muito mais acreditável.
+
+- Como aumentar em até 62% a conversão de um VSL apenas alterando uma única imagem.
+
+E muito, muito mais!
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: 
+
+https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde29
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Gustavo no Instagram: https://www.instagram.com/eugustavo_menezes/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA 
+
+----------
+
+Assista também:
+
+O Passo a Passo Que Me Permitiu Investir 7D no Youtube Ads
+
+https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Ele Já Recuperou +8 Dígitos Em Vendas
+
+https://www.youtube.com/watch?v=f5VFdFOYhNs
+
+Ele Ganha de 40 a 50 Mil Reais Para Escrever um Único Vídeo de Vendas
+
+https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Como Ela Fez 13 Milhões em Vendas Pelo WhatsApp? 
+
+https://www.youtube.com/watch?v=ZsMxJ5K4Imc
+
+Ele Fez Múltiplos 8 Dígitos Em Nichos Inexplorados Sem Mostrar o Rosto
+
+https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Mãe milionária: ela fez múltiplos 7D em 8 meses trabalhando nas madrugadas
+
+https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+De Afiliado a Produtor Multimilionário: Como Ele Fez Mais de 9D no Digital?
+
+https://youtu.be/S14ocOWxseM
+
+---------
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+
+---------
+
+Guia do Episódio:
+
+00:00:00 Introdução
+00:01:33 Primeiro contato com o digital
+00:05:54 Por que sair da zona de conforto
+00:22:46 Mentorias e networking
+00:28:44 Usando problemas como combustível
+00:40:40 Primeiros resultados
+00:44:08 Engenharia reversa de ofertas e modelagem
+01:05:33 Lateralização de ofertas
+01:09:40 Fascinations
+01:14:20 A grande virada de chave
+01:19:30 Como sair da matrix
+01:29:16 Criando uma sociedade de sucesso
+01:39:11 Segredos para faturar múltiplos 7D/mês
+01:50:51 Criação de processos 
+02:03:11 Esteira de criação de ofertas
+02:22:54 Esteira de otimização de ofertas
+02:32:36 Segredos para faturar 8D/mês
+02:53:23 Recados finais

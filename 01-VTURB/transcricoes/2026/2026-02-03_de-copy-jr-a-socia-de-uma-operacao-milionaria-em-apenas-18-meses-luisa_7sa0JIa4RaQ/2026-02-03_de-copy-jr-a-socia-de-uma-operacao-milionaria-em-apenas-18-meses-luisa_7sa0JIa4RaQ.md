@@ -999,3 +999,154 @@ E este, pessoal, foi mais um episódio do podcast Segredos da Escala. Grande abr
 Pá, muito obrigado aí por teres assistiu aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós e se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? E se procura aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? Em algum lugar aqui da tela aqui do segredo da escala para tu veres. 
 
 Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde141
+
+--
+
+Luisa Velozo começou como copywriter júnior e, em apenas 1 ano e meio, virou sócia e CMO do Grupo Six. Ao todo, já faturou mais de 100 milhões com os seus anúncios.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e entregou o ouro:
+
+- As habilidades que a levaram de copy júnior a CMO e sócia de uma das maiores operações de DR do mercado.
+- Por que perder o medo de errar foi um dos maiores aceleradores da sua carreira (e como lidar com o fracasso do jeito certo).
+- O método de criação de anúncios que já gerou mais de 100 milhões em faturamento
+- Como ela usa análise combinatória para acertar mais criativos.
+- A micro-lead que levou uma oferta de 90K/dia de faturamento para 500K/dia mantendo o mesmo ROAS.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Livro “Responsabilidade Extrema”: https://www.amazon.com.br/Responsabilidade-extrema-Seals-lideram-vencem/dp/8550815551
+
+Canal “How To Start A Startup”: https://www.youtube.com/@HowtoStartaStartupIIMAhmedabad
+
+Livro “Antifrágil”: https://www.amazon.com.br/Antifr%C3%A1gil-Nova-edi%C3%A7%C3%A3o-Coisas-beneficiam/dp/8547001085
+
+Livro  “Psicocibernética”: https://www.amazon.com.br/Psicocibern%C3%A9tica-Maxwell-Maltz/dp/655047227X
+
+Livro “Pense e Enriqueça”: https://www.amazon.com.br/Pense-enrique%C3%A7a-Napoleon-Hill/dp/8543108039
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “O Obstáculo É O Caminho”: https://www.amazon.com.br/obst%C3%A1culo-caminho-transformar-prova%C3%A7%C3%B5es-triunfo/dp/6555604085
+
+Episódio David Deutsch: https://www.youtube.com/watch?v=z0adfyWscI0
+
+Episódio Brian Kurtz: https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Episódio do Anthony Carreiro: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Diogo Ramalho: https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Luisa no Instagram: https://www.instagram.com/luisavelozo_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:16 Como ela se tornou CMO do Grupo Six
+
+00:21:16 Meu perfil de liderança
+
+00:42:04 Seja obcecado pelo resultado 
+
+00:56:13 Anúncio
+
+00:57:02 As soft skills necessárias para crescer no mercado
+
+01:19:08 Processo de aperfeiçoamento em criativos 
+
+01:45:30 Princípios dos anúncios
+
+01:54:38 Otimização do funil
+
+02:21:54 Microlead com a cara do orgânico: como fazer
+
+02:29:58 Encerramento 
+
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

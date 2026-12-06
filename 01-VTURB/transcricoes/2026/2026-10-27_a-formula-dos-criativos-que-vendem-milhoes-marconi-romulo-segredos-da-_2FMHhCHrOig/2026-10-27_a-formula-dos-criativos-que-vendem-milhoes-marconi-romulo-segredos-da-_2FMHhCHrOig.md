@@ -623,3 +623,135 @@ Então, olhe para esta câmera bem atrás e deixe uma mensagem legal para o púb
 Clique na seta abaixo que aparecerá na tela. Renata, deixe bem óbvio para todo mundo ver, né? Dê um zoom bem ali e mostre basicamente como funciona. Clique na seta e compartilhe isso em um grupo do WhatsApp do qual você participa, sabe? Compartilhe com alguém, ok? 
 
 Dessa forma, o podcast cresce e podemos trazer mais convidados para entrevistar. E é isto, pessoal. Até mais! de alta qualidade contigo, ok? E se quiseres ver mais episódios, vou deixar dois episódios do Scaling Secrets aqui no ecrã para poderes espreitar.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde179
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Marconi Romulo está no mercado digital há quase 10 anos e se tornou uma referência em criativos de alta performance. Ao longo dessa trajetória, já ensinou grandes nomes do mercado a criar anúncios que vendem e escalam.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- A fórmula que ele sempre utiliza para produzir criativos campeões.
+- O painel secreto do TikTok que revela tendências e oportunidades para criar novos criativos (de graça!).
+- Qual o formato de criativo que mais funciona em 2026.
+- Os ganchos que mais prendem a atenção e fazem os anúncios venderem hoje.
+- Como aproveitar criativos campeões para aumentar a retenção e a conversão da sua VSL.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Lista de Formatos de Criativos: https://docs.google.com/document/d/1GGngNVq78K0bKa9me6I_SRvay21ayAkK1FE3cBvLrOI/edit?usp=sharing
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Episódio do Marcelo Távora: https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+Episódio do Victor Xisto: https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Curso Gratuito Low Ticket & Mini-VSLs: https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Episódio Mesa Redonda Low Ticket: https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Episódio do Gabriel Fogaça: https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Marconi no Instagram: [](https://www.instagram.com/lucasramos1_/)https://www.instagram.com/marconiromulo/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Lucrando 4MM/Mês Com Infoprodutos (Apenas 1 Expert!)
+
+https://www.youtube.com/watch?v=dRvvQv8-g7g
+
+O Casal Que Faz 1MM/Dia Vendendo Na Gringa
+
+https://www.youtube.com/watch?v=UteIP-F0FFs
+
+Ele É Especialista Em DR Global E Seus Alunos Fizeram Bilhões
+
+https://www.youtube.com/watch?v=Pd3v9VSUlg8
+
+Ele Criou A VSL Que Fez 40 Milhões Em 8 Meses (Infoproduto)
+
+https://www.youtube.com/watch?v=ljJVJDw_2s4
+
+O Funil Inevitável Que Fez 40MM Em 8 Meses Com 1 Expert
+
+https://www.youtube.com/watch?v=Pet_ODNts04
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2520s
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:07:21 Da faculdade de contabilidade ao mercado digital
+
+00:40:24 Como espionar criativos que já estão escalando
+
+00:51:21 A fórmula do criativo campeão
+
+01:07:43 Anúncio
+
+01:08:35 O que variar primeiro: formato, gancho ou avatar
+
+01:20:47 Como começar no digital
+
+01:38:12 As métricas de criativo que você deve acompanhar
+
+02:02:04 Anúncio
+
+02:02:45 Qual o formato de criativo que mais funciona em 2026
+
+02:14:19 Os ganchos que mais prendem a atenção
+
+02:28:02 Como levar a congruência do criativo para a VSL
+
+02:35:10 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -227,3 +227,115 @@ Gostaria de pedir que enviassem uma última mensagem ao público do Vtor. Pode f
 Quer dizer, tive muita sorte em fazer um trabalho que realmente adoro, numa área em que sinto que estou a melhorar a vida das pessoas e, sabes, basta encontrar alegria naquilo que fazes e, se não estiveres a gostar, talvez seja melhor fazer outras coisas, certo? Não tenha medo de correr riscos. Quer dizer, acabei de publicar o meu primeiro livro infantil, sabem? Hum, tenho um livro infantil que acabei de publicar. Este é um exemplo de texto, mas, sabe, está a desenvolver competências incríveis como copywriter publicitário e profissional de marketing, e pode aplicá-las a qualquer coisa que lhe traga alegria. 
 
 Então vá lá e faça-o.  Isso é incrível. Por isso, obrigada, Kim. E pessoal, vemo-nos no próximo grande episódio. Tchau.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde119
+
+--
+
+Kim Krause Schwalm é copywriter freelancer há quase 3 décadas. Ela já bateu controles de lendas como Jim Rutz, Parris Lampropoulos e muitos outros. Ao todo, suas palavras já geraram mais de 1 bilhão de dólares em vendas
+
+E neste episódio do Segredos da Escala, ela entregou o ouro:
+
+- Qual é o livro que ela acredita que todo copywriter deveria reler anualmente.
+- Como ela escreveu mais de 50 controles de copy (e bateu o controle de lendas como Jim Rutz e Parris Lampropoulos!).
+- A “estratégia da caixa” para extrair mais lucro de cada cliente.
+- O maior erro que copywriters iniciantes cometem (e como evitá-lo).
+- Como ela usa IA hoje para escrever copys que batem controles.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-eugene-m-schwartz/dp/0998503509
+
+Livro “Scientific Advertising”: https://www.amazon.com.br/Scientific-Advertising-Claude-Hopkins/dp/1603866361
+
+Livro “Getting Everything You Can Out of All You've Got”: https://www.amazon.com.br/Getting-Everything-You-Can-Youve/dp/0312284543
+
+Episódio do David Deutsch: https://www.youtube.com/watch?v=z0adfyWscI0
+
+Website da Kim: http://getdangerouslygood.com/
+
+Website Copy Insiders: https://copyinsiders.com/
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Kim no Instagram: https://www.instagram.com/kim.schwalm/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+
+https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:02:56  Quem é Kim
+
+00:07:12 Livro que todo copy deve ler
+
+00:09:38 Estratégias de revenda
+
+00:17:20 Usando o funil para maximizar lucros 
+
+00:21:30 Anúncio
+
+00:22:19 Como estudar para construir um backend
+
+00:28:05 Como ser perigosamente bom em copy
+
+00:35:30 Encontrando um mecanismo
+
+00:40:34 Avisos finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

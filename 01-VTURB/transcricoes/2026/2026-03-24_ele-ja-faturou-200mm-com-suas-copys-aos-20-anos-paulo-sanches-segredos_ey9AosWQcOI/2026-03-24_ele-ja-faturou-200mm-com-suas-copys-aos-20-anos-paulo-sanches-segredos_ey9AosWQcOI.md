@@ -907,3 +907,142 @@ Pá, se tu se tu dás se vires a cópia e dá uma gargalhada, tu achas Mas descu
 Trago premissas e provas que as pessoas acreditam para meio que estruturar o meu argumento e jogá-lo para o próximo, percebe? Uhum. E eu percebo, mano, eu percebo. Só que uma coisa que eu não que eu não compreender é como fazer. É, é que eu não sei explicar muito bem d entender. 
 
 Eu também sei o tudo, tudo o que sei dizer é que é possível, tá ligado? Que eu já fiz. Continua a forçar, né? Fica buscando, sei lá. Pode ser,
+
+## Descrição do vídeo
+
+Acesse O Processo De Big Ideas De Múltiplos 8 E 9 Dígitos Do Paulo 👉 https://mkt.vturb.com/big-ideas-paulo-sanches-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde148
+
+--
+
+Aos 16 anos, Paulo Sanches decidiu largar o ensino médio para apostar tudo no digital. Hoje, aos 20 anos, é um dos copywriters com maior taxa de assertividade em VSLs do mercado. Ao todo, suas ofertas já geraram mais de R$200 milhões em faturamento.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele saiu de dezenas de VSLs descartadas para ganhar 200K de comissão no mês com uma única oferta.
+- Por que o “nicho do momento” é uma ilusão e como ele escolhe nichos fora do óbvio para escalar.
+- O livro que pode te colocar à frente de 98% dos copywriters.
+- Por que modelar mecanismos te mantém apenas na média e como criar os seus para dominar o mercado.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Documento Aula Bônus sobre Mini-VSLs do João (Pontos Lógicos): https://docs.google.com/document/d/1Znh0O4AOb_-ZLK7xtbX4WUTXQ5gpTlgFA4PB_awtJvM/edit?tab=t.0#heading=h.onwbh0qyhu7g
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Diogo e Gabriel: https://www.youtube.com/watch?v=aFabW0i9K20
+
+Livro “Will”: https://www.amazon.com.br/Will-Smith/dp/6557121863
+
+Site Swiped: https://swiped.co/
+
+Site Swiper: https://swiper.com.br/
+
+Episódio do Jon Benson: https://www.youtube.com/watch?v=icryHLwikKw
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Jeoacas: https://www.youtube.com/watch?v=R3JxJVz2qC8
+
+Livro “Breakthrough Advertising”: https://www.amazon.com/Breakthrough-Advertising-Brian-Kurtz/dp/0998503509
+
+Livro “Rápido e Devagar”: https://www.amazon.com.br/R%C3%A1pido-devagar-Daniel-Kahneman/dp/853900383X
+
+Episódio do Arthur PC (#083): https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Episódio do Arthur PC (#103): https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Curso Gratuito Low Ticket & Mini-VSLs: https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Livro “The Robert Collier Letter Book”: https://www.amazon.com.br/Robert-Collier-Letter-Book/dp/1607964570
+
+Episódio da Luisa Velozo: https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Livro “Do Fracasso Ao Sucesso Em Vendas”: https://www.amazon.com.br/fracasso-sucesso-vendas-Frank-Bettger/dp/8520456855
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Paulo no Instagram: https://www.instagram.com/paulosanx/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:05:12 Origem e início da trajetória no digital
+00:19:44 Segredos para ficar bom de verdade em copy
+00:41:43 Escolha de nichos 
+01:11:48 Pesquisa de padrões e inovação de mecanismos
+02:22:46 Processo de escrita do mecanismo único
+02:45:00 Criação de leads
+03:15:08 Como usar novidades na VSL
+03:22:27 Recados finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

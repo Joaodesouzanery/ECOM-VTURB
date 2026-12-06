@@ -1019,3 +1019,139 @@ A, a oferta também. A oferta às vezes eu mudo um bocadinho, ok? Tem tem algum 
 E que mais, pá, que tu faz aqui nesta sessão para a gente garantir que temos um argumento jurídico? Eu gosto de terminar a sessão de uma forma que fique resuma eh ali na mente da pessoa o que eu quis dizer na sessão toda, que é é um um bloco de prova barra transição quase ali. Então, se eu estou a dizer que é a parada do cortisol lá, que a pessoa tem que regular, que ela tem de fazer um resete hormonal, crio algum elemento de prova demonstrativa para fazer sexo para o meu bloco de de transição de produto. Então, que seja visual, como é expresso, você consegue tornar isso muito muito visual. E esta ideia de de colocar uma prova demonstrativa na transição do bloco de mecanismo, apanhei muito da malta do Preto. 
 
 Eu achei animal isto que eles fazem, não é? Pegam lá, põem e, pá, porque não trazer aqui? Então eu gosto de terminar o bloco assim, desta forma,
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde169
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Johab Alves entrou no mercado de infoprodutos como copywriter júnior com apenas 17 anos. Hoje, aos 23, é sócio de Filippe Holzer, atua como copywriter estrategista na operação de Guto Galamba e já gerou mais de 9 dígitos em vendas com VSLs e lançamentos.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele escolhe os experts com maior potencial de escala.
+- Os 5 funis que todo expert pode usar para construir um negócio de 7 dígitos por mês.
+- A estrutura por trás das VSLs que escalam infoprodutos para 100K/dia no tráfego frio.
+- As 3 leads que ele mais gosta de usar para VSLs de infoprodutos.
+- Os hacks de edição que ele usa para aumentar a retenção das VSLs.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Livro “A Carta de Vendas de 16 Palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Livro “O Herói e o Fora da Lei”: https://www.amazon.com.br/her%C3%B3i-fora-lei-extraordin%C3%A1rias-arqu%C3%A9tipos/dp/8531608090
+
+Episódio Mesa Redonda Low Ticket: https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Página Low Ticket De 7D “Escolhida Para Sempre”: https://drive.google.com/file/d/1M74JK_D7NO_bAuK7qCzBLIYaGra21AJT/view?usp=sharing
+
+Briefing Call de Download: https://docs.google.com/document/d/1dMWTsrApsNHnfsPzy_7Z_gEwBgPyNSON/edit?usp=sharing&ouid=112032137455983133695&rtpof=true&sd=true
+
+Livro “Story”: https://www.amazon.com.br/Story-subst%C3%A2ncia-estrutura-princ%C3%ADpios-escrita/dp/8560499008
+
+Episódio do Bruno Monteiro: https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+E-mail do Gary Bencivenga: gary@marketingmaxims.com
+
+Episódio do David Deutsch: https://www.youtube.com/watch?v=z0adfyWscI0
+
+Template Depoimentos R2X: https://docs.google.com/document/d/1E-L7XgaqN-U6FOMZ2_L540cUHC1hFTsQ/edit?usp=sharing&ouid=112032137455983133695&rtpof=true&sd=true
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “Making Them Believe”: https://www.amazon.com.br/Making-Them-Believe-Legendary-Testicles-ebook/dp/B004LROUKO
+
+Livro “Sapiens”: https://www.amazon.com.br/Sapiens-Nova-edi%C3%A7%C3%A3o-hist%C3%B3ria-humanidade/dp/8535933921
+
+Livro “Por Que Nós Dormimos”: https://www.amazon.com.br/Por-que-n%C3%B3s-dormimos-ci%C3%AAncia/dp/8551003658
+
+Livro “Adams Óbvio”: https://www.amazon.com.br/Adams-%C3%93bvio-sucesso-incomum-profissional-ebook/dp/B00U81L2RQ
+
+Prompts Para Construção De Pontos Lógicos: https://drive.google.com/file/d/1ttZ0rJDkJv24Ti3a7cV66wBL8Ff2QbEg/view?usp=sharing
+
+Episódio do Cadu Neiva: https://www.youtube.com/watch?v=QsKik-GvTlM
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Munger-English-ebook/dp/B0FB9G2VVK
+
+Episódio do Brian Kurtz: https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+Site da Active Sales: https://www.activesales.com.br/
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Johab no Instagram: https://www.instagram.com/johab.allves/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:07:26 O funil que está em alta em 2026
+
+00:17:50 Critérios para escolher o expert certo
+
+00:41:34 Os cinco funis para monetizar um expert
+
+01:11:05 Anúncio
+
+01:12:06 Estudo de mercado e VSLs escaladas
+
+01:34:48 Estrutura invisível da VSL
+
+02:04:24 Anúncio
+
+02:05:24 Arquitetura da esperança e One Belief
+
+02:57:32 Como escrever uma boa oferta
+
+03:25:11 Os principais tipos de lead
+
+04:00:24  Hacks de edição para aumentar a retenção das VSLs
+
+04:08:19 Fechamento
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

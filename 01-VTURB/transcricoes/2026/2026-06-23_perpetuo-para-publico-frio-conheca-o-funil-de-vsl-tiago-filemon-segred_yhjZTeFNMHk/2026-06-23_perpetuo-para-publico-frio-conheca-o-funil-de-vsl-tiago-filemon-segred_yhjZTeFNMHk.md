@@ -955,3 +955,139 @@ Eu eu procuraria mais a naturalidade do que a perfeição, assim, um estúdio mu
 É, nem sempre o mais bonito é o que vende, não é? Vemos que muitas vezes não é o mais bonito que vende. É o pessoal que está no jogo ali e até tem um meme que diz que o o funil feio é o que vende. E não sei se tem de ser feio. Acho que a palavra não é essa, certo? 
 
 não é essa, mas mas várias vezes nós já fez teste de VSLs, por exemplo, coloca com uma VSL mais bem produzida, com uma melhor edição, com uma o Expertor, por isso às vezes não vende. Aí a primeira versão que fez, fez um MVP simplesinho, pá, aquela da frente
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde161
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Tiago Filemon já gerou mais de 1 bilhão de reais com direct response. Hoje, ensina experts e coprodutores a venderem para público 100% frio usando funis de VSL.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Por que 30 minutos de VSL aquece uma pessoa melhor do que 6 meses de produção de conteúdo.
+- As 3 formas de encontrar VSLs escaladas e identificar o que realmente vale a pena modelar.
+- Os dois elementos que aparecem repetidamente em ofertas que vendem mais de R$100 mil por dia.
+- A fórmula que ele usa para construir VSLs capazes de vender 7 dígitos por mês.
+- O formato de lead que ele escolheria se só pudesse usar uma pelo resto da vida.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Tiago (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Livro “The Boron Letters”: https://www.amazon.com/Boron-Letters-Gary-C-Halbert/dp/1484825985
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Episódio da Elida Dias: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Livro “Overdeliver”: https://www.amazon.com.br/Overdeliver-Business-Lifetime-Response-Marketing-ebook/dp/B07FLZH6S1
+
+Episódio do Brian Kurtz: https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Episódio do David Deutsch: https://www.youtube.com/watch?v=z0adfyWscI0
+
+Livro “Story”: https://www.amazon.com.br/Story-subst%C3%A2ncia-estrutura-princ%C3%ADpios-escrita/dp/8560499008
+
+Episódio do Fogaça: https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+Episódio do Bruno Monteiro: https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+PDF do livro “Copywriting Crash Curse”: https://drive.google.com/file/d/1irPnRvt2SGRT-tfYDjQbozK8I9_SwTam/view
+
+Documento Aula Bônus sobre Mini-VSLs do João (Pontos Lógicos): https://docs.google.com/document/d/1Znh0O4AOb_-ZLK7xtbX4WUTXQ5gpTlgFA4PB_awtJvM/edit?tab=t.0#heading=h.onwbh0qyhu7g
+
+Livro “Win Your Case”: https://www.amazon.com.br/Win-Your-Case-Persuade-Prevail-Every/dp/0312360673
+
+Guia Para Escrever Redação do Jordan Peterson: https://jordanbpeterson.com/wp-content/uploads/2018/02/Essay_Writing_Guide.docx
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Tiago no Instagram: https://www.instagram.com/the.filemon/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+Low Ticket: Absolutamente Tudo Para Escalar 100K/Dia!
+
+https://www.youtube.com/watch?v=mCaFyZpXJdE
+
+Os Bastidores Das Operações Que Fazem Múltiplos 9D/Mês
+
+https://www.youtube.com/watch?v=0DlzYLUmKcU
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:06:29 Por Que Ensinar Depois de Faturar Bilhão?
+00:17:50 Ascensão do Funil de VSL no Mercado de Infoprodutos 
+00:38:00 Fundamentos do Marketing Direto
+00:45:27 Tipos de Produtos para Vender
+01:00:22 Anúncio
+01:01:12 Entendendo o Funil de VSL
+01:07:14 Pesquisa de Mercado e Público
+01:22:27 Os Blocos de um VSL 
+01:31:11 Estrutura Invisível e Elementos de Copy
+01:41:15 Bloco da História
+01:50:12 Bloco do Mecanismo 
+02:09:10 Anúncio
+02:09:55 Bloco da Oferta 
+02:27:51 Bloco da Lead
+02:41:55 Gravação e Formatos de VSL
+02:46:00 Testando O VSL
+02:50:14 Recados Finais 
+
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

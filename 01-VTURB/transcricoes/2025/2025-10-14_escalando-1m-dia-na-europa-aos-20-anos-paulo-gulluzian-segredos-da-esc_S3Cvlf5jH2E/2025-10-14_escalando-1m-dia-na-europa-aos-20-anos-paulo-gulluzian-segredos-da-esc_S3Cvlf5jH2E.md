@@ -987,3 +987,141 @@ Então, os líderes que eu vou pôr para fazer determinadas atividades que eu fa
 Cara, quero, mas não quero trabalhar de fim de semana. Beleza, sai-se da minha empresa e vai para uma outra. É assim que funciona, percebe? Uhum. Entendi. 
 
 Eh, eu já fui, até já tive um funcionário que que foi embora e começou e falou assim: "O Paulo é muito chicote e pouco suporte". Ai, é?
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde125
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+--
+
+Paulo Gulluzian começou no mercado digital quando tinha apenas 17 anos. Hoje, aos 20 anos, fatura mais de 1 milhão por dia vendendo nutracêuticos na Europa.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Por que a Europa é um mar azul (e muito melhor que os EUA!).
+- O segredo para criar microleads que batem controle na Europa.
+- O que é DMP e porque essa é uma das alavancas secretas da empresa dele.
+- A simples mudança que fez seus editores entregarem funis completos em apenas 3 dias.
+- Por que ser afiliado na Europa é a nova onda do digital (e como surfar ela antes de todo mundo).
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Livro “O Almanaque de Naval Ravikant”:   https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Episódio do Felipe Ferreira (#048): https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Felipe Ferreira (#089): https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio do Hytallo Soares: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Episódio do Arthur PC: https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Paulo no Instagram: https://www.instagram.com/paulogulluzian/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:30 Quem é o Paulo
+
+00:17:18 Como ingressou no mercado de zumbido 
+
+00:30:30 Ingressando no mercado europeu 
+
+00:42:41 O mindset necessário
+
+01:00:08 Exercício de mentalidade 
+
+01:24:18 Anúncio 
+
+01:25:49 Por que a Europa é um mar azul  
+
+01:42:57 O segredo para criar microleads
+
+01:56:47 Definição de DMP
+
+02:06:18 DMP na operação
+
+02:20:21 Combando mecanismo 
+
+02:49:37 Gestão da equipe 
+
+03:02:01 Briefing de edição
+
+03:13:20 Diferencial dos top afiliados
+
+03:23:13 Avisos finais 
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

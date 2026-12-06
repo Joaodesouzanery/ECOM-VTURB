@@ -177,3 +177,108 @@ Não, tu é que és, pá . Pelo menos está no podcast VO. Então, é isso. Pron
 Pronto. Ok, pessoal. Todos os links aparecerão no ecrã. Por isso, se quiser saber mais sobre o Todd, o que eu recomendo, simplesmente faça-o, pá. É, sem dúvida, um dos melhores professores de marketing do planeta. 
 
 E este é mais um podcast aqui da V. Espero que gostem. É isto, pessoal. Estrangeiro
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+___________
+
+Todd Brown já trabalha há duas décadas com marketing direto e é criador do renomado Método E5. Ele é especialista em engenharia de campanhas lucrativas para aquisição de clientes e está por trás dos funis de alguns dos maiores nomes do marketing direto da atualidade.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- O melhor caminho para aprender copywriting nos dias atuais.
+
+- As 2 únicas formas de diferenciar sua mensagem de vendas da concorrência.
+
+- Quais foram os melhores livros sobre direct response que ele já leu.
+
+- A técnica “CPB” para criar um argumento de vendas poderoso.
+
+- A diferença entre marketing e vendas e por que misturar os dois pode arruinar a sua copy.
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde86
+
+_________
+
+Links do Episódio:
+
+Livro “Scientific Advertising”: https://www.amazon.com.br/Scientific-Advertising-Claude-Hopkins/dp/1603866361
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-Eugene-M-Schwartz/dp/0887232981
+
+Livro “Tested Advertising Methods”: https://www.amazon.com.br/Tested-advertising-methods-John-Caples/dp/B0DDTZ8VT2
+
+Livro “The Robert Collier Letter Book”: https://www.amazon.com.br/Robert-Collier-Letter-Book-Fifth/dp/1684221986
+
+Livro “The Adweek Copywriting Handbook”: https://www.amazon.com.br/Adweek-Copywriting-Handbook-Advertising-Copywriters-ebook/dp/B008O5K0JE
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Livro “The 16-Word Sales Letter”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Todd Brown no Instagram: https://www.instagram.com/toddbrown/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Segredos Para Escalar Um Negócio Digital Com Lucro (No Automático!)
+
+https://www.youtube.com/watch?v=FZCocJsO1X0
+
+Como Ela Faz 1.500 Vendas Por Dia No Perpétuo?
+
+https://www.youtube.com/watch?v=tu-BnCnt3HU
+
+Ele Fez 7D/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Ele Trackeou +100MM De Dólares Em Apenas 1 Ano
+
+https://www.youtube.com/watch?v=0sB3ia6LIVM
+
+Dobrando A Conversão De Um Vídeo De Vendas Na Prática
+
+https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Ele Já Fez Múltiplos 7D Como Afiliado Nos EUA
+
+https://www.youtube.com/watch?v=xWgbTnntGY4
+
+Ele Já Fez +100MM Com Infoprodutos e Nutracêuticos
+
+https://www.youtube.com/watch?v=566ufym8SmY
+
+__________
+
+Guia do Episódio: 
+00:00:00 Introdução
+00:02:37 Conheça o convidado
+00:05:35 Por onde começar a aprender
+00:08:22 Os melhores livros de copy
+00:11:37 Como o Todd cria suas campanhas
+00:20:52 Sobre mecanismos únicos
+00:30:52 Como criar argumentos lógicos 
+00:37:47 Como escolher entre dois mecanismos 
+00:42:39 Sobre usar mecanismos existentes
+00:46:59 Aprenda com o Todd Brown
+00:48:56 Recados finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

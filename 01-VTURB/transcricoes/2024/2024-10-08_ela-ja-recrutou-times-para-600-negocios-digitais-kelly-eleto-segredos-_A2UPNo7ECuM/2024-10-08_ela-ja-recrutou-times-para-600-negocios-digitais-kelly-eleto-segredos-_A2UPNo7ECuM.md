@@ -17,3 +17,89 @@ atiramos o gajo para o lado fundo da piscina sem boia porquê Porque ele disse n
 000 ela vai vender qu vai trazer quanto se ela é um vendedor é até talvez mais fácil calcular Mas a gente não não calcula tão fácil assim é mais sobre uma folha, não é que é um é o vendedor consegue ir tranquilamente é mas outros cargos dif e o vendedor consegue se tiver um funil saudável também porque se você não tem o marketing a funcionar não tem previsibilidade nenhuma para tu falares quanto é que é o r daquele vendedor Então tem métrica hoje de mercado em cima do Lead que gera e de uma taxa de conversão e do teu ticket Ok mas tem pessoal que nem tem esses dados cara não tem ticket não tem produto não tem eh marketing a funcionar aí quer que o vendedor é ele um vendedor e o gajo vai fazer magia e vai cair o faturamento Portanto, este alinhamento ele é muito importante eu eu preciso que ele passe por um processo de estruturação antes eu tenho equipa hoje que faz esse trabalho de pá vamos lá entender o que é que você tá fazendo E tu achas que qualquer pessoa de qualquer tamanho serve para isso Ou tu aceita um determinado tipo de pessoa ou ou como é que funciona assim porque pelo que eu vi que é o produto de entrada ali, não é que a pessoa vai vai entrar quando quando ela aliás que ela vai consumir Quando ela começar a envolver-se com vocês da da portos então a pessoa mais avançada ela pode comprar tempo e conhecimento, não é através da do teu serviço de contratação e a pessoa que nem sabes o que contratar aí tu fazes também esta organização mas pode ser qualquer pessoa tipo ah o Zezinho começou no digital agora quer começar a empresa dele está a valer já para ele já começar com o pé direito sim Saquei sim porque assim apesar de de eh o conceito de produto de entrada que é o produto barato ele não é um produto barato ele é um produto consultivo individual Então não é barato então se ele está disposto a pagar por uma consultoria ele vai ter eh eu não eu não eu não o recomendo contratar a vaga diretamente sem essa clareza se ele tiver a clareza está tudo bem ele vai contratar a vaga diretamente mas se sentir Qual o menor sombra de ah de insegurança dele na hora de desenhar e de falar a vaga vou recusar Uhum vou recusar por causa disso porque Cara não sabes o que que quer não vai valer a pena para ti a não vai valer a pena nem para mim nem para ti saio queimada no final porque emoria tu não entregaste eu não entreguei e a pessoa perdeu o tempo al sai insatisfeita o candidato sai chateado a gente desgasta uma pessoa Às vezes a pessoa pede a demissão Nossa tenho histórias e histórias aqui pá gente que pediu a demissão para ir no para ir chegou lá o gajo despediu toda a gente com uma semana é isso a partir daí é uma grande sacanagem pá eu gosto muito de alinhar isso na contratação fala pá tu percebeste porque P teu emprego entendeu se est a vir para cá eu vou ter que lhe despedir não vai ser legal para ti eu alinho isso muito com a pessoa Acho que até uma coisa que pá é uma uma ética que o contratante tem de ter com o contratado de deixar este extremamente Claro e entender que que pô é um emprego que está a tirar el da pessoa sabe onde ela já está em algum lado muitas vezes é uma boa pessoa e o meu papel aqui como como intermediário tenho que garantir as duas duas partes, não é assim porque não é só dar garantia pro pra empresa de que fiz um processo que troco a pessoa se não der certo eu também ten que dar garantia ao candidato que ele pode pedir a demissão que ele pode investir a A sua carreira naquela empresa que é uma empresa fixe então assim o meu filtro hoje é é é melhor do que era antes no início não tinha esse filtro quando eu comecei pá qualquer um chegava E depois quando comecei a ter estes problemas que eu comecei a perceber opa espera lá não dá não posso eh tenho que perceber quem está do outro lado tenho que eu tenho de saber e o digital ele tem essa particularidade que não tem no tradicional o gajo que é pequeno no tradicional ele é estável quem que o pequeno no tradicional o gajo tem um salão ele tem um um restaurante uma loja quer se queira quer não ele já tem ali um curo de aluguer algumas pessoas a trabalhar curso de stock um tipo mais preparado para empreender ele é estável ass ele é estável cara El ele abriu uma loja ele pagou uma renda ele não vai fechar amanhã, não é ele tem todo um um minimamente ali planeado o que é que ele vai fazer o cara do digital é um aventureiro tem um negócio hoje amanhã ele liga-me fala pedindo uma vaga que já não quer ter um negócio falo com ele e o seu time Ah é É tu tu crias todo um um um um um sonho na cabeça da malta e simplesmente não vai mais então assim esta instabilidade ah daquela fase inicial a fase de sobrevivência, não é, até o gajo aprender a fazer sei lá 500.000 anos vamos falar assim talvez até menos assim mas eh quando ele faz quando aprende a fazer 500.000 anos 500 600.000 an vamos lá 50.000 mês ali tem um modelo Legal independentemente da margem assim por vezes ele ele pode estar a faturar ali 20% ele pode estar a gastar bem ali e tal mas ele tá ele conseguiu estruturar o negócio ali El ele é estável ele tem receita previsível digamos e ele está assemelhado a uma pequena empresa tradicional nessa gama, não é de 50 100 ali de faturação ele tá assemelhado a um salão a um a uma loja ele tá assemelhado a um negócio então ele consegue se manter o problema é o gajo que faz Eh sei lá faz 100.
 
 000 no mês com o lançamento Está dois meses sem fazer nada existe muito isso três meses aí volta desesperada lá troca de funil todo mês cada mês é um produto cada mês é um funil o gajo de manhã ele é afiliado de tarde ele faz tráfego para negócio local e de noite é mentor de tem muito é ele é mentor ensinando as pessoas a a a vir para o digital caro aí é uma loucura aí no dia seguinte o gajo está no nicho de relacionamento aí no domingo ele falou com alguém ele viu um podcast um negócio ele resolveu para o nicho de de fitness depois na semana seguinte ele foi para o nicho financeiro uhum não muito frequente, não é e é fácil este que é o problema assim é uma flexibilidade que é boa é fácil mudas tudo e e e detalhe a mesma equipa acompanha isso é interessante tipo eh se tiver um salão de beleza e contrata a cabeleireira se decidiu ter um restaurante a cabeleireira não vai para cozinha agora se tiver um copy e tiver faz e-commerce e você depois resolveu fazer funil de Perpétua resolveu pá o copy Óbvio ele vai ter que ter um alguns ajustes ali Mas não deixa de ser um copy então meio que temos um kit de profissionais aqui isto é muito maluco pá isso é muito maluco é isso é muito louco exist Issa maneira a gente compra um kit de pessoas que serve para quase todos os modelos de negócio dentro do digital ó cop TRF social media é designer editor de vídeo vendedor apoio financeiro pá tu arranjas 10 pessoinhas aqui fazes o que tu quiseres vais de AZ com esse kit aqui não não é igual a um negócio tradicional negócio tradicional você montou uma loja tem vendedor armazenista cara do cacha gerente pá não quero mais loja agora quero um atrelado de hambúrguer não dá a malta não vire aqui não a malta vira a malta aprende por isso parece bom mas é uma armadilha no final das contas porque depois fica instável a malta Ok a malta troca de casaco ali só que se estiver sempre a trocar disso o tempo todo ninguém quer ficar numa equipa destas que o gajo és tu também não cresce, né dificilmente tu Sei lá o maior benefício vem vem do longo prazo e o que é que tem de pessoas que fazem isso F tem tem muito é mas é porque não validaram nada eles não é que não seja uma empresa de verdade daí é um gajo que ele só está ele ok ele está a tentar criar alguma coisa e não há problema só recomendo não contrate equipa fixa nesse momentom examente é aí é uma irresponsabilidade usa cop frila tenho uma empresa de recrutamento cara mas vou falar real é não não contrata USA usa cop frila usa tráfego frila usa toda a gente frila por porque o frila já está com a expectativa de contrato terminar ele já sabe que vai acabar é daí tu não te prejudicas não prejudica ninguém estás a testar e fica mais livre também para falar não quero mais é pr para fazer o que tu está a fazer de Fato né que é os testes ali acertou o funil acertou o produto tá minimamente estável uma receita previsível aí vamos falar em em contratação Saquei cara show de bola então só para ver se eu percebi tá se tu é alguém que quer crescer de forma estruturada tu queres de facto entender Qual que é a o o o LEGO final que vais montar Cara podes entrar nessa consultoria aí para tu fechares o teu organograma saber bonitinho Como que é o o teu modelo de negócio entender Quais são as peças que precisas para chegar onde queres chegar então isso é bem interessante tá ó pessoal se tu cara tu não é uma pessoa organizada, tá tua empresa está nessa loucura aí e tu nem sabes o que estás a fazer direito isso É bem interessante para ti tu poder montar o teu organograma ter clareza de onde tu vai chegar aí tu tens isso além disso a gente tem também daí a tua venda de tempo e conhecimento que é quando fazes daí as contratações Portanto hoje em dia tu faz para os maiores playes do mercado eu não sabia sequer que este rapaz desse Stanley Este é o gajo do cabelo, né do é o gajo do cabelo do implante uma coisa assim, não é é ele mesmo que tu disseste que ele quer que ele V uma Fer cara ele tem tudo quanto é serviço produto que lhe imaginar ali este este rapaz ali e por exemplo a teu cliente também tem vários outros betino Marcos marqu então tu tens ess ess essa estes dois serviços, não é A princípio Como é que o pessoal faz caso queiram e enfim interagir aí com vocês da portos aí tem tem algum canal específico como é que é sim tem tenho o Instagram oficial que é o @ portos pd digital vai aparecer no ecrã aí tá pessoal portos pd digital podem ir lá no Instagram falar com eles Se tiverem interesse vai ter lá na bio algum algum link se não tiver também podes chamar no Direct já tem lá uma equipa que orienta inclusive, não é consegue perceber o momento em que a empresa está para indicar o melhor produto e o meu é @kelly Eletro aí eu como especialista mesmo às vezes a pessoa tem alguma dúvida específica ali estou bem acessível eh traz-me ali às vezes no no no Direct o meu conteúdo não é técnico não não não não gerem expectativas do do conteúdo Mas eu sou acessível ali EM Direct às vezes para tirar alguma dúvida pontual isso aí podes contar comigo vai aparecer também no ecrã pess é Kelly eleto mesmo, né Tu só pôs Tu conseguiste pôr pegar num Instagram com o teu nome assim mas pensa que tem duas pessoas com o meu nome é o nome o apelido elé posso fazer nada mal senão vai só tem eu é só pronar o pessoal vai saber que és tu não tem homónimo é não tem é é mais difícil é mas pessoal é espero que vocês tenham gostado aqui tá do do podcast com a Kelly e o que que tu achaste gostou gostei muito a gente fo bem Prof fundo aante cara e daria para ir muito mais daria a gente nem abriu o negócio do disco ali e tal porque mas assim o podcast ele assim mesmo Espero que te tenha gostado foi ótimo é deixa uma mensagem para o pessoal que tá em casa aí Diz lá alguma coisa para eles Olha só pessoal primeiro Ah que bom que vocês estão à procura de conhecimento porque assistiu a um podcast sobre contratação para quem é do digital é algo que há há uns anos ninguém e pensaria, não é acho que toda a gente ignoraria esse assunto E hoje é o assunto que está mais emem pauta Então parabéns por estar procurando profissionalismo no teu negócio hoje já não existe sobrevivência no mercado sem o pensamento como empresário e empresário ele contrata Então eu preciso muito que compreendam que só tem dois lugares dentro do mercado digital ou está a contratar ou você é contratado não tem coluna do Meio se não está a candidatar-se numa vaga hoje para trabalhar para alguém e também não está a contratar pessoas vai acabar a qualquer momento não existe essa coluna do meio então profissionalizam procurem conhecimento busc em tecnologia e temos um um oceano azul ainda até ao infinito e mais além e contem comigo e contem com aportes show show de bola e pessoal vai aparecer mais uma vez está no ecrã ali o Instagram da Kelly @kelly eleto lá como ela disse podes ir lá falar com ela no Direct lá também há o Instagram da portos tá porto digital é portos pon digital certo enfim vai aparecendo no ecrã aí tá vai tá também nos comentários podem ali Caso tenhas interesse em alguma coisa que nós aqui falámos que talvez sei lá querias uma consultoria para o teu pro teu para tu montares o teu organograma que ser de forma certa ou pelo menos organizar essa loucura aí que que talvez seja a tua empresa aí chama-se empresa é ou então se tu queres cara pá eu quero beleza show de bola quero que alguém contratar para mim quero ter aqui mais coopers mais gestor de tráfego de uma pessoa que contrata PR As melhores pessoas do mercado digital pá tá aí tá é só entrar em contacto lá e Cara acho que é isto obrigado por ter comparecido aqui muito bom João gostei muito é Espero que tenhas gostado tá tu cumpriu as expectativas do seu diferenciação do do teu podcast show Valeu pessoal este foi mais um episódio tá do podcast segredos da escala se gostaste tira um print disto aqui partilha lá no Instagram tá para mais pessoas verem isto aqui e Valeu pá muito obrigado aí por teres assistido aqui fica mais um episódio segredos da escala se gostaste do episódio não te esqueças tá de curtir aqui este episódio de se subscreve o canal do vurb para tu receber aí mais episódios aí na tua caixa de entrada isso é muito importante para nós e se tu fizeres isso eu te garanto tá que vou trazer os melhores convidados aqui para passar conteúdo para ti beleza e se procuras aí mais episódios aí para ver pá vou deixar dois episódios aqui está em algum lugar aqui do ecrã aqui dos Segredos Da escala para tu veres então clica ali vê eles tá assiste também vale a pena grande abraço e até mais
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉
+https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde63
+________
+
+Kelly Eleto é fundadora e CEO da Portus, a primeira empresa de recrutamento e seleção focada no digital. Ela recruta talentos para grandes players, como: Joel Jota, Micha Menezes, Bettina Rudolph, Henrique Marinho e centenas de outros.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e falou sobre:
+
+- Os 3 maiores erros que os empresários do digital cometem nas contratações;
+- Por que você deveria contratar mais pessoas que praticam esportes;
+- 2 perguntas polêmicas que precisam estar no seu processo seletivo (atenção: a maioria dos candidatos serão eliminados depois de respondê-las);
+- O que é a “entrevista reversa” e como fazer ela na prática;
+- O framework de 5 etapas da Kelly para tomar a decisão final de contratação.
+
+E é claro: muito, muito mais!
+
+_______
+
+Links do Episódio:
+
+Livro “Who: The A Method for Hiring”: https://www.amazon.com.br/Who-Method-Hiring-Geoff-Smart/dp/0345504194
+
+Livro “The Great CEO Within”: https://www.amazon.com.br/Great-CEO-Within-Tactical-Building/dp/0578599287
+
+Episódio do Alan Nicolas: https://www.youtube.com/watch?v=nksadR9ePfw
+
+___
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil da Kelly no Instagram: https://www.instagram.com/kellyeleto/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+____
+
+Assista também:
+
+Usando Espionagem Avançada Para Escalar No Digital
+
+https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+O Passo A Passo Para Crescer No Youtube (100% Orgânico)
+
+https://www.youtube.com/watch?v=TA6Pp9Je0BM
+
+Criando Copies Milionárias Com IA
+
+https://www.youtube.com/watch?v=Jbp5wm_SkA4
+
+O Ex-Militar Que Fatura 8D/Mês No Digital
+
+https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Ela Criou Narrativas Que Fizeram +45MM
+
+https://www.youtube.com/watch?v=fBaX4ixKkFo
+
+As Estratégias De Gestão Que Fizeram +160MM
+
+https://www.youtube.com/watch?v=3XcCDfSIT-I
+
+Eles Fizeram +20MM Com Perpétuo
+
+https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+____
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+____
+Guia do Episódio:
+00:00:00 Introdução 
+00:03:25 Erros comuns na contratação 
+00:12:18 ''Job Description" vs "Job Copy"
+00:20:42 Processo de contratação do VTurb 
+00:32:45 O que analisar em uma resposta 
+01:22:11 O 80/20 das entrevistas: perguntas essenciais 
+01:41:42 A importância do teste prático 
+01:59:26 O segredo de uma boa entrevista
+02:31:56 Conheça a Portus Digital 
+02:55:08 Considerações finais

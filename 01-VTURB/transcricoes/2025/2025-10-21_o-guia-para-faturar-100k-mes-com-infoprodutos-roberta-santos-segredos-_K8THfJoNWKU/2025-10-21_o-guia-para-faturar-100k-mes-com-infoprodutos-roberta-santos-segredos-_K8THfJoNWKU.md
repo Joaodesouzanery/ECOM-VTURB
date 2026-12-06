@@ -971,3 +971,160 @@ Sim, uso bastante, mas funciona mais para quem já está mais consolidado no mer
 Este frameworkzinho aqui que nós criamos aqui aqui no podcast Segredo da Escala do Veturb. Isto aqui leva a pessoa até quanto? Até 10.000 por mês, 50, 100, múltiplos seis dígitos. É que depende da quantidade de conteúdo que produz, da quantidade de audiência que ela tem, do quanto ela consegue gerar desejo para levar as pessoas para os grupos. 
 
 Se ela usa uma ferramenta de automação, tipo Send Flow para ajudar nestas automatizações de view de mensagens e tal, [ressonar] eh, dá para fazer sete dígitos, na verdade. Uhum.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde126
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+--
+
+Roberta Santos possui mais de uma década de experiência no mercado digital. Ela já formou mais de 7.000 copywriters e é autora do livro “Arsenal de Copywriting”. Hoje, ajuda empreendedores a criarem infoprodutos e alcançarem resultados milionários.
+
+E neste episódio do Segredos da Escala, ela entregou o ouro:
+
+- O passo a passo completo para criar infoprodutos que vendem 6 dígitos, múltiplos 6 dígitos e até 7 dígitos por mês.
+- O segredo para encontrar micronichos lucrativos no digital em 2025.
+- O que é o PMS e como usar isso para criar infoprodutos que vendem como água.
+- Por que ela acredita que o modelo de coprodução vai deixar de existir (e o que fazer ao invés disso).
+- O que separa os conteúdos que só viralizam dos que realmente convertem.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Livro “O Ego É O Seu Inimigo”: https://www.amazon.com.br/ego-seu-inimigo-dominar-advers%C3%A1rio/dp/8551002422
+
+Livro “Meditações”: https://www.amazon.com.br/Medita%C3%A7%C3%B5es-Marco-Aur%C3%A9lio/dp/6555522054
+
+Livro “Arsenal de Copywriting”: https://www.amazon.com.br/Arsenal-Copywriting-persuasiva-transforme-profissional/dp/658556409X
+
+Livro “Em Busca Do Sentido”: https://www.amazon.com.br/Em-Busca-Sentido-psic%C3%B3logo-concentra%C3%A7%C3%A3o/dp/8532606261
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Vídeo “How to Get Rich” do Naval Ravikant: https://www.youtube.com/watch?v=1-TZqOsVCNM
+
+Vídeo “Happiness” do Naval Ravikant: https://www.youtube.com/watch?v=3amLsamhtCg
+
+Livro “Face It”: https://www.amazon.com.br/Face-English-Vivian-Diller-Ph-d-ebook/dp/B003X4LEMI
+
+Episódio da Duda Serenine: https://www.youtube.com/watch?v=ohk3mCw8hNU
+
+Livro “Os Irmãos Karamazov”: https://www.amazon.com.br/Os-Irm%C3%A3os-Karam%C3%A1zov-Fi%C3%B3dor-Dostoi%C3%A9vski/dp/8572329412
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-eugene-m-schwartz/dp/0998503509
+
+Canal da Roberta: https://www.youtube.com/@Voce-ligado
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Roberta no Instagram: https://www.instagram.com/robertasvl/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 - Introdução
+
+00:03:15 - Quem é Roberta Santos
+
+00:06:22 - Mudança de nicho e os limites do LTV
+
+00:11:37 - A analogia da onda: como escolher o mercado certo
+
+00:25:45 - Gerenciando múltiplos negócios 
+
+00:35:05 - Superando o ego e delegando operações
+
+00:44:38 - Do zero ao primeiro infoproduto
+
+00:57:31 - Pesquisa de mercado e micronichos
+
+01:02:46 - Anúncio
+
+01:04:17 - Sua autenticidade é seu maior diferencial
+
+01:21:47 - Metodologia PMS
+
+01:32:42 - Como começar do zero e conseguir primeiros clientes
+
+01:43:13 - Estruturando sua oferta e formato de entrega
+
+01:51:28 - Construção de audiência
+
+01:56:35 - Anúncio
+
+01:57:17 - Estratégia de conteúdo para redes sociais
+
+02:19:16 - PMS aplicado: criando headlines que geram desejo de compra
+
+02:22:01 - Frequência ideal de postagem e sustentabilidade 
+
+02:25:40 - Níveis de consciência e transferência de desejo
+
+02:35:52 - Stories como ferramenta de conexão 
+
+02:44:01 - A mentalidade que separa vencedores de desistentes
+
+02:59:14 - Escalar o não escalável
+
+03:00:31 - Encerramento 
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

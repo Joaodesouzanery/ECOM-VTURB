@@ -1023,3 +1023,133 @@ E o evento foi agora, ok? Foi terça-feira da semana passada, vai haver mais dur
 É o Guilherme lá da nossa comunidade, ele implementou, ele ele subiu ao palco, depois mostrou, disse: "Mano, nunca tinha aberto um terminal, está aqui, vejam só, a operar, ele a usar slack e depois ele a mostrar a e a is que ele colocou a cobrar à malta no slack dele e tal". Claro, havia muita configuração ainda por fazer e tudo mais, mas já estava lá na no MVP a funcionar no palco. Então, assim, eu realmente recomendo entrar. a gente é muito aberto, portanto, eh, não vou ficar a mentir. Entra no site, é o que está lá, percebe? 
 
 É os planos, assiste a demonstração e vamos para cima. Boa, malta, mais uma vez, ok? Está aí o
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde156
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Rafael Milagre largou tudo para viver de inteligência artificial. Hoje, é fundador do Viver de IA, uma das maiores plataformas de IA do Brasil.
+
+E nesse episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele criou do zero uma empresa com IA (e fez mais de R$21 milhões em apenas 7 meses).
+- Por que esperar 6 meses para implementar IA pode te deixar 6 anos atrás da concorrência.
+- Como construir uma cultura que atrai pessoas dispostas a se dedicar ao máximo (sem precisar pedir isso uma única vez).
+- O que é a Íris e como esse agente autônomo cobra o time, analisa dados e toca a operação inteira sozinha.
+- Como implementar IA na prática para aumentar receita e reduzir custos.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Livro “O Almanaque do Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “The Anthology of Balaji”: https://www.amazon.com.br/Anthology-Balaji-Technology-Building-Future/dp/1544542917
+
+Livro “The Book of Elon”: https://www.amazon.com.br/Book-Elon-Purpose-Success-English-ebook/dp/B0GFXKWVBK
+
+Livro “Princípios”: https://www.amazon.com.br/Princ%C3%ADpios-Ray-Dalio/dp/8551003429
+
+Episódio do Felipe Ferreira (#048): https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Felipe Ferreira (#089): https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Episódio do Elton Cipriano (#044):  https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Episódio do Elton Cipriano (#130): https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Site do Viver de IA: https://viverdeia.ai/
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Rafael no Instagram: https://www.instagram.com/rafaelmilagre/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+--
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:04:15 Apresentação do Rafael Milagre
+00:05:01 IA e o efeito dos juros compostos
+00:10:36 Como o Viver de IA cresceu 21MM em 7 meses
+00:27:29 Adaptar ou mergulhar na onda da IA
+00:32:46 Como encontrar um bom sócio
+00:49:58 Anúncio
+00:53:46 O que é cultura de empresa de verdade
+01:17:43 Primeiros passos práticos com IA
+01:26:03 Iris: agente autônoma na empresa
+01:31:15 Como o empresário extrai mais valor da IA
+01:43:52 Lovable e criação de sistemas sem programar
+01:55:26 Novos modelos de negócio que a IA revela
+02:04:15 Anúncio
+02:06:08 Soluções prontas e marketplace do Viver de IA
+02:12:55 Por onde começar: tarefas repetitivas e automação
+02:37:29 Próximos níveis: robótica e agentes estratégicos
+02:49:13 Encerramento e mensagem final
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

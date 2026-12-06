@@ -49,3 +49,130 @@ começar a seguir-me e ele vê que você é meio qualificado ele vai abordar-te 
 000 só que no dia seguinte tinha vendido R 350.000 porque o comercial começou a entrar em contacto com a malta e recuperar e vender Uhum E depois o pessoal às vezes tinha algum tipo de dificuldade de pagamento fomos negociando o pagamento libertou o boleto parcelado na numa plataforma ali que consegue recuperar o valor uhum no quinto dia foi repeat no quinto dia instalámos velho colocou quase todas as principais objecções e contornou todas e quem tinha dúvida a gente colocava ao vivo eu dizia à pessoa por que é que não entrou ainda caralho e a pessoa falava e a gente contornava objeção e a pessoa fazia o pagamento ali na hora uhum no no sexto dia fizemos uma aula a mais que foi uma aula bónus que nós entregou sobre prospecção por durante o desafio o pessoal tinha muita dúvida de prospecção fizemos uma aula no sábado de manhã foi no no final de semana da quif mano que eu me lembrei na verdade foi do afiliados Brasil fim de semana do afiliados Brasil ah eu fui nesse afiliados tu foi foi este ano e depois e eu lembro-me porquê Porque tinha um cara que de manhãzinha tinha comprado E depois eu encontrei-me com ele no afiliados lá o gajo tirou uma foto comigo e já te cobrou Ali vai entregar o meu produto agora não me lembro se é realmente o afiliados mas foi um evento que decorreu no fim de semana e o rapaz tirou uma foto comigo sexto dia e lá Geralmente a malta faz depois do desafio fio ali converteu muito bem se se fosse contar com o ticket méo de R 4000 tínhamos convertido 15% da lista foi um pouco menos da lista geral mas o teu bilhete era 4K mano é o teu Pit no final foi num produto de 4.000 foi Ô tu és violento Hein tu não tens medo de cobrar mesmo, né Man tu não tens medo a malta paga u ô ele não tem medo pessoal ele vai lá e pá toma vapo é certo mas para um desafio é giro vender um bilhete mais alto sabe eu já fiz um desafio com ticket mais baixo não valeu a pena hum SAC então é legal você vender um bilhete um bocadinho maior no desafio porque a pessoa está C Dias ali contigo então a taxa de conversão é elevada para um ticket mais alto uhum Qual é o o tipo de oferta que entregas neste aí pá é a tua oferta de backend é o backend te acelerador de 4000 era uma formação de Cler foi uma coisa que a gente também errou porque no próximo a gente vai fazer a aplicação diretamente para aceleração trouxemos muito vendedor fizemos um intensivo chamava fecho intensivo em ligação closing call ensinava ao gajo para fazer fecho durante uma chamada teve durante o desafio venda de 10.000 de 120.000 da pessoal que tava a participar o pessoal foi aplicando, não é, durante o dia a dia e aí houve muito resultado durante a Li durante o desafio E depois quando chegou ao final havia uma malta que já tinha levantado o dinheiro para conseguir pagar e aí é muito bom isso, não é Uhum é muito bom e nós usámos uma uma um argumento muito bom que é o seguinte o gajo ele aprendia a fazer fecho de venda de tickete superior a R 5000 não é então o gajo pagava 4.
 
 000 para aprender a fazer numa coisa que num fecho ele já conseguiria pagar tudo a gente ancorou muito nisso sabe porque havia venda que estava a fazer a pessoal estava a fazer venda de 10.000 pagar 4.000 ali é fácil sacou Uhum Então tinha muita gente que nem dinheiro tinha pedi empréstimo Nossa para conseguir pagar Houve houve gente que fez empréstimo pá aí fizeste bem mano a oferta então no mínimo estava boa, né para o gajo fazer issso daí o a formação de closer é uma oferta muito gira porque o gajo ele recebe um treino semanal com o o nosso gestor comercial para conseguir melhorar aquilo que ele precisa de melhorar tem os treinos gravados para conseguir apanhar tudo, certo e ser um closer bom mesmo fora que contratamos os melhores closers Hum então o gajo tem a oportunidade de trabalhar connosco também entendeu sim então assim ó para ver se eu percebi eh tu preferes o desafio pago então íamos rodar com uma página de venda semelhante àquela de oferta directa sim onde eu falo ó em C dias vai aprender tal e tal coisa depois nesses cinco dias aí vais quebrar um webinar em cinco dias e depois eh sendo que dois desses cinco dias são pits exato então no primeiro dia o segredo número um segundo dia segredo número dois terceiro três aí depois Pit e finalmente repit daí Pelo que percebi é uma coisa mais emocional Aliás mais lógica não repite é durante todos os dias aliás durante os primeiros primeiros três dias Pelo que percebi também fazes um pit para a pessoa ir para Vip exato ou para aplicação ou para uma aplicação isso da neste caso Aí eh a pessoa daí ela ia pegar e eh ter caso vá para o Vip certo seria daí tirar dúvidas no final das aulas a gente entregou também a esta pessoal do Vip o guião de vendas que vendemos por R 27 Hum então é uma ofertinha que ficou bem fixe a oferta uhum e cara Qual que é a estrutura para tu gerir isso daí tinhas grupos no WhatsApp havia grup ali cada pessoa que meio que fazia ali um meteórico tipo um um grupo de WhatsApp onde o pessoal vai ter aula pau e depois era assim que tu gerias pro pessoal ir para a aula de facto é isso aí e era no Zoom é eu fiz no Zoom e eu também mandava P oficial aumentou muito a minha taxa de comparência ó o primeiro dia teve uma taxa de participação de 67% nossa muito elevado porque o pessoal pagou e eu mandava P oficial para lembrar a pessoa oficial e-mail e SMS para lembrar a pessoa dá para ligar também é mas eu ainda não fiz neste Mas é uma boa ideia também já eu já vi em desafio no primeiro dia ter taxa de presença de 92% Portanto, existe essa possibilidade geralmente Tem uma taxa de comparência acima de 50% porque a pessoa pagou para participar Então ela compromete-se mesmo sendo um ticket mais baixo uhum o pessoal do Vip tinha gravação das aulas durante 24 horas não me deixava gravado para sempre porquê Porque eu quero que a pessoa participe ao vivo então da gravação tira no pé sacou quero que a pessoa participe e depois que terminou vendi a gravação é eu vendi por R 97 a quem tráfego friio para quem não para quem participou e queria ter gravação para sempre Hum então não estava dentro do Vip a gravação que Qual que é a sazonalidade deste funil a gente consegue correr isso para sempre assim Todas as semanas fazer um desafio novo ou como é que é então eu acho que o ideal é fazer um por mês hum pegar ali então tu Cap na verdade assim vai ser meio que Perpétuo e meio que é campanha, não é Por ti vais sempre tá captando Lead sabes o quem faz isto dlock ah é dan loock faz de três em três meses o desafio ele capta Lead sempre se lhe procurar agora é challenge Smart challenge é o nome do desafio dele ó deixa-me pegar aqui Smart challenge aqui deixa-me ver se ele tá captando ó lá vai ser nos dias 9 a 11 de outubro ele faz lá três dias iniciais ele só vende os três dias, não é, aí depois o pit o repit são aulas bónus que ele entrega E depois depois eu mand-te essa página para dares uma vista de olhos também mas a página dele pá é muito bem construída e ele vende sempre o desafio mas ele faz uma vez a cada TRS meses Uhum E é muito giro por porque ele faz webinário gravado todos os meses e uma vez a cada TRS meses ele faz o desafio então ele tem estas campanhas que são meio que perpétuas o webinário dele é pago também ele vende por 17 o desafio também é pago $7 e o vip penso que é R 200 200 um negócio assim e então ele está sempre gerando procura e ele que vai lá ao vip mesmo ele que tira dúvidas ali é mano pah olha o que aconteceu comprei o produto dele de 17 o closer dele me ligou Nossa porque o vip dele é o vip do webinário pago é $000 depois o gajo ligou-me falando tu és uma das empresas o cara ligou-me diretamente em Miami falando em inglês você é uma das empresas que a gente selecionou aqui para se tornar vip e a gentea que tu és uma pessoa que podia participar no vip e o dlock vai tirar as suas dúvidas pessoalmente ao vivo vamos escolher 10 empresas até agora tem oito a tem mais duas vagas para webinário deste mês para que consiga participar e tirar as suas principais dúvidas não sei o que os gajos vendem depois né mas pá o funil Zinho do L loock funil de aquisição levando a webinário pago no epsel comprei, não é os dois depois há um tipo que me liga para fazer a venda do Vip por $000 no webinar pago 000 é o vip dele é $000 mano Caral por isto que o gajo me ligou sacou então fil de aquisição ó que que é o fil de aquisição dele do unlock é as principais ofertas que fizeram com que conseguisse faturar múltiplos nove dígitos de dólares então ele lista O que é que tem nas ofertas E porque é que a oferta funcionou é um PDF lá o upsell webinário pago Live offer show que ele chama que ensinando a pessoa a criar uma oferta de high ticket E depois lá dentro ele tem o vip que o gajo te liga para conseguir ligar ó o empilhamento rolando sacou Uhum E depois o gajo liga de Miami velho o closer dele pá Mateus que não sei o quê como é que está o tempo aí em São Paulo cara a abrir a reunião fazendo fecho ó eu considero te aconselho firmemente que feche esse vídeo porque vai ter um tempo para falar com o danl que vai ser muito bom para si negócio está numa faixa de faturação que a gente consegue te ajudar e depois depois ele disse são 10 vagas Eu
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde69
+
+____________
+
+Matheus Matuta começou no digital há 5 anos. Hoje, ele é CEO da Full Sales e especialista em qualificação de leads e empilhamento e densidade de funis. Com as suas estratégias, ele consegue ter um ROAS acima de 10 em uma escala de 7D/mês.
+
+E neste episódio do Segredos da Escala, ele nos contou o segredo para ter resultados tão impressionantes. Dá só uma olhada no ouro que ele compartilhou:
+
+- Por que ele constrói sua escada de valor de trás para frente (e por que todos deveriam fazer o mesmo!);
+
+- Quais são os 4 tipos de ofertas para backend que existem e como estruturar cada uma delas;
+
+- Os 3 pilares essenciais para geração de demanda qualificada;
+
+- A técnica do duplo fechamento para tornar sua oferta impossível de recusar;
+
+- Como fazer empilhamento de funis para ter escala e lucro ao mesmo tempo;
+
+- 4 passos para criar uma oferta de alto valor percebido.
+
+E muito, muito mais!
+
+______________
+
+Links do Episódio:
+
+Livro “Getting Everything You Can Out of All You've Got”: https://www.amazon.com/Getting-Everything-You-Can-Youve/dp/0312284543
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Cadu Neiva: https://www.youtube.com/watch?v=QsKik-GvTlM
+
+Episódio do Jeoacas: https://www.youtube.com/watch?v=R3JxJVz2qC8
+
+Livro “Objeções”: https://www.amazon.com.br/Obje%C3%A7%C3%B5es-Tornar-Mestre-Ci%C3%AAncia-Superar/dp/8550803839
+
+Página do Cole Gordon: https://go.closers.io/go-ullp
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Modelos de páginas do Matheus: https://fss.fullsalessystem.com/mss
+
+https://fss.fullsalessystem.com/kgc47
+
+https://fss.fullsalessystem.com/intensivo-close-in-call
+
+Episódio do Micha e do Pedro: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+Episódio do Laschuk: https://www.youtube.com/watch?v=VACN2PpwenE
+
+Episódio do Mateus Dias: https://www.youtube.com/watch?v=c_usaRCj0O4
+
+Livro “Linchpin”: https://www.amazon.com.br/Linchpin-Russell-Brunson/dp/B0CWZHFQXG
+
+Episódio do Fernando Brasão: https://www.youtube.com/watch?v=C9Q1_B9RdcA
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Matheus no Instagram: https://www.instagram.com/matutamatheus/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Fez Múltiplos 8D Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=Cfqs9KZmhWQ
+
+Ele Fatura 7D/Dia No Mercado Americano
+
+https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Como Ele Vendeu +350.000 Infoprodutos No Perpétuo?
+
+https://www.youtube.com/watch?v=uaDWP7ElJEo
+
+Ele Fez 40MM De Dólares Em 12 Meses Com VSLs
+
+https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Investindo 60K/Dia Em Native Ads
+
+https://www.youtube.com/watch?v=LyVVWy8IYzo
+
+Ela Já Recrutou Times Para +600 Negócios Digitais
+
+https://www.youtube.com/watch?v=A2UPNo7ECuM
+
+Usando Espionagem Avançada Para Escalar No Digital
+
+https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+________________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+________________
+
+Guia do Episódio 
+00:00:00 Introdução 
+00:04:34 Conheça o convidado 
+00:07:44 Funil inicial
+00:19:59 Framework para ofertas backend 
+00:33:00 High-end versus backend 
+00:44:05 Produto de alto valor agregado 
+00:57:20 Exemplos de entregáveis 
+01:04:24 Como gerar leads para venda de backends 
+01:10:28 Como gerar leads qualificados 
+01:32:23 Funil de aquisição 
+01:35:59 A técnica da desqualificação geral 
+01:53:20 Tipos de funis e qual usar em cada situação
+02:23:23 Gestão de múltiplos funis  
+02:28:06 Empilhamento de funis 
+03:08:02 Estrutura de webinário 
+03:21:47 Criação e otimização de ofertas
+03:28:35 Redes sociais do Matheus (e uma aula gratuita) 
+03:29:38 Recados finais

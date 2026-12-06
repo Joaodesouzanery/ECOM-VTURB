@@ -1115,3 +1115,159 @@ Deixa-me fazer umas perguntas então, ok? Antes de a gente ir para back end aqui
 Sim, foi isso que eu entendi. Eu rodei e não vendeu. Vendeu porra nenhuma. Sim. Descartei oferta, certo? 
 
 Sim. Tu fizeste a primeira otimização, tu melhorou os teus pontos de testes e mesmo assim correu mal. Por que é que eu falo
+
+## Descrição do vídeo
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde112
+
+---
+
+Davi e Paulo iniciaram no digital com apenas 16 anos. Hoje, já bateram múltiplos 7 dígitos de faturamento vendendo produtos Low Ticket com Mini VSLs.
+
+E neste episódio do Segredos da Escala, eles abriram o jogo e falaram sobre:
+
+- Por que o low ticket é a porta de entrada mais simples e barata para começar no digital.
+- Como implementar uma Mini VSL fez eles saltarem de R$30 mil para R$100 mil em apenas 30 dias.
+- O funil completo de Low ticket que gera 6 dígitos por mês de forma consistente.
+- As 4 formas de usar quiz para vender no funil de low ticket.
+- Como eles fizeram 400 mil com um criativo em imagem simples.
+
+E muito, muito mais!
+
+---
+
+Links do Episódio:
+
+Mockup Banner: https://drive.google.com/file/d/1g8w3GeNI0VgMPzA3fPdbaOafLvrEyn9C/view?usp=sharing
+
+Episódio do Édipo: https://www.youtube.com/watch?v=aSFAve1klsc
+
+Livro “Six Easy Pieces”: https://www.amazon.com.br/Six-Easy-Pieces-Essentials-Explained/dp/0465025277
+
+Livro “O Almanaque de Charlie Munger”: https://www.amazon.com.br/Poor-Charlies-Almanack-Essential-Charles/dp/1953953239
+
+Livro “Iludidos Pelo Acaso”: https://www.amazon.com.br/Iludidos-pelo-acaso-influ%C3%AAncia-mercados/dp/8547000968
+
+Livro “Spin Selling”: https://www.amazon.com.br/Spin-Selling-Neil-Rackham/dp/0070511136
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Livro “The 16-Word Sales Letter”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio Mesa Redonda - VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Tiago Filemon (sobre VSLs): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (sobre criativos): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio do Denis Pereira: https://www.youtube.com/watch?v=bTt1ZBLB3xc
+
+Episódio do Bruno Simantob (#1): https://www.youtube.com/watch?v=FopJTaK9CuY
+
+Episódio do Bruno Simantob (#2): https://www.youtube.com/watch?v=zbNLauY2D1o
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+---
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Paulo no Instagram: https://www.instagram.com/paulo.gco/
+
+Siga o perfil do Davi no Instagram: https://www.instagram.com/davifmeurer/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+---
+
+Assista também:
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Os Segredos Para Criar Um Negócio De 9 Dígitos
+
+https://youtu.be/zbNLauY2D1o
+
+---
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:18 Começo do Low Ticket
+
+00:13:31 Conceito do Low Ticket 
+
+00:29:04 História do Davi e Paulo
+
+00:34:52 Quiz na VSL 
+
+01:02:28 Anúncio
+
+01:03:44 Fazendo a pessoa responder o quiz 
+
+01:11:43 80/20 do Quiz
+
+01:26:22 Diferenças da VSL pro Low 
+
+01:42:07 Como fazer mini VSLs
+
+01:57:59 Esse criativo gerou 400k em vendas
+
+02:05:08 Anúncio
+
+02:05:49 Criativos para mini VSLs 
+
+02:28:57 Métricas que você deve olhar
+
+02:45:07 Otimização do VSL
+
+03:05:45 Anúncio
+
+03:06:50 Psicologia do Low Ticket
+
+03:27:19 Teste de criativo
+
+03:45:42 O que você deve olhar para aquisição
+
+03:52:37 Avisos finais 
+
+---
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

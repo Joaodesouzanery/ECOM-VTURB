@@ -1003,3 +1003,112 @@ E acho engraçado como que ele está engajado, não é, para caralho. Todos os d
 Não consigo. Então eu uso vocês, perceberam? Uso os vossos dados lá, o teste abil faz estas merdas assim. Daí que eu vou que vou otimizando. Então, assim, pessoal, caso tu, enfim, queira participar aí, ok? 
 
 É, vai aparecer as coisas aí, podes-te inscrever lá, eventualmente acho que vai acho que vai abrir uma vaga, é, se alguém sair, não, essas coisas assim, é, se alguém não renovar este ano, devemos vai abrir, a partir daí vai ter vai ter ali e a partir daí podem se, se se escolher, e, enfim, coisar aí a gente avisar no nosso pessoal, não é, caso abra alguma vaga no meu no meu Instagram, no duelto e também no do Auto Cúpela. Mas Ah, fixe. É que
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+___________________
+
+O Felipe Ferreira fez múltiplos 8 dígitos vendendo infoprodutos no Brasil. No entanto, hoje o seu foco é na venda de nutracêuticos nos EUA, onde fez mais de 150 milhões em apenas 6 meses.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- O passo a passo completo para migrar para o mercado americano.
+- Quais são os nichos mais fáceis de acertar nos EUA.
+- A tática secreta para diminuir o prejuízo com reembolsos.
+- Como funciona a sua máquina de produção de ofertas.
+- A técnica do cupom de desconto premiado para aumentar o AOV.
+- O que são copies de alta e baixa densidade (e porque focar na primeira pode te deixar muito rico).
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde89
+
+_________
+
+Links do Episódio:
+
+Primeiro Episódio do Felipe no Segredos da Escala: https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Elton Cipriano: https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Hardcover-Bevelin/dp/1578644283
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio do Lucas Nobrega: https://www.youtube.com/watch?v=J3HKvFrOnAw
+
+Episódio do João Campos: https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Livro “Amp It Up”: https://www.amazon.com.br/Amp-Hypergrowth-Expectations-Increasing-Elevating-ebook/dp/B09QHBZDDZ
+
+Livro “Scaling Up”: https://www.amazon.com.br/Scaling-Up-Escalando-seu-Neg%C3%B3cio/dp/8583394830
+
+Site do Master Alta Cúpula: https://masteraltacupula.com/
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Felipe no Instagram: ihttps://www.instagram.com/felipeferreirac_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Escalando Uma Agência De Marketing Na Prática (Com IA!)
+
+https://www.youtube.com/watch?v=alJWeBccCdo
+
+Ele Já Fez 272 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=mhesugiHNAU
+
+Segredos Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Segredos Para Escalar Um Negócio Digital Com Lucro (No Automático!)
+
+https://www.youtube.com/watch?v=FZCocJsO1X0
+
+Como Ela Faz 1.500 Vendas Por Dia No Perpétuo?
+
+https://www.youtube.com/watch?v=tu-BnCnt3HU
+
+Ele Fez 7D/Dia Vendendo Nutracêuticos Nos EUA
+
+https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Ele Trackeou +100MM De Dólares Em Apenas 1 Ano
+
+https://www.youtube.com/watch?v=0sB3ia6LIVM
+
+__________
+
+Guia do Episódio👇
+00:00:00 Introdução
+00:04:18 Quem É O Felipe Ferreira?
+00:07:55 Por Que Ele Migrou Para O Mercado Americano
+00:18:42 Riscos Do Mercado Americano
+00:53:29 Estratégias Para Minimizar Riscos
+01:22:21 Delegando E Montando Processos
+01:49:17 Máquina De Produção De Ofertas
+02:16:18 Por Que Focar Em 1 Nicho Só
+02:26:42 Backlog De Mecanismos
+02:35:35 Melhores Ângulos
+02:44:05 Ideias De Alta Densidade X Ideias De Baixa Densidade
+02:52:08 Alta Cúpula
+02:56:29 Recados Finais
+
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -809,3 +809,137 @@ Né? Portanto, o objetivo é precisamente esse, começar a o o o esperado que a 
 Então, eu faço um acompanhamento muito próximo ali. E pá, é basicamente toda a parte educativo do Swiper é isso, certo? Aí tem o resto do funil, que aí entra muito mais na parte da consultoria, de de mentoria particular, é, de prestação de serviço mesmo, não é? Que aí são tickets mais elevados, que não é algo que tanto divulgo, porque é algo muito mais específico. específico, não é? 
 
 Entendi. Também não tem não tem escala, porque sou eu que faço, por isso não dá para trazer o mundo inteiro para ali, não é? Percebi, entendi. Entendi. Portanto, pessoal, caso, ok, na
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde154
+
+–
+
+Em apenas 3 anos, Bruno Monteiro saiu de programador para se tornar CTO da Empiricus, a maior empresa de marketing direto do Brasil na época. Hoje, é fundador do Swiper, o único swipe file do país 100% traduzido para português.
+
+E nesse episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- O que realmente fez a Empiricus bater mais de R$1 bilhão em vendas.
+- O padrão de revisão que os copywriters da Empiricus seguiam (e que quase ninguém aplica hoje).
+- O jeito certo de montar seu próprio swipe file.
+- Por que estudar apenas copys que escalaram pode ser um erro.
+- Como usar um swipe file da forma correta para nunca mais travar na hora de escrever copy.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Site do Swiper: https://swiper.com.br/
+
+Episódio do Rubens Araujo: https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Episódio do Paulo Sanches: https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Episódio da Helena de Guide: https://www.youtube.com/watch?v=qMuqkAE2PPE
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Episódio do David Deutsch: https://www.youtube.com/watch?v=z0adfyWscI0
+
+Livro “The Book of Elon”: https://www.amazon.com.br/Book-Elon-Purpose-Success-English-ebook/dp/B0GFXKWVBK
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/almanaque-Naval-Ravikant-riqueza-felicidade-ebook/dp/B09Q7JGKZL
+
+Livro “The Anthology of Balaji”: https://www.amazon.com.br/Anthology-Balaji-Technology-Building-English-ebook/dp/B0CKJ8TXT8
+
+Livro “Copy Logic”: https://www.amazon.com.br/Science-Producing-Breakthrough-Without-Criticism-ebook/dp/B0085N4ACS/
+
+Episódio do Boaz e Kauê: https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+Episódio do Lucas Ramos: https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Episódio da Elida Dias: https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Episódio do Gabriel Medeiros: https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Bruno no Instagram: https://www.instagram.com/brunoswiper/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:03:28 Trajetória do Bruno na Empiricus
+00:09:52 Vantagem competitiva dos dados internos
+00:18:07 Máquina de copy da Empiricus
+00:22:34 Modelo de negócio e funil da Agora
+00:30:16 Por que a Empiricus cresceu tanto
+00:37:48 Velocidade de inovação e cultura de testes
+00:46:12 Perfil dos copywriters e processo de peer review
+00:59:47 Anúncio
+01:00:32 O que adaptar da Empiricus para seu negócio
+01:07:27 Como construir um funil de ofertas
+01:20:36 O que é Swipe File e como nasceu o Swiper
+01:53:25 Anúncio
+01:54:14 Por que estudar copies clássicas
+02:13:50 Como usar o Swiper no dia a dia
+02:26:06 Encerramento e convite
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

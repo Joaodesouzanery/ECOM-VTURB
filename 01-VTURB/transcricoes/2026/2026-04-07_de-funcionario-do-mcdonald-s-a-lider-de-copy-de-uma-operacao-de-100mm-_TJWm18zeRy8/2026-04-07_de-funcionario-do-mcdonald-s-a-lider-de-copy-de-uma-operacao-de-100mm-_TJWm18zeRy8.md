@@ -961,3 +961,136 @@ Vá, vai ser o próximo tópico que vou entrar até anotei aqui. Eh, mas pá, so
 Sou um bom afiliado, que estou a destacar-me ali, tal. Fiz o meu pico de vendas ali, faturei, sei lá, 300k numa semana ali e tal. E depois tu viste o potencial em mim e tal. Só que, mano, eu não te eu não te falei o meu funil, sei lá, tenho medo, não estou não quero falar, tá ligado? Tenho medo de tu roubar o meu funil e rodar na tua operação. 
 
 Uhum. Eh, qual teste AB assim, tu achas que é o mais absurdo que ele deveria fazer em primeiro lugar, mesmo sem tu saberes os gargalos dele, mesmo sem tu saberes, mano, o teu problema é aqui e tal, mano, tu não sabe. Mas na tua experiência, mano, qual que é o teste AB, o único teste AB mais impactante que este gajo deveria fazer? Tu és um gajo que ele já tá escalado, quer dizer, tipo, ele já está ali, ele está a vender ali e tal, está está nos os seus múltiplos seis dígitos ali, seis dígitos talvez por semana e ele quer chegar aos oito dígitos no
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde150
+
+--
+
+Gabriel Covolam passou anos como CLT, sendo até mesmo atendente do McDonald's, até tomar uma decisão que mudaria tudo: entrar para o mercado digital. Hoje, ele é líder de copy no Grupo Experience, uma operação que chega a faturar múltiplos 9 dígitos por mês.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- O livro de gestão que foi essencial na sua transição de editor de vídeo a copy chief.
+- A “teoria dos começos” que ele usa para aumentar drasticamente a conversão de qualquer oferta.
+- Por que sites de notícias sensacionalistas são uma das suas maiores fontes de ideias para copy.
+- Como ele conseguiu aumentar em até 10x o faturamento de um afiliado.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Lista de Sites de Notícia do Covolam: https://docs.google.com/document/d/1eUmHx1HgP1FRKXkAjnKeHWm3FbpsFgqtr1ljvgsM_CQ/edit?tab=t.0#heading=h.ae3jvax582b7
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda Funil Perpétuo: https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Episódio João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Diogo e Gabriel: https://www.youtube.com/watch?v=aFabW0i9K20
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Lucas Ramos: https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Livro “O coach de um trilhão de dólares”: https://www.amazon.com.br/coach-trilh%C3%A3o-d%C3%B3lares-lideran%C3%A7a-Sil%C3%ADcio/dp/8542227204/
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “A Antologia de Balaji”: https://www.amazon.com.br/Anthology-Balaji-Technology-Building-English-ebook/dp/B0CKJ8TXT8
+
+Livro “The Book of Elon: A Guide to Purpose and Success”: https://www.amazon.com.br/Book-Elon-Purpose-Success-English-ebook/dp/B0GFXKWVBK
+
+Livro “Elon Musk”: https://www.amazon.com.br/Elon-Musk-Walter-Isaacson/dp/6555606452
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Gabriel Covolam no Instagram: https://www.instagram.com/covolamm/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+--
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:02:57 Gabriel Covolam e o início no mercado digital
+00:05:13 Trajetória no Instituto Experience
+00:10:24 De editor de vídeo a copywriter
+00:24:31 Saída da CLT e entrada no mercado digital
+00:36:07 Livros de liderança e gestão
+00:48:00 Teoria dos começos e os gargalos do funil
+00:55:27 Aprender com redatores de sites de notícia
+01:02:14 Anúncio
+01:02:58 Rotina de pesquisa e pulso do mercado
+01:13:00 Pensar como peixe e spy nativo
+01:27:52 Congruência e os packs de teste
+01:40:03 Qualidade versus velocidade
+01:53:42 Afiliado de 100k para 1 milhão por semana
+02:10:09 Anúncio
+02:13:32 CRO na prática e testes prioritários
+02:40:31 Formação e o conceito de copy raiz
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

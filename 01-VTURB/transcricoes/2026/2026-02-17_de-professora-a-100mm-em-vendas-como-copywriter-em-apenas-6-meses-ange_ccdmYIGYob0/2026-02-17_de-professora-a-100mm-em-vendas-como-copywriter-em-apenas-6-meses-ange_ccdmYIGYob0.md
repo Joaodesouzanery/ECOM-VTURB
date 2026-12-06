@@ -1001,3 +1001,157 @@ Aí ela foi muito melhor. Então eu carreguei essa essa esse elemento só de tro
 Aham. Mas é muito poderoso. Tem que ter alguém para tomar essa decisão e saber que, ah, vou tirar isto aqui, jogar dali de cá, fazer tal coisa, tal, fazer, faz uma cirurgia meio e manda bala. Sim. E depois, assim, tudo o que eu depois que eu apanhei este, este modelo mental ali de quais são os as peças validadas, tal como nós dissemos, não é, os ingredientes do criativo, que que este aqui fez o criativo resultar, como é que eu trago estes elementos para a minha LD sem precisar de contar a mesma história, até para não se tornar repetitivo? 
 
 Uhum. E trazes ali tudo o que eu escrevi de lead depois disso praticamente validou. Entendi.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde143
+
+--
+
+Angélica Furtado largou a carreira como professora de biologia para apostar no digital. Em apenas 6 meses, foi de copy júnior a Head de Copy do Grupo FEG, gerando mais de R$100 milhões em vendas nesse período.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e entregou o ouro:
+
+- Como ela saiu da sala de aula e virou Head de Copy de uma operação que escala 9D/mês.
+- Os livros que mais aceleraram sua evolução como copywriter (e por que a maioria não é sobre copywriting).
+- O método de oxigenação que faz criativos venderem por meses (e escalou uma oferta para 9 dígitos).
+- O ajuste bobo que pode dobrar a conversão de um criativo.
+- Quais são os tipos de criativos e microleads que mais funcionam hoje.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Felipe Ferreira (#048): https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Felipe Ferreira (#089): https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio da Eduarda Medina: https://www.youtube.com/watch?v=OnVfrBRgpeQ
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Livro “Comece Pelo Porquê”: https://www.amazon.com.br/Comece-pelo-porqu%C3%AA-grandes-inspiram/dp/854310663X
+
+Livro “A Montanha É Você”: https://www.amazon.com.br/montanha-voc%C3%AA-transformar-autossabotagem-autocontrole/dp/8551010123
+
+Livro “A Carta De Vendas De 16 Palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM/
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Livro “Breakthrough Advertising”: https://www.amazon.com/Breakthrough-Advertising-Brian-Kurtz/dp/0998503509
+
+Curso Gratuito de Low Ticket & Mini-VSLs: https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Livro “Method E5”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Livro “Face It”: https://www.amazon.com.br/Face-English-Vivian-Diller-Ph-d-ebook/dp/B003X4LEMI
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Angélica no Instagram: https://www.instagram.com/angell.furtado/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+De Copy Jr A Sócia De Uma Operação Milionária (Em Apenas 18 Meses!)
+
+https://www.youtube.com/watch?v=7sa0JIa4RaQ
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo White (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:12 De professora de biologia a copy 
+
+00:13:58 Como ter sucesso no mercado 
+
+00:26:27 Os livros que mais aceleraram sua evolução
+
+00:49:00 O ajuste bobo que pode dobrar a conversão de um criativo
+
+00:37:20 Como ela chegou a 100MM de faturamento
+
+01:11:14 Anúncio
+
+01:12:09 Como fazer pesquisa de público 
+
+01:33:59 Meu processo de copy 
+
+01:51:55 Elementos do criativo 
+
+02:01:42 Anúncio
+
+02:02:32  Fluxo da operação na prática
+
+02:23:43 Lateralização de criativos
+
+02:43:00 Microlead: o que é?
+
+02:54:41 Encerramento
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

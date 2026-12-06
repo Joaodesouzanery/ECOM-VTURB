@@ -983,3 +983,134 @@ Então, acho que é isso que é o feeling. Eu quero um robô que faça tudo por 
 Mas pá, para tu veres como é feeling, não tem a paragem de, por exemplo, você ok, sei lá, escala-se todos os dias, por exemplo, R$ 100.000 por dia. Cara, você sabe o tempo que demora a ter uma notificação no telemóvel. Se passou um tempo e não houve notificação, sabe que deu merda sem ver o gestor, entendeu? Isto é feeling, pá. 
 
 Verdade. É tempo de ecrã, pá. Mas a Iá da Ana, a Iá consegue fazer isso, pá. A programação, gente, não tem limite programação.
+
+## Descrição do vídeo
+
+Desbloqueie seu acesso à aula do Pedro Andrade aqui 👉 https://mkt.vturb.com/aula-pedro-andrade-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde114
+
+_____________
+
+Pedro Andrade, Dairo Junior e Gabriel Saraiva são três dos maiores gestores de tráfego do mercado digital. Juntos, já investiram mais de 200 milhões de reais no Meta Ads.
+
+E neste episódio do Segredos da Escala, eles entregaram o ouro:
+
+- O passo a passo completo para escalar 1 milhão por dia no Meta Ads.
+- A campanha secreta que aprova criativos muito mais rápido.
+- Como conseguir atendimento prioritário do suporte do Meta (quase ninguém sabe desse truque).
+- As “métricas mágicas” que eles usam para prever quando um criativo vai escalar.
+- Como um deles fez 200K/dia apenas com um criativo em imagem e o truque para criar esses anúncios no Chat GPT.
+- Quais armas secretas eles utilizam para driblar a rejeição de criativos
+
+E muito, muito mais!
+
+_____________
+
+Links do Episódio:
+
+Episódio do Arthur PC: https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Tiago Filemon: https://www.youtube.com/watch?v=iuBPODaMz7s
+
+_____________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Pedro Andrade no Instagram: https://www.instagram.com/opedrohandrade/
+
+Siga o perfil do Dairo no Instagram: https://www.instagram.com/juniordairo/
+
+Siga o perfil do Saraiva no Instagram: https://www.instagram.com/thesaraiva/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+O Copywriter Que Fez +1 Bilhão De Dólares Em Vendas
+
+https://www.youtube.com/watch?v=z0adfyWscI0
+
+Segredos Para Escalar 6D/Mês Com Low Ticket
+
+https://www.youtube.com/watch?v=TOW0sWhPaZw
+
+Ele Já Fez 8D Em Vendas Com E-mail Marketing
+
+https://www.youtube.com/watch?v=uOueeXlYs9Y
+
+De Cirurgião Dentista A +100MM Faturados Como Copywriter
+
+https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Os Segredos Para Escalar No Mercado Americano
+
+https://youtu.be/xNrLpLTOPHU
+
+Escalando 500K/Mês Com Infoprodutos No Perpétuo
+
+https://youtu.be/CfeU1dmgfYw
+
+Ele Fez 1 Bilhão De Dólares Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=icryHLwikKw
+
+Do Zero Aos Múltiplos 8 Dígitos No Digital
+
+https://www.youtube.com/watch?v=mvjE0UR5aVc
+
+A Fórmula Dos Criativos Que Vendem 7D/Dia
+
+https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+_____________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:41 Hack para quem está iniciando no Meta 
+
+00:13:24 Suporte do Meta 
+
+00:26:37 Perfis de BM 
+
+00:56:18 Anúncio
+
+00:57:00 Como testar criativos 
+
+01:23:28 Truque de anúncio no Chat GPT
+
+01:59:00 Métricas Mágicas
+
+02:02:51 Anúncio
+
+02:03:32 Validação de criativos 
+
+02:09:40 Dicas de plataformas 
+
+02:26:49 Campanha de teste x Campanha de escala 
+
+02:43:31 Como ganhar dinheiro no tráfego
+
+02:50:08 Orçamento no Meta
+
+02:59:33 Nichos no tráfego
+
+03:10:35 Rejeição de criativos
+
+03:36:33 Fechamento
+
+_____________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

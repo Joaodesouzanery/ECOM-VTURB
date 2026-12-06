@@ -937,3 +937,155 @@ Eu digo, se eu testar um lanç, primeira vez que estou a testar este criativo de
 Séri? Eu já tive, fizemos um lançamento eh um ano mais ou menos que a gente, o tráfego de captação deu prejuízo. Uhum. Porque eu deslombrei-me na altura, tá? O custo por lead tava 1/4 do que era. 
 
 E aí pensei, não, não, não, espera lá, espera aí. Tens que converter, tipo, 1% desse
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde140
+
+--
+
+Lucas Ramos começou no digital ainda na escola e viveu a instabilidade dos lançamentos. Hoje, aos 21 anos, gera mais de 2 milhões de lucro por mês com perpétuo white com experts, usando tráfego direto.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Como ele lucra 2 milhões por mês com experts, sem virar refém de lançamentos ou produção de conteúdo.
+- O processo exato que ele usa para criar VSLs que convertem até 5%.
+- Como nichos pequenos como crochê podem gerar até 300K/mês de lucro.
+- O criativo “tosco” que sozinho vendeu múltiplos 6 dígitos.
+- As 5 formas de ascensão que realmente multiplicam o lucro.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Tiago Filemon (#002): https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Livro “$100M Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-English-ebook/dp/B099QVG1H8
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Curso completo gratuito sobre Low Ticket & Mini-VSLs: https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Documento aula bônus sobre Mini-VSLs do João: https://docs.google.com/document/d/1Znh0O4AOb_-ZLK7xtbX4WUTXQ5gpTlgFA4PB_awtJvM/edit?tab=t.0#heading=h.onwbh0qyhu7g
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Pedro Andrade: https://www.youtube.com/watch?v=JlnchqiINg8
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio Mesa Redonda Facebook Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Fernando Brasão: https://www.youtube.com/watch?v=C9Q1_B9RdcA
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Lucas Ramos no Instagram: https://www.instagram.com/lucasramos1_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando 100K/Dia Com Low Ticket (Aos 19 Anos!)
+
+https://www.youtube.com/watch?v=GSSh_3RoU98
+
+Afiliado Na Gringa: Os Segredos Para Lucrar Muito Em 2026
+
+https://www.youtube.com/watch?v=_hXmiIEac6w
+
+Escalando Native Ads Na Gringa (Na Prática)
+
+https://www.youtube.com/watch?v=t8_vzmE4dtQ
+
+Escalando 100K/Dia Como Afiliado Na Gringa (Passo A Passo)
+
+https://www.youtube.com/watch?v=aFabW0i9K20
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:40 Por que deixei de ser refém de lançamentos
+
+00:15:46 Lançamento x Direct Response: prós e contras
+
+00:27:22 O modelo de negócio que lucra 7D/Mês 
+
+00:43:12 Construindo a oferta 
+
+00:56:49 5 pilares para lucrar com perpétuo white 
+
+01:09:15 Anúncio
+
+01:09:59 Passo a passo da construção da VSL
+
+01:33:22 Estratégias de perpétuo
+
+01:50:40 Estrutura da VSL
+
+02:39:30 Anúncio
+
+02:40:16 Criativos para o funil
+
+03:02:27 3 etapas do tráfego
+
+03:30:12 Funis de ascensão 
+
+03:39:29 Considerações finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

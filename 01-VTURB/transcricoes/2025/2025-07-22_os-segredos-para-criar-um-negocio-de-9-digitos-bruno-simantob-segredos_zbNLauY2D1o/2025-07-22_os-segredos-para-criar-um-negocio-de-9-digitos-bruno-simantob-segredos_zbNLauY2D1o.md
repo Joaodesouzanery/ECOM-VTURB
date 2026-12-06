@@ -923,3 +923,108 @@ Eh, é mais um conteúdo, cara, para enriquecer. A gente nunca teve tanto conte�
 Um grande abraço e obrigado. Valeu, cara. Muito obrigado lá por ter assistiu aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso é muito importante para nós e se tu fizeres isso, eu garanto-te, ok, que eu vou trazer aqui os melhores convidados para te passar conteúdo, beleza? 
 
 E se procuras aí mais episódios aí para assistir, pá, vou deixar dois episódios aqui, ok? Em algum lugar aqui do ecrã aqui do segredo da escala para tu veres. Então, clica ali, vê-os, tá? Vê também, vale a pena. Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde104
+
+_________
+
+Bruno Simantob é fundador e CEO da Transfer English, uma das principais operações de inglês online do país, e acumula mais de 100 milhões de faturamento no mercado digital.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- A única métrica que realmente importa na hora de construir um negócio (e que quase ninguém presta atenção!).
+- Por que o direct response, como conhecemos hoje, irá acabar em 10 anos.
+- Como ele criou a Transfer English e a fez bater 9 dígitos de faturamento em menos de 4 anos.
+- Os 3 C’s do sucesso que fazem até gente “burra” ganhar dinheiro.
+- A pergunta polêmica que ele faz em entrevistas para descobrir se alguém tem o nível cognitivo necessário para ser contratado.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Livro “Nada Easy”: https://www.amazon.com.br/Nada-easy-combinei-inova%C3%A7%C3%A3o-criatividade/dp/8545201818
+
+Livro “High Output Management”: https://www.amazon.com.br/High-Output-Management-Andrew-Grove/dp/0679762884
+
+Canal Vacas Gordas: https://www.youtube.com/@canalvacasgordas/videos
+
+Episódio do João no Plano do Milhão: https://www.youtube.com/watch?v=L-EYFET0838
+
+Livro “Viral Loop”: https://www.amazon.com.br/Viral-Loop-Adam-Penenberg/dp/8535231803
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Bruno no Instagram: https://www.instagram.com/brunosimantob/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+Escalando 9D/Mês No Mercado Americano
+
+https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Ele Fez +500MM Com A Queima Diária (Veja Como!)
+
+https://www.youtube.com/watch?v=8WEvN5T7J0U
+
+A Copywriter Que Já Fez +25MM Em Vendas
+
+Eles Fizeram 1 Bilhão Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=61XTw1pfDXc
+
+O Afiliado Que Ficou MILIONÁRIO Com Google Ads (Veja Como Ele Fez!)
+
+https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+3 Pilares Para Escalar Com Lucro E Liberdade No Digital
+
+https://www.youtube.com/watch?v=tvUEn2XTuuo
+
+Como Escalei A Kiwify (Trabalhando Só Quando Tenho Vontade!)
+
+https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:21 História do Bruno
+
+00:14:00 Habilidades de um empreendedor 
+
+00:17:38 Os níveis cognitivos
+
+00:28:51 O indicador mais valioso do negócio
+
+00:49:07 O modelo comercial da Transfer
+
+01:02:10 Anúncio
+
+01:03:10 Modelos de negócio
+
+01:20:53 O Direct Response vai acabar 
+
+01:31:00 Os 3 Cs do sucesso
+
+01:59:26 Como estruturar um time de vendas
+
+02:20:32 Avisos finais
+
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

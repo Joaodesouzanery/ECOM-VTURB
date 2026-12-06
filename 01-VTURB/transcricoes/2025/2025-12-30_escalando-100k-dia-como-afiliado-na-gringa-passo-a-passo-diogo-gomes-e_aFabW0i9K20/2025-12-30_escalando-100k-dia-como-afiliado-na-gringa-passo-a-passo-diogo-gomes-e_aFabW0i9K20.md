@@ -675,3 +675,127 @@ Então está bem pessoal, este aqui foi mais um episódio do podcast Segredo da 
 Se tu gostou do episódio, não se esqueça, ok, de desfrutar aqui deste episódio, de se subscrever no canal do Veturb, para tu receber aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, ok, que eu vou trazer os melhores convidados aqui para passar-te conteúdo, beleza? E se andas à procura aí mais episódios aí para assistir, pá, vou deixar dois episódios aqui, ok? Algures aqui da tela aqui do segredo da escala para tu ver. 
 
 Então, clica ali, vê-os, ok? Vê também, vale a pena. Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde136
+
+--
+
+Diogo Gomes é copy chief do Instituto Experience, e Gabriel Pinto é responsável pela otimização de ofertas. Juntos, eles ajudaram a escalar a operação de 35 para 150 milhões por mês no mercado americano.
+
+E neste episódio do Segredos da Escala, eles abriram o jogo e entregaram o ouro:
+
+- Por que hoje o afiliado domina o jogo do dinheiro (e por que virar produtor ficou mais difícil do que parece).
+- Os mecanismos “coringas” que permitem escalar mais de 1 milhão por dia em múltiplos nichos.
+- Qual é a melhor fonte de tráfego para afiliados hoje.
+- Os ajustes simples que podem explodir a conversão de uma oferta sem mudar a copy.
+- O segredo para conseguir CPAs altíssimos como afiliado no mercado americano.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio Mesa Redonda VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Diogo no Instagram: https://www.instagram.com/diogogomessp/
+
+Siga o perfil do Gabriel no Instagram: https://www.instagram.com/ogabrielpinto/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Edição DR: Como Ganhar 10K/Mês (Ou Mais!) Editando Vídeos Simples
+
+https://www.youtube.com/watch?v=NlZ4rbm2Jvs
+
+Escalando Múltiplos 7D/Mês Em 5 Fontes de Tráfego
+
+https://www.youtube.com/watch?v=b1R3cnLXdks
+
+Escalando Experts Para 7D/Mês Com VSLs (Sem Promessas Milagrosas!)
+
+https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+Ele Já Fez +450M No Digital (E Tem Apenas 24 Anos!)
+
+https://www.youtube.com/watch?v=9Iahajs5RDU
+
+Os Segredos Para Criar Conteúdos Que Vendem
+
+https://www.youtube.com/watch?v=EG-YXLmJqAs
+
+Escalando Múltiplos 8D/Mês Com Nutra Nos EUA (Aos 21 Anos!)
+
+https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Como Ela Fez 8D Vendendo Pelo Pinterest?
+
+https://www.youtube.com/watch?v=Z9GyOMD1MiE
+
+O Copywriter Por Trás De +1 Bilhão Em Vendas
+
+https://www.youtube.com/watch?v=rx1uxvGrakk
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:09 Conheça o Diogo e o Gabriel
+
+00:09:50 O afiliado domina o jogo do dinheiro
+
+00:18:57 Psicologia x mercado 
+
+00:38:43 Anúncio
+
+00:39:25 Diferenciais do mercado de afiliados
+
+01:00:38 Como se tornar top afiliado
+
+01:18:35 Construindo o funil de sucesso do cliente
+
+01:30:00 Anúncio
+
+01:30:41 Estratégias para aumentar a conversão 
+
+01:55:35 Próximos passos do Instituto Experience
+
+02:02:09  Encerramento 
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

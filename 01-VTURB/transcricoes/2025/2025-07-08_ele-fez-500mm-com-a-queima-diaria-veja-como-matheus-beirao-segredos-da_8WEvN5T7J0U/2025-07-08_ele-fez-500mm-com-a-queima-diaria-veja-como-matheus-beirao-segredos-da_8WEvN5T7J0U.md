@@ -477,3 +477,104 @@ Eh, então acho que é isso. É verdade. Verdade. Pessoal, este foi mais um epis
 Muito obrigado lá por ter assistiu aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso é muito importante para nós. E se tu fizeres isso, eu garanto-te, ok, que eu vou trazer aqui os melhores convidados para te passar conteúdo, beleza? E se procuras aí mais episódios aí para assistir, pá, vou deixar dois episódios aqui, ok? 
 
 Em algum lugar aqui do ecrã aqui do segredo da escala para tu veres. Então, clica ali, vê-os, tá? Vê também, vale a pena. Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde102
+
+_________
+
+Matheus Beirão acumula mais de 531 milhões faturados online e é fundador da Queima Diária, a maior plataforma fitness da América Latina, que conta com mais 2.400.000 clientes.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Como ele criou a Queima Diária e conseguiu faturar +500 milhões com ela antes de vendê-la para a Smart Fit.
+- A estratégia que reduziu em mais 60% o custo de aquisição da Queima Diária.
+- O perigo de deixar o seu produto cair no “Efeito Netflix”.
+- Quais os processos que eles usam para contratar de 60 a 100 influenciadores por mês.
+
+E muito, muito mais!
+
+_______________
+
+Links do Episódio:
+
+Episódio do Micha e do Pedro: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Matheus  no Instagram: https://www.instagram.com/matheusbeirao/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+_____________
+
+Assista também:
+
+A Copywriter Que Já Fez +25MM Em Vendas
+
+Eles Fizeram 1 Bilhão Em Vendas Com VSLs
+
+https://www.youtube.com/watch?v=61XTw1pfDXc
+
+O Afiliado Que Ficou MILIONÁRIO Com Google Ads (Veja Como Ele Fez!)
+
+https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+3 Pilares Para Escalar Com Lucro E Liberdade No Digital
+
+https://www.youtube.com/watch?v=tvUEn2XTuuo
+
+Como Escalei A Kiwify (Trabalhando Só Quando Tenho Vontade!)
+
+https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+O Ex-Vendedor De Plano De Saúde Que Fez +100MM No Digital
+
+https://www.youtube.com/watch?v=3xpIbFWP04E
+
+O Copywriter Que Fez +200MM Em Vendas
+
+https://www.youtube.com/watch?v=mW-IonS81vQ
+
+_________
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:43 História do Matheus Beirão
+
+00:13:29 A estratégia que reduziu o custo de aquisição da Queima Diária.
+
+00:18:23 Anúncio
+
+00:19:30 Processo de escala do infoproduto
+
+00:34:53 Retenção x Aquisição
+
+00:38:06 O Efeito Netflix
+
+00:44:17 Anúncio
+
+00:45:01 Como fazer boas contratações
+
+00:59:13 Gestão de influenciadores 
+
+01:07:49 A importância do detalhe
+
+01:13:39 Anúncio
+
+01:14:47 Olhe esses dados dos influenciadores
+
+01:29:31 Avisos finais
+
+
+
+_______
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

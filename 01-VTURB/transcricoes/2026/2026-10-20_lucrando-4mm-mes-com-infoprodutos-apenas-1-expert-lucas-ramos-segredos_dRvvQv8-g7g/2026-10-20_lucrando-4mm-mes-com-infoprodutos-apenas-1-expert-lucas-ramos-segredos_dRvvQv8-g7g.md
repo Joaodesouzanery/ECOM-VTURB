@@ -1415,3 +1415,160 @@ Lewis foi o autor de As Crónicas de Nárnia, certo? Ele era anglicano. Um crist
 Pá, nem vou perguntar sobre o que disseste, porque, sinceramente, este podcast duraria mais três horas... Mas anotei algumas coisas para pesquisar. Por isso, cuidem-se todos. Obrigado, e até à próxima. Malta, muito obrigado por terem assistido a mais um episódio de Scaling Secrets. Se gostou do programa, não se esqueça de gostar deste episódio e de subscrever o canal VTurb para receber os próximos episódios no seu feed. 
 
 Isto significa muito para nós, e se se inscrever, prometo continuar a trazer os principais líderes do setor para partilhar consigo insights de alto nível, ok? E se quiserem ver mais episódios, vou deixar aqui no ecrã os links para dois episódios do Scaling Secrets para poderem espreitar. Clique neles e veja, vale a pena. Um grande abraço e até à próxima!
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde178
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Depois de anos no mercado de lançamentos, Lucas Ramos começou a usar VSLs para escalar seus infoprodutos. Hoje, possui um ecossistema que lucra mais de R$4 milhões por mês com apenas 5 pessoas na equipe e 3 produtos na sua esteira.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- O que uma oferta de infoproduto precisa ter para escalar em 2026.
+- Por que ele testar vários hooks no mesmo criativo pode ser um erro.
+- Como uma operação com apenas 3 produtos chega a 4 milhões de lucro mensal.
+- Os 3 formatos de criativos que mais funcionam para vender infoprodutos no perpétuo.
+- Como ele reescala a mesma campanha até 6 vezes sem precisar começar do zero.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+21 Bullet Types Article: https://drive.google.com/file/d/1PZ0ZcbiSqZN5rErl0BYBEv8qPP64zDSn/view
+
+Episódio do Lucas Ramos (#140): https://www.youtube.com/watch?v=L7u7r6rOl68
+
+Episódio do Alef: https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Episódio do Rafael Milagre: https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Livro “$100M Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-Saying/dp/B0C9NS7D3X
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Curso Gratuito Low Ticket & Mini-VSLs: https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Episódio do Stefan: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Anthony (#105): https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio da Angélica: https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Episódio da Paola: https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Episódio do Guilherme Serraglio: https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+Episódio do Matheus Lourenço (#171): https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Livro “Experts Secrets”: https://www.amazon.com.br/Expert-Secrets-Underground-Converting-Customers-ebook/dp/B085BT8V5P
+
+Livro “One to Many”: https://www.amazon.com.br/One-Many-Webinar-Success-English-ebook/dp/B07D935862
+
+Episódio do Jason Fladlien: https://www.youtube.com/watch?v=7CVKRYDEGa0
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Lucas Ramos no Instagram: https://www.instagram.com/lucasramos1_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+O Casal Que Faz 1MM/Dia Vendendo Na Gringa
+
+https://www.youtube.com/watch?v=UteIP-F0FFs
+
+Ele É Especialista Em DR Global E Seus Alunos Fizeram Bilhões
+
+https://www.youtube.com/watch?v=Pd3v9VSUlg8
+
+Ele Criou A VSL Que Fez 40 Milhões Em 8 Meses (Infoproduto)
+
+https://www.youtube.com/watch?v=ljJVJDw_2s4
+
+O Funil Inevitável Que Fez 40MM Em 8 Meses Com 1 Expert
+
+https://www.youtube.com/watch?v=Pet_ODNts04
+
+Lucrando 1MM/Mês Com VSL E Conteúdo Orgânico
+
+https://www.youtube.com/watch?v=cJ5sCRAxnMM
+
+Criando Super Experts Que Escalam 9 Dígitos
+
+https://www.youtube.com/watch?v=9EYH87yOzoo
+
+Criando Criativos Para Infoprodutos Que Vendem 7D/Mês
+
+https://www.youtube.com/watch?v=iHl26ShFJJ4
+
+O Afiliado Que Escalou 400K/Dia Sem Equipe
+
+https://www.youtube.com/watch?v=3h6YsOiXvIk&t=1239s
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2520s
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:10:30 Ser generalista x escolher o nicho certo
+
+00:23:32 A escada de produtos ideal
+
+01:00:36 Anúncio
+
+01:01:10 O formato de VSL que mais converte
+
+01:33:25 Como analisar e testar uma VSL
+
+01:50:42 Anúncio
+
+01:51:29 Roteiro completo de uma VSL
+
+02:28:28 Como escrever a lead
+
+02:56:17 Anúncio
+
+02:57:05 3 formatos de criativo que mais convertem
+
+03:21:20 A estrutura de campanha e as fases de escala
+
+04:24:03 A psicologia de venda para você replicar
+
+04:36:49 Fechamento
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

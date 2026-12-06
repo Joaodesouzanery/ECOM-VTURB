@@ -1087,3 +1087,59 @@ Quer pegar todos os pontos envia um relatório assim, não, tu erraste aqui, aqu
 E é por aí, ok? Semana que vem vai haver mais um episódio aí do podcast Segredos da Escala. E tamo junto. Valeu, abraço. É isso. 
 
 Namastê. Obrigado. Valeu.
+
+## Descrição do vídeo
+
+Quando Neto Moritz e Jorge Grumman estavam na mesma sala da faculdade, nunca passou pela cabeça deles que construiriam juntos uma das maiores marcas de Skincare do país.
+
+Neste episódio do Segredos da Escala, a dupla abre o jogo e fala sobre:
+
+- Como eles entraram para o digital e montaram uma operação de dropshipping do absoluto zero.
+
+- O que eles fizeram para o negócio não só sobreviver a pandemia, mas aumentar 10x depois disso.
+
+- Como conseguiram transformar uma operação de dropshipping em uma marca milionária.
+
+- O segredo que impede o negócio deles de morrer e de ser copiado.
+
+- As estratégias que usam para “prender” as pessoas dentro do funil de vendas.
+
+- Os erros que eles nunca cometeriam se tivessem que começar do zero novamente.
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde7 
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Neto Moritz no Instagram: @moritzneto.
+
+Siga o perfil do João Campos no Instagram: @joaoesdc.
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA  
+
+----------
+
+Assista também:
+
+Subindo Campanhas De Múltiplos 8 Dígitos No YouTube Ads Na Prática
+
+https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Criando Vídeo de Vendas de 8 Dígitos Na Prática
+
+https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Fiz R$ 2.5 Milhões por Dia com Uma Única Copy
+
+https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Ele Fez R$ 50MM Na Internet e Fundou a Transfer English
+
+https://www.youtube.com/watch?v=FopJTaK9CuY&
+
+---------
+ 
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

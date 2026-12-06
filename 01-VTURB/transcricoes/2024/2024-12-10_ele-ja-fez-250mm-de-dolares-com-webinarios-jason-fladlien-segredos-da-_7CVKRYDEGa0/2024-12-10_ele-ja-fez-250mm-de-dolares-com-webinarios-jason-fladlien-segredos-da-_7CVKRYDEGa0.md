@@ -263,3 +263,95 @@ Então, meu sócio é originalmente do Brasil.  Sim, não. Então, fizemos um ac
 Por isso, se deixar um mau comentário, ele saberá o que está escrito e poderá traduzi-lo para mim. Por isso , não o façam. Deixem apenas comentários positivos, certo? digo, colocarem em prática e depois partilharem o resultado comigo. Por isso, tudo o que vos peço é que, assim que colocarem em prática o que partilhei convosco hoje e obtiverem um resultado que vos anime, por favor, partilhem comigo. 
 
 Nada me deixa mais feliz do que ouvir como posso ajudar outras pessoas a ajudar outras pessoas.
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde72
+
+_________
+
+Jason Fladlien já gerou mais de 250 milhões de dólares com os seus webinários. Ele é escritor do famoso livro “One To Many” e grandes nomes, como Alex Hormozi e Russell Brunson, já pagaram milhares de dólares para aprenderem a vender na internet com ele.
+
+E neste episódio do Segredos da Escala, o Jason abriu o jogo e falou sobre:
+
+- Por que ensinar menos pode ser a chave para vender muito mais nos webinários;
+
+- Suas estratégias validadas para criar ofertas impossíveis de serem recusadas;
+
+- A simples troca que salvou o webinário do Russell Brunson (e que também pode salvar o seu!);
+
+- Por que oferecer muitos bônus pode destruir a sua conversão;
+
+- Quais são as principais diferenças entre um VSL e um webinário e como saber a hora certa de apostar em cada um.
+
+E é claro: muito, muito mais!
+
+__________
+
+Links do Episódio:
+
+Livro “One To Many”: https://www.amazon.com.br/One-Many-Webinar-Success-English-ebook/dp/B07D935862
+
+Livro “$100M Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-English-ebook/dp/B099QVG1H8
+
+Livro “The Linchpin”:  https://www.amazon.com.br/Linchpin-Russell-Brunson/dp/B0CWZHFQXG
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Jason no Instagram: https://www.instagram.com/jasonfladlien/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Segredos Para Escalar Múltiplos 7D/Mês No Facebook Ads
+
+https://www.youtube.com/watch?v=JlnchqiINg8
+
+Inteligência Artificial: A Verdade Sobre O Fim Dos Empregos
+
+https://www.youtube.com/watch?v=foH_huKTegc
+
+Ele Escala 7D/Mês Com Funil De Marketing E Comercial
+
+https://www.youtube.com/watch?v=8jScDKuq048
+
+Ele Fez Múltiplos 8D Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=Cfqs9KZmhWQ
+
+Ele Fatura 7D/Dia No Mercado Americano
+
+https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Como Ele Vendeu +350.000 Infoprodutos No Perpétuo?
+
+https://www.youtube.com/watch?v=uaDWP7ElJEo
+
+Ele Fez 40MM De Dólares Em 12 Meses Com VSLs
+
+https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+________________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram 
+________________
+
+Guia do Episódio:
+00:00:00 Introdução
+00:03:26 Como ele virou referência em webinários
+00:08:40 Como ter sucesso em vendas
+00:14:15 Criando ofertas irresistíveis
+00:24:17 O “segredo” do Russell Brunson
+00:40:23 Fundamentos
+00:44:15 VSL X Webinário
+00:51:14 Primeiro passo para criar um webinário 
+00:58:34 Recados finais

@@ -813,3 +813,126 @@ Então, tipo assim, se ela disse exatamente o que eu estou a sentir, o que eu es
 " Então já cria uma uma identificação que, pá, só tu não fazes cagada, tipo, para essa pessoa não comprar, percebe? Na minha cabeça, pá, o motivo disto funcionar, quando consegues descrever à pessoa o problema que ela tem de maneira igual ou melhor do que ela própria consegue descrever, é porque este vende, certo, a visualização do resto do vídeo. A pessoa, ela quer ver mais, porque ela vai pensar, não sei se se isto é consciente, tá, ou inconsciente, sei lá, mas ela pensa assim, pá, se esta pessoa ela sabe exatamente qual é o o meu problema, exatamente, significa que ela passou pelo que eu passei. Portanto, das duas, uma, ou ela sabe a solução para o meu problema que ela está a me dizendo que ela sabe, ou então no mínimo ela sabe o que que eu não devo fazer. Tipo assim, alguma coisa eu preciso aprender com essa pessoa. 
 
 Alguma coisa ela, alguma informação valiosa ela tem aqui para me passar, que pode ser que ela não tem solução exatamente, mas no mínimo o erros para eu evitar, ela vai saber. Sim, e é por isso que vou
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde152
+
+--
+
+Boaz Oliveira e Kauê Atavila são as mentes por trás de uma operação que vem escalando experts desconhecidos para 7 dígitos por mês. Sem depender de lançamento ou de produção de conteúdo. Apenas com funil de VSL e tráfego 100% frio.
+
+E neste episódio do Segredos da Escala, eles abriram o jogo e entregaram o ouro:
+
+Por que o funil de VSL com experts é a grande tendência para 2026.
+
+O processo para escolher o expert certo (mesmo sem autoridade ou seguidores).
+
+O passo a passo para fazer pelo menos 100K/mês com um expert em praticamente qualquer nicho.
+
+Como eles criam VSLs que rodam por mais de um ano sem saturar.
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Documento Aula Bônus sobre Mini-VSLs do João (Pontos Lógicos): https://docs.google.com/document/d/1Znh0O4AOb_-ZLK7xtbX4WUTXQ5gpTlgFA4PB_awtJvM/edit?tab=t.0#heading=h.onwbh0qyhu7g
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Jon Benson: https://www.youtube.com/watch?v=icryHLwikKw
+
+Episódio do Tiago Filemon (#002):https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Anthony Carreiro: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Boaz no Instagram: [](https://www.instagram.com/bbismaq/)https://www.instagram.com/boaz.oliveira/
+
+Siga o perfil do Kauê no Instagram: [](https://www.instagram.com/bbismaq/)https://www.instagram.com/okaueatavila/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Os Segredos Dos Afiliados Que Escalam Milhões Na Gringa
+
+https://www.youtube.com/watch?v=svkzg8It6nA
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+00:04:14 Por que abandonar lançamentos e ir para VSL
+00:11:50 O declínio dos lançamentos e a ascensão do VSL
+00:18:00 Como escolher o expert certo
+00:40:50 Criação do produto ideal para VSL
+00:55:36 Formato e ticket do produto
+01:05:27 Seleção do mecanismo e da oferta
+01:29:51 Anúncio
+01:30:42 Estrutura e escrita do VSL
+01:44:52 Pesquisa e construção do mecanismo
+02:06:42 Estrutura da oferta
+02:41:49 Criativos formato e padrão por nicho
+02:59:53 Anúncio
+03:00:40 Validação e testes da VSL
+03:38:17 Tráfego direto otimização e escala
+04:07:49 DR Expert

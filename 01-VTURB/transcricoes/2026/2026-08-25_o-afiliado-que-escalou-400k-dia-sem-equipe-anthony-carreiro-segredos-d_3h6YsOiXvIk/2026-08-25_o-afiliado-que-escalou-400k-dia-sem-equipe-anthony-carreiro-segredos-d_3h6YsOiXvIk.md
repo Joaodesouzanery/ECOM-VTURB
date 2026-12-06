@@ -927,3 +927,129 @@ Assim, aproveita a oportunidade que tal como aconteceu comigo lá em lá em Baln
 Muito obrigado aí por ter assistido aqui a mais um episódio do Segredo da Escala. Se gostaste do episódio, não se esquece, ok, de desfrutar aqui este episódio, de se inscrever no canal do Veturb para tu receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, eu garanto-te, tá, que vou trazer os melhores convidados aqui para te passar conteúdo, beleza? E se tu procuras aí mais episódios aí para ver, pá, eu vou deixar aqui dois episódios, ok? 
 
 Em algum lugar aqui da tela aqui do segredo da escala para tu veres. Então, clica ali, vê eles, ok? Vê também, vale a pena. Grande abraço e até à próxima. Ah.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉  https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde170
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Anthony Carreiro passou anos produzindo criativos para as maiores operações do digital, até que decidiu se tornar afiliado e montar seu próprio negócio. Depois de meses tentando escalar no Meta sem sucesso, ele migrou para o Taboola, onde chegou a fazer R$400 mil por dia sem equipe.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- Por que ele acredita que começar no Meta Ads em 2026 é um erro.
+- Como ele chegou aos R$400 mil por dia no Taboola sem equipe.
+- O setup inicial que ele recomenda para quem quer começar a escalar no Taboola.
+- O framework de presell que ele já validou em 10 nichos diferentes.
+- Como ele escolhe imagens e headlines capazes de gerar cliques baratos.
+- O melhor horário do dia para vender no Taboola.
+
+E muito, muito mais!
+
+–
+
+Links do Episódio:
+
+Episódio do Anthony sobre Criativos: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Episódio do Kaio: https://www.youtube.com/watch?v=MiKloPf9-To
+
+Episódio do Artur Ribas: https://www.youtube.com/watch?v=yyoGeQp5yzM
+
+Episódio do Linecker: https://www.youtube.com/watch?v=0sB3ia6LIVM
+
+Documento Agora: https://drive.google.com/file/d/1nyAfNbjNbbeniHHMcYwloYMd8B3nJcXk/view?usp=sharing
+
+Lista Publishers Ruins: https://docs.google.com/document/d/13UZshUCjU1pkutOsBFzXVRkR7AhjPPzs12xV9C8p8js/edit?usp=sharing
+
+–
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Anthony no Instagram: https://www.instagram.com/anthonycarreiro_/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+–
+
+Assista também:
+
+Perpétuo Para Público Frio: Criando VSLs Que Vendem Até 100K/Dia
+
+https://www.youtube.com/watch?v=aU2eO6K81Nc&t=2506s
+
+Ele Escalou R$4,7 Milhões Em Um Dia No Meta Ads
+
+https://www.youtube.com/watch?v=MzS_WAqioCo
+
+Lucrando 7D/Mês Com VSL Para Infoprodutos
+
+https://www.youtube.com/watch?v=tQJjvRaQGfM
+
+Os Segredos Dos Criativos White Que Mais Vendem
+
+https://www.youtube.com/watch?v=KbhppPLSF-Q
+
+O Novo Funil De VSL Que Está Escalando Experts Nos EUA
+
+https://www.youtube.com/watch?v=6I1kik8UuXc
+
+O Ecossistema De Funis Que Gera Múltiplos 7D/Mês
+
+https://www.youtube.com/watch?v=7yAKrbaDzSA
+
+De Copywriter Júnior A Head De Ads Em Apenas 6 Meses
+
+https://www.youtube.com/watch?v=brNqzMszM0Q
+
+Ele Já Fez +100 Milhões Com Nutra Global
+
+https://www.youtube.com/watch?v=AcmEFj-fPm8
+
+Perpétuo Para Público Frio: Conheça O “Funil De VSL”
+
+https://www.youtube.com/watch?v=yhjZTeFNMHk
+
+Ela Largou A Faculdade E Fez 9MM Vendendo Infoprodutos
+
+https://www.youtube.com/watch?v=32dBB_6fjpo
+
+–
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:04:12  De copy de anúncios a dono de operação
+
+00:18:00 Por que começar no Meta Ads em 2026 é um erro
+
+00:31:43 Como funciona o Taboola
+
+00:44:11 Rastreamento e prioridades do funil
+
+01:09:46 Anúncio
+
+01:10:39 Como criar anúncios curiosos
+
+01:35:56 Otimizando campanhas e publishers
+
+02:05:05 Anúncio 
+
+02:06:12 Escala lateral e gestão de KPIs
+
+02:14:57 Fechamento 
+
+
+–
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

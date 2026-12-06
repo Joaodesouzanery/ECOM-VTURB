@@ -861,3 +861,110 @@ E quando a gente trabalha de forma inteligente, ou seja, quando concentramos o n
 Muito obrigado lá por ter assistido aqui mais um episódio de Segredos da Escala. Se gostaste do episódio, não te esquece, ok, de curtir aqui este episódio, de subscrever o canal do Veturb para receberes aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se tu fizer isso, garanto-te, ok? Que eu vou trazer aqui os melhores convidados para te passar conteúdo, beleza? 
 
 E se procuras aí mais episódios aí para assistir, pá, vou deixar dois episódios aqui, ok? Em algum lugar aqui do ecrã aqui do segredo da escala para tu veres. Então, clica ali, vê-os, tá? Vê também, vale a pena. Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+
+_________________
+
+Gimena de Souza começou no digital sem ter 1 real para investir em tráfego. Em 30 dias, fez 7.200 mil de forma orgânica. Em 8 meses, já estava milionária. Hoje, ela acumula múltiplos 8 dígitos de faturamento e já ajudou mais de 100 mil pessoas a transformarem suas vidas com o digital.
+
+E neste episódio do Segredos da Escala, ela abriu o jogo e falou sobre:
+
+- O funil simples e validado que ela usou para faturar seu primeiro milhão de forma orgânica em apenas 8 meses.
+
+- Por que o tik tok é a melhor rede social para vendas.
+
+- Como ela cria conteúdos virais para o tik tok.
+
+- Os segredos de uma boa narrativa e como se posicionar como líder da tribo.
+
+- Por que ter haters pode ser bom.
+
+E muito, muito mais!
+
+__________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde93
+
+_________
+
+Links do Episódio:
+
+Episódio do Lucas Nóbrega: https://www.youtube.com/watch?v=J3HKvFrOnAw
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Leo Tabari: https://www.youtube.com/watch?v=3f1LgV4LgAY
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil da Gimena no Instagram: https://www.instagram.com/gimedesouza/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele É O Primeiro Produtor De Nutra Global Do Brasil E Já Vendeu +200MM
+
+https://www.youtube.com/watch?v=mx70hfeBqRg
+
+Escalando Negócios Com Inteligência Artificial
+
+https://www.youtube.com/watch?v=xGeg1b9-o-k
+
+Ele Fez +55MM Unindo Lançamentos e Perpétuos
+
+https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Como Ele Fez +150MM Em 6 Meses Com Nutra Nos EUA?
+
+https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Escalando Uma Agência De Marketing Na Prática (Com IA!)
+
+https://www.youtube.com/watch?v=alJWeBccCdo
+
+Ele Já Fez 272 Milhões Com Marketing Digital
+
+https://www.youtube.com/watch?v=mhesugiHNAU
+
+Segredos Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:05:07 História da Gimena
+
+00:19:35 Primeiros resultados como afiliada 
+
+00:36:31 Tik Tok para vendas
+
+00:55:06 Criando conteúdos virais para Tik Tok
+
+01:06:15 Aquecimento e qualificação dos leads
+
+01:18:13 Funil de WhatsApp 
+
+01:35:45 De afiliada a produtora
+
+01:47:20 Criando conexão com o público
+
+01:51:34 Despertar: evento presencial
+
+01:58:31 Recados finais
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

@@ -45,3 +45,101 @@ em vai aparecer aí pessoal andr viictor PM aqui no Instagram depois disseste qu
 000 likes vai ter que ser muito like mano pode ser 10.000 tá pode ser 10.000 fazer o quê uma batalha de rima eu e tu onde pá deixa-me pensar no num evento muito grande ou na kfi ou na filiados Brasil algum evento muito po ser pode ser se tiver 10.000 likes aqui e vai ser difícil mano não não mas vamos colocar uma meta Qual que é a média de likes assim sabes dizer não sei mano deixa-me arranjar um vídeo aleatório aqui um exemplo acho que é uns dois uns 1000 1000 assim 1500 é pá se der 5.000 porque não falámos muito disso de escala porque quem faz mais é a minha equipa e tal mas temos um processo muito bom de escala para o gajo sair com tendo uma oferta validada de gastar R 1.
 
 000 por dia para gastar tipo 50.000 por dia em duas semanas promessa de porra forte Mas depois há um documento que eu mando exclusivamente PR os mentorados mas que posso disponibilizar mas só se pegar em 5.000 likes que é um manual da escala que é todo o processo desde do nível um do dia um até ao processo de escalar 100k por dia pode ser claro mano 5000 likes e subscreve o vtube e se não está no vtube O que é que tem de fazer sentar no poste já desia oroch já dizia oroch Bob sentou-se no poste É isto e agora uma rima para finalizar Se não gostaste tu calma vou-te dizer o que é para finalizar bo se não se tu não tás no vour mano inscreve-te mas cara Partilha aí é para ajudar a gente deu-nos consegue trazer convidados eh com mais frequência convidados maiores porque o o nosso podcast vai ter mais relevância também aí enfim quem vai ser a ganhar aí é tu e cara antes da Rima tá E aliás é boa deixa a tua última mensagem aí o pessoal que está em casa está e manda uma rima aí para eles aí é enfim Fala alguma coisa aí tu queres falar deixa desejo uma boa energia não sei o que queres falar sei que é difícil ver geral milionário geral a pagar no Instagram que é empresário só que não sabe o que de verdade acontece Às vezes acha que está de boa mas é só stress então não se compare Eu rimo para cacete porque olha para o Jardim do vizinho e ele está sempre mais Verde foca-te em ti Foca-te no negócio não importa se tá sozinho ou então se é sócio o que importa é tu estás sempre top estude tráfego estude cop estude também a e também gestão e também ficar bem para não ficar em depressão e tudo isto é questão de tempo para nós mostrarmos que estamos no momento e a sério a rima é da hora se não segue já segue agora andr Vitu PM Este é o meu Instagram quem seguiu conhecer vai ficar fã É por aí João Obrigado pelo convite tamo junto e perdeste para mim no bit V mano Ah e a última frase da sessão estás um produto do seu primeiro milhão Caralho mano ó pessoal este foi mais um episódio dos segredos da escala e Valeu tamo junto pá muito obrigado aí por ter assistido aqui a mais um episódio do segredos da escala se gostaste do episódio não se esquece tá de curtir aqui este episódio de se inscrever no canal do vurb para tu receberes aí mais episódios aí na tua caixa isso é muito importante para nós e se tu fizeres isso garanto-te tá que eu vou trazer os melhores convidados aqui para passar conteúdo para ti beleza e se tu tás procurando aí mais episódios aí para ver pá vou deixar dois episódios aqui está algures aqui da tela aqui dos Segredos Da escala para tu veres então clica ali vê eles tá assiste também vale a pena grande abraço e até mais
+
+## Descrição do vídeo
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde68
+
+___________
+
+André Victor começou no digital quando ainda estava na escola e ficou milionário com apenas 18 anos. Hoje, acumula mais de 30 milhões faturados e já ajudou mais de 50 pessoas a conquistarem o seu primeiro milhão através da internet.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- O passo a passo que ele seguiu para fazer 1 milhão com apenas 18 anos.
+
+- Como ele usa o Chat GPT para ter ideias de mecanismos únicos poderosos.
+
+- Sua estratégia para produzir 50 criativos por dia mesmo tendo uma estrutura enxuta.
+
+- A técnica do “looping de upsells” para aumentar o ticket médio.
+
+- Como ele usa IA’s nos seus entregáveis para aumentar a conversão do VSL e diminuir a taxa de reembolso.
+
+E muito, muito mais!
+
+__________
+
+Links do Episódio:
+
+Episódio do Fernando Brasão: https://www.youtube.com/watch?v=C9Q1_B9RdcA
+
+Episódio do Hytallo Soares: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Episódio do Gabriel Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Felipe Ferreira: https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Ale e Luka: https://www.youtube.com/watch?v=3Wm3sa-AQ6E
+
+________________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do André Victor no Instagram: https://www.instagram.com/andrevictor.m/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+Ele Fatura 7D/Dia No Mercado Americano
+
+https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Como Ele Vendeu +350.000 Infoprodutos No Perpétuo?
+
+https://www.youtube.com/watch?v=uaDWP7ElJEo
+
+Ele Fez 40MM De Dólares Em 12 Meses Com VSLs
+
+https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Investindo 60K/Dia Em Native Ads
+
+https://www.youtube.com/watch?v=LyVVWy8IYzo
+
+Ela Já Recrutou Times Para +600 Negócios Digitais
+
+https://www.youtube.com/watch?v=A2UPNo7ECuM
+
+Usando Espionagem Avançada Para Escalar No Digital
+
+https://www.youtube.com/watch?v=VzvaaQK-Gv0
+
+O Passo A Passo Para Crescer No Youtube (100% Orgânico)
+
+https://www.youtube.com/watch?v=TA6Pp9Je0BM
+
+________________
+
+Guia do Episódio
+00:00:00 Introdução
+00:07:31 Jornada do André no digital
+00:15:39 Os primeiros resultados
+00:46:03 A virada de chave com Infoprodutos
+00:59:27 Estratégias que deram certo
+01:07:46 O passo a passo para criar uma oferta que vende
+01:20:24 Como escrever leads
+01:41:44 Modelo de mentoria
+02:03:11 Como ser mentorado pelo André
+02:05:58 Desafio público: 5k likes e uma batalha de rima
+02:07:30 Recado final do André
+________________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

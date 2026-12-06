@@ -935,3 +935,132 @@ Por isso é que o nome é manutenção operacional. Sim. A parte de inovar, de f
 Tipo, pá, eu eu disse aqui que ia descobrir uma nova estratégia de conteúdo aqui para o Twitter, mas eu não consegui por causa de de tal maneira. Foi um bloqueio. Então, qual é a causa raiz? Qual é a solução? Sim. 
 
 E a partir daí já peço ao líder para chegar com isso aí pronto. Então, eu vou lá chegar, eu como como o
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde158
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Otaviano Assis decidiu ir na contramão do mercado. Em vez de se especializar em copy ou tráfego, escolheu dominar a gestão de projetos para operações de direct response. Hoje, ajuda empresas a saírem do caos operacional e escalarem para 8, 9 e até múltiplos 9 dígitos por mês.
+
+E nesse episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- O que é o método CERP e os 4 pilares de gestão que sustentam operações de direct response que escalam.
+- Como descobrir sua zona de genialidade pode destravar sua operação (e por que ela nem sempre está naquilo que você faz melhor).
+- Os gargalos invisíveis que travam a maioria das operações de marketing direto.
+- Qual a próxima grande tendência para validar criativos milionários.
+- Por que a gestão de projetos pode ser uma das últimas áreas a serem substituídas pela IA.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio Mesa Redonda Meta Ads: https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Episódio do Saraiva: https://www.youtube.com/watch?v=2PU3sZIDRR8
+
+Episódio do Felipe Ferreira (#048): https://www.youtube.com/watch?v=gLKz08wRX0s
+
+Episódio do Felipe Ferreira (#089): https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+Episódio Mesa Redonda Donos de Operação: https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+Episódio do Elton Cipriano (#044): https://www.youtube.com/watch?v=eCaODMtU5GY
+
+Episódio do Elton Cipriano (#130): https://www.youtube.com/watch?v=FF57kVKru3Y
+
+Episódio do Arthur PC (#083): https://www.youtube.com/watch?v=VAA1vuEW-ak
+
+Episódio do Arthur PC (#103): https://www.youtube.com/watch?v=UPlYj3uIyDI
+
+Livro “Desperte Seu Gigante Interior”: https://www.amazon.com.br/Desperte-gigante-interior-Tony-Robbins/dp/8546500444
+
+Livro “A Arte de Formar Líderes”: https://www.amazon.com.br/arte-formar-l%C3%ADderes-colaboradores-empreendedores/dp/8578602161
+
+Livro “Você É O Que Você Faz”: https://www.amazon.com.br/Voc%C3%AA-que-voc%C3%AA-faz-cultura/dp/6586016479
+
+Livro “Traction”: https://www.amazon.com.br/Traction-Grip-Your-Business-English-ebook/dp/B007QWLLV2
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Otaviano no Instagram: https://www.instagram.com/otavianoassis/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando Experts Para 7D/Mês Com VSLs White
+
+https://www.youtube.com/watch?v=qohJceyapS0
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+--
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:01:49 Apresentação do Otaviano Assis
+00:03:19 Anúncio
+00:04:13 Trajetória no mercado digital
+00:06:03 Gestão de projetos no marketing direto
+00:31:24 As 4 etapas da implementação
+00:50:06 Gargalos mais comuns nas operações
+00:51:33 Zona de genialidade
+01:20:44 Método CERP os 4 pilares
+01:23:26 Pilar 1 Cultura
+01:48:09 Pilar 2 Estrutura
+02:08:23 Pilar 3 Rotina e reuniões
+02:25:00 Pilar 4 Processos e diferenciais competitivos
+02:49:18 Escala e otimização
+03:08:43 Perfil ideal do gestor de projetos
+03:18:43 Formação GPDR e HW Partners
+03:26:18 Encerramento
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

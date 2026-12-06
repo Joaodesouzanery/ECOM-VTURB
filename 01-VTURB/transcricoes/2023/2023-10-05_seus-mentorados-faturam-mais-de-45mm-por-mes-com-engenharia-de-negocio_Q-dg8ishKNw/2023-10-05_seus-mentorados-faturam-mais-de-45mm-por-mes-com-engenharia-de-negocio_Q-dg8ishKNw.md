@@ -23,3 +23,65 @@ o não tenho a certeza de TR Ô Gabri deixa-me fazer-te uma pergunta e tu tu por
 000 mas ele estava faturando na média de uns 80 e tal anos aí ele fez a mentoria connosco foi até 2 289 dentro de 3S meses mas ele queria bater a casa dos 500 mano beleza tu não alcançou dentro de três meses vou-te dar mais um mês de bónus só que junto com isto vais aprender YouTube ads E depois vamos escalar e vamos fazer isso Beleza beleza dentro deste um mês vais fazer isto isto e isto mas isto isto isso só que não podes correr das implementações tu tavas a correr nos outros meses nesse mês não vais correr vais implementar porque se não implementar a automaticamente não te ajudo mais tá tá beleza depois ele foi lá contratou a mentoria do pá ele saiu de um faturamento Eh aí de cerca de 300.000 mês para fazer 280.000 numa semana caralho numa semana na primeira semana dele ele fechou o mês no final das contas com as instabilidades ali que deu e tal ele fechou o mês com 650.000 no primeiro mês Caralho mano então assim uma única mentoria que lhe custou R 5.000 gerou este resultado se é de R 5.
 
 000 já até sei quem que ele fez é a gente não precisa de citar nes aqui mas é exactamente isso sim Então pá É incrível só sim sim pá é um retorno muito pá tipo 5.000 que tu pagas para tu aprendes que no primeiro mês mano na primeira semana o gajo recuperou o dinheiro todo sim sim às vezes desbloqueias um negócio ali até há um cliente do vurb lá que cara Pior que eu Eu de vez quando dou consultoria pro pro Cent do vtube só que é gratuito e da Eu acho que vou começar a cobrar só que a partir daí manter uma rotina disso sabe sabe porquê fazer de graça não funciona o gajo não aplica exato É agora se tu tens ali um contrato dizendo que se não aplicar eu não devolvo o teu dinheiro aí ele aplica tu coloca-o Na responsabilidade e tu deixa isso claro mano ó se aplicares tudo o que tu eu te disser e tu não chegares no resultado devolvo 100% do seu dinheiro agora se não aplicar não vou devolver-lhe nada estamos de acordo Ah mas mano está de acordo ou não está de acordo daqui em diante avançamos eu digo-te alguma coisa ou Nem te digo nada ah estamos de acordo Então beleza se tu está de acordo vamos embora aí sim aí quando o gajo aplica o gajo tem resultado mano ó se és cliente aí do vtb tá e tu queres e tu enfim queres evoluir o teu teu negócio aí se quiseres uma mentoria minha ou do vurb vou e agora é Põe lá se queres ou não queres tá tipo porque a partir daí eu vejo se faço essa paragem aí só que vai ser como o gab disse vai ser pago não porque eu quero ter aliás quero ter dinheiro sim só que eu carero que pag aqui para o vurb mas porque tipo eu já faço isso só que a partir daí muita gente não aplica mesmo como o Gabi falou E daí pá se é um gajo comprometido aí que tu queres escalar bastante quero que tu escales porque tu vais escalar no vurb nós vamos ganhar dinheiro junto então pá eu posso ajudar-te nisso aí se quiseres uma mentoria aí enfim coloca nos comentários lá Se houver procura daí eu eu vejo se faço essa merda aí beleza um outro ponto importante porque eu comecei da mentoria paga mano em novembro de 2020 tinha investido 34 horas do meu tempo a ajudar outras pessoas no mês e percebi que no máximo nove dessas 34 horas tinham sido implementadas hum aí fiquei puto e disse a partir de agora vou cobrar deu bem sim mas foi essa a minha mudança e hoje em dia já tenho um curso do vurb lá só que é gratuito e não sei se as pessoas vêm bom não sei é lá em ajuda pessoal clica ajuda segredo da escala que que vai tá lá o o curso lá mas a mentoria pá uma coisa de tu pegares a pessoa pela mão falar olha faz assim assar tal sabes o que é que tu tens que fazer hum o gajo que vai entrar na tua mentoria ele é obrigatório ter assistido e mostrar-te que ele assistiu a Todo o curso e aí sim ele tem direito a entrar na tua mentoria hum sem isso Gente vocês não vão entrar porque se vocês não consumirem o conteúdo gratuito que já vos vai ajudar para Caramba vocês não vão ter o insumo suficiente para poder conversar com ele e ter a discussão que vocês precisam para terem a escala que precisam verdade pá bem bem interessante isso aí Vou pensar nisso aí Gabi gostei porque é e tipo se eu ajudar o gajo imagina que eu pego e e ponho os gajos ao nível dos seus clientes lá porra Seria maravilhoso para mim vai ter vários clientes de topo entenderam e um cliente de topo que paga recorrentemente um bom cliente isto é muito bom é tá olha só voltando ali tá fazer a última pergunta aqui aí beleza Eh assim como tem que o gajo enfim a dica ali para o que ele fazer cara quais foram ou ou qual foi talvez o teu maior erro quando tu estava a começar uma coisa que tu achas que porra se tu voltasses Tu não tu não faria mais ou talvez que tu achas que é o maior erro do mercado hoje porque tem gente que gosta de fazer merda pá eu fiz muita merda muita merda já cai em duas pirâmides pensa não é não perdi uma dinheiro daí não cai numa pirâmide pessoal é tudo mentira e daí é o que que tu achas que é assim o o maior erro que tu cometeu ou talvez que as pessoas cometam que enfim que que que não vale a pena cometer eu vou eu vou trazer pelo menos três tá porque um só é impossível primeiro Não escale mais do que consegue suportar a gente saiu ali para 11 vezes a escala de 20 para 220 acho que dá 11 vezes é de 20 para É D 11 Ô tá bom hein 11 vezes a escala e que nos gerou quase a falência por isso não escale mais o que consegue isso pode quebrar a sua empresa ponto dois a gente contratou um monte de familiares sem nenhum processo de seleção tem um amigo vem para cá faz não sei o qu isso gerou despedimentos em massa na nossa empresa quando começámos a ter valores e aplicação de Cultura que gerou mais de 30% de despedimento da equipa por isso cuidado se te não um processo selectivo e valores bem definidos da sua empresa vai ter de desligar a equipa mais cedo ou mais tarde muito real muito real G muito real terceiro e último volta no vídeo e olha aquela parte que eu falei de priorização do tempo do z0 1 e do tenha todos os dias momentos de bonificação no o seu dia se não tiver isso vai desistir a meio do caminho não vai aguentar ter alta performance só performando performando e não havendo qualquer bonificação perante isso então ten a qualidade de vida curta o processo aproveite a viagem se não fizer isso vai abdicar de todos os seus projetos Gabi pá é isso aí tá é porra muito obrigado pelo podcast Ô guidu quanto tempo de Podcast aí é cancelei naquela altura lá deu 1 Minuto 50 agora mais 30 minutos deu 2 hor 220 2:20 Então cara bastante coisa e olhe que a minha garança tava a gozar tá e eu fiz muita pergunta Geralmente deixo mais a pessoa falar, não é mas aqui como tu trouxeste muito conteúdo enfim Fi rompendo Espero que tenha gostado do podcast foi sensacional mano é e cara eh fala o teu Instagram pessoal seguir-te de novo aí pessoal @gabriel breer e @ empresa dependente no YouTube empresa independente tá não perde o YouTube Tem muito conteúdo gratuito porreiro que já vai ajudar-te demais na tua escala e a gente também vai começar a fazer diversas lives lá no YouTube por isso não perde todo este conteúdo que vai ser absurdo e uma coisa muito importante está quando tiver oportunidade de se ligar com o João de se conectar com grandes jogadores não tentem sair a sugar informação se conectem verdadeiramente troquem ideia façam uma piada brinquem se tentar simplesmente arrancar informação de alguém no seu networking a pessoa se afasta em vez de te ajudar Então seja inteligente Gere um ambiente fixe e troque ideia de uma maneira saudável e isso vai fazer com que a mudança dentro do seu Network para construir realmente um relacionamento foda show de bola Gabi ó vai estar aqui em baixo pessoal no o Instagram do gra já lá apareceu, certo mas enfim vai aparecer e outra vez aí na ecrã também está no link da descrição aqui lá o Instagram o YouTube o canal do YouTube tudo tem direito vai est ali e é segue-me no Instagram também João stc rapaz gostou do podcast achou interessante partilha com com um amigo teu lá porque daí eu sei que este tipo de conteúdo aqui tu gostas vai-me ajudar aqui a fazer mais dele se não gostou se tem alguma coisa a reclamar que seja fixe Coloca aí nos comentários se não gostaste porque não gostas mesmo daí pá é só parar de ver daí e bom segue a tua vida aí desejo-te sorte é mas é, não é Por que as pessoas vêm coisas que elas não gostam, não é, é meio ex e cara isso aí estamo junto Gabi Valeu obrigado lindão Obrigado pel convit jun não pá pá foi foi foi uma honra tá gostei bastante daa conversa Obrigado também e é e enfim não suguem as pessoas no networking tá entreguem valor também encontra a pessoa que está no teu nível ali partilha tal tenta apanhar pessoas maiores ali para tu aprenderes com elas e pah é isso aí tamos juntos Obrigadão curte partilha faz o que tu quiseres valeu até mais e até ao próximo episódio dos segredos da escala Valeu bora
+
+## Descrição do vídeo
+
+Você sabe o que os maiores players do mercado têm em comum? Eles são mentorados do Gabriel Breier!
+
+Depois de criar o fenômeno Lift Gold, faturar múltiplos 9 dígitos e tornar sua empresa completamente independente, Gabriel decidiu ajudar outros empresários a fazerem o mesmo. Foi aí que surgiu a Empresa Independente.
+
+E hoje, no 10º episódio  do Segredos da Escala, Gabriel compartilha várias estratégias valiosas que ele aplica nas empresas dos seus clientes e que podem ajudar pessoas de todos os níveis aqui no digital. 
+
+Dá só uma olhada no conteúdo incrível que ele vai entregar:
+
+- Como ele conseguiu ter mais de 220 celebridades divulgando seu produto e atingiu 37% de recompra.
+
+- Como fazer um teste seco da forma correta para validar um produto sem gastar muito.
+
+- O cálculo simples que ele sempre indica para economizar tempo e dinheiro nas operações.
+
+- A maneira certa de procurar candidatos qualificados e fazer contratações assertivas.
+
+- Como rodar uma segunda operação que paga todo o custo do seu time sem criar nenhum produto novo.
+
+- O seu sistema de bonificação para aumentar o foco e fazer os negócios escalarem mais rápido.
+
+- Os maiores erros que ele cometeu quando começou e como evitar cada um deles.
+
+E muito mais!
+
+---------
+
+Aumente a Conversão Do Seu Vídeo de Vendas Instantaneamente: https://www.vturb.com.br/?utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde10 
+
+---------
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do Gabriel Breier no Instagram: @gabrielbreier
+
+Siga o perfil da Empresa Independente no Instagram: @empresaindependente
+
+Siga o perfil do João Campos no Instagram: @joaoesdc
+
+Siga o canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA 
+
+----------
+
+Assista também:
+
+Ele Fez Múltiplos 8 Dígitos Em Nichos Inexplorados Sem Mostrar o Rosto
+
+https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Mãe milionária: ela fez múltiplos 7D em 8 meses trabalhando nas madrugadas
+
+https://www.youtube.com/watch?v=OnVfrBRgpeQ&ab_channel=VTurb
+
+Criando Vídeo de Vendas de 8 Dígitos Na Prática
+
+https://www.youtube.com/watch?v=E9nZMgzzxz4
+
+---------
+ 
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

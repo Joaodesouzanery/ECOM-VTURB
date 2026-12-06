@@ -871,3 +871,120 @@ Ele, ele, ele desenvolve então o conhecimento técnico do que aumenta a convers
 Então, aí eles vão, conversam e entendem-se. Assim, a gente fo, fomenta muito que o editor converse com, com copy e vice-versa. Tipo, não é um pedido que se vai lá ao restaurante, põe o papelinho e o gajo produz o alimento. Conversem, troquem ideias, assim, tipo, por isso é que eu gosto da Squad, porque vão ganhando intimidade e e e vão trocando cromos juntos, sabe? Então, diz: "Isto aqui eu estou vendo que está a funcionar, consegue fazer?
 
 " Epá, até consigo fazer melhor um pouco. E depois, vão trocando essa figurinha. Portanto, eles têm, nós fomentamos bastante, o editor tem bastante liberdade também para para, enfim, até estes dias que te falei sobre a série ficou má, peguei e chamei os editores, antes de chamar os cops, disse: "Mano, assim, não faz por fazer, tipo, se vir que está mal, levanta a mão, óbvio que vocês não vão andar a lutar assim, à bofetada, mas, pá, sugere fazer melhor, porque vocês sabem editar, vocês são editores, portanto, vocês podem levantar a mão e falar: "Eu acho que assim não vai ficar bem".
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde153
+
+--
+
+Rubens Araujo passou 25 anos construindo uma carreira de sucesso na CLT, até que decidiu largar tudo para apostar no digital. Hoje ele é fundador da Tiger Offers, uma operação de nutra nos Estados Unidos que faturou mais de R$350 milhões nos últimos 12 meses, e o primeiro brasileiro a entrar para o Buy Good Legends.
+
+E nesse episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- O caminho que ele seguiria hoje para sair do zero e bater 10K/mês no digital.
+- O processo completo que ele usava para escalar até 3 milhões de dólares no mês como afiliado nos EUA (e que funciona até hoje!).
+- Como ele estruturou uma operação capaz de lançar até 12 VSLs por mês.
+- O método que ele usa para decidir se uma oferta vai escalar ou morrer (sem desperdiçar tempo e dinheiro).
+
+E muito, muito mais!
+
+--
+
+Deixe sua opinião e ajude a melhorar o podcast 👉 https://vturb.typeform.com/to/QO4dTqJe
+
+--
+
+Links do Episódio:
+
+Episódio do Higor Neves (#009): https://www.youtube.com/watch?v=DflEVoYRl3k
+
+Episódio do Higor Neves (#073): https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Episódio do Caio Calderaro: https://www.youtube.com/watch?v=JmN0Tsfrljk
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Rubens no Instagram: [](https://www.instagram.com/boaz.oliveira/)https://www.instagram.com/eu.rubensaraujo2/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+Ela Saiu da Periferia E Lucra 7D/Mês Com O Funil De Lucro Infinito
+
+https://www.youtube.com/watch?v=v6luZ9KvmOI
+
+Absolutamente TUDO Para Escalar No Tik Tok Ads Em 2026
+
+https://www.youtube.com/watch?v=o1oFtiENuTo
+
+Penetrating the Secret Society of Affiliate Marketers
+
+https://www.youtube.com/watch?v=ngHQnIq3Y2s
+
+De Professora A +100MM Em Vendas Como Copywriter (Em Apenas 6 Meses!)
+
+https://www.youtube.com/watch?v=ccdmYIGYob0
+
+--
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:04:50 Apresentação do Rubens Araujo
+00:06:55 Por que começar depois dos 35 anos deu certo
+00:11:50 O básico que ninguém faz
+00:17:03 Primeiros passos e cursos comprados
+00:23:52 Primeiros R$ 10 mil na internet
+00:36:50 Primeiros R$ 10 mil por mês com vídeo review
+00:41:28 Entrada no PLR e primeira grande oferta
+00:51:59 O hack da oferta e da expansão para o Latam
+00:58:33 Anúncio
+00:59:18 Aumento de ganhos para 7 dígitos por mês
+01:15:50 Virada de chave como afiliado nos Estados Unidos
+01:21:26 A importância da constância nas ofertas
+01:38:22 Esteira de criação de oferta e squads
+01:51:03 Anúncio
+01:51:50 Operação com afiliados e estratégia de CPA
+02:05:49 Taxa de validação de ofertas e métricas
+02:23:15 Por que abrir para afiliados
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

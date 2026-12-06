@@ -1105,3 +1105,129 @@ Isso é muito fodido, velho. Se reparar o movimento que aqui o IFI está a fazer
 Só que eu me preocupei tanto em fazer conteúdo e trou e trazer uma paragem transformadora que esqueci-me que tinha que fazer pit. Eu não estudei para o pit. Assim, meia hora antes eu e o meu só tá, mas vamos vender o master, ok? Quanto vai custar? Qual que a história que vamos contar? 
 
 Foi assim, velho. E aí eu coloquei um flip chart para eu fazer é a conta e a ancoragem do preço. Eu nunca tinha inscrito no Flipchart. E aí você pensa que eu eu pensava uma coisa, tipo, dizia R$ 40.000, escrevia R$
+
+## Descrição do vídeo
+
+Descubra 7 Jeitos Fáceis de Dobrar a Conversão Do Seu VSL 👉 https://www.youtube.com/watch?v=AqzF_M2mM04
+_____________
+
+Leandro Ferrari é criador do Corredor Polonês, estratégia que o fez faturar mais de 100 milhões com lançamentos. Hoje, possui um ecossistema com diversos funis e mais de 40 pessoas na sua equipe.
+
+E neste episódio do Segredos da Escala, ele abriu o jogo e falou sobre:
+
+- Como ele criou uma “oferta aniquiladora” que vendeu 7 dígitos em poucos segundos.
+
+- Os segredos do Corredor Polonês para dar uma verdadeira surra de conteúdo na sua audiência.
+
+- Como funciona o funil de social selling que gera meio milhão por mês para o seu negócio.
+
+- Por que você deveria parar de subestimar o botão “impulsionar” do Instagram.
+
+E muito, muito mais!
+
+_________
+
+Crie Sua Conta No VTurb E Ganhe 15%OFF Nos 2 Primeiros Meses 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde96
+
+_________
+
+Links do Episódio:
+
+Livro “O almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Episódio do Alan Nicolas: https://www.youtube.com/watch?v=nksadR9ePfw
+
+Episódio do Édipo Tolentino: https://www.youtube.com/watch?v=aSFAve1klsc
+
+Episódio do Ícaro de Carvalho: https://www.youtube.com/watch?v=mhesugiHNAU
+
+Livro “Breakthough Advertising”:  https://www.amazon.com.br/Breakthrough-Advertising-eugene-m-schwartz/dp/0998503509
+
+Episódio do Kayky: https://www.youtube.com/watch?v=NiT0-ABoVnk
+
+Livro “$100M Offers”: https://www.amazon.com.br/100M-Offers-People-Stupid-English-ebook/dp/B099QVG1H8
+
+Episódio do Higor Neves: https://www.youtube.com/watch?v=7eQ9H2eoSJw
+
+Episódio do Hytallo: https://www.youtube.com/watch?v=N4zoAPoBKEI
+
+Episódio do Micha e Pedro: https://www.youtube.com/watch?v=ZaZM0-09Yhc
+
+_________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Leandro no Instagram: https://www.instagram.com/leandroferrarii/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+________________
+
+Assista também:
+
+O Copywriter Que Fez +200MM Em Vendas
+
+https://www.youtube.com/watch?v=mW-IonS81vQ
+
+Escalando Produtos High Ticket No Perpétuo
+
+https://www.youtube.com/watch?v=ArlNB_5wZGs
+
+Do Absoluto Zero A Multimilionária Aos 24 Anos
+
+https://www.youtube.com/watch?v=ZXR14KGUE0o
+
+Ele É O Primeiro Produtor De Nutra Global Do Brasil E Já Vendeu +200MM
+
+https://www.youtube.com/watch?v=mx70hfeBqRg
+
+Escalando Negócios Com Inteligência Artificial
+
+https://www.youtube.com/watch?v=xGeg1b9-o-k
+
+Ele Fez +55MM Unindo Lançamentos e Perpétuos
+
+https://www.youtube.com/watch?v=Trd0xiMq3rE
+
+Como Ele Fez +150MM Em 6 Meses Com Nutra Nos EUA?
+
+https://www.youtube.com/watch?v=IlpLHFLK8DM
+
+__________
+
+Guia do Episódio👇
+
+00:00:00 Introdução
+
+00:03:52 História do Leandro no digital
+
+00:11:24 Por que não depender só de lançamentos
+
+00:24:25 Como encontrar bons experts
+
+00:51:45 Negociação com experts
+
+01:11:55 Por que iniciar com produtos caros
+
+01:26:25 Segredos dos lançamentos de múltiplos 7D
+
+01:49:16 Qual o melhor formato de lançamento?
+
+01:55:09 Oferta aniquiladora
+
+02:08:17 Melhores funis para implementar
+
+02:16:10 Lançamento pago
+
+02:22:23 High ticket
+
+02:33:15 Social selling
+
+02:46:54 Eventos presenciais
+
+03:00:14 Recados finais
+__________
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

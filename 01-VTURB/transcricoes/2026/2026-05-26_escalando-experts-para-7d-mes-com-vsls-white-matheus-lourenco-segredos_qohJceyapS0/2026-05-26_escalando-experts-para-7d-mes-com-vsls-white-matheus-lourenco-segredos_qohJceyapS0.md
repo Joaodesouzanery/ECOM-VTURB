@@ -815,3 +815,144 @@ E escalaram 100.000 por dia, pá. Pá, hoje em dia o que é que é o futuro, cer
 E até hoje fazem ali sete dígitos mês ali ainda seguindo a mesma base de processo. Uhum. Portanto, este framework, na minha visão, é um ponto muito poderoso assim e temos tentado deixá-lo cada vez mais a melhorada. Cada vez que faço uma VSL, vou melhorando-o e tal. Então ele ele funciona para todas as etapas da VSL, todas. 
 
 Fecho, mecanismo, história, tudo. Sim. Só que os princípios tu que lhe dás, que são aqueles princípios lá, por exemplo, nós falou aqui bastante da tese de marketing. É isso daí que tu usas para educar esse teu que usaste, não é, para educar lá, para educar. Ou seja, se o cara usar, for escrever uma VSE, ele não precisa de estar a explicar para ela tudo que é uma tese de marketing que nós
+
+## Descrição do vídeo
+
+Desbloqueie O Seu Acesso Ao Framework De VSL Com IA Do Matheus 👉 https://mkt.vturb.com/superprompt-matheus-lourenco-yt/
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde157
+
+Ajude a Escolher os Próximos Episódios 👉 https://vturb.typeform.com/to/YptGh70a
+
+–
+
+Matheus Lourenço começou no mercado digital com apenas 15 anos e viveu na pele a instabilidade dos lançamentos. Hoje, aos 20 anos, faz 100K/dia com funis de VSL para experts vendendo para público frio.
+
+E nesse episódio do Segredos da Escala, ele abriu o jogo e entregou o ouro:
+
+- O paradoxo do copywriter de lançamento (e por que ele impede a maioria de realmente enriquecer).
+- O checklist que ele usa antes de fechar parceria com qualquer expert.
+- O superprompt que permite escrever VSLs de 8 dígitos em apenas algumas horas.
+- Quais são os formatos de VSL que mais funcionam hoje.
+- Como ativar um simples botão fez ele colocar 800 mil a mais no bolso.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Documento “Palavras-chave de Spy Para Meta Ads Por Nicho”: https://docs.google.com/document/d/1U1YKo4Dscf0vVz4kerbO3fpUBu9vHk4yY_J1ltRXq7w/edit?tab=t.0
+
+Agente de Autoplays: https://chatgpt.com/g/g-6a0c6642f5448191bad03f6db4713bfd-gerador-de-autoplays
+
+Mapa de Features & Testes: https://whimsical.com/matheus-workspace2452/testes-para-triplicar-a-conversao-do-seu-funil-pontos-de-alavanc-G2yb5Ckf5G3w2QSi3HhV5e
+
+Workshop do Eugene Schwartz: https://www.youtube.com/watch?v=yzrZaa1_4Ao
+
+Episódio do Leandro Ladeira: https://www.youtube.com/watch?v=xK7TaShNEEA
+
+Episódio do Thiago ROAS: https://www.youtube.com/watch?v=qj04cUeaRAw
+
+Livro “A carta de vendas de 16 palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Livro “E5 Method”: https://www.amazon.com.br/E5-Method-Consistently-Predictably-Customers-ebook/dp/B08ZVPLYDT
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-Schwartz-original-portugu%C3%AAs/dp/6585564456
+
+Episódio do Derick: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio Mesa Redonda sobre VSLs: https://www.youtube.com/watch?v=61XTw1pfDXc
+
+Episódio do Diogo Kobata: https://www.youtube.com/watch?v=BbhJn8NXRso
+
+Episódio do Anthony: https://www.youtube.com/watch?v=YcqJ_vrjf-g
+
+Episódio do Tiago Filemon (#046): https://www.youtube.com/watch?v=iuBPODaMz7s
+
+Episódio da Amanda Khayat: https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Episódio da Angélica: https://www.youtube.com/watch?v=ccdmYIGYob0
+
+Episódio Mesa Redonda Criativos: https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Episódio Mesa Redonda Funil Perpétuo: https://www.youtube.com/watch?v=cL3FuW8bAMA
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Matheus no Instagram: https://www.instagram.com/matheuslourenco._/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Ele Largou Tudo Para Viver De IA E Fez 21MM Em 7 Meses
+
+https://www.youtube.com/watch?v=9jZvoPzaXR4
+
+Escalando 8D/Mês Com Nutra Nos EUA (Tráfego Interno)
+
+https://www.youtube.com/watch?v=wJincuVXxxc
+
+De CTO Da Empiricus A Fundador Do Maior Swipe File Do Brasil
+
+https://www.youtube.com/watch?v=FV-KR1eEbCw
+
+Ele Fez 350MM Em 12 Meses Com Nutra Nos EUA
+
+https://www.youtube.com/watch?v=sVUrU9gvxyk
+
+Escalando Experts Desconhecidos Para 7D/Mês (Tráfego 100% Frio)
+
+https://www.youtube.com/watch?v=zoChfFHnlOQ
+
+De 50K Em Dívidas A +250MM Como Copywriter (Em 6 Meses!)
+
+https://www.youtube.com/watch?v=cPeX-mZS9dM
+
+De Funcionário Do McDonald's A Líder De Copy De Uma Operação De +100MM/Mês
+
+https://www.youtube.com/watch?v=TJWm18zeRy8
+
+Como Eles Escalam Milhões Nos EUA Com Só 1 Gestor?
+
+https://www.youtube.com/watch?v=Qr6qS8sPpEo
+
+Ele Já Faturou +200MM Com Suas Copys (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=ey9AosWQcOI
+
+Escalando Operações Americanas Para +$100MM/Ano
+
+https://www.youtube.com/watch?v=YfI0CjI_XaE
+
+--
+
+Guia do Episódio 👇
+00:00:00 Introdução
+00:01:41 Apresentação do Mateus Lourenço
+00:08:13 Início como afiliado e copywriter
+00:18:33 Paradoxo do copywriter de lançamento
+00:22:29 Descoberta das VSLs
+00:29:58 Por que trabalhar com expert real
+00:42:00 Como selecionar o especialista certo
+01:00:02 Kickoff e rascunho de funil
+01:34:13 Tese de marketing e mecanismo único
+01:52:00 Framework de VSL com Manus
+02:22:26 Escrita bloco a bloco com IA
+02:45:21 Anúncio
+02:46:18 Formatos criativos que convertem
+03:17:41 Como otimizar a conversão da VSL
+03:58:25 Encerramento
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

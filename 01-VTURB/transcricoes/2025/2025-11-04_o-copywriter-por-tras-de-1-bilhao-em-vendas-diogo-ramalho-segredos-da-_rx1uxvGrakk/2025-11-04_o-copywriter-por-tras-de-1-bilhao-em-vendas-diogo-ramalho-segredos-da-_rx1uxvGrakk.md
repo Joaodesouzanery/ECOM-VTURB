@@ -1021,3 +1021,161 @@ Já aprendi, vai aparecer no ecrã. Então, caso queiras aprender com o Diogo qu
 Pá, muito obrigado lá por ter assistido aqui a mais um episódio de Segredo da Escala. Se tu gostou do episódio, não se esqueça, ok, de desfrutar aqui deste episódio, de se subscrever o canal do Veturb para tu receber aí mais episódios aí na tua caixa de entrada. Isso aí é muito importante para nós. E se fizeres isso, garanto-te, tá? Que eu vou trazer os melhores convidados aqui para passar-te conteúdo, beleza? 
 
 E se andas à procura aí mais episódios aí para assistir, pá, vou deixar dois episódios aqui, ok? Algures aqui da tela aqui do segredo da escala para tu ver. Então, clica ali, vê-os, ok? Vê também, vale a pena. Grande abraço e até mais.
+
+## Descrição do vídeo
+
+Assista Ao Curso Gratuito De Low Ticket & Mini-VSLs 👉 https://www.youtube.com/watch?v=pj5A6KEFkKM
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde128
+
+--
+
+Diogo Ramalho começou no mercado digital como gestor de tráfego para negócios locais. Mas, em 2022, fez uma escolha que mudaria tudo: se tornar copywriter. Hoje, é Copy Chief da H&W, empresa que fatura mais de 30 milhões de dólares por mês.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- Por que ele prefere contratar copywriters “ruins de copy” do que copywriters que não falam inglês.
+- Quais são os únicos 2 livros de copywriting que você realmente precisa ler.
+- O processo “Puzzle Pieces” para criar copies que vendem milhões usando IA.
+- Como ele fez 30MM de dólares com uma única oferta criada 100% por IA (e por que ela vendeu o mesmo que uma superprodução caríssima).
+- O “combo secreto” que ele usa para criar ofertas irresistíveis.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Guilherme Bifi: https://www.youtube.com/watch?v=IXiHNdcPXhk
+
+Episódio do Lucas Rego: https://www.youtube.com/watch?v=BCAG0rlCBIA
+
+Episódio Mesa Redonda Youtube Ads: https://www.youtube.com/watch?v=r8DCWt6blio
+
+Episódio do Derick Carneiro: https://www.youtube.com/watch?v=jbFY16W5GTE
+
+Episódio do Max Peters: https://www.youtube.com/watch?v=tPVTlqgirkw
+
+Livro “O Almanaque de Naval Ravikant”: https://www.amazon.com.br/Almanaque-Naval-Ravikant-Riqueza-Felicidade/dp/6555605502
+
+Livro “48 Leis do Poder”: https://www.amazon.com.br/As-48-leis-do-poder/dp/6555320516
+
+Livro “As Leis da Natureza Humana”: https://www.amazon.com.br/leis-natureza-humana-Robert-Greene/dp/6555353686
+
+Livro “Seeking Wisdom”: https://www.amazon.com.br/Seeking-Wisdom-Darwin-Munger-English-ebook/dp/B0FB9G2VVK
+
+Livro “The Beginning of Infinity”: https://www.amazon.com.br/Beginning-Infinity-Explanations-Transform-English-ebook/dp/B005DXR5ZC
+
+Livro “Breves Respostas para Grandes Questões”: https://www.amazon.com.br/Breves-respostas-para-grandes-quest%C3%B5es-ebook/dp/B07JVPCCWS
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-eugene-m-schwartz/dp/0998503509
+
+Livro “A Carta de Vendas de 16 Palavras”: https://www.amazon.com.br/16-Word-Sales-LetterTM-multi-million-dollar-possible-ebook/dp/B07WBW4DGM
+
+Episódio do Todd Brown: https://www.youtube.com/watch?v=HRuMLbkMO0E
+
+Episódio do Paulo Gulluzian: https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Episódio do João Melz: https://www.youtube.com/watch?v=-8mIBnJwDXo
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Livro “Cashvertising”: https://www.amazon.com.br/Ca-hvertising-Ad-Agency-Psychology-Anything-ebook/dp/B07J1BWJSV
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Episódio do Diogo Gomes: https://www.youtube.com/watch?v=mW-IonS81vQ
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Diogo no Instagram: https://www.instagram.com/diogormd/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Segredos Das Operações Que Escalam Até 9D/Mês
+
+https://www.youtube.com/watch?v=M9GCw_ojfwk
+
+O Guia Para Faturar 100K/Mês Com Infoprodutos
+
+https://www.youtube.com/watch?v=K8THfJoNWKU
+
+Escalando 1M/Dia Na Europa (Aos 20 Anos!)
+
+https://www.youtube.com/watch?v=S3Cvlf5jH2E
+
+Os Segredos Para Criar Uma Copy Milionária
+
+https://www.youtube.com/watch?v=W734UsIuOCI
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+--
+
+Guia do Episódio 👇
+
+00:00:00 Introdução
+
+00:03:14 Faturamento do mercado
+
+00:06:25 Ingressando no copy
+
+00:29:58 Indicação de livros 
+
+00:37:48 Primeiras ofertas 
+
+00:48:56 Anúncio
+
+00:50:26 O processo “Puzzle Pieces”
+
+00:59:24 Uso de IA na copy
+
+01:16:25 Processo de pesquisa
+
+01:27:13 Benchmark na prática 
+
+01:44:40 Anúncio 
+
+01:45:24 30MM de dólares com uma única oferta 
+
+01:50:46 Destrinchando o “Puzzle Pieces”
+
+02:02:04 Criando o mecanismo único
+
+02:12:28 Universo da oferta
+
+02:24:47 Construindo a VSL com IA
+
+02:36:03 Revisão de impacto: como fazer
+
+02:43:29 Habilidades de um copy 
+
+02:48:44 Encerramento 
+--
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

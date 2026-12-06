@@ -313,3 +313,139 @@ E este foi mais um episódio do podcast B. Muito obrigado, malta. Vê-te. Pá, m
 Isso é muito importante para nós. E se o fizer, garanto-lhe, ok? Trarei aqui os melhores convidados para vos fornecer conteúdo, ok? E se estiveres à procura de mais episódios para ver, pá, vou deixar aqui dois episódios, beleza? Algures aqui no ecrã de Segredo da Escala para você ver. 
 
 Então clique ali, veja, ok? Vejam também, vale a pena.   Um grande abraço e até já.
+
+## Descrição do vídeo
+
+Resgate 15%OFF Nos 2 Primeiros Meses De Assinatura Do VTurb 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=podcast&utm_content=descricao&utm_term=sde124
+
+--
+
+Csaba Borzasi começou no copywriting em 2017, com apenas 2 meses de vida financeira garantida. Hoje, cria funis de alta conversão que geram milhões em vendas.
+
+E neste episódio do Segredos da Escala, ele entregou o ouro:
+
+- O exercício que fez ele desenvolver sua habilidade de copy 10x mais rápido.
+- O livro desconhecido que é indicado pelos maiores copywriters do mundo.
+- Qual o melhor caminho para se tornar um bom copywriter em 2025.
+- O segredo que ele usa para criar mecanismos únicos e irresistíveis, mesmo em mercados ultra competitivos.
+
+E muito, muito mais!
+
+--
+
+Links do Episódio:
+
+Episódio do Stefan Georgi: https://www.youtube.com/watch?v=VQJ_Y8E6Hw0
+
+Episódio do Peter Kell: https://www.youtube.com/watch?v=p78Zv3_WCsM
+
+Episódio do Jon Benson: https://www.youtube.com/watch?v=icryHLwikKw
+
+Livro “Breakthrough Advertising”: https://www.amazon.com.br/Breakthrough-Advertising-Eugene-M-Schwartz/dp/0887232981
+
+Livro “Handbook Of Direct Mail”: https://www.amazon.com.br/Handbook-Direct-Mail-Dialogue-Communication/dp/0132087456
+
+Livro “Great Leads”: https://www.amazon.com.br/Great-Leads-Easiest-Message-English-ebook/dp/B007I6MEUI
+
+Livro “The Brilliance Breakthrough”: https://www.amazon.com.br/Brilliance-Breakthrough-Write-People-Forget/dp/0963868403
+
+Episódio do Brian Kurtz: https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Episódio da Kim Krause: https://www.youtube.com/watch?v=awbrqeqq-io
+
+Livro “Face It”: https://www.amazon.com.br/Face-Women-Really-Their-Change/dp/1401925413
+
+Canal do Csaba: https://www.youtube.com/@GameofConversions
+
+The “Secret Recipe”: https://gameofconversions.com/copywriting-secrets/
+
+The Rapid Lead Activator: https://gameofconversions.com/rla/
+
+--
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Inscreva-se no canal oficial de cortes do Segredos da Escala: https://www.youtube.com/channel/UCACgeKwwIO2IMl_bXLyt6yA
+
+--
+
+Assista também:
+
+Ela Já Faturou +100MM Com Suas Copys (Aos 17 Anos!)
+
+https://www.youtube.com/watch?v=Rz1Y7fhXGFI
+
+Lucrando Múltiplos 7D/Mês Com Perpétuo Para Público Frio
+
+https://www.youtube.com/watch?v=qj04cUeaRAw
+
+A Fórmula Das Campanhas De Marketing Direto Milionárias
+
+https://www.youtube.com/watch?v=35uL_nCmZ0k
+
+Tudo Sobre Youtube Ads Em 2025
+
+https://www.youtube.com/watch?v=jxHiJHkPL8M
+
+Ela Bateu O Controle Dos Maiores Copywriters Do Mundo
+
+https://www.youtube.com/watch?v=awbrqeqq-io
+
+O Especialista Em Marcas Virais Que Já Fez 9D Com Creators
+
+https://www.youtube.com/watch?v=a7BV6Ckbm6E
+
+Como Ele Criou 3 Negócios Milionários (Mesmo Sem Ler Livros Há 5 Anos)?
+
+https://youtu.be/4Ad8K3xIX4g
+
+Os Segredos Dos Criativos Que Vendem 1M/Dia
+
+https://www.youtube.com/watch?v=wHdyTM-nVqg
+
+Copy Hacking: Como Criar Uma Copy Milionária (Sem Ser Copywriter!)
+
+https://www.youtube.com/watch?v=9wfKG0bf53o
+
+Meta Ads: Absolutamente TUDO Para Escalar 1M/Dia!
+
+https://youtu.be/jxHiJHkPL8M
+
+--
+
+Guia do Episódio 👇
+
+
+00:00:00 Introdução
+
+00:02:55 Quem é Csaba Borzasi
+
+00:10:12 O melhor caminho para se tornar um copywriter
+
+00:20:57 Estude copy por esses livros
+
+00:27:10 Tipos de funis 
+
+00:30:40 Anúncio
+
+00:31:27 Indicação de livros
+
+00:36:46 Meu processo de copy 
+
+00:46:27 IA na copy 
+
+00:51:26 Etapa da pesquisa
+
+00:53:12 Anúncio
+
+00:53:45 Como crio a big idea
+
+01:07:13 Criando um mecanismo único
+
+01:12:56 Recados finais
+
+--
+
+#podcast #marketing #marketingdigital #copywriting #empreendedorismo #negocios #business #startup #google #instagram

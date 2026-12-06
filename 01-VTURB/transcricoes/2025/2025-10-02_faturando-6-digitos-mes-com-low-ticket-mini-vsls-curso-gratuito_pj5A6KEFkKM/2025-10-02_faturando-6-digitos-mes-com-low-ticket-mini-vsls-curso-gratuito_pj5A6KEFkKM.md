@@ -1063,3 +1063,69 @@ tu passa a não haver mais isso aqui porque a causa raiz foi resolvida. Então, 
 E depois o ponto lógico quatro, vamos falar: "Por isso é que nunca emagreceste, tu não removeste os toxínios do o teu corpo?" Daí a afirmação aqui, vou dizer que a mesma coisa, não é? Eu vou falar, olha, é por isso que não deu certo para ti, porque estava a tratar os sintomas e não a causa, que são as toxinas do organismo. Depois na prova, vou utilizar a prova lógica mais uma vez. Vou falar que os outros métodos não removem as toxinas, por isso não funcionam. 
 
 E a consequência disto aqui, a consequência emocional, é que a pessoa fica frustrada porque ela perde tempo, perde dinheiro tentando emagrecer, mas infelizmente não consegue. E depois vou finalmente ir para o ponto cinco, que a partir daí vou falar aqui
+
+## Descrição do vídeo
+
+Crie Sua Conta Grátis No VTurb E Assista À Aula Bônus 👉 https://www.vturb.com/pt-BR?via=podcast-vturb&utm_source=youtube&utm_medium=funildedoutrinação&utm_content=descrição&utm_term=cursolowticket
+
+_____________
+
+O Davi e Paulo, em parceria com a VTurb, criaram este curso gratuito para você que deseja ganhar dinheiro na internet usando uma estratégia simples e barata para começar.
+
+Aqui você vai aprender do zero todo o processo para faturar até 6 dígitos por mês vendendo produtos Low Ticket com Mini-VSLs.
+
+Dá só uma olhada em tudo que foi entregue:
+
+- Os 3 nichos mais lucrativos para vender Low Ticket.
+- Os prompts prontos para turbinar suas pesquisas de público usando IA.
+- Como espionar criativos vencedores com a Deeptube.
+- O checklist prático para criar uma solução irresistível.
+- Como usar Mini-VSL e Quiz para “camuflar” a venda e multiplicar sua conversão.
+- O passo a passo completo para criar Mini-VSLs de 5 minutinhos que vendem 100K/mês (aula bônus exclusiva com João Campos!).
+- As 4 leis dos anúncios que transformam qualquer criativo em uma máquina de cliques.
+- O passo a passo para testar seu primeiro projeto de Low Ticket com apenas R$100.
+
+E muito, muito mais!
+
+___________
+
+ Materiais Extras👇
+
+Template completo de pesquisa de público: https://docs.google.com/document/d/1Ukh3x8L3pmVmgZdH7ct0NtZxpS-SZ8jTg8e9pLV0lD8/edit?usp=sharing
+Documento aula bônus Mini-VSLs: https://docs.google.com/document/d/1Znh0O4AOb_-ZLK7xtbX4WUTXQ5gpTlgFA4PB_awtJvM/edit?usp=sharing
+
+___________
+
+Siga o perfil do VTurb no Instagram: https://www.instagram.com/vturb.br/
+
+Siga o perfil do João Campos no Instagram: https://www.instagram.com/joaoesdc/
+
+Siga o perfil do Paulo no Instagram: https://www.instagram.com/paulo.gco/
+
+Siga o perfil do Davi no Instagram:
+
+https://www.instagram.com/davifmeurer/
+
+___________
+
+Guia do Curso 👇
+
+00:00:00 Introdução Geral 
+
+00:02:12 Universo Dos Low Tickets
+
+00:12:34 Definição De Nicho + Pesquisa
+
+00:38:50 Espionagem Com A Deeptube 
+
+01:08:40 Criando Uma Solução Irresistível
+
+01:19:59 Fazendo Seu Funil De Vendas (VSL Com Quiz)
+
+02:05:25 Criando Mini-VSLs 
+
+03:41:11 Criando Seus Anúncios
+
+03:58:05 Testando Seu Projeto Com 100$ (Gerando Dados) 
+
+04:09:43 Coletando E Otimizando Funil De Vendas
