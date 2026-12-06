@@ -59,7 +59,7 @@ Como medir sem painel novo: usar Parcel Panel (rastreio) e tickets categorizados
 
 - Estabeleça baseline de defeitos, tempo de processamento, entrega e reembolso antes de qualquer troca; sem baseline não dá para saber se a troca melhorou ([Ecommerce Fastlane](https://ecommercefastlane.com/dropshipping-sourcing-agent-vs-aliexpress/), 2026-12-05).
 - Scorecard com limites "manter/observar/sair"; um sinal isolado deve gerar perguntas, não saída imediata ([Alidrop](https://www.alidrop.co/blogs/aliexpress-supplier-scorecard-keep-watch-drop), 2026-12-05).
-- Testar o novo fornecedor com pedidos-teste antes de mover volume ([DHL, como avaliar fornecedores](https://www.dhl.com/discover/en-my/e-commerce-advice/e-commerce-best-practice/how-to-evaluate-suppliers-for-dropshipping), 2026-12-05; resultado da busca resumido, página não aberta).
+- Testar o novo fornecedor com pedidos-teste antes de mover volume ([DHL, como avaliar fornecedores](https://www.dhl.com/discover/en-my/e-commerce-advice/e-commerce-best-practice/how-to-evaluate-suppliers-for-dropshipping), 2026-12-05; resultado da busca resumido, página não aberta; dhl.com fora da lista liberada: **[não verificado]**).
 - Limiar numérico oficial de mercado: **não encontrado**. Os 2% e 95% são regras de bolso de blogs.
 
 ## 6. Lacunas que continuam

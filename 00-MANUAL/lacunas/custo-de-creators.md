@@ -39,22 +39,23 @@ A dispersão é grande; use cotação direta. Preço por vídeo no Brasil/UE: **
 |---|---|---|
 | Fiverr (gigs de UGC) | ≈ US$ 50–100 (gig curto) a US$ 200–400 (prazo maior); alguns perfis cobram US$ 75–250 por hora; 2–3 revisões incluídas, extras cobrados à parte | [Fiverr, custo de creator](https://www.fiverr.com/resources/guides/costs/content-creator) e perfis listados na busca |
 | Upwork | por vídeo: criadores offshore US$ 40–150 (descrição de guia); hora: só um anúncio de US$ 15–40 (orçamento do cliente, não tarifa); média de mercado por hora **não encontrada** | [Hirevire, comparação de plataformas](https://hirevire.com/blog/where-to-hire-ugc-creators), Upwork (vaga) |
-| Billo | a partir de US$ 99 por vídeo | [Billo](https://billo.app/blog/ugc-rates/) (via resumo; página não aberta) |
-| Insense | opção gerenciada ≈ US$ 440 por vídeo, tudo incluído | [Insense](https://insense.pro/blog/ugc-creator-rates) (via resumo; página não aberta) |
+| Billo | a partir de **US$ 99 por vídeo** (15 s, criador regular, edição básica; mais caro se mais longo) | **Lido 06/12/2026** em [billo.app/pricing](https://billo.app/pricing) |
+| Insense | US$ 440 por vídeo gerenciado: **[não verificado]** (blog não lido); planos da plataforma na seção abaixo | resumo de busca de 05/12/2026 |
 
-Os sites oficiais de Billo e Insense não puderam ser abertos nesta sessão (host fora da rede permitida); valores vêm do resumo de busca. Taxas de plataforma (comissão sobre o criador/marca): **não encontrado**.
+**Billo (lido 06/12/2026, billo.app/pricing):** pacotes pré-pagos válidos por 12 meses, sem assinatura: Essential US$ 1.000 (até 10 vídeos), Professional US$ 2.500 + bônus US$ 300 = US$ 2.800 (até 28), Refine US$ 5.000 + US$ 700 = US$ 5.700 (até 57); reembolso de saldo não usado se não achar criador em 30 dias; CreativeOps a partir de US$ 149/mês.
+**Insense (lido 06/12/2026, insense.pro/pricing):** Trial US$ 650/mês (1 mês; 1 campanha, até 10 criadores), Brand a partir de US$ 500/mês (US$ 1.500 cobrados por trimestre; US$ 400/mês no anual), Agency a partir de US$ 800/mês (US$ 2.400 por trimestre; US$ 640/mês no anual); **pagamentos aos criadores não estão incluídos**; taxa de marketplace sobre cada pagamento: **20% (Trial/Brand?), 10% e 7%** conforme o plano (a ordem exata por plano não ficou inequívoca no texto lido: **[não verificado]**); assento extra US$ 30/mês.
 
 ## 3. UGC com IA: preços dos sites oficiais (parcial)
 
-Os domínios oficiais não puderam ser abertos (rede da sessão); os dados abaixo vêm de resultados de busca que citam páginas oficiais. **Confirme nas páginas antes de pagar.**
+Dados lidos nas páginas oficiais em **06/12/2026** (higgsfield.ai/pricing.md, elevenlabs.io/pricing, sync.so/pricing). Preços mudam; **confirme antes de pagar**.
 
 | Ferramenta | Preço encontrado | Observação / fonte |
 |---|---|---|
-| Higgsfield | Starter US$ 19/mês com 270 créditos (trecho oficial de [higgsfield.ai/pricing.md](https://higgsfield.ai/pricing.md)); Free: 0 créditos. Plus: fontes divergem (US$ 49 com 1.000 créditos; US$ 59 com 1.200 créditos). Repo (skill 31) usa Plus US$ 40/mês | divergência entre repo e web; plano Plus oficial **não confirmado**. Créditos não acumulam; cada geração gasta crédito conforme modelo, duração e resolução (resumo de busca, 2026-12-05) |
-| ElevenLabs | Starter US$ 6/mês (30.000 créditos; US$ 5/mês no plano anual); Creator US$ 22/mês (121.000 créditos; promoção de 1º mês US$ 11); Pro US$ 99/mês (600.000 créditos) | páginas [oficiais](https://elevenlabs.io/pt/pricing) via busca, 2026-12-05. Repo diz Starter US$ 5 (preço anual) |
-| sync.so | Hobbyist US$ 5/mês (clipes de 1 min, US$ 5 em créditos) [FAQ]; Creator, Growth, Scale: **não encontrado**. API por segundo (25 fps): lipsync-1.9 ≈ US$ 0,02–0,025; lipsync-2 US$ 0,04–0,05; lipsync-2-pro US$ 0,067–0,083; sync-3 US$ 0,107–0,133 | [docs sync.so](https://sync.so/docs/models/lipsync), [billing](https://sync.so/docs/product/billing); marca d'água sai a partir do Creator. Paga só o trecho sincronizado |
+| Higgsfield | Starter US$ 19/mês (270 créditos). **Plus: 1.200 créditos, US$ 59/mês mensal ou US$ 30/mês no anual (US$ 360/ano)**. Ultra: 3.000 créditos US$ 129/mês (US$ 99 no 1º mês) ou US$ 45/mês anual; 6.000 créditos US$ 250/mês; 9.000 créditos US$ 375/mês. Team/Scale por assento | confirmado oficial; o repo (skill 31) usa Plus US$ 40/mês, que **não bate** com a tabela atual. Créditos não acumulam; gasto depende de modelo, duração e resolução ([higgsfield.ai/pricing.md](https://higgsfield.ai/pricing.md), 06/12/2026) |
+| ElevenLabs | Starter US$ 6/mês (US$ 1 no 1º mês; US$ 5/mês no anual); Creator US$ 22/mês (US$ 11 no 1º mês; US$ 18,33/mês no anual; 121.000 créditos); Pro US$ 99/mês (600.000 créditos); Scale US$ 299/mês (1,8 M); Business US$ 990/mês (6 M) | [elevenlabs.io/pricing](https://elevenlabs.io/pricing), 06/12/2026. Repo diz Starter US$ 5 (preço anual): consistente |
+| sync.so | Plano + uso: Hobbyist US$ 5/mês (vídeos até 1 min), Creator US$ 19/mês (até 5 min, sem marca d'água), Growth US$ 49/mês (10 min), Scale US$ 249/mês (30 min); uso cobrado por segundo (25 fps): lipsync-2 US$ 0,05 (Scale 0,04), lipsync-2-pro US$ 0,083 (Scale 0,067), sync-3 US$ 0,133 (Scale 0,107), react-1 US$ 0,167 | [sync.so/pricing](https://sync.so/pricing), 06/12/2026. Paga só o trecho sincronizado |
 
-Comparação com o repo (câmbio 5,50): lipsync-2 ≈ R$ 0,22–0,28/s e sync-3 ≈ R$ 0,59–0,73/s pelos preços acima, contra R$ 0,33 e R$ 0,87 no repo [04 §4.1, skill 141]. O repo parece usar a ponta alta ou outra versão da tabela; reconciliar ao assinar. Custo de 30 s de rosto: ≈ US$ 1,20–1,50 (lipsync-2) a US$ 3,20–4,00 (sync-3) **[sugestão: multiplicação das faixas externas]**.
+Comparação com o repo (câmbio 5,50): lipsync-2 ≈ R$ 0,22–0,28/s e sync-3 ≈ R$ 0,59–0,73/s pelos preços acima (lidos hoje: lipsync-2 US$ 0,04–0,05 e sync-3 US$ 0,107–0,133, ou seja, a faixa acima se confirma), contra R$ 0,33 e R$ 0,87 no repo [04 §4.1, skill 141]. O repo parece usar a ponta alta ou outra versão da tabela; reconciliar ao assinar. Custo de 30 s de rosto: ≈ US$ 1,20–1,50 (lipsync-2) a US$ 3,20–4,00 (sync-3) **[sugestão: multiplicação das faixas externas]**.
 
 ## 4. Como entra no orçamento do manual
 
@@ -63,7 +64,7 @@ Base: [04-custos-e-prazos.md](../04-custos-e-prazos.md) (cenários) e [09-criati
 | Cenário do 04 | Linha já prevista | Ajuste proposto com os números acima **[sugestão]** |
 |---|---|---|
 | Enxuto (celular + IA grátis) | sem creator | R$ 0 de creator; opcional 1 vídeo de freelancer de entrada (US$ 50–150 ≈ R$ 275–825) para testar |
-| Recomendado (IA de criativos) | Higgsfield US$ 40 + ElevenLabs/sync.so ≈ R$ 28 cada | manter, mas conferir Higgsfield (Starter US$ 19 ou Plus entre US$ 40–59 ≈ R$ 220–325) e ElevenLabs US$ 5–6; adicionar 1–2 vídeos UGC reais (US$ 150–300 cada ≈ R$ 825–1.650) como controle |
+| Recomendado (IA de criativos) | Higgsfield US$ 40 + ElevenLabs/sync.so ≈ R$ 28 cada | manter, mas atualizar Higgsfield (Starter US$ 19, ou Plus US$ 59 mensal / US$ 30 anual ≈ R$ 165–325) e ElevenLabs US$ 5–6; adicionar 1–2 vídeos UGC reais (US$ 150–300 cada ≈ R$ 825–1.650) como controle |
 | Agressivo (UGC 1.000–3.000) | UGC R$ 1.000–3.000 | faixa coerente com 2–3 vídeos de US$ 150–500; se pagar direitos de uso, somar 15–30% por 30 dias; micro-influenciadores com permuta + comissão custam produto, frete e comissão (R$ 0 de caixa inicial, mas custo do produto e frete [repo §9.7]) |
 
 Regras práticas **[sugestão]**:
@@ -75,4 +76,4 @@ Regras práticas **[sugestão]**:
 
 ## 5. Pendências
 
-Confirmar nos sites oficiais (bloqueados nesta sessão): Higgsfield Plus, planos sync.so acima do Hobbyist, páginas de Billo e Insense. Preços de Fiverr/Upwork/Billo/Insense variam por criador; os números acima são amostras, não tabelas oficiais.
+Pendente **[não verificado]**: Fiverr/Upwork (não estavam na lista liberada), US$ 440 por vídeo da Insense (blog), ordem exata da taxa de marketplace 20/10/7% por plano da Insense, taxa de plataforma do Billo sobre o criador. Preços de Fiverr/Upwork variam por criador; os números são amostras, não tabelas oficiais.
