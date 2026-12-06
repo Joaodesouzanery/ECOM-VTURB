@@ -36,3 +36,6 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 
 ## Lacunas (análise externa, com fontes)
 [iva-oss-ddp](lacunas/iva-oss-ddp.md) · [capital-de-giro](lacunas/capital-de-giro.md) · [trocar-de-fornecedor](lacunas/trocar-de-fornecedor.md) · [custo-de-creators](lacunas/custo-de-creators.md) — marcadas `[externo, não do curso]`; confirmar com contador/advogado.
+
+## Sínteses dos vídeos VTURB
+[01-VTURB/sinteses/](../01-VTURB/sinteses/README.md): criativos/hooks, copy, tráfego, escala, edição/produção. Meta APIs: [lacunas/meta-apis.md](lacunas/meta-apis.md). Minerador: [12](12-mineracao-propria.md).
