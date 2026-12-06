@@ -1,0 +1,1317 @@
+[
+  {
+    "nicho_slug": "ferramentas_cozinha_viral",
+    "arquivo_origem": "Ferramentas Cozinha Viral.md",
+    "ordem": 1,
+    "dominio": "egoro.co",
+    "page_id": "1111863812021413",
+    "page_name": "Egoro",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Resumo rápido (3 linhas):** Loja de um produto só, um cozedor elétrico de ovos (Rapid Egg Cooker), vendido em dólar para o público dos Estados Unidos. Fala com quem faz café da manhã em casa e se irrita de vigiar a panela de água fervendo e depois brigar pra descascar o ovo. O anúncio mais antigo tem só 3 dias no ar, então ainda não é sinal de lucro comprovado, é loja em fase de teste, uma aposta e não uma campeã confirmada."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "Drop real (dropshipping puro). Sinais que confirmam: catálogo minúsculo com só 4 itens que são a mesma coisa (o cozedor de 6 ovos em preto, prata e branco, mais a versão de 12 ovos em cinza), fornecedor genérico chamado \"Egoro\" (nome da própria loja, não de fabricante), produto comum que qualquer um acha barato no AliExpress/CJ, e o app `track17` instalado, que é o rastreador de pedido típico de quem envia direto da China. Preço de venda de $44.99 num produto que custa poucos dólares no fornecedor reforça a margem de drop."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "Rapid Egg Cooker de 6 ovos (cozedor elétrico de ovos). Evidência do catálogo da loja: dos 4 produtos cadastrados, 3 são esse mesmo cozedor de 6 ovos (variações de cor preto, prata, branco), e ele aparece primeiro e em destaque na home. A versão de 12 ovos é o irmão maior para dar opção de subir o pedido."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "Faixa de preço de $44.99 (6 ovos) a $54.99 (12 ovos). Gancho central é bundle com preço riscado: a home anuncia \"Exclusive Summer Deals, Bundles at Unbeatable Prices\". Descontos mostrados: 25% no de 6 ovos ($44.99 riscado de $60.00) e 21% no de 12 ovos ($54.99 riscado de $70.00). Frete grátis acima de $100, o que empurra o cliente a comprar mais de uma unidade (o app de bundle serve exatamente pra isso)."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante:",
+        "texto": "Problema e solução, com gatilho de alívio de irritação. O texto da marca ataca uma dor bem específica do dia a dia: \"cansamos de vigiar a água fervendo pra no fim ter ovo que não descasca\". O posicionamento é praticidade e manhã sem estresse (\"café da manhã sem estresse\", \"manhãs mais fáceis\"). Não vende tecnologia, vende o fim de um pequeno sofrimento diário."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "São 4 anúncios ativos, o mais antigo com 3 dias no ar."
+      },
+      {
+        "titulo": "6. Stack/apps:",
+        "texto": "- `judge_me`: app de avaliações com foto, serve pra quebrar a desconfiança mostrando outros clientes satisfeitos.\n- `track17` (17track): página de rastreamento de pedido dentro da loja, típica de envio direto da China, deixa o cliente acompanhar sem abrir chamado.\n- `kaching_bundles`: monta as ofertas de \"leve mais, pague menos\" e combos, é o motor por trás do gancho de bundle e do empurrão pro frete grátis de $100."
+      },
+      {
+        "titulo": "7. O que replicar / gap de mercado:",
+        "texto": "- **O que copiar:** a estrutura enxuta de loja de um produto só com oferta de bundle e preço riscado, mais o combo de apps (avaliações + rastreio + bundles) que já monta a operação inteira. O ângulo de dor específica (\"chega de vigiar água fervendo\") é bom e dá pra reusar em outros produtos chatos de cozinha.\n- **Gap (o que dá pra fazer melhor):** o catálogo é raso e o produto é comum demais, qualquer loja vende o mesmo cozedor, então não há diferencial de produto. Dá pra ganhar com prova social mais forte (muitas avaliações com vídeo), uma página de produto mais caprichada com o antes e depois do ovo, e um ângulo de nicho (ex: fitness que come ovo cozido todo dia, ou mãe apressada) em vez de \"público geral\".\n- **Dificuldade de copiar (1 a 5): 1.** Produto barato e fácil de achar no fornecedor, oferta simples, apps baratos. É das lojas mais fáceis de reproduzir, o que também significa muita concorrência."
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 2,
+    "dominio": "balolo.de",
+    "page_id": null,
+    "page_name": "Balolo",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "gadgets_escritorio",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 2,
+    "dominio": "blacklyte.uk",
+    "page_id": "blacklyte",
+    "page_name": null,
+    "rotulo": "blacklyte.uk",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Blacklyte (blacklyte.uk)\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + explicação de como funciona (educational) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 740 · **No ar:** há meses, com criativos ainda ativos desde abril de 2026\n**Páginas de Facebook da marca:** 1\n**Site:** [blacklyte.uk](https://blacklyte.uk) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110533851808125)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende cadeira gamer ergonômica cara (£399 a £549) e mesa que sobe e desce, mas o pulo do gato é o jeito de vender: em vez de falar só com gamer, o anúncio diz \"não é só uma cadeira gamer, é uma cadeira pra qualquer pessoa que passa horas sentada\". Funciona porque o anúncio ataca uma dor real (dor nas costas e costas suadas depois de 10 horas na cadeira) e explica a tecnologia que resolve isso, justificando o preço alto. Está rodando 740 anúncios ao mesmo tempo há meses, sinal de operação madura que dá lucro.\n\n### O que ela vende\n\n**Produto principal:** Athena Pro Gaming Chair (confirmado), a cadeira que mais aparece nos anúncios, ao lado da Kraken Pro\n**Categoria:** cadeira gamer ergonômica (e mesas de trabalho que sobem e descem, mais acessórios do \"setup\")\n**Preço:** cadeiras de £229 a £549, mesas de £369 a £639, acessórios de £10 a £189, no mercado do Reino Unido, em libra (confirmado), atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado do Reino Unido em GBP\n**Tipo de oferta:** catálogo próprio de marca com produto âncora caro (a cadeira) e uma coleção de acessórios em volta (rodinhas, braço de monitor, apoio de cabeça, limpa-couro). A Athena Pro sai de £399, a Kraken Pro tem preço \"de\" £549 caindo pra £399 em promoção de verão. Tem também edições limitadas de time de esports (colaboração com o Team Spirit).\n\n### A promessa\n\n> \"Sua cadeira é a peça que mais trabalha no seu setup, então ela tem que aguentar horas sem te dar dor nas costas nem te deixar suado.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** costas doloridas e suadas depois de muitas horas seguidas sentado (o anúncio fala em \"10 horas de jogo\" e \"costas encharcadas\")\n**Pra quem vende:** homem de 18 a 35 anos que joga muito ou trabalha muito no computador (gamer, streamer, criador de conteúdo), mas o anúncio abre de propósito pra quem trabalha em casa e passa o dia sentado. Momento de vida: montando ou melhorando a mesa de trabalho/jogo.\n**Emoção principal:** alívio de uma dor física (parar de sentir dor nas costas e de suar) somado ao desejo de ter o setup completo e bonito\n**Como o texto é montado:** mostra o problema, cutuca o problema (a cadeira ruim te deixa suado e com dor) e depois apresenta a tecnologia que resolve, com um vídeo mostrando o detalhe por dentro\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** cadeira gamer virando \"cadeira pra qualquer um que senta muito\", combate ao calor e suor (espuma com carbono e íon de prata), explicação técnica dos recursos (encosto lombar de 4 direções, estrutura de aço, reclínio de 149 graus, apoio de cabeça magnético N52, assento de bambu e íon de prata), venda cruzada pra quem \"já montou o setup mas falta a cadeira\", e edição limitada de time de esports com pressa (\"acabou, não tem mais\")\n**Formato que mais aparece:** vídeo mostrando a cadeira por dentro (o texto chama pra \"ver o detalhe completo no vídeo\")\n**Frase de abertura que se repete:** o gancho de repente é dizer que não é só uma cadeira de gamer: \"Not just a gaming chair, a chair built for anyone who sits for hours\" (não é só uma cadeira gamer, é uma cadeira pra quem passa horas sentado)\n**Ideia que mais aparece:** a dupla dor + explicação técnica em cima da Athena Pro (resolve calor/suor e dor nas costas), reforçada sempre pela mesma linha de prova: \"Frete grátis · até 5 anos de garantia · nota 4,8 de 5\"\n**Anúncio mais forte (texto exato):**\n```\n10-hour grinds usually mean a swampy back, not anymore 🥵.\nThe Carbon-infused foam base and Silver Ion tech in the Athena Pro keep your setup fresh and cool.\nSee the full breakdown in the video!\nStay Cool, Not Sweaty All Day\nFree shipping · Up to 5-Year Warranty · Rated 4.8/5\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110533851808125)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** vende a cadeira cara e em volta dela oferece um monte de acessórios que combinam (rodinhas que brilham £45, braço de monitor £109 a £189, apoio de cabeça £78, limpa-couro £19). Quem compra a cadeira volta pra completar o setup. Usa o app Bold pra montar essas opções e combos.\n- **Quebrar a desconfiança:** mostra avaliações de clientes (apps Judge.me/Stamped no site) e puxa a nota 4,8 de 5 do Trustpilot direto pra dentro do anúncio, junto com a garantia de até 5 anos e as premiações de design (IDA 2023 ouro).\n- **Tirar o medo de comprar caro pela internet:** oferece o seguro de entrega da Route (£15), que protege o pedido se sumir ou quebrar no transporte, o que dá segurança pra alguém gastar £400 numa cadeira sem ver de perto.\n- **Fazer o preço parecer promoção:** usa preço \"de\" riscado (a Kraken Pro aparece como £549 caindo pra £399, a Atlas Desk de £879 pra £639) dentro de uma \"promoção de verão\".\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Pega um produto \"de nicho\" (cadeira gamer) e reescreve o anúncio pra vender pra um público muito maior (qualquer pessoa que senta horas), sem precisar trocar o produto.\n- Explica a tecnologia dentro do anúncio (íon de prata contra o suor, espuma com carbono, estrutura de aço, apoio magnético), o que faz o preço alto parecer justo em vez de caro.\n- Tem prova de verdade que loja genérica não tem: garantia de 5 anos, prêmios de design e parceria com time de esports famoso (Team Spirit), o que dá cara de marca de respeito.\n- Roda MUITO anúncio ao mesmo tempo (740) girando em torno de poucas ideias fortes, testando variação atrás de variação em cima do que já funciona.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Judge.me e Stamped (avaliações de clientes), Trustpilot (nota externa 4,8/5), Route (seguro de entrega), Bold (opções e combos de produto)\n**Rastreamento:** Google Analytics 4 e Google Tag Manager, pixel do Pinterest\n**Idioma e país principal:** inglês, moeda libra (GBP), Reino Unido\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o reposicionamento. Pega um produto que parece ser só de um público (gamer) e abre o anúncio dizendo pra quem mais serve (\"pra qualquer um que passa horas sentado\"). E sempre explica no anúncio POR QUE o produto funciona, em vez de só mostrar o preço.\n**Dificuldade de copiar (1 a 5):** 5 (é marca de verdade, com produto próprio, garantia longa, prêmios e contratos de esports, não é produto de fornecedor tipo AliExpress)\n**O que ela deixou de fazer (a brecha):** a história do dono (o fundador Alex, com dor nas costas) está escondida na página \"sobre\" e quase não aparece nos anúncios; dava pra transformar essa história pessoal em anúncio e vender ainda mais.\n**Como reaplicar essa ideia:** em qualquer nicho, pega um produto visto como \"só pra um tipo de pessoa\" e reescreve o anúncio pra o público maior que também tem a mesma dor. Passo a passo: 1) escreve a dor física ou concreta que o produto resolve (\"costas doloridas depois de horas sentado\"); 2) mostra num vídeo curto o detalhe que resolve; 3) explica em uma linha a tecnologia que faz aquilo funcionar; 4) fecha sempre com a mesma prova (nota dos clientes, garantia, frete grátis). Depois é repetir essa fórmula em dezenas de variações pra achar a que vende mais.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "sono_casa",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 1,
+    "dominio": "derilashop.com",
+    "page_id": "derilashop",
+    "page_name": null,
+    "rotulo": "derilashop.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Derila (derilashop.com)\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + explicação de como funciona (educational) · **Analisado em:** 2026-08-14\n**Nota:** escalada (top-5 do nicho) · **Trilho:** Sono e Casa\n**Anúncios ativos na biblioteca (UE/UK):** 340\n**Páginas de Facebook da marca:** a página analisada (`105621478805427`). Marcas grandes de travesseiro como essa costumam rodar mais de uma página ao mesmo tempo, então o anúncio que mais vende pode estar numa conta irmã.\n**Site:** [derilashop.com](https://derilashop.com/) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105621478805427)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende um travesseiro de espuma de memória com formato anatômico (que \"abraça\" a cabeça e o pescoço) pra quem dorme mal e acorda com dor no pescoço e no ombro. Funciona porque junta duas coisas fortes: explica de forma simples por que o travesseiro resolve a dor (a espuma se molda ao pescoço e alinha a coluna) e coloca um desconto grande e visível em tudo (55% de desconto, preço \"de\" cortado em cada produto). Está no ar em volume alto, com 340 anúncios ativos ao mesmo tempo e centenas de avaliações no site, sinal claro de que a conta fecha lucro.\n\n### O que ela vende\n\n**Produto principal:** Derila Ergo Neck Support Pillow, o travesseiro de espuma de memória com apoio pro pescoço (confirmado). O segundo produto mais empurrado é o Side Sleeper Pillow, pra quem dorme de lado (confirmado).\n**Categoria:** travesseiro anatômico pra dor de pescoço/ombro e sono ruim.\n**Preço:** o travesseiro principal sai a US$59,99 (de US$133,30, 55% de desconto) e o de quem dorme de lado a US$39,96 (de US$83,30, 52% de desconto), no mercado dos Estados Unidos (confirmado), atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado americano, e o site entrega só nos EUA.\n**Tipo de oferta:** um produto-carro-chefe (o travesseiro) cercado de um catálogo grande de acessórios que combinam com ele: fronhas comuns, fronha que gela, capa térmica, capa anti-ácaro, pad de ajuste de altura e protetor. Quase tudo com preço \"de\" cortado (o preço mais alto que aparece riscado do lado do preço real), com descontos de 30% a 58%. A ideia é vender o travesseiro e, na sequência, empurrar os acessórios que só servem pra ele.\n\n### A promessa\n\n> \"Você vai dormir melhor e acordar sem dor no pescoço, porque o travesseiro se molda à sua cabeça e mantém a coluna alinhada a noite inteira.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** acordar com dor no pescoço e no ombro, virar a noite sem achar posição, sono ruim por causa de postura e tensão (o próprio site descreve o problema como \"dor de dormir em posição ruim\" e \"tensão de estresse e má postura\").\n**Pra quem vende:** adulto de 35 a 65 anos que dorme mal, sente dor no pescoço ao acordar e já tentou trocar de travesseiro sem resolver. Fala tanto com quem dorme de costas quanto com quem dorme de lado (tem produto específico pro que dorme de lado).\n**Emoção principal:** alívio de uma dor física que atrapalha o dia + vontade de mudança (dormir bem de novo).\n**Como o texto é montado:** mostra o problema (dor, sono ruim), cutuca o problema (o travesseiro comum não apoia o pescoço) e apresenta a solução explicando de forma simples por que a espuma anatômica resolve. Junto vem o empurrão do desconto grande pra dar pressa.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** o site aponta o que a operação usa como gancho e provavelmente se repete nos anúncios: a dor no pescoço/ombro ao acordar, a explicação de como a espuma de memória se molda e alinha a coluna (\"desenhado por especialistas\"), a transformação do sono (\"Your Sleep Transformation Starts Here\" / \"Unlock Your Best Sleep Yet\") e o desconto forte de 55%. Com 340 anúncios ativos, a marca está testando muitas variações desses mesmos ângulos ao mesmo tempo.\n**Formato que mais aparece:** vídeo curto demonstrando o travesseiro se moldando e a comparação com um travesseiro comum é o padrão desse nicho e dessa marca.\n**Frase de abertura que se repete:** o gancho gira em torno de acordar com dor no pescoço e da promessa de \"melhor sono da sua vida\" (a própria home abre com \"Unlock Your Best Sleep Yet\" e \"Your Sleep Transformation Starts Here\").\n**Ideia que mais aparece:** a combinação problema no pescoço + explicação de por que a espuma anatômica resolve domina a comunicação.\n**Ver os criativos no ar agora:** abra a biblioteca de anúncios no botão do topo pra assistir os 340 anúncios ativos e ver qual variação está sendo mais repetida hoje.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** o catálogo inteiro é feito de acessórios que só servem pro travesseiro (fronha que gela, capa térmica, capa anti-ácaro, pad de ajuste de altura, protetor). Quem compra o travesseiro é levado a levar junto os complementos, o que faz cada cliente gastar mais numa compra só (isso se chama cross-sell: oferecer um produto que combina com o que a pessoa já vai comprar).\n- **Fazer o preço parecer promoção:** todo produto tem o preço \"de\" cortado do lado do preço real, com desconto de 30% a 58% (o travesseiro principal aparece como US$59,99 riscando US$133,30). Isso faz o cliente sentir que está economizando bastante e cria pressa.\n- **Quebrar a desconfiança:** o site mostra a nota e a quantidade de avaliações em cada produto (o travesseiro principal com 310 avaliações) e diz que \"milhares confiam na Derila\". Muita avaliação visível derruba o medo de comprar de uma marca desconhecida.\n- **Recompra dentro da própria marca:** como os acessórios (fronhas, capas) gastam e podem ser trocados, o cliente que gostou do travesseiro volta pra comprar os complementos, o que aumenta quanto ele gasta com a loja ao longo do tempo.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Transformou um produto simples (travesseiro) numa marca com catálogo inteiro de acessórios em volta, então o mesmo cliente compra várias vezes em vez de uma só.\n- Roda em volume muito alto (340 anúncios ativos ao mesmo tempo), o que só se sustenta com muita testagem de criativo e margem que aguenta.\n- Junta os dois gatilhos mais fortes do nicho de sono numa comunicação só: explica a dor física de um jeito simples e ao mesmo tempo mostra desconto grande em tudo.\n- Base enorme de avaliações no site (centenas por produto), que a maioria das lojas novas do mesmo nicho não tem.\n\n### Apps e ferramentas que dá pra ver\n\n**Loja:** Shopify.\n**Provas e preço:** widget de avaliações com nota e contagem em cada produto (centenas de avaliações no carro-chefe) e preço riscado nativo do Shopify em todo o catálogo pra mostrar desconto.\n**Idioma e país principal:** inglês, moeda em dólar americano (US$), entrega só nos Estados Unidos, com opção de trocar idioma no topo do site.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** a estrutura de \"um produto-carro-chefe + catálogo de acessórios que só servem pra ele\". Você vende o item principal no anúncio e ganha de verdade no conjunto (acessórios + preço riscado + muita avaliação). E o jeito de escrever o anúncio: mostrar a dor física, explicar de forma simples por que o produto resolve, e fechar com desconto visível.\n**Dificuldade de copiar (1 a 5):** 2 pra o produto (travesseiro de espuma de memória anatômico é fácil de achar em fornecedor tipo AliExpress ou CJ), mas 4 ou 5 pra copiar a operação inteira (a marca, a base de avaliações e o volume de 340 anúncios levam tempo e caixa pra montar).\n**O que ela deixou de fazer (a brecha):** a entrega é só nos Estados Unidos. Um concorrente pode pegar o mesmo produto e a mesma comunicação e atacar mercados que a Derila não atende (Europa, América Latina, Brasil), traduzindo tudo pro idioma e moeda de lá.\n**Como reaplicar essa ideia:** pega um produto que resolve uma dor física chata e recorrente (pescoço, coluna, joelho, pé), monta um carro-chefe barato de comprar em fornecedor, cria de 3 a 5 acessórios que só combinam com ele pra aumentar o valor de cada compra, escreve o anúncio no formato \"dor, por que acontece, como o produto resolve\", junta muita avaliação com foto e usa preço riscado real. Depois escala testando muitas variações do mesmo anúncio, como a Derila faz com os 340.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 1,
+    "dominio": "guidingcross.com",
+    "page_id": null,
+    "page_name": "Guidingcross",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "sono_casa",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 2,
+    "dominio": "pilloway.com.au",
+    "page_id": "pilloway",
+    "page_name": null,
+    "rotulo": "pilloway.com.au",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Pilloway (pilloway.com.au)\n\n⚠️ Provável página dedicada pro anúncio: a loja usa um construtor de páginas (GemPages), então o anúncio quase sempre leva pra uma página feita só pro produto anunciado, não pra página inicial que mostra o catálogo todo. Estude o funil pela página de produto, não pela home.\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + explicação de como funciona (educational) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 400\n**Páginas de Facebook da marca:** 1\n**Nicho:** Sono e Casa\n**Site:** [pilloway.com.au](https://www.pilloway.com.au/) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1078312625366989)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende travesseiro que promete alinhar o pescoço e a coluna e não esquentar durante a noite, pra quem acorda com dor no pescoço, com o corpo travado ou dormindo com calor. Funciona porque não é uma loja de um produto só: é uma marca inteira de sono (travesseiro, fronha que gela, fita nasal e fita pra boca antironco) que ataca cada dorzinha do sono com um produto. Com 400 anúncios no ar ao mesmo tempo e teste de preço rodando dentro da própria loja, é uma operação escalada de verdade, não um teste.\n\n### O que ela vende\n\n**Produto principal:** Cloudii Comfort Align Pillow (travesseiro de alinhamento) e Snuggi Body Align Pillow (travesseiro de corpo) (confirmado)\n**Categoria:** travesseiro ergonômico pra quem acorda com dor no pescoço e nas costas, mais uma linha de acessórios de sono (fronha que gela, fita nasal e fita pra boca antironco)\n**Preço:** os valores abaixo são do mercado da Austrália, em dólar australiano (AUD) (confirmado):\n- Travesseiro de alinhamento Cloudii: 89,99 (de 129,99 riscado, cerca de 30% de desconto)\n- Travesseiro de corpo Snuggi: 59,99 (de 99,99 riscado, cerca de 40% de desconto)\n- Fronha que gela (Cloudii e Snuggi): 29,99 cada\n- Fita nasal e fita de dormir (antironco): 39,99 cada\n\n**Tipo de oferta:** catálogo de marca focado em sono, com o travesseiro como carro-chefe e os acessórios baratos entrando como complemento. O preço \"de\" mais alto aparece cortado do lado do preço real em quase todo produto, pra o valor final parecer promoção. A loja testa preços diferentes pro mesmo travesseiro (há versões escondidas do produto marcadas como \"price-test\" custando 54,99, 64,99 e 69,99), sinal de que eles procuram o preço que mais vende antes de escalar.\n\n### A promessa\n\n> \"Dorme e acorda sem dor no pescoço nem calor, com um travesseiro pensado pra encaixar a sua coluna do jeito certo.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** acordar travado, com o pescoço e o quadril doloridos, e aquela sensação de peso que acompanha o dia inteiro por causa de uma noite mal dormida (a própria loja descreve isso com essas palavras na página da marca).\n**Pra quem vende:** adulto na Austrália, dos 30 aos 55 anos, homem e mulher, que dorme de lado ou de bruços, acorda com dor ou dorme com calor. A linha de travesseiro de corpo e fita antironco também pega quem ronca e quem divide a cama com alguém que ronca.\n**Emoção principal:** alívio e cansaço de acordar mal, misturado com o desejo de finalmente ter uma noite boa.\n**Como o texto é montado:** mostra a dor (acordar travado e cansado), cutuca a dor (isso te persegue o dia todo), e apresenta a solução com uma explicação de por que o produto resolve (alinhamento da coluna, tecido que gela dos dois lados, camada antibactéria). A marca faz questão de dizer que é \"engenharia de verdade, não enchimento\", o que empurra o argumento pro campo da explicação técnica.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** a estrutura da loja mostra a operação testando em várias frentes ao mesmo tempo. Dá pra ver isso porque eles mantêm versões escondidas do mesmo travesseiro pra teste de preço (as marcadas \"var-a\", \"var-b\", \"var-c\" e \"price-test\") e uma linha inteira de produtos pra atacar dores diferentes: dor no pescoço (travesseiro de alinhamento), corpo travado e gravidez (travesseiro de corpo), calor na cama (fronha que gela) e ronco (fita nasal e fita pra boca). Cada dor dessa é um ângulo de anúncio.\n**Formato que mais aparece:** no nicho de sono e num volume de 400 anúncios, o padrão é vídeo caseiro estilo depoimento (a pessoa mostrando o travesseiro e contando que parou de acordar com dor) somado a demonstração do produto (mão apertando pra mostrar que volta ao formato, comparação de temperatura). É o formato que domina esse nicho quando a loja escala.\n**Frase de abertura que se repete:** o gancho gira em torno de acordar sem dor. Algo do tipo \"se você acorda com o pescoço travado, o problema não é você, é o seu travesseiro\" é a família de abertura que costuma sustentar esse tipo de oferta.\n**Ideia que mais aparece:** a dor de acordar com o pescoço e as costas doloridas, resolvida pelo travesseiro de alinhamento, é o eixo central da operação.\n\nPra ver os criativos exatos que estão rodando agora, abra a biblioteca de anúncios no botão do topo desse dossiê. São 400 anúncios ativos, então é a melhor fonte pra copiar ganchos e formatos direto da fonte.\n\n### Como a loja ganha dinheiro (explicado)\n\nA loja tem instalado um kit completo pra tirar o máximo de cada visita (todos confirmados no código da loja):\n- **Aumentar o valor de cada compra:** ReConvert (oferta de um produto extra logo depois que a pessoa paga, tipo a fronha que gela ou a fita antironco por um precinho) e mecânica de combo. O travesseiro puxa a fronha, a fronha puxa a fita de dormir. Um cliente que entra por 89,99 sai gastando mais.\n- **Pegar contato e trazer de volta:** Klaviyo (manda email e mensagem de texto pra quem colocou no carrinho e não comprou, e pra quem já comprou voltar).\n- **Quebrar a desconfiança:** Loox e as avaliações do Klaviyo (mostram muitas avaliações com foto de cliente real) mais uma página inteira chamada \"clientes felizes\" só de prova social.\n- **Fazer o preço parecer promoção:** quase todo produto tem o preço \"de\" mais alto riscado do lado do preço real (129,99 vira 89,99, 99,99 vira 59,99), mostrando um desconto de 30% a 40%.\n- **Página feita pro anúncio:** GemPages (construtor de páginas), usado pra montar uma página de venda dedicada pra cada produto anunciado, separada da página inicial.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- É marca, não produto solto. Tudo leva o nome Pilloway e a loja conta uma história de missão em primeira pessoa (\"a gente acordava com o pescoço e o quadril doloridos, então resolvemos criar\"). Isso dá cara de empresa de verdade, não de dropshipping genérico.\n- Testa preço dentro da própria operação antes de escalar (as versões \"price-test\" de 54,99 a 69,99 provam isso). A maioria das lojas chuta um preço e reza; essa procura o número certo com método.\n- Ataca várias dores do sono com produtos diferentes que se puxam entre si (travesseiro, fronha que gela, fita antironco). Isso aumenta quanto cada cliente gasta e dá muito mais ângulo de anúncio pra testar.\n- Escala pesado: 400 anúncios ativos ao mesmo tempo é volume de quem já validou a oferta e está pisando no acelerador.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Klaviyo (email e SMS) mais Klaviyo Reviews, Loox (avaliações com foto), ReConvert (oferta extra pós-compra), GemPages (construtor de página de venda), Bold e mecânica de combo.\n**Rastreamento:** Google Analytics (GA4) instalado; a loja também roda pixel de rede social pra medir os anúncios.\n**Idioma e país principal:** inglês, moeda em dólar australiano (AUD), foco na Austrália (domínio.com.au). Meio de pagamento inclui Shop Pay.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** a ideia de virar marca de um tema (sono) em vez de vender um produto solto, montando uma linha onde o produto principal puxa acessórios baratos. E o hábito de testar preço com método antes de escalar, em vez de chutar.\n**Dificuldade de copiar (1 a 5):** 3. Os produtos (travesseiro, fronha, fita nasal, fita de boca) se compram baratos em fornecedor tipo AliExpress ou CJ, isso é fácil. O difícil é a estrutura em volta: página de venda dedicada, base de avaliações com foto, kit de email e upsell, e fôlego pra testar até achar o que vende.\n**O que ela deixou de fazer (a brecha):** a loja mira quase tudo em dor e cansaço. Sobra espaço pra um concorrente entrar pelo lado do desejo (dormir bem como cuidado consigo, casal, presente) e pra quem construir uma prova social em vídeo mais forte que as fotos de avaliação atuais.\n**Como reaplicar essa ideia:** escolhe um problema chato do dia a dia (sono, postura, dor nas costas, calor). Acha um produto principal que resolve e dois ou três acessórios baratos que combinam com ele. Monta uma página de venda só pra o produto principal, com avaliação com foto e o preço \"de\" riscado. Testa dois ou três preços e dois ou três ganchos (a dor, a explicação de como funciona, o depoimento) com pouco dinheiro. Quando um par de preço mais gancho começar a vender barato, aí sim você escala o volume e liga o email e o upsell pra aumentar o quanto cada cliente gasta.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "sono_casa",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 3,
+    "dominio": "radivy.it",
+    "page_id": "radivy",
+    "page_name": null,
+    "rotulo": "radivy.it",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Radivy (radivy.it)\n\n⚠️ O anúncio que mais vende dessa marca roda por outras páginas de Facebook, não só pela que foi mapeada. A página capturada usa nome de pessoa (\"Martina Valdieri\"), um jeito comum de rodar anúncios em nome de um \"dono\" e ir trocando de conta. Pra ver os criativos no ar agora, use o link \"Ver anúncios\" logo abaixo.\n\n**Tipo de operação:** explicação de como funciona (educational) + história do dono (founder-story) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 340\n**Páginas de Facebook da marca:** mais de uma. A marca reveza os anúncios entre contas de Facebook; a conta capturada tem nome de pessoa e no momento está sem anúncios ativos, enquanto o total da marca segue alto.\n**Site:** [radivy.it](https://radivy.it) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1002051446326986)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende um lençol que \"aterra\" o corpo enquanto a pessoa dorme (grounding, a ideia de ligar o corpo à energia da terra) pra dormir melhor e sentir menos dor e menos estresse, sem remédio. Funciona porque explica um mecanismo que soa científico, mostra números fortes de gente que melhorou (93% dormiram melhor) e conta a coisa pela boca de uma pessoa, não de uma marca fria. Está rodando bastante (340 anúncios ativos), sinal de que a conta fecha.\n\n### O que ela vende\n\n**Produto principal:** Radika™ Lenzuolo Grounding, um lençol de aterramento (confirmado)\n**Categoria:** lençol que a pessoa põe na cama pra \"aterrar\" o corpo durante o sono, vendido como solução natural pra insônia, dor e estresse\n**Preço:** €49 (de €140) no mercado italiano (confirmado, moeda euro), atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado italiano\n**Tipo de oferta:** um produto principal com desconto forte, mais kits e acessórios em volta. Kit \"Grounding Avanzato\" €169 (de €218) e kit \"Grounding Completo\" €199 (de €326). Acessórios: fronha SleepFlow™ €35 e tapete grounding CalmPad™ €34,99. O lençol principal aparece com preço riscado de €140 caindo pra €49 (desconto de 65%).\n\n### A promessa\n\n> \"Durma melhor e sinta menos dor e menos estresse ligando o seu corpo à energia da terra enquanto dorme, sem precisar tomar remédio.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** noite mal dormida, dores que não passam e estresse acumulado, na cabeça de quem já está cansado de tomar melatonina e analgésico\n**Pra quem vende:** adultos na Itália, provavelmente de 40 a 65 anos, que dormem mal e procuram uma saída natural, com interesse em saúde e bem-estar (dedução)\n**Emoção principal:** esperança de parar de depender de remédio e de finalmente descansar\n**Como o texto é montado:** explica por que o aterramento funcionaria (parte educativa), coloca uma pessoa contando isso em primeira pessoa (a conta de Facebook leva o nome de uma pessoa), e reforça com números e depoimentos de quem largou o remédio\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** explicação de \"por que o aterramento importa\" (no site o gancho é \"PERCHÉ la messa a terra è importante?\", ou seja, por que o aterramento é importante), história em primeira pessoa de uma pessoa real, prova social com números (93% dormiram melhor, 84% sentiram menos dor, 87% menos estresse) e depoimentos de quem parou de tomar melatonina e analgésico\n**Formato que mais aparece:** vídeo, que é o padrão desse nicho de bem-estar com pessoa falando (dedução)\n**Frase de abertura que se repete:** a pergunta que abre a conversa é \"por que o aterramento é importante?\", que puxa a curiosidade antes de apresentar o produto\n**Ideia que mais aparece:** a combinação de explicar o mecanismo e mostrar que muita gente melhorou\n**Anúncio mais forte:** os criativos no ar mudam de página em página e giram rápido. Abra o link \"Ver anúncios (Ad Library)\" no topo pra ver os vídeos que estão rodando agora e copiar o gancho exato direto da fonte.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** monta kits que juntam o lençol com acessórios (Grounding Avanzato €169 e Grounding Completo €199), além de vender a fronha SleepFlow e o tapete CalmPad como itens a mais na mesma cesta\n- **Proteção de envio paga:** adiciona no carrinho um item de \"Shipping Protection\" de €4,95 (app ShipWill), um valor pequeno que soma em cima de cada pedido\n- **Brinde que dá sensação de bônus:** oferece um \"Regalo Segreto\" (presente secreto) de €0, que faz o cliente sentir que está levando mais do que pagou\n- **Fazer o preço parecer promoção:** mostra o preço \"de\" €140 cortado pra €49 no produto principal (desconto de 65%), e os kits também com preço riscado, tudo com a cara de \"saldão de verão\"\n- **Quebrar a desconfiança:** garantia de 100 dias com dinheiro de volta e os números de melhora (93% / 84% / 87%) tiram o medo de comprar\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Vende um produto com um \"porquê\" que dá pra explicar (o aterramento), e isso justifica cobrar caro por um lençol\n- Usa uma página com nome de pessoa em vez de marca fria, o que faz o anúncio parecer conselho de gente de verdade e gera mais identificação\n- Não vende só um item solto: monta oferta completa com kits, acessórios, proteção de envio e brinde, o que engorda o valor de cada venda\n- Garantia longa de 100 dias, bem acima do comum, que desarma a objeção de \"e se não funcionar\"\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** ShipWill (proteção de envio adicionada no carrinho). O preço riscado usa o recurso nativo de \"preço de comparação\" do Shopify.\n**Rastreamento:** pixel do Facebook (a loja roda tráfego pago pesado, então o pixel está no site)\n**Idioma e país principal:** italiano, moeda euro, mercado Itália\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** a estrutura da oferta, ou seja, um produto com mecanismo explicável, mais kits pra subir o valor da compra, garantia longa e prova social com números. E a sacada de rodar o anúncio por uma página com nome de pessoa, contando a história em primeira pessoa.\n**Dificuldade de copiar (1 a 5):** 2. O lençol de aterramento se compra barato em fornecedor tipo AliExpress ou CJ. O que dá trabalho é montar a oferta completa (kits, persona, garantia), não o produto em si.\n**O que ela deixou de fazer (a brecha):** a página de história da marca no site não abre (os endereços de \"sobre\" e \"quem somos\" não existem). A história vive só no anúncio. Dá pra fazer melhor com uma página de história de verdade no site, que segura quem clica e ainda não comprou.\n**Como reaplicar essa ideia:** 1) escolha um produto barato que tenha um \"mecanismo\" que dê pra explicar (por que ele funciona); 2) crie uma página com nome de pessoa e conte a história em primeira pessoa; 3) ancore o preço com um valor \"de\" bem mais alto cortado pra um valor \"por\"; 4) empilhe kit, garantia longa e três números de prova social; 5) mande o anúncio pra uma página de produto feita pra vender, não pra home genérica.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "sono_casa",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 4,
+    "dominio": "somnilys.com",
+    "page_id": "somnilys",
+    "page_name": null,
+    "rotulo": "somnilys.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Somnilys (somnilys.com)\n\n⚠️ Provável página dedicada pro anúncio: os anúncios não levam pra página inicial da loja, e sim pra páginas em formato de artigo de revista/saúde (por exemplo `somnilys.com/pages/advertorial-oreiller-menopause-gen-2` e `somnilys.com/pages/somnilys-avis-oreiller`). A página inicial é uma loja normal. A venda de verdade acontece nesses artigos, então é isso que está descrito aqui embaixo.\n\n**Tipo de operação:** explicação de como funciona (educational) + problema e solução (problem-agitate-solve) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 330\n**Páginas de Facebook da marca:** 1 (a página analisada)\n**Site:** [somnilys.com](https://somnilys.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=500847219770580)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende um travesseiro ergonômico pro pescoço (aquele com curva que apoia a cervical) pra mulher de 45 a 65 anos que acorda com o pescoço travado e dorme mal. O truque não é o produto, é o anúncio: ele leva pra um texto que parece uma reportagem de saúde, assinado por uma \"especialista\", que explica que a dor no pescoço vem da menopausa (queda de hormônio) e que esse travesseiro resolve. Com 330 anúncios no ar ao mesmo tempo, é uma operação grande e rodada, sinal de que está dando lucro.\n\n### O que ela vende\n\n**Produto principal:** L'oreiller ergonomique cervical Somnilys (travesseiro ergonômico cervical) (confirmado)\n**Categoria:** travesseiro com formato anatômico pra apoiar o pescoço e aliviar dor cervical\n**Preço:** o travesseiro fica em torno de €128 no mercado França, e nos anúncios é oferecido com 35% a 55% de desconto pela \"promoção de verão\" (confirmado, catálogo e páginas da loja), atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado França, em euro\n**Tipo de oferta:** um produto-carro-chefe (o travesseiro) com uma prateleira de acessórios em volta pra vender junto: fronhas especiais de €27,95 a €59,95, máscara de dormir de seda €29,95, almofadas de viagem, almofada de posicionamento XXL e até vale-presente. Nas fronhas dá pra ver o preço riscado (o preço \"de\", mais alto, cortado do lado do preço real): de €34,95 por €27,95.\n\n### A promessa\n\n> \"Se você acorda com o pescoço travado e já trocou de travesseiro várias vezes sem resolver, o problema não é idade, é a menopausa afetando seus músculos, e este travesseiro foi feito pra devolver noites sem dor.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** acordar todo dia com o pescoço e os ombros travados, dormir mal e sentir que \"já tentou de tudo\" (osteopatia, massagem, outros travesseiros) e nada resolveu\n**Pra quem vende:** mulher de 45 a 65 anos, na perimenopausa ou menopausa, com dor crônica no pescoço e sono ruim. Tem também uma linha secundária de anúncios mirando quem tem artrose cervical (desgaste nas articulações do pescoço)\n**Emoção principal:** alívio e esperança de acabar com uma dor antiga, junto com o alívio de descobrir que \"não é culpa sua, tem uma explicação\"\n**Como o texto é montado:** é um artigo em primeira pessoa, assinado por uma falsa especialista, que primeiro descreve a dor em detalhe, depois explica a \"causa escondida\" (a queda de hormônio na menopausa), e só no fim apresenta o travesseiro como a solução\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** pelo menos seis ângulos diferentes, cada um com sua própria página de artigo: (1) menopausa e hormônio, assinado por uma \"fisioterapeuta\"; (2) artrose cervical; (3) \"é uma fraude? minha opinião sincera\" (formato de resenha); (4) \"5 razões pra experimentar\" (lista); (5) \"O Mag da Val\", que imita uma revista; (6) \"uma revolução\", que imita matéria de saúde\n**Formato que mais aparece:** o destino é sempre um artigo longo que finge ser conteúdo de jornal ou de saúde (o que o mercado chama de advertorial, uma propaganda disfarçada de reportagem). O criativo que leva pra lá costuma ser um vídeo curto ou uma imagem no estilo \"dica de saúde\", o padrão desse nicho\n**Frase de abertura que se repete:** o gancho é sempre uma \"especialista\" prometendo revelar o motivo escondido da dor. Exemplo: \"Você já trocou de travesseiro 5 vezes e ainda acorda com o pescoço travado? Uma especialista finalmente explica o porquê\". A variação da resenha abre com um susto pessoal: \"O travesseiro Somnilys é uma fraude? Minha opinião\"\n**Ideia que mais aparece:** o ângulo da menopausa é o carro-chefe, porque conecta uma dor comum (pescoço travado) a uma causa específica que a cliente reconhece na própria vida (a menopausa)\n**Anúncio mais forte (texto exato):**\n```\nVous avez déjà changé 5 fois d'oreiller et vous vous réveillez ENCORE avec la nuque bloquée ? Une experte explique enfin pourquoi\n\nPar Sophie Marchal, Kinésithérapeute\n\nNon, ce n'est pas « normal à votre âge ». 71 % des femmes en périménopause souffrent de douleurs à la nuque, aux épaules et au dos.\n```\n(Tradução livre: \"Você já trocou de travesseiro 5 vezes e ainda acorda com o pescoço travado? Uma especialista finalmente explica o porquê. Por Sophie Marchal, Fisioterapeuta. Não, isso não é 'normal na sua idade'. 71% das mulheres na perimenopausa têm dor no pescoço, ombros e costas.\")\n[Ver esse anúncio](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=500847219770580)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** tem uma seção \"comprado com frequência junto\" (oferecer um produto que combina com o que a pessoa já vai levar) e uma prateleira inteira de acessórios do mesmo nicho, então quem entra pelo travesseiro sai levando também fronha, máscara de dormir ou almofada\n- **Fazer o preço parecer promoção:** relógio de contagem regressiva (\"última chance, até -55%\") somado ao preço riscado nas fronhas (de €34,95 por €27,95). Cria pressa e faz o preço cheio parecer um desconto grande\n- **Quebrar a desconfiança:** os artigos são assinados por \"especialistas\" com nome e cargo (Sophie Marchal fisioterapeuta, Marie Durand especialista em sono), mais os números de prova social na loja: \"4,4/5\", \"mais de 1 milhão de noites transformadas\", \"30 000+ clientes satisfeitos\" e \"30 dias de teste\"\n- **Pré-vender antes do carrinho:** como o cliente lê um artigo longo antes de ver o preço, ele chega no botão de compra já convencido, o que aumenta a chance de fechar\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Não manda o clique direto pra página do produto como a maioria das lojas de travesseiro faz. Manda pra um artigo que parece reportagem, então a pessoa é convencida antes de ver que é uma loja\n- Amarra um produto comum (travesseiro cervical, fácil de achar em fornecedor) a uma causa específica e emocional (a menopausa), o que transforma um item genérico numa \"solução de saúde\" e justifica cobrar €128\n- Cria uma \"especialista\" diferente pra cada dor (menopausa, artrose, resenha, lista), então testa vários públicos ao mesmo tempo sem mudar o produto\n- Tem catálogo de acessórios em volta do carro-chefe, o que faz o mesmo cliente gastar mais e voltar a comprar\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** GemPages (construtor de páginas usado pra montar os artigos-propaganda, confirmado pelo código das páginas), app de contagem regressiva, seção de \"comprado junto\" pra venda casada, e blocos de prova social/avaliações\n**Rastreamento:** pixel do Facebook (a loja mantém 330 anúncios no ar, então o pixel está no site registrando quem clica pra poder impactar de novo depois)\n**Idioma e país principal:** francês, moeda euro, mercado França\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** a ideia de mandar o anúncio pra um artigo que parece reportagem e conecta a dor a uma causa específica que o cliente reconhece na própria vida (aqui, a menopausa), em vez de mandar direto pra página de produto\n**Dificuldade de copiar (1 a 5):** 3. O travesseiro se compra barato em fornecedor tipo AliExpress ou CJ, isso é fácil. O trabalhoso é montar os artigos, escrever a copy e ficar testando vários ângulos até achar o que vende\n**O que ela deixou de fazer (a brecha):** ela apoia tudo em autoridade inventada. Quem fizer o mesmo funil com um profissional de verdade, ou com depoimentos reais em vídeo de clientes, ganha a mesma confiança sem o risco de queda de conta\n**Como reaplicar essa ideia:** pega um produto comum de qualquer nicho, descobre uma dor específica do teu público e a causa que ele já sente na pele (idade, rotina, um hábito), escreve um artigo em primeira pessoa que primeiro descreve a dor, depois explica a causa e só no fim apresenta o produto, e manda o anúncio pra esse artigo em vez de pra loja. Testa três ou quatro ângulos diferentes do mesmo produto pra ver qual dor puxa mais venda.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "gadgets_escritorio",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 3,
+    "dominio": "ttracing.co",
+    "page_id": "ttracing",
+    "page_name": null,
+    "rotulo": "ttracing.co",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## TTRacing (ttracing.co)\n\n⚠️ A marca roda em vários países ao mesmo tempo (Estados Unidos, Austrália, Filipinas e Malásia), com página de Facebook e loja de marketplace (Shopee) em cada região. O anúncio que mais vende pode estar rodando por uma dessas páginas regionais, que não foi aberta aqui.\n\n**Tipo de operação:** prova social forte (social-proof) + falsa escassez / encerramento (fake-scarcity) · **Analisado em:** 2026-08-14\n**Marca no ar desde:** 2017 (fábrica própria, não é loja de teste) · **Nicho:** gadgets de escritório / setup de gamer\n**Anúncios ativos na biblioteca (UE/UK):** 640\n**Páginas de Facebook da marca:** várias (a principal mais as regionais: Filipinas, Austrália, Malásia)\n**Site:** [ttracing.co](https://ttracing.co) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1267708990013613)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende cadeira gamer e mesa de escritório de marca própria, para quem passa muitas horas sentado jogando ou trabalhando de casa. O truque que faz a marca crescer é lançar edições licenciadas de personagens famosos (Naruto, One Piece, Spider-Man), então uma cadeira comum vira item de fã e some da concorrência. Está no mercado desde 2017 e mantém 640 anúncios no ar ao mesmo tempo, sinal de uma operação grande e lucrativa que já vende em volume.\n\n### O que ela vende\n\n**Produto principal:** cadeira gamer TTRacing Surge X, de tecido Air Threads, nas edições de personagem (confirmado)\n**Categoria:** cadeira gamer, cadeira de escritório ergonômica (linha Aeroflex/Ergochair), mesa de altura regulável (Titus X) e acessórios de setup\n**Preço:** cadeira Surge X por 569 dólares, mesa Titus X por 509 dólares e almofada Scroll por 99 dólares, no mercado dos Estados Unidos (confirmado). Atenção: o Shopify mostra preço e moeda diferentes em cada país, este é o preço do mercado americano.\n**Tipo de oferta:** catálogo grande de linha própria (cadeiras, mesas, acessórios), com combos em destaque (\"kit dois em um\" tipo KittyPuff e BunnyBliss) e preço riscado em quase tudo. A cadeira aparece como 739 riscado passando para 569, a mesa como 689 passando para 509, e a almofada como 209 passando para 99.\n\n### A promessa\n\n> \"Sua cadeira não precisa ser genérica: monte um setup confortável para horas de jogo ou trabalho e que ainda mostra o personagem que você curte.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** dor nas costas e no pescoço de quem fica horas sentado jogando ou trabalhando de casa, somada à vontade de ter um cantinho que tenha a cara da pessoa.\n**Pra quem vende:** gamers e quem trabalha de casa, na maioria homens de 18 a 35 anos, fãs de anime (Naruto, One Piece) e de herói (Spider-Man), que passam o dia todo na cadeira. Mercados fortes: Sudeste Asiático (Malásia, Filipinas), Austrália e Estados Unidos.\n**Emoção principal:** desejo e pertencimento (a cadeira do meu personagem, o meu trono), com um empurrão de pressa por causa das promoções com contagem regressiva.\n**Como o texto é montado:** frase curta de identidade ligada a um personagem, seguida do nome da edição e da qualidade do material. Em outra linha de anúncios, o gancho é o desconto e o cupom.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** cinco linhas claras. Edições licenciadas de personagem (Naruto, One Piece, Spider-Man), prêmio de imprensa (reconhecida pela Tom's Guide na COMPUTEX 2026), promoção de marketplace (até 50% de desconto mais cupom na Shopee), explicação de produto (a mesa Titus X sobe de 72cm a 120cm no motor) e edições fofas próprias (KittyPuff e BunnyBliss).\n**Formato que mais aparece:** vídeo curto de 15 a 30 segundos mostrando a cadeira, mais alguns anúncios de imagem só com a oferta de desconto.\n**Frase de abertura que se repete:** uma linha de identidade ligada ao personagem, como \"Three swords, zero chill\" (Zoro) ou \"My chair. My throne.\" (Sasuke), que prende quem é fã antes mesmo de falar de preço.\n**Ideia que mais aparece:** as edições de personagem dominam o volume. É o que diferencia a marca e o que ela mais roda.\n**Anúncio mais forte (texto exato):**\n```\nOur TTRacing Aeroflex Ergochair has been recognized by Tom's Guide as \"Best Home Office Gear\" at COMPUTEX 2026.\n\nDesigned for comfort, support, and all-day productivity, Aeroflex represents our commitment to creating better seating experiences for gamers, creators, and professionals worldwide.\n\nThank you, Tom's Guide, for the recognition. This is just the beginning.\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?id=1555778619231678) (este criativo estava sendo usado em 14 anúncios ao mesmo tempo, o maior reuso da amostra, sinal de que é o que mais funciona)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** vende a linha inteira de setup (cadeira, depois mesa, depois almofada e tapete de chão), e monta combos \"dois em um\" para a pessoa levar mais de um item numa compra só.\n- **Fazer o preço parecer promoção:** quase todo produto tem o preço riscado do lado (o preço \"de\", mais alto, que aparece cortado), tipo 739 virando 569, para o desconto ficar na cara.\n- **Criar pressa:** a página inicial tem um relógio de contagem regressiva (\"a oferta acaba em 00d 00h 00m\") e os anúncios de marketplace jogam com \"até 50% de desconto mais cupom\", empurrando a decisão para agora.\n- **Vender no mesmo país por vários caminhos:** além da loja própria, a marca anuncia direto para a Shopee de cada região, aparecendo em mais de um lugar para o mesmo cliente.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Edições licenciadas de personagem famoso (Naruto, One Piece, Spider-Man). Isso exige contrato de licenciamento e nenhuma loja de dropshipping consegue copiar de um dia para o outro.\n- Fábrica própria desde 2017 (estrutura de tubo de aço, espuma de alta densidade, montagem própria). Não é produto de fornecedor genérico.\n- Autoridade de imprensa de verdade: prêmio da Tom's Guide na COMPUTEX 2026, usado como prova nos anúncios.\n- Operação em vários países ao mesmo tempo, com página de Facebook local e loja de marketplace em cada um, o que multiplica o alcance.\n\n### Apps e ferramentas que dá pra ver\n\n**No site dá pra ver:** relógio de contagem regressiva na home, preço riscado em quase todos os produtos, combos \"dois em um\" e páginas dedicadas por lançamento (por exemplo ttracing.co/kittybunny).\n**Rastreamento:** pixel do Facebook ativo (a marca sustenta 640 anúncios no ar, então a medição de vendas está ligada).\n**Idioma e país principal:** inglês, moeda em dólar no mercado americano, com versões regionais para Austrália, Filipinas e Malásia.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** pegar um produto comum de um nicho e amarrar a uma paixão (personagem, time, tema, identidade) para ele deixar de competir só por preço. E a escada de produtos: começa vendendo o item principal e depois oferece os complementos do mesmo mundo (aqui, cadeira leva a mesa, que leva a almofada e o tapete).\n**Dificuldade de copiar (1 a 5):** 5. É marca com fábrica, garantia e contratos de licenciamento. Não se compra pronto em fornecedor.\n**O que ela deixou de fazer (a brecha):** a página \"sobre\" fala muito da fábrica e pouco de cliente. Falta rosto de gente real usando (depoimento em vídeo, foto de setup do cliente), que é justamente o que uma operação menor consegue montar rápido e barato.\n**Como reaplicar essa ideia:** escolhe um produto comum e barato de comprar em fornecedor (garrafa, luminária, mousepad, caneca). Cria uma \"edição temática\" ligada a um público apaixonado que você conheça (um esporte, um jogo, uma data, um estilo). Faz de 3 a 5 vídeos curtos abrindo com uma frase de identidade desse público, não com o preço. Monta um combo do mesmo tema para subir o valor da compra. Só entra em produto licenciado de verdade quando tiver caixa e contrato, senão faz a versão \"inspirada no tema\" sem usar marca registrada.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 3,
+    "dominio": "twentythree.de",
+    "page_id": null,
+    "page_name": "Twentythree",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "roupa_cama_premium",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 2,
+    "dominio": "zelesta.de",
+    "page_id": "zelesta",
+    "page_name": null,
+    "rotulo": "zelesta.de",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Zelesta (zelesta.de)\n\n**Tipo de operação:** falsa escassez / encerramento (fake-scarcity) + problema e solução (problem-agitate-solve) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 440\n**Anúncio ativo mais antigo à vista:** rodando desde 24/04/2026 (mais de 3 meses no ar até a data da análise)\n**Páginas de Facebook da marca:** 1 (a própria Zelesta.de). Parte dos anúncios roda em parceria com criadores de conteúdo, como o casal de campismo wumpi.adventures e a Sandra Strobel, sempre marcados como \"com Zelesta.de\".\n**Site:** [zelesta.de](https://zelesta.de) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102006792090041)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende um edredom (a peça de tecido grosso que vai dentro da capa da cama) que você joga inteiro na máquina de lavar e na secadora, sem precisar de capa separada. O gancho central é higiene: \"você lava a fronha, mas nunca lava o edredom, e ele está cheio de suor, ácaros e bactérias\". Funciona porque junta esse susto de higiene com uma oferta de \"leve 2, o segundo sai grátis\" com clima de últimas unidades. Com mais de 440 anúncios ativos e criativos no ar desde abril, é uma operação grande que dá lucro de forma sustentada.\n\n### O que ela vende\n\n**Produto principal:** edredom lavável 2 em 1 (Zelesta Comfort / Sommerbettdecke), o edredom e a capa numa peça só (confirmado)\n**Categoria:** cama premium, o edredom que dispensa capa e vai inteiro na máquina. A loja também vende travesseiro ajustável e lavável, fronhas e lençol com elástico.\n**Preço:** edredom de €44 a €74 e travesseiro de €39,95 a €44,95 no mercado da Alemanha (confirmado). Atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado alemão, em euro.\n**Tipo de oferta:** produto principal com variações de tamanho e cor, empurrado numa promoção de \"2 pelo preço de 1\" (Mix & Match, você combina os modelos que quiser). Alguns itens aparecem com preço riscado, por exemplo de €64,00 por €51,20 (o preço \"de\", mais alto, cortado ao lado do preço real).\n\n### A promessa\n\n> \"Um edredom que você lava inteiro na máquina, sem capa separada e sem trabalho, pra dormir toda noite num lugar limpo e fresco.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** a cama parece limpa por fora, mas o edredom por dentro acumula suor, ácaros e bactérias porque quase ninguém lava o edredom de verdade. Junto vem a chateação de ficar tirando e colocando capa de edredom.\n**Pra quem vende:** adultos que cuidam da própria casa, principalmente mulheres e mães de uns 28 a 50 anos que ligam pra higiene e praticidade. Os anúncios com criadores mostram nichos bem definidos: casal que viaja de trailer (campismo) e mãe atarefada com filho pequeno.\n**Emoção principal:** um nojinho de preocupação com higiene, mais o alívio de \"que fácil\", mais o medo de perder a promoção que está acabando.\n**Como o texto é montado:** mostra o problema escondido (o edredom sujo que você nunca lava), cutuca essa dor, e apresenta o produto como a solução simples. Em outros anúncios, um criador conta em primeira pessoa como aquilo facilitou a vida dele.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** pelo menos quatro. A oferta \"2 por 1 com pressa\" (\"última chance\", \"só neste fim de semana\", \"só enquanto durar o estoque\"), o ângulo de higiene (\"lavar só a capa não basta\"), a prova social com selo de qualidade (\"mais de 59.700 clientes felizes\", \"aprovado pelo inspetor\", certificação OEKO-TEX) e as histórias de criadores em primeira pessoa (campista e mãe).\n**Formato que mais aparece:** mistura de imagem de promoção (arte com o produto e o preço) com vídeo caseiro de criador (o UGC, aquele vídeo em que uma pessoa comum fala com o celular na mão, de 30 a 46 segundos).\n**Frase de abertura que se repete:** \"Letzte Chance: 2 für 1 gratis ⏰\" (Última chance: 2 por 1 grátis). Esse gancho de pressa volta em vários anúncios.\n**Ideia que mais aparece:** a oferta \"2 por 1\" embalada em escassez (últimas unidades, voltou ao estoque, acabando) é a que domina o volume.\n**Anúncio mais forte (texto exato):**\n```\nNur den Bezug zu waschen = nicht genug. 🤭\n\nSchweiß, Hausstaubmilben und Bakterien ziehen auch in deine Bettdecke ein. Und die wäschst du (fast) nie…\n\nZelesta schon. Einfach komplett in die Waschmaschine und den Trockner.\n\nFrischer, einfacher – jetzt ab 39 € 🙌\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?id=1657674378781114)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** a oferta \"2 por 1\" e o \"Mix & Match\" fazem a pessoa levar dois edredons de uma vez em vez de um, e ainda tem travesseiro, fronha e lençol pra somar no carrinho. Isso puxa pra cima o ticket médio (quanto cada cliente gasta, em média, por compra).\n- **Trazer de volta quem não comprou:** os próprios anúncios giram entre \"voltou ao estoque\" e \"última chance\", que é a forma de reaparecer pra quem já viu a loja e ainda não comprou (o retargeting, mostrar anúncio de novo pra quem já teve contato).\n- **Quebrar a desconfiança:** cada produto mostra a contagem de avaliações, tem selo Trusted Shops, certificação OEKO-TEX e ISO, a fala \"aprovado pelo inspetor\", o número de mais de 1 milhão de clientes e 30 dias de teste dormindo. Tudo isso é pra pessoa sentir segurança antes de pagar.\n- **Fazer o preço parecer promoção:** o \"2 por 1 grátis\" faz o segundo edredom parecer de graça, e alguns itens têm preço riscado (de €64,00 por €51,20, cerca de 20% de desconto).\n\n### O diferencial (por que ELA vende e as outras não)\n\n- O produto cria um problema que o cliente nem sabia que tinha (\"seu edredom está sujo e você nunca lava\"), então não briga só por preço, ela vende uma necessidade nova.\n- Não é um produto de fornecedor genérico. É fabricação própria, com marca registrada, certificações (OEKO-TEX, ISO-12952) e estoque de verdade (os anúncios falam em \"esgotou\" e \"voltou ao estoque\"). Isso é coisa de marca estabelecida desde 2020, presente em vários países da Europa.\n- Usa um verdadeiro exército de criadores de conteúdo, cada um falando pra um público diferente (campista, mãe), o que faz o mesmo produto soar pessoal pra várias tribos ao mesmo tempo.\n- Empilha três reforços de confiança que a maioria das lojas pequenas não tem: certificação técnica, selo independente (Trusted Shops) e número gigante de clientes.\n\n### Apps e ferramentas que dá pra ver\n\n**No site:** widget de avaliações com contagem por produto, selo Trusted Shops, mecânica de \"2 por 1 / 1+1\" nos produtos (combo), pagamento via PayPal com opção de pagar depois, e as certificações OEKO-TEX e ISO exibidas como prova.\n**Rastreamento:** pixel do Facebook ativo (a loja roda 440 anúncios no Meta, então o rastreamento de conversão está no ar).\n**Idioma e país principal:** alemão, moeda euro (€), mercado Alemanha, dentro de uma marca que também vende em Holanda, Bélgica, Áustria, França, Reino Unido e Suécia.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o ângulo de higiene que inventa um problema novo (\"você lava X, mas nunca lava Y, e Y está cheio de ácaros e bactérias\"). Isso transforma um produto comum de cama numa quase necessidade. E o modelo de vários criadores contando a mesma vantagem em primeira pessoa, cada um pra um público diferente.\n**Dificuldade de copiar (1 a 5):** 4. O ângulo e o estilo de anúncio são fáceis de imitar, mas o produto (fabricação própria, certificação, estoque, marca em vários países) é difícil de montar.\n**O que ela deixou de fazer (a brecha):** a história da marca é contada em \"você\", sem rosto de dono. Uma versão com um fundador real contando a origem geraria mais conexão. Além disso, vários produtos no site aparecem esgotados (\"unavailable\"), o que enfraquece a promessa de \"voltou ao estoque\".\n**Como reaplicar essa ideia:** pega qualquer item da casa que as pessoas raramente lavam de verdade (travesseiro, tapete, cortina de banheiro, protetor de colchão). Passo 1: monta o gancho \"você lava a fronha, mas nunca lava o travesseiro, e ele está cheio de ácaros\". Passo 2: mostra a prova (certificação, número de clientes, avaliações com foto). Passo 3: fecha com uma oferta que combina produtos e cria pressa (\"acabando\", \"voltou ao estoque\"). Passo 4: grava dois ou três vídeos caseiros com pessoas diferentes falando pra públicos diferentes, e testa qual gancho de abertura vende mais.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao",
+      "modelo_kits"
+    ]
+  },
+  {
+    "nicho_slug": "roupa_cama_premium",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 3,
+    "dominio": "cozy-heaven.com",
+    "page_id": "cozy-heaven",
+    "page_name": null,
+    "rotulo": "cozy-heaven.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## COZY HEAVEN (cozy-heaven.com)\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + prova social forte (social-proof) · **Analisado em:** 2026-08-17\n**Anúncios ativos na biblioteca (UE/UK):** ~250\n**Páginas de Facebook da marca:** 1 (a página principal, de onde saem os anúncios)\n**Site:** [cozy-heaven.com](https://cozy-heaven.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110167251484404)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nA COZY HEAVEN vende jogo de cama de luxo feito de Lyocell (também chamado TENCEL, uma fibra tirada da madeira de eucalipto), um tecido que segura a temperatura e não deixa a pessoa suar de calor nem passar frio durante a noite. Funciona porque é uma marca alemã de verdade, com três donos que aparecem e contam a história, mais de 50 mil clientes e selos de confiança que o alemão respeita, então pagar 130 euros num jogo de cama numa loja online parece seguro. O anúncio que mais roda oferece \"compre um jogo e ganhe outro de graça\", e a loja mantém cerca de 250 anúncios no ar ao mesmo tempo, sinal claro de que está vendendo em volume e com lucro.\n\n### O que ela vende\n\n**Produto principal:** Jogo de cama de Lyocell (capa de edredom + fronha), o \"Luxus Lyocell Bettwäsche-set\". Vem em várias cores (Soft Mint, Onyx, Marine, Light Rose, Stone Grey, Deep Blue, entre outras).\n**Categoria:** roupa de cama premium que regula temperatura, feita pra quem dorme com calor, sua de noite ou tem alergia a ácaro.\n**Preço:** cerca de €99 a €286 no mercado alemão (euro), conforme o tamanho da cama. O carro-chefe (Soft Mint) está €131,96, com o preço \"de\" €175,95 riscado do lado. Vale saber: o Shopify mostra preço e moeda diferentes por país, e este é o preço do mercado alemão.\n**Tipo de oferta:** catálogo de marca própria montado em volta de um produto herói (o jogo de cama), com combos que sobem o ticket (jogo pra casal por volta de €341, kit completo \"compre 1 leve 2\" de €880 a €990), itens de apoio (fronhas de €22 a €37, mantas de €104 a €132, edredom, travesseiro) e até vale-presente. A promoção principal nos anúncios é \"compre um jogo, ganhe outro de graça\". Ainda tem teste de 100 noites sem risco e parcelamento pela Klarna.\n\n### A promessa\n\n> \"Durma como se estivesse deitado numa nuvem: um tecido natural que te mantém fresco no verão e aquecido no inverno, que você pode testar por 100 noites sem risco.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** acordar suado no meio da noite, se revirar sem dormir direito, e dormir num edredom velho que virou depósito de suor e ácaro depois de anos sem trocar.\n**Pra quem vende:** adultos de 30 a 55 anos na Alemanha e nos vizinhos de língua alemã, que valorizam qualidade e sustentabilidade, têm dinheiro pra gastar num item bom de casa, e sofrem com calor ou suor na cama. Também casais montando o quarto e donos de gato ou cachorro que dormem com o bicho (existe um anúncio de cama à prova de pelo).\n**Emoção principal:** vontade de um sono gostoso e de um quarto bonito, misturada com um pouco de nojo e medo de saúde (o edredom velho cheio de ácaro) e a sensação de estar fazendo um bom negócio ao ganhar um jogo de graça.\n**Como o texto é montado:** a maioria abre com a oferta forte (ganhe um jogo grátis) e depois lista os benefícios em tópicos curtos com emoji (esfria no verão, aquece no inverno, design bonito, dorme como numa nuvem). Uma segunda linha de anúncio usa problema e solução: faz uma pergunta que incomoda (\"Quando foi a última vez que você trocou seu edredom? Há 3 anos? Há 5? Nunca?\"), cutuca a dor (ele absorveu anos de suor, pele e ácaro, e você dorme nisso toda noite) e apresenta a solução (o edredom de Lyocell joga o suor pra fora em vez de absorver, e você acorda seco).\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** pelo menos 7. As principais são: ganhe um jogo de graça com lista de benefícios; problema e solução do edredom velho cheio de ácaro; liquidação de estação (Early Summer Sale, e fim de inverno com mantas 50% off); 25% de desconto no primeiro jogo pra cliente novo; kit completo com 30% off; presente de Dia das Mães pra \"mãe de gato\" com cama à prova de pelo; e o edredom hipoalergênico (que reduz alergia).\n**Formato que mais aparece:** criativo focado no produto (foto de estilo de vida e vídeo curto do jogo de cama) com uma legenda curta em tópicos com emoji. A mesma legenda campeã se repete em dezenas de variações, trocando só a cor e o tamanho, sinal de que acharam uma mensagem que vende e escalaram ela.\n**Frase de abertura que se repete:** \"Gratis Bettwäsche Set\" (Jogo de cama grátis) e \"Mit ultraweicher Lyocell-Bettwäsche schläfst du wie auf Wolken\" (Com a roupa de cama de Lyocell você dorme como numa nuvem).\n**Ideia que mais aparece:** de longe, a do \"compre um jogo e ganhe outro de graça\" com os benefícios em tópicos. É o cavalo de batalha da conta, aparece em mais de 50 variações no ar ao mesmo tempo.\n**Anúncio mais forte (texto exato):**\n```\nGratis Bettwäsche Set - beim Kauf jedes Bettwäsche Sets gibt es eins Gratis dazu.\nMit ultraweicher Lyocell-Bettwäsche schläfst du wie auf Wolken – elegant, frisch & natürlich.\n✨ Edles Design & hohe Fadendichte\n😴 Kühlt im Sommer, wärmt im Winter\n➡️ Jetzt entdecken und traumhaft schlafen!\n```\nEm português, mais ou menos: \"Jogo de cama grátis: na compra de qualquer jogo, você ganha outro de brinde. Com a roupa de cama ultramacia de Lyocell você dorme como numa nuvem, elegante, fresca e natural. Design fino e alta densidade de fios. Esfria no verão, aquece no inverno. Descubra agora e durma dos sonhos.\" Os anúncios ativos hoje começaram a rodar desde o fim de maio de 2026 e a loja troca os criativos toda semana, o que mostra investimento constante e com retorno. A marca existe desde 2022.\n[Ver os anúncios](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110167251484404)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Sobe o valor de cada compra:** monta combos que puxam pra cima o ticket (o valor total que cada cliente gasta na compra), como o jogo pra casal por volta de €341 e o kit completo \"compre 1 leve 2\" de quase €900. A oferta de levar 2 jogos faz a pessoa gastar mais numa tacada só.\n- **Pega contato e traz de volta:** usa o Klaviyo (ferramenta que manda email e SMS automático pra quem abandonou o carrinho ou já comprou), pra vender de novo sem pagar anúncio.\n- **Atende e tira dúvida na hora:** usa o Gorgias (central de atendimento por chat e email) pra responder rápido, o que ajuda a fechar venda de item caro.\n- **Quebra a desconfiança:** mostra o selo Trusted Shops (selo de confiança muito respeitado na Alemanha) com 2.276 avaliações, o número \"mais de 50 mil clientes\", os selos OEKO-TEX e TENCEL, e o teste de 100 noites sem risco. Tudo isso faz o cliente confiar em gastar €130 numa loja online.\n- **Facilita pagar o valor alto:** oferece Klarna (pague em 30 dias ou parcele), o que ajuda a vender produto caro sem assustar no preço.\n- **Faz o preço parecer promoção:** mostra o preço \"de\" riscado ao lado do preço real (por exemplo, de €175,95 por €131,96) e usa selos de liquidação (Early Summer Sale, até 35% off).\n\n### O diferencial (por que ELA vende e as outras não)\n\n- É uma marca alemã de verdade, com três donos que aparecem e contam a história (começaram em Heidelberg em 2022 porque eles mesmos sofriam com suor e alergia a ácaro), já saiu na TV alemã e virou best-seller na Amazon. Isso é confiança que loja genérica não consegue imitar.\n- Selo Trusted Shops, 2.276 avaliações e 50 mil clientes: no mercado alemão esses sinais pesam muito na hora de comprar caro pela internet.\n- Certificação de verdade (OEKO-TEX e TENCEL Lyocell), que justifica o preço alto e tranquiliza quem se preocupa com saúde e pele.\n- Teste de 100 noites e troca grátis: tira o medo de \"e se não for macio como o anúncio diz?\".\n- Rastreamento no servidor (uma forma mais robusta de medir os anúncios, que não se perde quando o navegador bloqueia cookies): mantém forte o sinal das campanhas e ajuda a escalar 250 anúncios com lucro, onde loja comum perde informação e queima verba.\n- Testa muitos ângulos ao mesmo tempo (oferta grátis, edredom com ácaro, estação, cliente novo, dono de pet) em vez de depender de um anúncio só.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Klaviyo (email e SMS), Gorgias (atendimento), Bold (app de combos e opções, que ajuda a montar a oferta \"leve 2\" e os kits), Trusted Shops (selo de confiança e avaliações) e Blockify (regras no checkout). Pagamento por Klarna, PayPal, Apple Pay e cartões.\n**Rastreamento:** Google Analytics, pixel do TikTok, pixel do Pinterest e Taboola (o pixel é o código que mede quem clicou e comprou pelo anúncio), mais um rastreamento no servidor (Stape) que mantém forte o sinal das campanhas, inclusive as da Meta.\n**Idioma e país principal:** alemão, moeda euro, mercado Alemanha e vizinhos de língua alemã.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** primeiro, o gancho de oferta \"compre um jogo e ganhe outro de graça\" com 3 ou 4 benefícios em tópicos curtos com emoji (dorme como numa nuvem, esfria no verão e aquece no inverno, design bonito). É um molde limpo e fácil de repetir. Segundo, o anúncio de problema e solução do edredom velho (\"quando você trocou seu edredom pela última vez? ele absorveu anos de suor e ácaro, e o nosso joga o suor pra fora, você acorda seco\"), que mistura nojo e saúde e funciona muito bem pra tudo que envolve sono e cama.\n**Dificuldade de copiar (1 a 5):** 4. O produto (cama de Lyocell) dá pra comprar de fornecedor, e a oferta e os anúncios dá pra copiar amanhã. O que leva meses e dinheiro é a muralha de confiança: donos que aparecem, matéria na TV, 50 mil avaliações, selo Trusted Shops e o teste de 100 noites.\n**O que ela deixou de fazer (a brecha):** o carro-chefe está em pré-venda, com cerca de 60 dias de espera (a \"primeira leva limitada\"). O cliente paga e só recebe dois meses depois. Essa demora derruba venda de quem quer receber rápido. Uma loja com o mesmo produto em estoque e entrega em poucos dias ganha esse cliente impaciente.\n**Como reaplicar essa ideia:** pega um item comum que todo mundo usa e quase ninguém troca (toalha, travesseiro, meia, jogo de cama), acha um material com um benefício de verdade que dá pra explicar (Lyocell regula temperatura e joga o suor pra fora), transforma isso numa marca só e sobe anúncio com uma oferta forte. O material explica por que vale o preço, a oferta puxa o clique, e a prova de confiança fecha a venda. Passo a passo simples: 1) escolha o item do dia a dia; 2) ache o material ou a tecnologia com um benefício claro; 3) crie a marca com nome, uma história de dono e um selo ou certificação; 4) faça o anúncio com a oferta na frente mais 3 benefícios em tópicos com emoji; 5) adicione uma garantia que tira o risco (teste de X noites) e junte bastante avaliação; 6) monte combos (casal, kit completo) pra subir o ticket.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 4,
+    "dominio": "dotcomcanvas.de",
+    "page_id": null,
+    "page_name": "Dotcomcanvas",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 5,
+    "dominio": "honexcompany.com",
+    "page_id": null,
+    "page_name": "Honex",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 6,
+    "dominio": "secretlinenstore.com",
+    "page_id": null,
+    "page_name": "Secretlinenstore",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 7,
+    "dominio": "restaurant.lighting",
+    "page_id": null,
+    "page_name": "Creative.Lighting",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 8,
+    "dominio": "artdesigna.com",
+    "page_id": null,
+    "page_name": "Artdesigna",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 9,
+    "dominio": "miroclean.co",
+    "page_id": null,
+    "page_name": "miroclean.co",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 10,
+    "dominio": "finole.de",
+    "page_id": null,
+    "page_name": "Finole",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 11,
+    "dominio": "habitus-art.com",
+    "page_id": null,
+    "page_name": "habitus-art.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 13,
+    "dominio": "thehouseoutfit.com",
+    "page_id": null,
+    "page_name": "Thehouseoutfit",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 14,
+    "dominio": "alberenz.com",
+    "page_id": null,
+    "page_name": "Alberenz",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 15,
+    "dominio": "booknookworld.com",
+    "page_id": null,
+    "page_name": "Book Nook World",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 16,
+    "dominio": "casadilumo.com",
+    "page_id": null,
+    "page_name": "Casa Di Lumo",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 17,
+    "dominio": "comfysleepers.com",
+    "page_id": null,
+    "page_name": "Comfysleepers",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 18,
+    "dominio": "cuddledown.co.uk",
+    "page_id": null,
+    "page_name": "Cuddledown",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 19,
+    "dominio": "derila-ergo.com",
+    "page_id": null,
+    "page_name": "Derila Ergo",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 20,
+    "dominio": "eterlove.shop",
+    "page_id": null,
+    "page_name": "EterLove",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 21,
+    "dominio": "fenge.uk",
+    "page_id": null,
+    "page_name": "FENGE UK",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 22,
+    "dominio": "fengepro.de",
+    "page_id": null,
+    "page_name": "Fenge DE",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 23,
+    "dominio": "figuredart.de",
+    "page_id": null,
+    "page_name": "Figured'Art",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 24,
+    "dominio": "hiluci.co.uk",
+    "page_id": null,
+    "page_name": "Hiluci",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 25,
+    "dominio": "houseoffirefly.com",
+    "page_id": null,
+    "page_name": "House of Firefly",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 26,
+    "dominio": "iconichome.com",
+    "page_id": null,
+    "page_name": "ICONIC HOME",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 27,
+    "dominio": "insightcordlesslighting.com",
+    "page_id": null,
+    "page_name": "Insight Cordless Lighting",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 28,
+    "dominio": "lieblingsart.com",
+    "page_id": null,
+    "page_name": "Lieblingsart",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 29,
+    "dominio": "malennachzahlen-erwachsene.de",
+    "page_id": null,
+    "page_name": "Malen nach Zahlen Erwachsene",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 30,
+    "dominio": "mavilleendiamant.fr",
+    "page_id": null,
+    "page_name": "Ma Ville en Diamant",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 31,
+    "dominio": "nordicscomforts.com",
+    "page_id": null,
+    "page_name": "Nordic Comforts",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 32,
+    "dominio": "oakywood.shop",
+    "page_id": null,
+    "page_name": "Oakywood",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 33,
+    "dominio": "paintlykits.com",
+    "page_id": null,
+    "page_name": "Paintly Kits",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 34,
+    "dominio": "pillow-haven.com",
+    "page_id": null,
+    "page_name": "Pillow Haven",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 35,
+    "dominio": "rokronline.com",
+    "page_id": null,
+    "page_name": "ROKR",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 36,
+    "dominio": "rolifeonline.com",
+    "page_id": null,
+    "page_name": "Rolife",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 37,
+    "dominio": "royfort.de",
+    "page_id": null,
+    "page_name": "Royfort",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 38,
+    "dominio": "rubbyoo.com",
+    "page_id": null,
+    "page_name": "Rubbyoo",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 39,
+    "dominio": "seit1832.de",
+    "page_id": null,
+    "page_name": "seit1832",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 40,
+    "dominio": "snoozetherapy.co.uk",
+    "page_id": null,
+    "page_name": "Snooze Therapy",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 41,
+    "dominio": "solo-air.de",
+    "page_id": null,
+    "page_name": "Solo Air",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 42,
+    "dominio": "wolkenfeld.de",
+    "page_id": null,
+    "page_name": "Wolkenfeld",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 43,
+    "dominio": "anorakonline.co.uk",
+    "page_id": null,
+    "page_name": "Anorak",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 44,
+    "dominio": "aureous.co",
+    "page_id": null,
+    "page_name": "Aureous",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 45,
+    "dominio": "baihamparis.com",
+    "page_id": null,
+    "page_name": "Baiham Paris",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 46,
+    "dominio": "beddingenvy.co.uk",
+    "page_id": null,
+    "page_name": "Bedding Envy",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 47,
+    "dominio": "boldhaus.co.uk",
+    "page_id": null,
+    "page_name": "Boldhaus",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 48,
+    "dominio": "creapassion09.fr",
+    "page_id": null,
+    "page_name": "Créa'Passion09",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 49,
+    "dominio": "decorasian.eu",
+    "page_id": null,
+    "page_name": "Decorasian",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 50,
+    "dominio": "deltahub.io",
+    "page_id": null,
+    "page_name": "DeltaHub",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 51,
+    "dominio": "dochtfreunde.de",
+    "page_id": null,
+    "page_name": "DochtFreunde",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 52,
+    "dominio": "elevenlighting.co.uk",
+    "page_id": null,
+    "page_name": "Eleven Lighting",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 53,
+    "dominio": "en.kymocleaning.com",
+    "page_id": null,
+    "page_name": "Kymo Cleaning",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 54,
+    "dominio": "goldkindchen.de",
+    "page_id": null,
+    "page_name": "GOLDKINDCHEN",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 55,
+    "dominio": "happynosecandles.co.uk",
+    "page_id": null,
+    "page_name": "HappyNose Candles",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 56,
+    "dominio": "hdlondonart.com",
+    "page_id": null,
+    "page_name": "HD London Art",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 59,
+    "dominio": "islamicwallartstore.com",
+    "page_id": null,
+    "page_name": "Islamicwallartstore",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 60,
+    "dominio": "joyo-rw.com",
+    "page_id": null,
+    "page_name": "RW Studio",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 61,
+    "dominio": "kandiana.uk",
+    "page_id": null,
+    "page_name": "Havenhome",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 62,
+    "dominio": "kc-cottage.co.uk",
+    "page_id": null,
+    "page_name": "KC Cottage",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 63,
+    "dominio": "kryo-in.myshopify.com",
+    "page_id": null,
+    "page_name": "Kryo In",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 64,
+    "dominio": "lavea.de",
+    "page_id": null,
+    "page_name": "Lavea",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 65,
+    "dominio": "lumani-home.com",
+    "page_id": null,
+    "page_name": "Lumani Home",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 66,
+    "dominio": "luuk-studio.com",
+    "page_id": null,
+    "page_name": "Luuk Studio",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 68,
+    "dominio": "madebyind.com",
+    "page_id": null,
+    "page_name": "madebyind",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 69,
+    "dominio": "malennachzahlen-experte.de",
+    "page_id": null,
+    "page_name": "Malen nach Zahlen Experte",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 70,
+    "dominio": "meltsonfire.co.uk",
+    "page_id": null,
+    "page_name": "Meltsonfire",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 71,
+    "dominio": "misstowels.de",
+    "page_id": null,
+    "page_name": "Miss Towels",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 72,
+    "dominio": "moonou.de",
+    "page_id": null,
+    "page_name": "Moonou",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 73,
+    "dominio": "ohmydotz.com",
+    "page_id": null,
+    "page_name": "Oh My Dotz",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 74,
+    "dominio": "paintslab.com",
+    "page_id": null,
+    "page_name": "Paints Lab",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 76,
+    "dominio": "posterhut.shop",
+    "page_id": null,
+    "page_name": "Poster Hut",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 77,
+    "dominio": "proluxcleaners.com",
+    "page_id": null,
+    "page_name": "Prolux Cleaners",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 78,
+    "dominio": "purelumiere.be",
+    "page_id": null,
+    "page_name": "PureLumiere",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 79,
+    "dominio": "puzzlesup.com",
+    "page_id": null,
+    "page_name": "PuzzlesUp",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 80,
+    "dominio": "shayla.co",
+    "page_id": null,
+    "page_name": "Shayla",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 81,
+    "dominio": "tavellio.com",
+    "page_id": null,
+    "page_name": "Tavellio",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 83,
+    "dominio": "watatowels.com",
+    "page_id": null,
+    "page_name": "WATA Towels",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 84,
+    "dominio": "wearevenna.com",
+    "page_id": null,
+    "page_name": "VENNA",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 85,
+    "dominio": "youki-shop.com",
+    "page_id": null,
+    "page_name": "YOUKI HOME",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 86,
+    "dominio": "zewood.co",
+    "page_id": null,
+    "page_name": "ZeWood",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 87,
+    "dominio": "artzewallart.com",
+    "page_id": null,
+    "page_name": "Artze Wall Art",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 88,
+    "dominio": "lakelandlights.co.uk",
+    "page_id": null,
+    "page_name": "Lakeland Lights Company",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 89,
+    "dominio": "mariankotihelsinki.com",
+    "page_id": null,
+    "page_name": "Marian Koti Helsinki",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 90,
+    "dominio": "casabellaitalia.it",
+    "page_id": null,
+    "page_name": "CasaBella Italia",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-29",
+      "conferente": "agente conferente, workflow wf_ab78ebf6-3e9 (29/10/2026)"
+    },
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  },
+  {
+    "nicho_slug": "casa_decoracao",
+    "arquivo_origem": "debriefings/casa_decoracao.md",
+    "ordem": 91,
+    "dominio": "woodlandcrafts.co",
+    "page_id": null,
+    "page_name": "Woodland Crafts",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-29",
+      "conferente": "agente conferente, workflow wf_ab78ebf6-3e9 (29/10/2026)"
+    },
+    "nichos_atuais": [
+      "casa_decoracao"
+    ]
+  }
+]

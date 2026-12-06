@@ -1,0 +1,5577 @@
+[
+  {
+    "page_name": "glovbeauty.com",
+    "domain": "glovbeauty.com",
+    "primary_url": "https://glovbeauty.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=145924121926869",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 63.8,
+    "percentil": null,
+    "ads_ativos": 2800,
+    "lps_unicas": null,
+    "dias_no_ar": 49,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "judge_me",
+      "areviews",
+      "pagefly"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2500,
+    "ads_google": 300,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=glovbeauty.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 17,
+      "meme": 750
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "doreandrose.com",
+    "domain": "doreandrose.com",
+    "primary_url": "https://doreandrose.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100305879090611",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 68,
+    "percentil": null,
+    "ads_ativos": 2000,
+    "lps_unicas": null,
+    "dias_no_ar": 82,
+    "apps": [
+      "klaviyo",
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2000,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=doreandrose.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY: 30% OFF SITEWIDE - SHOP NOW | Dore & Rose | 30% Off Sitewide | Black Friday Sale",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "hugsleep.com",
+    "domain": "hugsleep.com",
+    "primary_url": "https://hugsleep.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100369868726770",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 69.1,
+    "percentil": null,
+    "ads_ativos": 1400,
+    "lps_unicas": null,
+    "dias_no_ar": 178,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "zipify_ocu",
+      "rebuy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1400,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hugsleep.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE IS LIVE: BOGO 50% Off / Buy 2 Get 1 Free + Free Gifts Buy one Sleep Pod, get another 50% OFF! | SHOP NOW | Hug Sleep - Swaddle Blanket for Adults – Hug Sleep Inc.",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 17.49,
+      "preco_max": 200,
+      "preco_mediano": 74.99,
+      "moeda": "USD",
+      "riscado_frac": 0.43333333333333335,
+      "heroi": {
+        "titulo": "Sleep Pod",
+        "handle": "sleep-pod-move-adult",
+        "preco": 89.99,
+        "preco_riscado": 109.99
+      },
+      "preco_eur": 68.99
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Revomadic",
+    "domain": "revomadic.com",
+    "primary_url": "https://revomadic.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102119471878321",
+    "shop_handle": "revomadic",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 55.7,
+    "percentil": "p75-plus",
+    "ads_ativos": 1310,
+    "lps_unicas": 1,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "klaviyo",
+      "okendo",
+      "zipify_ocu"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "2052969538760674",
+        "inicio": "2026-07-06",
+        "copy": "Still wearing insoles every day... and still dealing with heel pain?\n\nYou're not alone.\n\nA lot of people buy insoles expecting them to solve the problem. But insoles are designed to support your feet, not help you recove"
+      }
+    ],
+    "ads_meta": 810,
+    "ads_google": 500,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=revomadic.com",
+    "recorte": "Beauty Devices",
+    "marca_propria": false,
+    "momento": "Parou de anunciar",
+    "vitrine": {
+      "oferta_texto": "REVO | Revolutionary by Design",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 96,
+      "imagem": 0,
+      "meme": 118
+    },
+    "tags": [
+      "Saúde e Bem-estar"
+    ]
+  },
+  {
+    "page_name": "theinia.com",
+    "domain": "theinia.com",
+    "primary_url": "https://theinia.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=351191614737435",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 88,
+    "percentil": null,
+    "ads_ativos": 1123,
+    "lps_unicas": null,
+    "dias_no_ar": 218,
+    "apps": [
+      "loox",
+      "areviews",
+      "pagefly",
+      "growave",
+      "track17"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 223,
+    "ads_google": 900,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=theinia.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 234,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "ellasleeps.com",
+    "domain": "ellasleeps.com",
+    "primary_url": "https://ellasleeps.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100400591593466",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 64,
+    "percentil": null,
+    "ads_ativos": 823,
+    "lps_unicas": null,
+    "dias_no_ar": 48,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "translation_lab"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 423,
+    "ads_google": 400,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ellasleeps.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560784/basex-lojas/ellasleeps.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560785/basex-lojas/ellasleeps.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 173,
+      "imagem": 2,
+      "meme": 252
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "lotgenootje.com",
+    "domain": "lotgenootje.com",
+    "primary_url": "https://lotgenootje.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=114605968282588",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Perene funciona sempre",
+    "score": 79.2,
+    "percentil": null,
+    "ads_ativos": 807,
+    "lps_unicas": null,
+    "dias_no_ar": 210,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "wetracked",
+      "intelligems",
+      "consentmo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 607,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lotgenootje.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560779/basex-lojas/lotgenootje.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560781/basex-lojas/lotgenootje.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 139,
+      "imagem": 2,
+      "meme": 441
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "mellowsleep.com",
+    "domain": "mellowsleep.com",
+    "primary_url": "https://mellowsleep.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102175059627561",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 71,
+    "percentil": null,
+    "ads_ativos": 806,
+    "lps_unicas": null,
+    "dias_no_ar": 59,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "zipify_ocu",
+      "hextom",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 6,
+    "ads_google": 800,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mellowsleep.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "hears.com",
+    "domain": "hears.com",
+    "primary_url": "https://hears.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104639259311711",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 61.4,
+    "percentil": null,
+    "ads_ativos": 740,
+    "lps_unicas": null,
+    "dias_no_ar": 32,
+    "apps": [
+      "klaviyo",
+      "okendo",
+      "rebuy",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 740,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hears.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "NOW LIVE: BLACK FRIDAY SALE - SAVE UP TO 45% | Hears Earplugs",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 482,
+      "preco_mediano": 233,
+      "moeda": "BRL",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Hears Sleep",
+        "handle": "hears-sleep",
+        "preco": 222,
+        "preco_riscado": null
+      },
+      "preco_eur": 38.45
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "mantasleep.com",
+    "domain": "mantasleep.com",
+    "primary_url": "https://mantasleep.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1686932584858298",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 64.2,
+    "percentil": null,
+    "ads_ativos": 620,
+    "lps_unicas": null,
+    "dias_no_ar": 29,
+    "apps": [
+      "klaviyo",
+      "okendo",
+      "zipify_ocu",
+      "rebuy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 620,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mantasleep.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Sale: Up to 30% off everything! Start saving | Manta Sleep – The World's #1 Sleep Masks and Accessories",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Project E Beauty",
+    "domain": "projectebeauty.com",
+    "primary_url": "https://www.projectebeauty.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=742442385884177",
+    "shop_handle": "projectebeauty",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 50.2,
+    "percentil": "p50-p75",
+    "ads_ativos": 541,
+    "lps_unicas": 12,
+    "dias_no_ar": 8,
+    "apps": [
+      "okendo",
+      "simprosys_feed"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "3222486964602239",
+        "inicio": "2026-08-01",
+        "copy": "No needles, no downtime, just results.\nClinically proven red light therapy works beneath the surface to boost collagen, smooth fine lines, and restore your skin’s natural radiance. \n\nSee visible improvements in as little"
+      },
+      {
+        "id": "1707797063789559",
+        "inicio": "2026-08-02",
+        "copy": "The earlier you support collagen, the better your skin ages.⁠\n⁠\nA licensed esthetician explains why fine lines aren't always caused by dehydration and why supporting collagen production early matters. After your mid-20s,"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 41,
+    "ads_google": 500,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=projectebeauty.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318165/basex-lojas/projectebeauty.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318165/basex-lojas/projectebeauty.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous FREE Shipping on R$ 1.700+ Learn More BLACK FRIDAY | UP TO 30% OFF 90 Day Extended Holiday Returns Next Shipping policy We ship items worldwide. For all items, system will calculate the shipping fee for your order during the check-out process(after in-put the shipping address). We offer 2 different shipping service (Registered Air Mail and Express delivery e.g. DHL, UPS or Fedex). Buyer will able to see the estimated delivery time and shipping fee during the check-out process after entered the shipping country. Taxes & Duties Some countries outside the United States may require import tax, duties and related Customs fees for the imports, and the cost is not covered in payments you made to us. These charges, if applicable, are determined and charged by the Customs office of the destination country. For further details of charges, please contact your local Customs office directly. Free Worldwide Shipping on All Orders Over 150 USD Please be advised that due to the increase on the actual shipping costs, Free Shipping Discount to some parts of Middle East Asia, Eastern Europe, South America, Africa, and other remote islands is not supported. Free shipping for orders above USD 150 to affected countries will not be applied. Thank you for your kind understanding. Read More &rarr; Returns & Warranty Policy We offer a 60-day return window for eligible Project E Beauty products. Return requests must be submitted within 60 days from the date of purchase. To start your return, please click HERE or contact our support team at hello @projectebeauty .com . Approved items must be shipped back and in transit to our warehouse within 14 days of receiving the return confirmation to process a refund. Holiday Shopping? Eligible orders placed during our holiday period have an extended 90-day window for returns and exchanges. See the Extended Holiday Returns & Exchanges section below for qualifying dates. Important Notes : Customers are responsible for return shipping fees . Please ensure that the return is sent with a trackable shipping method. We are not responsible for any lost or delayed returns. Returned items must include all original packaging, instructions, and accessories in good condition with no damage or excessive wear. Missing or damaged components may result in a deduction from your refund. Returns are inspected upon receipt to ensure compliance with our policies. Clearance items are final sale and are not eligible for return or exchange. Processing Time : Once your return is received, please allow up to 14 business days for processing. Refunds will be issued to your original payment method and may take an additional 7–10 business days to reflect. During periods of high return volume, or when additional inspection is required, processing may take up to 30–45 days. Shipping fees and coverage costs are non-refundable. Warranty : All Project E Beauty purchases made directly from projectebeauty .com or authorized retailers are covered by a 2-year limited warranty. To file a warranty claim, please provide proof of purchase and contact our support team for assistance. A video showing the issue is required for all warranty claims so our team can properly investigate the concern and provide the most appropriate support or resolution. Delivered but Not Received : If your order is marked as delivered by the carrier but not received, it is non-refundable. However, we will replace the product. A secure new shipping address with signature confirmation is required to prevent further issues. Exclusion to the Warranty Warranty does not apply to the following: Malfunctions caused by misuse or abuse, improper operation or maintenance, service modifications or repair performed by a person not authorized by Project E Beauty, or other conditions not arising from defects in Product material or workmanship; Malfunctions or failure caused by accidental or intentional damage; Any transfer or assignment of ownership to any third party. Skincare, Ice Rollers & Derma Rollers Opened or used skincare products, Ice Rollers, and Derma Rollers are not eligible for return or refund. However, these items are fully covered for manufacturing defects under our 2-year limited warranty. Please contact our support team at hello@projectebeauty.com for warranty claims or further assistance. Skincare Included in Sets or Bundles For products purchased as part of a set or bundle that includes skincare: Full Refund for a Set or Bundle: Partial returns are not eligible for a monetary refund. To receive a refund to the original payment method, the entire set or bundle must be returned, including the device, all accessories, and any included unopened skincare products . If the Included Skincare Has Been Opened or Used: Opened or used skincare products do not need to be returned. The customer may return the device and required accessories only and keep the opened or used skincare. In this case, the eligible refund for the returned device will be issued as Project E Beauty store credit , rather than refunded to the original payment method. All returned devices and accessories remain subject to the standard return conditions and inspection requirements stated in this policy. If the product has been discontinued, Project E Beauty will replace it with the most comparable model still in production or offer store credit. In case of any dispute, Project E Beauty reserves the right of final decision. Extended Holiday Returns & Exchanges Shopping early for the holidays? We’ve extended our return window from 60 to 90 days, so you and your gift recipients have more time to decide. Qualifying orders: Orders placed between November 12, 2026 and January 7, 2027 (Pacific Time) on projectebeauty.com. Return window: Return or exchange requests must be submitted within 90 days from the date of purchase . All other terms of this policy still apply, including return shipping fees, product condition requirements, and exclusions for clearance items, opened skincare, Ice Rollers, and Derma Rollers. Orders placed outside these dates follow our standard 60-day return policy. Read More &rarr; × | Empowering Your Skin Journey | LED Light Therapy | Project E Beauty",
+      "oferta_tipo": [
+        "encerramento",
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": "black friday",
+      "preco_min": 109,
+      "preco_max": 17990,
+      "preco_mediano": 590,
+      "moeda": "BRL",
+      "riscado_frac": 0.5542168674698795,
+      "heroi": {
+        "titulo": "LumaLux Face | Pro LED Red Light Therapy Mask",
+        "handle": "lumalux-face-pro-led-light-therapy-mask",
+        "preco": 2690,
+        "preco_riscado": null
+      },
+      "preco_eur": 97.35
+    },
+    "formatos": {
+      "video": 45,
+      "imagem": 0,
+      "meme": 41
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Shinie",
+    "domain": "shinie.de",
+    "primary_url": "https://www.shinie.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110554165484470",
+    "shop_handle": "shinie",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 53,
+    "percentil": null,
+    "ads_ativos": 473,
+    "lps_unicas": null,
+    "dias_no_ar": 70,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 401,
+    "ads_google": 72,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shinie.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866404/basex-lojas/shinie.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866407/basex-lojas/shinie.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "100 Tage Geld-zurück-Garantie 🚛 Kostenloser Versand ❤️ Über 100.000+ Kundinnen ❤️ | shinie | IPL Haarentfernung | Die Nr. 1 in Haarentfernung",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 9.9,
+      "preco_max": 399,
+      "preco_mediano": 39.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.64,
+      "heroi": {
+        "titulo": "E-BOOK Glow Up: Der ultimative Guide für glatte, geschmeidige Haut",
+        "handle": "e-book-glow-up",
+        "preco": 49.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 39.9
+    },
+    "formatos": {
+      "video": 415,
+      "imagem": 2,
+      "meme": 368
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "omnibeauty.co",
+    "domain": "omnibeauty.co",
+    "primary_url": "https://omnibeauty.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=979285728606451",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 85,
+    "percentil": null,
+    "ads_ativos": 434,
+    "lps_unicas": null,
+    "dias_no_ar": 142,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 434,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=omnibeauty.co",
+    "marca_propria": false,
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "cervizen-shop.com",
+    "domain": "cervizen-shop.com",
+    "primary_url": "https://cervizen-shop.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=892059424000133",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 68.3,
+    "percentil": null,
+    "ads_ativos": 415,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles",
+      "upcart",
+      "trustoo",
+      "parcel_panel"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 412,
+    "ads_google": 3,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=cervizen-shop.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": 0.3333333333333333,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 530,
+      "imagem": 0,
+      "meme": 110
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "koanna.com",
+    "domain": "koanna.com",
+    "primary_url": "https://koanna.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106431881164353",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 410,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "wetracked",
+      "skio"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 318,
+    "ads_google": 92,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=koanna.com",
+    "ad_library_fonte": "descobrir-pagina-dominio 2026-11-04",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 275,
+      "imagem": 10,
+      "meme": 695
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "elenlore.com",
+    "domain": "elenlore.com",
+    "primary_url": "https://elenlore.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=850292388166176",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 69.5,
+    "percentil": null,
+    "ads_ativos": 402,
+    "lps_unicas": null,
+    "dias_no_ar": 42,
+    "apps": [
+      "klaviyo",
+      "okendo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 395,
+    "ads_google": 7,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=elenlore.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 187,
+      "imagem": 36,
+      "meme": 205
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "bearaby.eu",
+    "domain": "bearaby.eu",
+    "primary_url": "https://bearaby.eu",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=655268648153121",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 59.7,
+    "percentil": null,
+    "ads_ativos": 378,
+    "lps_unicas": null,
+    "dias_no_ar": 115,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 178,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bearaby.eu",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "🔥 Black Friday Sale: Up to 30% off | Ends in: 00 hours : 00 min : 00 secs | Bearaby Europe | Sustainable Home Wellness Brand",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 500,
+      "preco_mediano": 229,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Cotton Weighted Blanket",
+        "handle": "the-napper",
+        "preco": 229,
+        "preco_riscado": null
+      },
+      "preco_eur": 229
+    },
+    "formatos": {
+      "video": 117,
+      "imagem": 4,
+      "meme": 118
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "drowsysleepco.com",
+    "domain": "drowsysleepco.com",
+    "primary_url": "https://www.drowsysleepco.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2330071923891847",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 66.4,
+    "percentil": null,
+    "ads_ativos": 359,
+    "lps_unicas": null,
+    "dias_no_ar": 740,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "okendo",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 59,
+    "ads_google": 300,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=drowsysleepco.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous 60 days free returns Secure checkout guaranteed Next GB | Drowsy Sleep Co - You deserve glorious sleep.",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 3,
+      "preco_max": 250,
+      "preco_mediano": 60,
+      "moeda": "GBP",
+      "riscado_frac": 0.9698492462311558,
+      "heroi": {
+        "titulo": "Midnight Blue",
+        "handle": "eye-mask",
+        "preco": 53,
+        "preco_riscado": 75
+      },
+      "preco_eur": 70.2
+    },
+    "formatos": {
+      "video": 87,
+      "imagem": 1,
+      "meme": 81
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "eversilk.fr",
+    "domain": "eversilk.fr",
+    "primary_url": "https://www.eversilk.fr/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1077696582096845",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 66.5,
+    "percentil": null,
+    "ads_ativos": 342,
+    "lps_unicas": null,
+    "dias_no_ar": 29,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "videowise"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 142,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=eversilk.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday | -25 % dès 109 € INSCRIVEZ-VOUS À NOTRE NEWSLETTER ET RECEVEZ -15 % LIVRAISON OFFERTE DÈS 65 € D’ACHAT Garantie satisfaction 60 jours | EVERSILK | Taies d’oreiller et accessoires 100% soie de mûrier",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 10,
+      "preco_max": 175.98,
+      "preco_mediano": 69.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.5567010309278351,
+      "heroi": {
+        "titulo": "Taie d’oreiller en soie de mûrier 50x70 cm - Champagne",
+        "handle": "taie-doreiller-100-pure-soie-de-murier-champagne-rectangulaire",
+        "preco": 69.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 69.99
+    },
+    "formatos": {
+      "video": 120,
+      "imagem": 0,
+      "meme": 66
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "spin360fan.com",
+    "domain": "spin360fan.com",
+    "primary_url": "https://spin360fan.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107931818569909",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 68.2,
+    "percentil": null,
+    "ads_ativos": 305,
+    "lps_unicas": null,
+    "dias_no_ar": 115,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 300,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=spin360fan.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Spin360 Fan",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 479,
+      "preco_mediano": 24.99,
+      "moeda": "USD",
+      "riscado_frac": 0.24,
+      "heroi": {
+        "titulo": "Spin360 Fan",
+        "handle": "spin-360-fan-pre-order-discount",
+        "preco": 169.99,
+        "preco_riscado": 299
+      },
+      "preco_eur": 22.99
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "restup.nl",
+    "domain": "restup.nl",
+    "primary_url": "https://restup.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=174363750729652",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.3,
+    "percentil": null,
+    "ads_ativos": 267,
+    "lps_unicas": null,
+    "dias_no_ar": 17,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 190,
+    "ads_google": 77,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=restup.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 107,
+      "imagem": 4,
+      "meme": 87
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "blackroll.com",
+    "domain": "blackroll.com",
+    "primary_url": "https://blackroll.com/eu/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=115161700414997",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 47.4,
+    "percentil": null,
+    "ads_ativos": 246,
+    "lps_unicas": null,
+    "dias_no_ar": 26,
+    "apps": [
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 246,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=blackroll.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560808/basex-lojas/blackroll.com-eu-en.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560809/basex-lojas/blackroll.com-eu-en-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACKROLL Official Website | Recovery, Training & Sleep Products Skip to main content Skip to navigation Skip to search Skip to footer BLACK WEEK is here! BLACK WEEK is here! 01d 16h 25m 44s get up to 40% off get up to 40% off 01d:16h:25m:44s Shop Exercises Knowledge Stories Blackroll Logo Account Search Your browser does not support the video format. Play Black Week final push – ends Monday. Discover a selection of favourites for training, recovery and sleep, now with up to 40% discount. Add to basket Discover Our Bestsellers Black Week Massage gun Fascia Gun €149.90 €109.90 -27% View more Black Week Pillow Recovery Pillow €99.90 €79.90 -20% View more Black Week Pillow Recovery Pillow Kids €79.90 €63.90 -20% View more Black Week Compression boots Compression Boots 2.0 Available in multiple variants €499.90 €399.90 -20% View more Black Week Mattress Recovery Base 2.0 Available in multiple variants €649.90 €519.90 -20% View more Black Week Pillow Recovery Pillow Plus €199.90 €159.90 -20% View more Black Week Blanket Recovery Blanket All Year Available in multiple variants €179.90 €143.90 -20% View more Black Week Topper Comfort Topper 2.0 Available in multiple variants €279.90 €223.90 -20% View more Black Week Blanket Recovery Blanket Winter Available in multiple variants €229.90 €183.90 -20% View more Black Week Fascia set Blackbox Standard €59.90 €44.90 -25% View more Everything you need for Pillows, Blankets & Covers Vibration & Compression Fascia Tools Office FASCIA GUN Discover our new products Mattress Recovery Base Elite Available in multiple variants from €1,249.90 View more Mattress Recovery Base Balance Available in multiple variants from €949.90 View more RECOVERY SYSTEM SHIFTWAVE PRO Available in multiple variants €11,900.00 View more Black Week Slope Recovery Slopes Core Available in multiple variants €69.90 €58.90 -16% View more BLACKROLL I HYROX Globale Partnerschaft FEEL GREATER Train, recover, and become more flexible Neck exercises Back exercises Abdominal exercises Discover our expert knowledge Recovery Discover how important proper recovery is for your health and performance improvement Sleep Find out how to improve the sleep quality so you can fall asleep more easily and sleep through the night Fascia & Self-massage Find out everything you need to know about Fascia and fascia training Understanding Pain Learn how pain develops and what you can do about it. All exercises in our App Download our free app to find more than 500 exercises and configure your own workouts, track your trainings and progress. Save your favorite routines and exercises and learn how to recover, train your flexibility and strength as well as your athletic capabilities. Try for free Recovery made simple. Customer Service FAQ Delivery & Shipping Returns Contact Newsletter subscription Press About Values and Culture The Team Jobs Our Experts Events Campus Roller B2B Shop Become a retailer Customer Service FAQ Delivery & Shipping Returns Contact Newsletter subscription Press About Values and Culture The Team Jobs Our Experts Events Campus Roller B2B Shop Become a retailer Payment Methods Download app Europe © 2026. All rights reserved. Delivery & Shipping Right of Withdrawal Legal Notice GTC Data Policy Accessibility Statement Cookie Settings © 2026. All rights reserved. | BLACKROLL Official Website | Recovery, Training & Sleep Products",
+      "oferta_tipo": [
+        "encerramento",
+        "percentual",
+        "kit"
+      ],
+      "motivo": "autumn",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 81,
+      "imagem": 0,
+      "meme": 241
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "restoradaily.com",
+    "domain": "restoradaily.com",
+    "primary_url": "https://www.restoradaily.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=989413680914640",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 65.3,
+    "percentil": null,
+    "ads_ativos": 238,
+    "lps_unicas": null,
+    "dias_no_ar": 22,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "aftersell",
+      "kaching_bundles",
+      "gempages"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 236,
+    "ads_google": 2,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=restoradaily.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Restora",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 20.4,
+      "preco_max": 508.98,
+      "preco_mediano": 63.24,
+      "moeda": "AUD",
+      "riscado_frac": 0.6818181818181818,
+      "heroi": {
+        "titulo": "Pressure Relief Pillow",
+        "handle": "the-pressure-relief-pillow-float",
+        "preco": 102,
+        "preco_riscado": 132.6
+      },
+      "preco_eur": 37.94
+    },
+    "formatos": {
+      "video": 124,
+      "imagem": 0,
+      "meme": 21
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Maximeilleur",
+    "domain": "maximeilleur.com",
+    "primary_url": "https://maximeilleur.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=121205667751933",
+    "shop_handle": "maximeilleur",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 58,
+    "percentil": null,
+    "ads_ativos": 230,
+    "lps_unicas": null,
+    "dias_no_ar": 52,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 30,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=maximeilleur.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866379/basex-lojas/maximeilleur.com-en.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783868340/basex-lojas/maximeilleur.com-en-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 34,
+      "imagem": 0,
+      "meme": 9
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "solawave.co",
+    "domain": "solawave.co",
+    "primary_url": "https://www.solawave.co/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=153689201309487",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 71.7,
+    "percentil": null,
+    "ads_ativos": 226,
+    "lps_unicas": null,
+    "dias_no_ar": 120,
+    "apps": [
+      "klaviyo",
+      "okendo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 26,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=solawave.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Red Light Therapy At Home Devices For Wrinkles | Solawave",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9,
+      "preco_max": 399,
+      "preco_mediano": 44,
+      "moeda": "USD",
+      "riscado_frac": 0.19047619047619047,
+      "heroi": {
+        "titulo": "Wrinkle Retreat Pro LED Face Mask | FDA Cleared",
+        "handle": "wrinkle-retreat-pro-red-light-therapy-led-face-mask-infrared-fda-cleared",
+        "preco": 399,
+        "preco_riscado": 399
+      },
+      "preco_eur": 40.48
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "comfeur.nl",
+    "domain": "comfeur.nl",
+    "primary_url": "https://comfeur.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=751379234727427",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 67.5,
+    "percentil": null,
+    "ads_ativos": 219,
+    "lps_unicas": null,
+    "dias_no_ar": 30,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "pagefly"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 19,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=comfeur.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Gratis verzending · ma–vr vóór 17:00 besteld, morgen in huis 30 nachten proefslapen. Niet goed? Stuur het eenvoudig retour Premium comfort binnen handbereik 30 nachten proefslapen · eenvoudig retour | Comfeur | Elektrische Deken & Verzwaringsdeken voor Extra Comfort",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 9.95,
+      "preco_max": 189.95,
+      "preco_mediano": 43.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.10638297872340426,
+      "heroi": {
+        "titulo": "Comfeur elektrische deken extra lang - 190x80 cm",
+        "handle": "elektrische-onderdeken-190x80",
+        "preco": 59.98,
+        "preco_riscado": null
+      },
+      "preco_eur": 43.95
+    },
+    "formatos": {
+      "video": 11,
+      "imagem": 0,
+      "meme": 15
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "casimum.de",
+    "domain": "casimum.de",
+    "primary_url": "https://www.casimum.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2005920729669757",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.1,
+    "percentil": null,
+    "ads_ativos": 215,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "pagefly",
+      "ecomposer",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 15,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=casimum.de",
+    "recorte": "Roupa de Cama Premium",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause Diashow Diashow abspielen Black Week Highlights bei casimum® Dein Schlafupgrade Black Week Highlights bei casimum® Dein Schlafupgrade | casimum® - Bettwaren Made in Germany",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 23.9,
+      "preco_max": 929.07,
+      "preco_mediano": 179,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Orthopädisches Nackenkissen »ERGO VARIO«, Memory Foam",
+        "handle": "orthopaedisches-nackenkissen",
+        "preco": 47.45,
+        "preco_riscado": 99.9
+      },
+      "preco_eur": 179
+    },
+    "formatos": {
+      "video": 9,
+      "imagem": 0,
+      "meme": 5
+    },
+    "tags": [
+      "Roupa de Cama Premium"
+    ]
+  },
+  {
+    "page_name": "polarnightblankets.com",
+    "domain": "polarnightblankets.com",
+    "primary_url": "https://polarnightblankets.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=119247439465910",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.8,
+    "percentil": null,
+    "ads_ativos": 202,
+    "lps_unicas": null,
+    "dias_no_ar": 119,
+    "apps": [
+      "klaviyo",
+      "stamped",
+      "icart",
+      "pandectes"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=polarnightblankets.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560796/basex-lojas/polarnightblankets.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560797/basex-lojas/polarnightblankets.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Nooance Paris",
+    "domain": "nooance-paris.com",
+    "primary_url": "https://www.nooance-paris.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=739986199502783",
+    "shop_handle": "nooance-paris",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 45.1,
+    "percentil": null,
+    "ads_ativos": 201,
+    "lps_unicas": null,
+    "dias_no_ar": 129,
+    "apps": [
+      "klaviyo",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nooance-paris.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785547443/basex-lojas/nooance-paris.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785547459/basex-lojas/nooance-paris.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black friday : jusqu'à -40% Livraison offerte en France à partir de 100€ Payez en 3 ou 4x sans frais avec Klarna ou PayPal | Nooance - Le spécialiste français du soin anti-âge augmenté – NOOANCE PARIS",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 8,
+      "preco_max": 1825.8,
+      "preco_mediano": 101.6,
+      "moeda": "EUR",
+      "riscado_frac": 0.979381443298969,
+      "heroi": {
+        "titulo": "Masque LED visage Elite X600",
+        "handle": "masque-led-elite-x600",
+        "preco": 594.15,
+        "preco_riscado": 699
+      },
+      "preco_eur": 101.6
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "traumpuls.de",
+    "domain": "traumpuls.de",
+    "primary_url": "https://traumpuls.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1422393004285770",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.1,
+    "percentil": null,
+    "ads_ativos": 199,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 199,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=traumpuls.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "TraumPuls",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "exploreplus.nl",
+    "domain": "exploreplus.nl",
+    "primary_url": "https://exploreplus.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=612810161909418",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 62.1,
+    "percentil": null,
+    "ads_ativos": 186,
+    "lps_unicas": null,
+    "dias_no_ar": 101,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 186,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=exploreplus.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 30,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Shopluvia",
+    "domain": "shopluvia.com",
+    "primary_url": "https://shopluvia.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=312650818596944",
+    "shop_handle": "shopluvia",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 73.9,
+    "percentil": null,
+    "ads_ativos": 177,
+    "lps_unicas": null,
+    "dias_no_ar": 574,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 166,
+    "ads_google": 11,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shopluvia.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783868337/basex-lojas/shopluvia.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783868338/basex-lojas/shopluvia.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Luvia",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9.99,
+      "preco_max": 300,
+      "preco_mediano": 45,
+      "moeda": "USD",
+      "riscado_frac": 0.6666666666666666,
+      "heroi": {
+        "titulo": "BeautyPro 2.0 - High Frequency Wand",
+        "handle": "beautypro-2-0-high-frequency-wand",
+        "preco": 65,
+        "preco_riscado": 130
+      },
+      "preco_eur": 41.4
+    },
+    "formatos": {
+      "video": 124,
+      "imagem": 0,
+      "meme": 65
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Fontanayskin",
+    "domain": "fontanayskin.com",
+    "primary_url": "https://fontanayskin.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103516645768607",
+    "shop_handle": "fontanayskin",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 55,
+    "percentil": null,
+    "ads_ativos": 157,
+    "lps_unicas": null,
+    "dias_no_ar": 14,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 94,
+    "ads_google": 63,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=fontanayskin.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866413/basex-lojas/fontanayskin.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866416/basex-lojas/fontanayskin.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 70,
+      "imagem": 2,
+      "meme": 79
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "somaia.es",
+    "domain": "somaia.es",
+    "primary_url": "https://somaia.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=499004999960030",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 31.6,
+    "percentil": null,
+    "ads_ativos": 148,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 148,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=somaia.es",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560819/basex-lojas/somaia.es.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560820/basex-lojas/somaia.es-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 185,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "rayconglobal.com",
+    "domain": "rayconglobal.com",
+    "primary_url": "https://rayconglobal.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=368152120277488",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 61.3,
+    "percentil": null,
+    "ads_ativos": 136,
+    "lps_unicas": null,
+    "dias_no_ar": 26,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "stamped",
+      "carthook"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 136,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=rayconglobal.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 39,
+      "imagem": 0,
+      "meme": 33
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "sweepsleep.com",
+    "domain": "sweepsleep.com",
+    "primary_url": "https://sweepsleep.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=840246359179042",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.1,
+    "percentil": null,
+    "ads_ativos": 127,
+    "lps_unicas": null,
+    "dias_no_ar": 66,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles",
+      "omnisend"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 124,
+    "ads_google": 3,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sweepsleep.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560798/basex-lojas/sweepsleep.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560800/basex-lojas/sweepsleep.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "SweepSleep",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 14.99,
+      "preco_max": 49.99,
+      "preco_mediano": 35.99,
+      "moeda": "USD",
+      "riscado_frac": 0.42857142857142855,
+      "heroi": {
+        "titulo": "SweepSleep® - Restful Nights",
+        "handle": "sweepsleep-restful-nights",
+        "preco": 35.99,
+        "preco_riscado": 75.99
+      },
+      "preco_eur": 33.11
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "droomie.com",
+    "domain": "droomie.com",
+    "primary_url": "https://droomie.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=832443826616776",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 63,
+    "percentil": null,
+    "ads_ativos": 124,
+    "lps_unicas": null,
+    "dias_no_ar": 21,
+    "apps": [
+      "judge_me",
+      "bundle_builder",
+      "upcart",
+      "omnisend",
+      "quiz_kit"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 56,
+    "ads_google": 68,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=droomie.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560787/basex-lojas/droomie.com-en.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560788/basex-lojas/droomie.com-en-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 17,
+      "imagem": 1,
+      "meme": 22
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Revaliohealth",
+    "domain": "revaliohealth.com",
+    "primary_url": "https://revaliohealth.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1054782677718526",
+    "shop_handle": "revaliohealth",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 55.1,
+    "percentil": null,
+    "ads_ativos": 122,
+    "lps_unicas": null,
+    "dias_no_ar": 33,
+    "apps": [
+      "klaviyo",
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 117,
+    "ads_google": 5,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=revaliohealth.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785805940/basex-lojas/revaliohealth.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785805941/basex-lojas/revaliohealth.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 58,
+      "imagem": 0,
+      "meme": 110
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "omniluxled.com",
+    "domain": "omniluxled.com",
+    "primary_url": "https://omniluxled.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=337131756644532",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 36.9,
+    "percentil": null,
+    "ads_ativos": 112,
+    "lps_unicas": null,
+    "dias_no_ar": 26,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 112,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=omniluxled.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 41,
+      "imagem": 0,
+      "meme": 132
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "dermalux.com",
+    "domain": "dermalux.com",
+    "primary_url": "https://www.dermalux.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=478700928831043",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 52.4,
+    "percentil": null,
+    "ads_ativos": 107,
+    "lps_unicas": null,
+    "dias_no_ar": 27,
+    "apps": [
+      "klaviyo",
+      "okendo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 93,
+    "ads_google": 14,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dermalux.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "LED Light Therapy Devices for Home Use from Dermalux",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 359.1,
+      "preco_max": 1799,
+      "preco_mediano": 720.8,
+      "moeda": "GBP",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Dermalux LED Face Mask",
+        "handle": "dermalux-led-face-mask",
+        "preco": 399,
+        "preco_riscado": 449
+      },
+      "preco_eur": 843.34
+    },
+    "formatos": {
+      "video": 44,
+      "imagem": 0,
+      "meme": 70
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "felanisofficial.de",
+    "domain": "felanisleep.com",
+    "primary_url": "https://www.felanisleep.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1090024934197495",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 64.9,
+    "percentil": null,
+    "ads_ativos": 94,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 94,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=felanisleep.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "30-Night Risk-Free Trial | Free Delivery | Felanis",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 14.99,
+      "preco_max": 119.99,
+      "preco_mediano": 49.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.8,
+      "heroi": {
+        "titulo": "Lunora™ – Ergonomic Kids' Pillow",
+        "handle": "lunora",
+        "preco": 49.9,
+        "preco_riscado": 69.9
+      },
+      "preco_eur": 49.9
+    },
+    "formatos": {
+      "video": 18,
+      "imagem": 2,
+      "meme": 55
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "My Blend",
+    "domain": "my-blend.com",
+    "primary_url": "https://my-blend.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=289348657765139",
+    "shop_handle": "my-blend",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 46.6,
+    "percentil": null,
+    "ads_ativos": 93,
+    "lps_unicas": null,
+    "dias_no_ar": 97,
+    "apps": [
+      "klaviyo",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 75,
+    "ads_google": 18,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=my-blend.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527572/basex-lojas/my-blend.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527587/basex-lojas/my-blend.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "myBlend | Soins Cosmétiques, Beauty-Tech & Spa | Efficacité prouvée",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 595,
+      "preco_mediano": 75,
+      "moeda": "EUR",
+      "riscado_frac": 0.07462686567164178,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 75
+    },
+    "formatos": {
+      "video": 12,
+      "imagem": 0,
+      "meme": 87
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "calmuna.de",
+    "domain": "calmuna.de",
+    "primary_url": "https://calmuna.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1257526587444863",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 41,
+    "percentil": null,
+    "ads_ativos": 89,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 64,
+    "ads_google": 25,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=calmuna.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Kostenloser Versand & Retoure in Deutschland 100 Nächte probeschlafen Deutschland (EUR €) | Calmuna - Weil gute Tage nachts beginnen.",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 29.95,
+      "preco_max": 169.95,
+      "preco_mediano": 79.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.7142857142857143,
+      "heroi": {
+        "titulo": "TENCEL™ Lyocell Bettwäsche-Set",
+        "handle": "lyocell-bettwasche-set",
+        "preco": 99.95,
+        "preco_riscado": 119.95
+      },
+      "preco_eur": 79.95
+    },
+    "formatos": {
+      "video": 17,
+      "imagem": 0,
+      "meme": 28
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "kudlworld.com",
+    "domain": "kudlworld.com",
+    "primary_url": "https://kudlworld.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1365630563294921",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 72.2,
+    "percentil": null,
+    "ads_ativos": 86,
+    "lps_unicas": null,
+    "dias_no_ar": 39,
+    "apps": [
+      "loox",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 86,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kudlworld.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 41,
+      "meme": 41
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Viqure",
+    "domain": "viqure.com",
+    "primary_url": "https://viqure.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103502288911248",
+    "shop_handle": "viqure",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 57.5,
+    "percentil": null,
+    "ads_ativos": 72,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 20,
+    "ads_google": 52,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=viqure.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783919170/basex-lojas/viqure.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783919172/basex-lojas/viqure.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 18,
+      "imagem": 1,
+      "meme": 53
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "uk.freyara.com",
+    "domain": "uk.freyara.com",
+    "primary_url": "https://uk.freyara.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104976161758578",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 68,
+    "percentil": null,
+    "ads_ativos": 63,
+    "lps_unicas": null,
+    "dias_no_ar": 504,
+    "apps": [
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 63,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=uk.freyara.com",
+    "marca_propria": false,
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "chezcalinea.fr",
+    "domain": "chezcalinea.fr",
+    "primary_url": "https://www.chezcalinea.fr/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=531149936754047",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.4,
+    "percentil": null,
+    "ads_ativos": 58,
+    "lps_unicas": null,
+    "dias_no_ar": 12,
+    "apps": [
+      "klaviyo",
+      "track17"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 53,
+    "ads_google": 5,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=chezcalinea.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 9,
+      "preco_max": 15,
+      "preco_mediano": 12,
+      "moeda": null,
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "xn--md-xkaa.de",
+    "domain": "xn--md-xkaa.de",
+    "primary_url": "https://www.xn--md-xkaa.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1183096081560178",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 38.1,
+    "percentil": null,
+    "ads_ativos": 57,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "consentmo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 25,
+    "ads_google": 32,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=xn--md-xkaa.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560822/basex-lojas/xn-md-xkaa.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560825/basex-lojas/xn-md-xkaa.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "müüd | Gewichtsdecken & Therapiedecken aus 100 % Baumwolle",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 10,
+      "preco_max": 1200,
+      "preco_mediano": 169.99,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "müüd® Gewichtsdecke",
+        "handle": "muud-gewichtsdecke",
+        "preco": 159.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 169.99
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Skindion",
+    "domain": "skindion.es",
+    "primary_url": "https://skindion.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111058675049959",
+    "shop_handle": "skindion",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 62.4,
+    "percentil": null,
+    "ads_ativos": 55,
+    "lps_unicas": null,
+    "dias_no_ar": 230,
+    "apps": [
+      "klaviyo",
+      "rebuy"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 51,
+    "ads_google": 4,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=skindion.es",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783868335/basex-lojas/skindion.es.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783868336/basex-lojas/skindion.es-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 23,
+      "imagem": 0,
+      "meme": 118
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "dutje.com",
+    "domain": "dutje.com",
+    "primary_url": "https://www.dutje.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=552921264576134",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 79,
+    "percentil": null,
+    "ads_ativos": 53,
+    "lps_unicas": null,
+    "dias_no_ar": 79,
+    "apps": [
+      "loox",
+      "bundle_builder",
+      "omnisend",
+      "parcel_panel",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 52,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dutje.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Dutje",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 31.95,
+      "preco_max": 31.95,
+      "preco_mediano": 31.95,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Dutje Verzwaard Slaapmasker",
+        "handle": "dutje-verzwaard-slaapmasker",
+        "preco": 31.95,
+        "preco_riscado": 37.95
+      },
+      "preco_eur": 31.95
+    },
+    "formatos": {
+      "video": 32,
+      "imagem": 0,
+      "meme": 42
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "skinrb.com",
+    "domain": "skinrb.com",
+    "primary_url": "https://skinrb.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=802408466298579",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.1,
+    "percentil": null,
+    "ads_ativos": 48,
+    "lps_unicas": null,
+    "dias_no_ar": 57,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 47,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=skinrb.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Masque LED Visage 7 Couleurs – Luminothérapie Anti-Âge | SKIN RB",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 5.9,
+      "preco_max": 329.98,
+      "preco_mediano": 27.4,
+      "moeda": "EUR",
+      "riscado_frac": 0.25,
+      "heroi": {
+        "titulo": "Masque LED Visage 7 Couleurs – Luminothérapie Anti-Âge, Rides & Éclat | SKIN RB",
+        "handle": "masque-led-visage-sublimant",
+        "preco": 164.99,
+        "preco_riscado": 166.6
+      },
+      "preco_eur": 27.4
+    },
+    "formatos": {
+      "video": 38,
+      "imagem": 0,
+      "meme": 55
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "aurora-projector.com",
+    "domain": "aurora-projector.com",
+    "primary_url": "https://aurora-projector.com/en-int",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=135877486266424",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.3,
+    "percentil": null,
+    "ads_ativos": 47,
+    "lps_unicas": null,
+    "dias_no_ar": 17,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "vitals",
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 29,
+    "ads_google": 18,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=aurora-projector.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Aurora | Light That Helps You Wind Down",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 19,
+      "preco_max": 399,
+      "preco_mediano": 69,
+      "moeda": "USD",
+      "riscado_frac": 0.8695652173913043,
+      "heroi": {
+        "titulo": "Aurora Projector",
+        "handle": "aurora-northern-lights-projector",
+        "preco": 99,
+        "preco_riscado": 165
+      },
+      "preco_eur": 63.48
+    },
+    "formatos": {
+      "video": 35,
+      "imagem": 0,
+      "meme": 8
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "skinova-beauty.com",
+    "domain": "skinova-beauty.com",
+    "primary_url": "https://skinova-beauty.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=467490799779561",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 61.8,
+    "percentil": null,
+    "ads_ativos": 44,
+    "lps_unicas": null,
+    "dias_no_ar": 31,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "aftersell",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 11,
+    "ads_google": 33,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=skinova-beauty.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 5,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Foreverlily",
+    "domain": "foreverlily.de",
+    "primary_url": "https://foreverlily.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=292960520559650",
+    "shop_handle": "foreverlily",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 59,
+    "percentil": null,
+    "ads_ativos": 37,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "judge_me",
+      "vitals",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 6,
+    "ads_google": 31,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=foreverlily.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783868333/basex-lojas/foreverlily.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783868334/basex-lojas/foreverlily.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "search close menu Menü close Startseite Alle Produkte add remove FVRLLY LED-Beauty-Maske FVRLLY LED-Neck-Mask FVRLLY Hydrogel-Maske Studien Affiliate Programm Datenschutzerklärung AGB Impressum Widerrufsbelehrung Direkt zum Inhalt Sommer-Rabatt: Bis zu 60% sparen 60-Tage-Geld-Zurück-Garantie Kostenloser Versand innerhalb DE menu Startseite Alle Produkte keyboard_arrow_down FVRLLY LED-Beauty-Maske FVRLLY LED-Neck-Mask FVRLLY Hydrogel-Maske local_mall 0 ForeverLily definiert mit hochwertiger LED-Technologie Hautpflege neu Mit unserer Lichttherapie-Maske bekommst du eine ganzheitliche Lösung für nahezu alle Skincare-Bedürfnisse – professionell, effektiv und ganz bequem von Zuhause aus. Häufig gestellte Fragen Verursacht die Maske Schmerzen? Nein, im Gegenteil. Sie bewirkt eine entspannende und wohltuende Wirkung Soll ich die Maske morgens oder abends benutzen? Die FVRLLY LED-Beauty-Maske ist sowohl für die Anwendung am Morgen als auch am Abend geeignet. Wir empfehlen allerdings die Maske abends zu verwenden. Nachtschwärmer können ihre Haut in den Regenerationsprozess einbeziehen und sie beruhigen, damit sie besser schlafen können. Regelmäßigkeit ist der entscheidende Faktor, also finde heraus, was am besten zu deiner Routine passt! Kann ich die Lichttherapie mit anderen Hautbehandlungen kombinieren? Ja, sie ist mit anderen Verfahren wie Aknepillen, Dermalfiller, dauerhafter Laser-Haarentfernung, IPL und chemischen Peelings sowie mit kosmetischen und chirurgischen Behandlungen wie der Laser-Hautverjüngung kompatibel. In den letzten Jahrzehnten hat sich die professionelle Anwendung der LED-Lichtmasken auf die Heimanwendung ausgeweitet, was den Patienten eine größere Flexibilität bei der Anwendung einer Therapie ermöglicht, die völlig sicher und einfach zu befolgen ist. Muss ich das Gerät reinigen? Du solltest dein Gerät vor jeder Behandlung mit einem Wischtuch mit Wasser reinigen. Babywischtücher funktionieren hervorragend! Hartnäckige Flecken lassen sich durch vorsichtiges Abwischen mit 70%igem Alkohol entfernen. Wische immer sanft über die LED-Seite des Geräts und lasse es an der Luft trocknen, bevor du mit der Behandlung beginnst. Mein Gesicht ist leicht rötlich nach der Behandlung, ist das normal? Ja das ist normal, manche Menschen können ein leichtes Wärmegefühl verspüren. Da dein Körper natürliche Wärme produziert, kann die Nähe des Geräts zu deinem Körper ein wärmendes Gefühl erzeugen. Das Gerät sollte sich jedoch niemals heiß anfühlen. Hauptmenü Startseite ForeverLily Maske Studien Affiliate Programm Rechtliches AGB Datenschutzerklärung Impressum Widerrufsbelehrung Copyright &copy; 2026 foreverLily.de Zahlungsmethoden American Express Apple Pay Google Pay Klarna Maestro Mastercard PayPal Shop Pay Union Pay Visa | FVRLLY LED-Beauty-Maske – foreverLily.de",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "summer",
+      "preco_min": 24.95,
+      "preco_max": 59.95,
+      "preco_mediano": 39.95,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "FVRLLY LED-Beauty-Maske | Rotlicht Gesichtsmaske",
+        "handle": "fvrlly-led-beauty-maske",
+        "preco": 59.95,
+        "preco_riscado": 149.95
+      },
+      "preco_eur": 39.95
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "ozysleep.nl",
+    "domain": "ozysleep.nl",
+    "primary_url": "https://ozysleep.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=108068678843574",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.9,
+    "percentil": null,
+    "ads_ativos": 36,
+    "lps_unicas": null,
+    "dias_no_ar": 73,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 35,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ozysleep.nl",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560792/basex-lojas/ozysleep.nl.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560795/basex-lojas/ozysleep.nl-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "happykido.nl",
+    "domain": "happykido.nl",
+    "primary_url": "https://happykido.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103146505053294",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.3,
+    "percentil": null,
+    "ads_ativos": 35,
+    "lps_unicas": null,
+    "dias_no_ar": 17,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "judge_me",
+      "track17",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 12,
+    "ads_google": 23,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=happykido.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 9
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "mijame.de",
+    "domain": "mijame.de",
+    "primary_url": "https://mijame.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=326860587179380",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.9,
+    "percentil": null,
+    "ads_ativos": 35,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 34,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mijame.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "MIJAME",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 400,
+      "preco_mediano": 92.65,
+      "moeda": "EUR",
+      "riscado_frac": 0.27358490566037735,
+      "heroi": {
+        "titulo": "MIJAME Satin Pyjama Set mit Tiger und Leoparden in Dunkelgrün",
+        "handle": "mijame-satin-pyjama-mit-tiger-und-leoparden-in-dunkelgrun",
+        "preco": 87.2,
+        "preco_riscado": 109
+      },
+      "preco_eur": 92.65
+    },
+    "formatos": {
+      "video": 4,
+      "imagem": 0,
+      "meme": 6
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "smoothskin.co.uk",
+    "domain": "smoothskin.co.uk",
+    "primary_url": "https://smoothskin.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=578796458899684",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59,
+    "percentil": null,
+    "ads_ativos": 34,
+    "lps_unicas": null,
+    "dias_no_ar": 12,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 31,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=smoothskin.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 3
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "taie-oreiller.fr",
+    "domain": "taie-oreiller.fr",
+    "primary_url": "https://taie-oreiller.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=918442404688977",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.4,
+    "percentil": null,
+    "ads_ativos": 33,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 9,
+    "ads_google": 24,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=taie-oreiller.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "noozisleep.com",
+    "domain": "noozisleep.com",
+    "primary_url": "https://noozisleep.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1118342164699789",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.3,
+    "percentil": null,
+    "ads_ativos": 29,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "judge_me",
+      "kaching_bundles",
+      "upcart",
+      "icart",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 29,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=noozisleep.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560810/basex-lojas/noozisleep.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560811/basex-lojas/noozisleep.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "90-Night Free Trial • Limited Time Offer • 90-Night Free Trial • Limited Time Offer • 90-Night Free Trial • Limited Time Offer • 90-Night Free Trial • Limited Time Offer • 90-Night Free Trial • Limited Time Offer • 90-Night Free Trial • Limited Time Offer • 90-Night Free Trial • Limited Time Offer • 90-Night Free Trial • Limited Time Offer • | Noozi",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 10,
+      "preco_max": 59,
+      "preco_mediano": 34.5,
+      "moeda": "USD",
+      "riscado_frac": 0.5,
+      "heroi": {
+        "titulo": "Mystery Gift",
+        "handle": "mistery-gift",
+        "preco": 10,
+        "preco_riscado": null
+      },
+      "preco_eur": 31.74
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "wonderfulbookclub.com",
+    "domain": "wonderfulbookclub.com",
+    "primary_url": "https://wonderfulbookclub.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=882583818260890",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 69.4,
+    "percentil": null,
+    "ads_ativos": 29,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "pagefly",
+      "growave",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 29,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=wonderfulbookclub.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "vondaal.be",
+    "domain": "vondaal.be",
+    "primary_url": "https://www.vondaal.be/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=298004416735734",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.8,
+    "percentil": null,
+    "ads_ativos": 20,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles",
+      "upcart",
+      "icart"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 20,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=vondaal.be",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560812/basex-lojas/vondaal.be.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560814/basex-lojas/vondaal.be-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 9.95,
+      "preco_max": 100,
+      "preco_mediano": 49.95,
+      "moeda": null,
+      "riscado_frac": 0.625,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 2,
+      "meme": 33
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "nivarecovery.com",
+    "domain": "nivarecovery.com",
+    "primary_url": "https://nivarecovery.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=864981653376389",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 37.5,
+    "percentil": null,
+    "ads_ativos": 16,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "loox",
+      "icart",
+      "optimonk"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 11,
+    "ads_google": 5,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nivarecovery.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560826/basex-lojas/nivarecovery.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560826/basex-lojas/nivarecovery.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "restfulness.co",
+    "domain": "restfulness.co",
+    "primary_url": "https://restfulness.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=749949488210920",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.9,
+    "percentil": null,
+    "ads_ativos": 16,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 12,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=restfulness.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 22,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Nolento",
+    "domain": "nolento.de",
+    "primary_url": "https://nolento.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=746706245189754",
+    "shop_handle": "nolento",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 52.4,
+    "percentil": null,
+    "ads_ativos": 14,
+    "lps_unicas": null,
+    "dias_no_ar": 73,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 14,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nolento.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785547368/basex-lojas/nolento.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785547400/basex-lojas/nolento.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Coveskin",
+    "domain": "coveskin.com",
+    "primary_url": "https://coveskin.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=264140963446447",
+    "shop_handle": "coveskin",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 57.5,
+    "percentil": null,
+    "ads_ativos": 14,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 9,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=coveskin.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784734546/basex-lojas/coveskin.com.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 8
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "orthofit.it",
+    "domain": "orthofit.it",
+    "primary_url": "https://orthofit.it",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1186873331181544",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.2,
+    "percentil": null,
+    "ads_ativos": 12,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "judge_me",
+      "rebuy",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 5,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=orthofit.it",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Orthofit",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9.9,
+      "preco_max": 69.9,
+      "preco_mediano": 37.4,
+      "moeda": "EUR",
+      "riscado_frac": 0.6,
+      "heroi": {
+        "titulo": "Orthofit™ Cloud",
+        "handle": "orthofitcloud",
+        "preco": 59.9,
+        "preco_riscado": 79.9
+      },
+      "preco_eur": 37.4
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "shop.trysoftr.com",
+    "domain": "shop.trysoftr.com",
+    "primary_url": "https://shop.trysoftr.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=824073214121645",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.4,
+    "percentil": null,
+    "ads_ativos": 10,
+    "lps_unicas": null,
+    "dias_no_ar": 26,
+    "apps": [
+      "judge_me",
+      "zipify_ocu"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 10,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shop.trysoftr.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow 3 Trees Planted Per Order | Softr Shop®",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 4.99,
+      "preco_max": 59.9,
+      "preco_mediano": 19.95,
+      "moeda": "USD",
+      "riscado_frac": 0.95,
+      "heroi": {
+        "titulo": "Weighted Cow Plush",
+        "handle": "cow",
+        "preco": 9.95,
+        "preco_riscado": 29.99
+      },
+      "preco_eur": 18.35
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "snoozertherapy.com",
+    "domain": "snoozertherapy.com",
+    "primary_url": "https://snoozertherapy.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1401084099760086",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 36.9,
+    "percentil": null,
+    "ads_ativos": 10,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 10,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=snoozertherapy.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Niteabeauty",
+    "domain": "niteabeauty.com",
+    "primary_url": "https://niteabeauty.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1143420502188933",
+    "shop_handle": "niteabeauty",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 32.2,
+    "percentil": null,
+    "ads_ativos": 10,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 10,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=niteabeauty.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527765/basex-lojas/niteabeauty.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527830/basex-lojas/niteabeauty.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "ESPECIAL BLACK FRIDAY 10 BARRAS POR $1,699 · HASTA EL LUNES 30 REGALO CON 3+ BARRAS ENVÍO GRATIS DESDE 3 BARRAS GARANTÍA DE 60 DÍAS | NITEA BEAUTY",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 1699,
+      "preco_mediano": 549,
+      "moeda": "MXN",
+      "riscado_frac": 0.25,
+      "heroi": {
+        "titulo": "Jabón Desodorizante de Caqui NÍTEA",
+        "handle": "jabon-desodorizante-de-caqui-nitea",
+        "preco": 649,
+        "preco_riscado": 699
+      },
+      "preco_eur": 27.45
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "slaapzen.nl",
+    "domain": "slaapzen.nl",
+    "primary_url": "https://www.slaapzen.nl/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1024586217415535",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.5,
+    "percentil": null,
+    "ads_ativos": 8,
+    "lps_unicas": null,
+    "dias_no_ar": 71,
+    "apps": [
+      "kaching_bundles",
+      "gempages",
+      "upcart",
+      "icart",
+      "parcel_panel"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 8,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=slaapzen.nl",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560791/basex-lojas/slaapzen.nl.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560792/basex-lojas/slaapzen.nl-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 8
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "shapeleys.de",
+    "domain": "shapeleys.de",
+    "primary_url": "https://shapeleys.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1015030651688965",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.1,
+    "percentil": null,
+    "ads_ativos": 8,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles",
+      "parcel_panel",
+      "pandectes"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 4,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shapeleys.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560805/basex-lojas/shapeleys.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560806/basex-lojas/shapeleys.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "lumyora.es",
+    "domain": "lumyora.es",
+    "primary_url": "https://lumyora.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1150135698182803",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 25.7,
+    "percentil": null,
+    "ads_ativos": 7,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "loox",
+      "kiwi_size"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lumyora.es",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560817/basex-lojas/lumyora.es.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560818/basex-lojas/lumyora.es-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Lumyora.es",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 3,
+      "preco_max": 59.99,
+      "preco_mediano": 22.49,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Almohada Cervical Ergonómica",
+        "handle": "almohada-cervical-ergonomica",
+        "preco": 39.99,
+        "preco_riscado": 99.98
+      },
+      "preco_eur": 22.49
+    },
+    "formatos": {
+      "video": 6,
+      "imagem": 0,
+      "meme": 5
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Skinradiance",
+    "domain": "skinradiance.fr",
+    "primary_url": "https://skinradiance.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1031160976747512",
+    "shop_handle": "skinradiance",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 56.9,
+    "percentil": null,
+    "ads_ativos": 7,
+    "lps_unicas": null,
+    "dias_no_ar": 21,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 4,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=skinradiance.fr",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866397/basex-lojas/skinradiance.fr.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866399/basex-lojas/skinradiance.fr-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Skin Radiance - Offrez du temps à votre peau",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 265.9,
+      "preco_mediano": 75.4,
+      "moeda": "EUR",
+      "riscado_frac": 0.7586206896551724,
+      "heroi": {
+        "titulo": "Lunettes thérapie lumière rouge",
+        "handle": "lunettes",
+        "preco": 55.9,
+        "preco_riscado": 75.9
+      },
+      "preco_eur": 75.4
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "ripovex.com",
+    "domain": "ripovex.com",
+    "primary_url": "https://ripovex.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1039685009237611",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.6,
+    "percentil": null,
+    "ads_ativos": 6,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "kaching_bundles",
+      "bundle_builder",
+      "omnisend",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 2,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ripovex.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560801/basex-lojas/ripovex.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560803/basex-lojas/ripovex.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Lucenobile",
+    "domain": "lucenobile.com",
+    "primary_url": "https://lucenobile.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1185179821339660",
+    "shop_handle": "lucenobile",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 56.6,
+    "percentil": null,
+    "ads_ativos": 6,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "hextom",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 6,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lucenobile.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866390/basex-lojas/lucenobile.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783880044/basex-lojas/lucenobile.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Ryohoskin",
+    "domain": "ryohoskin.com",
+    "primary_url": "https://ryohoskin.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=987605114440526",
+    "shop_handle": "ryohoskin",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 32,
+    "percentil": null,
+    "ads_ativos": 5,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ryohoskin.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527740/basex-lojas/ryohoskin.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527754/basex-lojas/ryohoskin.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Ryoho Skin",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 17.9,
+      "preco_max": 169.9,
+      "preco_mediano": 39.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.625,
+      "heroi": {
+        "titulo": "Glow Pro — Rituel Complet",
+        "handle": "glow-pro-rituel",
+        "preco": 98.9,
+        "preco_riscado": 151.6
+      },
+      "preco_eur": 39.9
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Glowritual",
+    "domain": "glowritual.it",
+    "primary_url": "https://glowritual.it",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=916548971534715",
+    "shop_handle": "glowritual",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 57.6,
+    "percentil": null,
+    "ads_ativos": 5,
+    "lps_unicas": null,
+    "dias_no_ar": 50,
+    "apps": [
+      "loox",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=glowritual.it",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866387/basex-lojas/glowritual.it.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783866389/basex-lojas/glowritual.it-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "GLOW RITUAL",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 17.9,
+      "preco_max": 79.9,
+      "preco_mediano": 28.4,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Spazzola Massaggiante per il Viso",
+        "handle": "spazzola-massaggiante-per-il-viso",
+        "preco": 26.9,
+        "preco_riscado": 32.9
+      },
+      "preco_eur": 28.4
+    },
+    "formatos": {
+      "video": 5,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Ezy Tray Market",
+    "domain": "ezwellnesslife.com",
+    "primary_url": "https://ezwellnesslife.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=962217810311167",
+    "shop_handle": "ezwellnesslife",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 36.7,
+    "percentil": "p25-p50",
+    "ads_ativos": 5,
+    "lps_unicas": 1,
+    "dias_no_ar": 1,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ezwellnesslife.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318171/basex-lojas/ezwellnesslife.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318172/basex-lojas/ezwellnesslife.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "YOUTime Beauty",
+    "domain": "you-timebeauty.com",
+    "primary_url": "https://you-timebeauty.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=817774414743977",
+    "shop_handle": "you-timebeauty",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 39.7,
+    "percentil": "p25-p50",
+    "ads_ativos": 5,
+    "lps_unicas": 1,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "2183427612385816",
+        "inicio": "2026-08-08",
+        "copy": "Your order is delivered for FREE but...\nHave you seen the prices for facial appointments? 😢 You can be beautiful whilst saving time and money.  Try this: 💜\n\nThe £140 Sculpting System designed to replace monthly facials.\n"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=you-timebeauty.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318163/basex-lojas/you-timebeauty.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318164/basex-lojas/you-timebeauty.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 35,
+      "preco_max": 320,
+      "preco_mediano": 200,
+      "moeda": null,
+      "riscado_frac": 0.25,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Daily Aurelia",
+    "domain": "dailyaurelia.com",
+    "primary_url": "https://dailyaurelia.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1256338427565185",
+    "shop_handle": "dailyaurelia",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 34.6,
+    "percentil": "p25-p50",
+    "ads_ativos": 4,
+    "lps_unicas": 3,
+    "dias_no_ar": 1,
+    "apps": [],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "1480834987408758",
+        "inicio": "2026-08-08",
+        "copy": "If your jowls are starting to blur your jawline, read this first.\n\nNot all “tightening” treatments are created equal.\n\nLet’s rate them.\n\nJawline filler.\n2/10.\nHigh cost. High risk. And when it migrates, it’s not subtle.\n"
+      },
+      {
+        "id": "1336478448472053",
+        "inicio": "2026-08-08",
+        "copy": "Your jawline is sagging. Your cheeks are drooping. And the creams aren't doing a thing about it.\n\nThat's because no cream can fix what's happening beneath the surface.\n\nRed LED Light Therapy can. It's clinically proven t"
+      },
+      {
+        "id": "1039382132318688",
+        "inicio": "2026-08-08",
+        "copy": "Why settle for temporary fixes when you can indulge in long-lasting beauty?\n\nOur Aurelia 7-in-1 LED Facial Sculpting delivers a radiant lift that outshines any procedure, and it's pure luxury in one device. \n\nJoin thousa"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dailyaurelia.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318177/basex-lojas/dailyaurelia.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318178/basex-lojas/dailyaurelia.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Beauty Devices",
+    "domain": "ulike.argocous.com",
+    "primary_url": "https://ulike.argocous.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=920032614526551",
+    "shop_handle": "ulike",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 48.6,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "judge_me",
+      "track17"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ulike.argocous.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "rougelle.com",
+    "domain": "rougelle.com",
+    "primary_url": "https://rougelle.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1402751062920935",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 41.7,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=rougelle.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "snorebuds.com",
+    "domain": "snorebuds.com",
+    "primary_url": "https://snorebuds.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=268198126373536",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 63.8,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 33,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "okendo",
+      "rebuy",
+      "pagefly"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=snorebuds.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "POW Care",
+    "domain": "powappliances.com",
+    "primary_url": "https://powappliances.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1283252228200584",
+    "shop_handle": "powappliances",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 39.9,
+    "percentil": "p25-p50",
+    "ads_ativos": 3,
+    "lps_unicas": 2,
+    "dias_no_ar": 0,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "3162317840622544",
+        "inicio": "2026-08-09",
+        "copy": "End-of-day head tension doesn't have to be your normal. ✨\n\nMeet the daily reset your eyes have been begging for. Our smart eye massager combines soothing heat with targeted compression to relieve built-up stress around y"
+      },
+      {
+        "id": "1062238372963868",
+        "inicio": "2026-08-09",
+        "copy": "Your last few minutes before sleep — warm compress, gentle massage, and calming built-in sound. No phone needed. 30-day risk-free trial."
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=powappliances.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318166/basex-lojas/powappliances.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318167/basex-lojas/powappliances.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "emberitaly.com",
+    "domain": "emberitaly.com",
+    "primary_url": "https://emberitaly.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1323096694228657",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.6,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=emberitaly.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "uk.mytripollar.com",
+    "domain": "uk.mytripollar.com",
+    "primary_url": "https://uk.mytripollar.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1657955534425008",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 294,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=uk.mytripollar.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 10.36,
+      "preco_max": 1004.33,
+      "preco_mediano": 136,
+      "moeda": null,
+      "riscado_frac": 0.9333333333333333,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "zentostorehome.myshopify.com",
+    "domain": "zentostorehome.myshopify.com",
+    "primary_url": "https://zentostorehome.myshopify.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1179018565295152",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.4,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 100,
+    "apps": [
+      "bk_reviews"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=zentostorehome.myshopify.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 3
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "dynekompagniet.de",
+    "domain": "dynekompagniet.de",
+    "primary_url": "https://dynekompagniet.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1258169307376155",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.8,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dynekompagniet.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Dounyastore",
+    "domain": "dounyastore.nl",
+    "primary_url": "https://dounyastore.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1184542421404809",
+    "shop_handle": "dounyastore",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 44.7,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dounyastore.nl",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527613/basex-lojas/dounyastore.nl.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527634/basex-lojas/dounyastore.nl-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Altijd gratis verzending Veilig betalen met iDEAL CE-gecertificeerde producten | Dounya Store | EMS Gezichtsmassagers voor stralende huid – Dounya store",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 28.95,
+      "preco_max": 79.95,
+      "preco_mediano": 34.95,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "PDRN Collageen Balm Stick – Anti-Rimpel Roller voor Ogen, Hals & Voorhoofd",
+        "handle": "pdrn-pink-collagen-balm-stick-anti-rimpel-roller-voor-ogen-amp-hals",
+        "preco": 28.95,
+        "preco_riscado": null
+      },
+      "preco_eur": 34.95
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "skinlunea.fr",
+    "domain": "skinlunea.fr",
+    "primary_url": "https://skinlunea.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1351166668080258",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.6,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=skinlunea.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "– Lunea",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "nubela.es",
+    "domain": "nubela.es",
+    "primary_url": "https://nubela.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1404298442761761",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 41.2,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nubela.es",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "lomejorencasa.es",
+    "domain": "lomejorencasa.es",
+    "primary_url": "https://lomejorencasa.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1056718570866656",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 36.7,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lomejorencasa.es",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "averoza.de",
+    "domain": "averoza.de",
+    "primary_url": "https://averoza.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1127129440487877",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.7,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "loox",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=averoza.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Myinvito",
+    "domain": "myinvito.com",
+    "primary_url": "https://myinvito.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1077080545486464",
+    "shop_handle": "myinvito",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 39.7,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=myinvito.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527599/basex-lojas/myinvito.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527609/basex-lojas/myinvito.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 4,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Leviro",
+    "domain": "leviro.co",
+    "primary_url": "https://leviro.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=818214771372267",
+    "shop_handle": "leviro",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 51,
+    "percentil": "p50-p75",
+    "ads_ativos": 1,
+    "lps_unicas": 2,
+    "dias_no_ar": 5,
+    "apps": [
+      "klaviyo",
+      "track17",
+      "vitals"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "26994119220261059",
+        "inicio": "2026-08-04",
+        "copy": "I did the math on what I was spending on waxing every year… and honestly, I was shocked. 😳\n\nOver $600 — just on appointments, booking, and driving there.\n\nSo I decided to try something I could use from home instead.\n\nLum"
+      },
+      {
+        "id": "1357087976489450",
+        "inicio": "2026-08-07",
+        "copy": "✨ One Bundle. Two Beauty Essentials. One Incredible Saving.\n\nWhy spend hundreds on separate beauty treatments when you can upgrade your routine from the comfort of home?\n\nIntroducing the Leviro Ultimate Skincare & Smooth"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=leviro.co",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318158/basex-lojas/leviro.co.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318159/basex-lojas/leviro.co-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Buyrebloom",
+    "domain": "buyrebloom.com",
+    "primary_url": "https://buyrebloom.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1237084526156566",
+    "shop_handle": "buyrebloom",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 39.4,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "track17"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=buyrebloom.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527877/basex-lojas/buyrebloom.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527913/basex-lojas/buyrebloom.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "somniabrand.com",
+    "domain": "somniabrand.com",
+    "primary_url": "https://somniabrand.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1308069692386860",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.6,
+    "percentil": null,
+    "ads_ativos": 0,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=somniabrand.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560815/basex-lojas/somniabrand.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560817/basex-lojas/somniabrand.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Dr. Sarah Klein, MD",
+    "domain": "revitaray.com",
+    "primary_url": "https://revitaray.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1309050828950666",
+    "shop_handle": "revitaray",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 60.9,
+    "percentil": "p75-plus",
+    "ads_ativos": 0,
+    "lps_unicas": 1,
+    "dias_no_ar": 24,
+    "apps": [
+      "areviews",
+      "growave",
+      "kaching_bundles",
+      "klaviyo",
+      "pagefly"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "2562556247517602",
+        "inicio": "2026-07-16",
+        "copy": "I spent a small fortune on skincare and my under-eyes still looked exhausted. Turns out, that was the whole problem. 🙃\n\nI'd tried the expensive serums, the fancy facials, the \"elite\" routine — and none of it touched the "
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=revitaray.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318161/basex-lojas/revitaray.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318162/basex-lojas/revitaray.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Glamiros ",
+    "domain": "glamiros.com",
+    "primary_url": "https://www.glamiros.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1194126170446769",
+    "shop_handle": "glamiros",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 48.5,
+    "percentil": "p50-p75",
+    "ads_ativos": 0,
+    "lps_unicas": 1,
+    "dias_no_ar": 0,
+    "apps": [
+      "loox",
+      "okendo"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "2249920369155514",
+        "inicio": "2026-08-09",
+        "copy": "The at-home device that replaced my \n$500-$1,000 monthly facials — and saved me \nfrom Botox. ✨\n\nHere's the truth:\n\nI'm in my 30s. I was watching my skin change \nfaster than I could keep up with.\n\nFine lines around my eye"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=glamiros.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318168/basex-lojas/glamiros.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786318170/basex-lojas/glamiros.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Beautyshack",
+    "domain": "beautyshack.store",
+    "primary_url": "https://beautyshack.store",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1272285412628112",
+    "shop_handle": "beautyshack",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 30.7,
+    "percentil": null,
+    "ads_ativos": 0,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=beautyshack.store",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527677/basex-lojas/beautyshack.store.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785527695/basex-lojas/beautyshack.store-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "beldogne.com",
+    "domain": "beldogne.com",
+    "primary_url": "https://beldogne.com",
+    "ad_library_url": "",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 0,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "aftersell",
+      "pagefly",
+      "hextom",
+      "gempages",
+      "parcel_panel",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=beldogne.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "EARLY BIRD BLACK FRIDAY: UP TO 70% OFF + FREE SHIPPING 🛍️ | Buy Beauty Products & Skin Care Products Online at 66% OFF - Zephta®",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 4.95,
+      "preco_max": 149.99,
+      "preco_mediano": 74.99,
+      "moeda": "USD",
+      "riscado_frac": 0.8928571428571429,
+      "heroi": {
+        "titulo": "Zephta® H-Regrow (BUY 2, GET 4 FREE)",
+        "handle": "zephta%C2%AE-h-regrow-buy-2-get-4-free-free-scalp-massager-copy",
+        "preco": 99.99,
+        "preco_riscado": 719.99
+      },
+      "preco_eur": 68.99
+    },
+    "tags": [
+      "Beauty Devices"
+    ]
+  },
+  {
+    "page_name": "Pawsed",
+    "domain": "startpawsed.com",
+    "primary_url": "https://startpawsed.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1273053219218765",
+    "shop_handle": "startpawsed",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 56.5,
+    "percentil": "p75-plus",
+    "ads_ativos": 0,
+    "lps_unicas": 4,
+    "dias_no_ar": 12,
+    "apps": [
+      "aftersell",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "2257075708449126",
+        "inicio": "2026-07-31",
+        "copy": "What happens after the door closes is not always bad behavior. To you, walking through the front door is just part of your day, but to your dog, it can become the exact moment they start panicking. The chewing, the scrat"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=startpawsed.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786551971/basex-lojas/startpawsed.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786551972/basex-lojas/startpawsed.com-produto.jpg",
+    "recorte": "Saúde Bucal e Cuidado Gengival",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": 0.42857142857142855,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Saúde Bucal e Cuidado Gengival"
+    ]
+  }
+]

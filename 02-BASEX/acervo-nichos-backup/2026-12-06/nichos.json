@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "moda_feminina",
+    "nome": "Moda Feminina",
+    "data": "2026-12-02",
+    "total_lojas": 585,
+    "ads_ativos_total": 141127
+  },
+  {
+    "slug": "joias_acessorios",
+    "nome": "Joias, Relógios e Acessórios",
+    "data": "2026-12-02",
+    "total_lojas": 400,
+    "ads_ativos_total": 128317
+  },
+  {
+    "slug": "casa_decoracao",
+    "nome": "Casa e Decoração",
+    "data": "2026-12-02",
+    "total_lojas": 372,
+    "ads_ativos_total": 61282
+  },
+  {
+    "slug": "oferta_encerramento",
+    "nome": "Encerramento",
+    "data": "2026-12-02",
+    "total_lojas": 227,
+    "ads_ativos_total": 77798
+  },
+  {
+    "slug": "outros",
+    "nome": "Outros Recortes",
+    "data": "2026-12-02",
+    "total_lojas": 226,
+    "ads_ativos_total": 63898
+  },
+  {
+    "slug": "viagem_bagagem",
+    "nome": "Viagem e Bolsas",
+    "data": "2026-12-02",
+    "total_lojas": 180,
+    "ads_ativos_total": 49661
+  },
+  {
+    "slug": "calcados",
+    "nome": "Calçados",
+    "data": "2026-12-02",
+    "total_lojas": 141,
+    "ads_ativos_total": 25033
+  },
+  {
+    "slug": "moda_masculina",
+    "nome": "Moda Masculina",
+    "data": "2026-12-02",
+    "total_lojas": 138,
+    "ads_ativos_total": 41200
+  },
+  {
+    "slug": "pet",
+    "nome": "Pet",
+    "data": "2026-12-02",
+    "total_lojas": 113,
+    "ads_ativos_total": 28793
+  },
+  {
+    "slug": "saude_bemestar",
+    "nome": "Saúde e Bem-estar",
+    "data": "2026-12-02",
+    "total_lojas": 103,
+    "ads_ativos_total": 21477
+  },
+  {
+    "slug": "a_classificar",
+    "nome": "A Classificar (Oferta)",
+    "data": "2026-12-02",
+    "total_lojas": 100,
+    "ads_ativos_total": 56767
+  },
+  {
+    "slug": "bebe_maternidade",
+    "nome": "Bebê e Maternidade",
+    "data": "2026-12-02",
+    "total_lojas": 98,
+    "ads_ativos_total": 12377
+  },
+  {
+    "slug": "auto_outdoor",
+    "nome": "Automotivo e Outdoor",
+    "data": "2026-12-02",
+    "total_lojas": 76,
+    "ads_ativos_total": 20272
+  },
+  {
+    "slug": "modelo_kits",
+    "nome": "Kits",
+    "data": "2026-12-02",
+    "total_lojas": 43,
+    "ads_ativos_total": 25423
+  },
+  {
+    "slug": "modelo_google",
+    "nome": "100% Google",
+    "data": "2026-12-02",
+    "total_lojas": 40,
+    "ads_ativos_total": 11698
+  }
+]

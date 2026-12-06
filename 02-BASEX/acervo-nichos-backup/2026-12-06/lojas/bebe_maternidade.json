@@ -1,0 +1,5377 @@
+[
+  {
+    "page_name": "goda.co",
+    "domain": "goda.co",
+    "primary_url": "https://goda.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=611781792016565",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32.1,
+    "percentil": null,
+    "ads_ativos": 1918,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1418,
+    "ads_google": 500,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=goda.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 13,
+      "meme": 285
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "babybub.com",
+    "domain": "babybub.com",
+    "primary_url": "https://babybub.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=143231655547828",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 52.9,
+    "percentil": null,
+    "ads_ativos": 1700,
+    "lps_unicas": null,
+    "dias_no_ar": 99,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1500,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=babybub.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551363/basex-lojas/babybub.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551363/basex-lojas/babybub.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 393,
+      "imagem": 1,
+      "meme": 92
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "Ergobaby",
+    "domain": "ergobaby.com",
+    "primary_url": "https://ergobaby.com/en-us",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=45732091646",
+    "shop_handle": "ergobaby",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 49.5,
+    "percentil": "p50-p75",
+    "ads_ativos": 770,
+    "lps_unicas": 6,
+    "dias_no_ar": 8,
+    "apps": [
+      "klaviyo",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "1748281349843698",
+        "inicio": "2026-07-13",
+        "copy": "Only one carrier gets you all the babywearing benefits you want with the comfort and healthy development you both need."
+      },
+      {
+        "id": "2554439491635791",
+        "inicio": "2026-07-13",
+        "copy": "Babywearing benefits meet healthy baby development."
+      },
+      {
+        "id": "1364174612344090",
+        "inicio": "2026-07-13",
+        "copy": "Carry your newborn? Yes, you can. In any of our carriers."
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 170,
+    "ads_google": 600,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ergobaby.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664659/basex-lojas/ergobaby.com-en-us.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664660/basex-lojas/ergobaby.com-en-us-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 9,
+      "imagem": 0,
+      "meme": 28
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "diekleineschnullerbacke.de",
+    "domain": "diekleineschnullerbacke.de",
+    "primary_url": "https://diekleineschnullerbacke.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=704089513103265",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.8,
+    "percentil": null,
+    "ads_ativos": 581,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 181,
+    "ads_google": 400,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=diekleineschnullerbacke.de",
+    "recorte": "Quarto Infantil Montessori",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "★ ★ ★ ★ ★ 4.9/5.0 Hervorragend auf Google Kostenloser Versand ab € 100,- | Baby- & Kinderprodukte für Kinderzimmer online kaufen – Die kleine Schnullerbacke",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 17,
+      "preco_max": 2339.1,
+      "preco_mediano": 149.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.032,
+      "heroi": {
+        "titulo": "MeowBaby Spielsofa Cord Premium - Slim Cord Edition",
+        "handle": "6083-meowbaby-spielsofa-cord-premium",
+        "preco": 349.9,
+        "preco_riscado": null
+      },
+      "preco_eur": 149.9
+    },
+    "formatos": {
+      "video": 78,
+      "imagem": 0,
+      "meme": 241
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "get.sabellife.com",
+    "domain": "sabellife.com",
+    "primary_url": "https://sabellife.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1214228538444502",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.6,
+    "percentil": null,
+    "ads_ativos": 526,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 494,
+    "ads_google": 32,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sabellife.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Sabel Life Ethiopian Black Seed Oil Softgels",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 2.97,
+      "preco_max": 99.99,
+      "preco_mediano": 47.495000000000005,
+      "moeda": "USD",
+      "riscado_frac": 0.5555555555555556,
+      "heroi": {
+        "titulo": "Sabel Black Seed Oil",
+        "handle": "ethiopian-black-seed-oil",
+        "preco": 39.99,
+        "preco_riscado": 65
+      },
+      "preco_eur": 43.7
+    },
+    "formatos": {
+      "video": 360,
+      "imagem": 3,
+      "meme": 150
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "tartanvibesclothing.com",
+    "domain": "tartanvibesclothing.com",
+    "primary_url": "https://tartanvibesclothing.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112033374444882",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 27.6,
+    "percentil": null,
+    "ads_ativos": 521,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 121,
+    "ads_google": 400,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=tartanvibesclothing.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 1,
+      "meme": 118
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "Maternique",
+    "domain": "maternique.com",
+    "primary_url": "https://www.maternique.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103356531532590",
+    "shop_handle": "maternique",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 53.9,
+    "percentil": "p75-plus",
+    "ads_ativos": 466,
+    "lps_unicas": 2,
+    "dias_no_ar": 9,
+    "apps": [
+      "judge_me",
+      "kaching_bundles",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "2040228279907789",
+        "inicio": "2026-07-13",
+        "copy": "🤰 \"My ribcage grew. My bra didn't.\"\n\nMamas, let’s talk about the pregnancy symptom that almost nobody prepares you for: ribcage expansion.\n\nBy the time you hit your third trimester, you might find yourself completely una"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 410,
+    "ads_google": 56,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=maternique.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786691631/basex-lojas/maternique.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786691633/basex-lojas/maternique.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "This site has limited support for your browser. We recommend switching to Edge, Chrome, Safari, or Firefox. 1\"}'> Black Friday Sale > 00 Days 21 Hours 47 Minutes 32 Seconds 1\"}'> © 2026 Maternique Made with ❤️ by Moms | ▷ Maternique | Maternity & Nursing Wear: Bras, Leggings, Undies & More",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 4.99,
+      "preco_max": 69.95,
+      "preco_mediano": 44.95,
+      "moeda": "USD",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "BLISS — Second-Skin, Silky Nursing Bra | Drop-Down Cups",
+        "handle": "bliss-second-skin-silky-nursing-bra-drop-down-cups",
+        "preco": 49.95,
+        "preco_riscado": null
+      },
+      "preco_eur": 41.35
+    },
+    "formatos": {
+      "video": 272,
+      "imagem": 1,
+      "meme": 83
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "peakpulseapparel.com",
+    "domain": "peakpulseapparel.com",
+    "primary_url": "https://www.peakpulseapparel.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=592832037245652",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.7,
+    "percentil": null,
+    "ads_ativos": 319,
+    "lps_unicas": null,
+    "dias_no_ar": 81,
+    "apps": [
+      "klaviyo",
+      "kiwi_size"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 319,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=peakpulseapparel.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "FREE DELIVERY OVER £60/$90 BLACK FRIDAY SALE HASSLE FREE RETURNS FREE DELIVERY OVER £60/$90 BLACK FRIDAY SALE HASSLE FREE RETURNS FREE DELIVERY OVER £60/$90 BLACK FRIDAY SALE HASSLE FREE RETURNS FREE DELIVERY OVER £60/$90 BLACK FRIDAY SALE HASSLE FREE RETURNS | PeakPulse",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 9.99,
+      "preco_max": 150,
+      "preco_mediano": 26.99,
+      "moeda": "GBP",
+      "riscado_frac": 0.8202247191011236,
+      "heroi": {
+        "titulo": "Pulse Windbreaker Jacket - Navy",
+        "handle": "pulse-windbreaker-jacket-navy",
+        "preco": 32.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 31.58
+    },
+    "formatos": {
+      "video": 266,
+      "imagem": 4,
+      "meme": 23
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "auramaternity.com",
+    "domain": "auramaternity.com",
+    "primary_url": "https://auramaternity.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=510163785515029",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 62.9,
+    "percentil": null,
+    "ads_ativos": 313,
+    "lps_unicas": null,
+    "dias_no_ar": 23,
+    "apps": [
+      "judge_me",
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 310,
+    "ads_google": 3,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=auramaternity.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Aura Maternity | Over-Bump Briefs + Free Size Exchanges",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 15,
+      "preco_max": 89,
+      "preco_mediano": 34.95,
+      "moeda": "USD",
+      "riscado_frac": 0.9767441860465116,
+      "heroi": {
+        "titulo": "Aura™ Ultra-Soft Maternity Support Panties",
+        "handle": "craddlecomfort",
+        "preco": 17,
+        "preco_riscado": 20
+      },
+      "preco_eur": 32.15
+    },
+    "formatos": {
+      "video": 20,
+      "imagem": 6,
+      "meme": 175
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "hobbii.co.uk",
+    "domain": "hobbii.co.uk",
+    "primary_url": "https://hobbii.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1850489121669070",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.4,
+    "percentil": null,
+    "ads_ativos": 302,
+    "lps_unicas": null,
+    "dias_no_ar": 42,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 300,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hobbii.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Yarns and accessories from Hobbii - Delivered with love.",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 110,
+      "preco_mediano": 5,
+      "moeda": "GBP",
+      "riscado_frac": 0.164,
+      "heroi": {
+        "titulo": "Friends Cotton 8/4",
+        "handle": "hp-1005532-friends-cotton-8-4",
+        "preco": 1.32,
+        "preco_riscado": 2.95
+      },
+      "preco_eur": 5.85
+    },
+    "formatos": {
+      "video": 61,
+      "imagem": 19,
+      "meme": 648
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "solniera.com",
+    "domain": "solniera.com",
+    "primary_url": "https://solniera.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1015744851619660",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.2,
+    "percentil": null,
+    "ads_ativos": 281,
+    "lps_unicas": null,
+    "dias_no_ar": 17,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 270,
+    "ads_google": 11,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=solniera.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "Rookie Baby",
+    "domain": "rookie-baby.com",
+    "primary_url": "https://rookie-baby.com/en-eu",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1519661118127238",
+    "shop_handle": "rookie-baby",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 55.1,
+    "percentil": "p75-plus",
+    "ads_ativos": 241,
+    "lps_unicas": 12,
+    "dias_no_ar": 61,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "4359985654253136",
+        "inicio": "2026-05-21",
+        "copy": "Leichter. Schneller. Luftiger.\nLerne unsere neue Premium Elite Air kennen – die neue Generation Babytrage für Eltern, die sich frei bewegen wollen.\n\nSie verbindet unser bewährtes Tragesystem mit noch mehr Leichtigkeit un"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 41,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=rookie-baby.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664655/basex-lojas/rookie-baby.com-en-eu.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664656/basex-lojas/rookie-baby.com-en-eu-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Baby carriers for newborns to toddlers | Rookie Berlin",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 14,
+      "preco_max": 500,
+      "preco_mediano": 199,
+      "moeda": "EUR",
+      "riscado_frac": 0.18421052631578946,
+      "heroi": {
+        "titulo": null,
+        "handle": "rookie-premium-baby-carrier",
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 199
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 15
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "myascendskin.com",
+    "domain": "myascendskin.com",
+    "primary_url": "https://myascendskin.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=294916213698253",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.4,
+    "percentil": null,
+    "ads_ativos": 229,
+    "lps_unicas": null,
+    "dias_no_ar": 32,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 29,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=myascendskin.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "ASCEND SKIN",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 35,
+      "preco_max": 35,
+      "preco_mediano": 35,
+      "moeda": "USD",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Ascend Body Butter",
+        "handle": "body-butter-ss",
+        "preco": 35,
+        "preco_riscado": 60
+      },
+      "preco_eur": 32.2
+    },
+    "formatos": {
+      "video": 19,
+      "imagem": 1,
+      "meme": 1
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "dailybebe.com",
+    "domain": "dailybebe.com",
+    "primary_url": "https://dailybebe.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=113814694669352",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.6,
+    "percentil": null,
+    "ads_ativos": 218,
+    "lps_unicas": null,
+    "dias_no_ar": 52,
+    "apps": [
+      "klaviyo",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 158,
+    "ads_google": 60,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dailybebe.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 9,
+      "imagem": 16,
+      "meme": 153
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "Néobulle",
+    "domain": "neobulle.fr",
+    "primary_url": "https://www.neobulle.fr/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=452907164751331",
+    "shop_handle": "neobulle",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 46.4,
+    "percentil": "p50-p75",
+    "ads_ativos": 212,
+    "lps_unicas": 3,
+    "dias_no_ar": 76,
+    "apps": [],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "2686591878378627",
+        "inicio": "2026-05-06",
+        "copy": "La gamme Néo, les porte-bébés préformés physiologiques pour les nouveau-nés et jusqu'à 4 ans."
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 12,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=neobulle.fr",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664662/basex-lojas/neobulle.fr.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664663/basex-lojas/neobulle.fr-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Français Langue Français English EUR € Pays Allemagne (EUR €) Andorre (EUR €) Australie (EUR €) Autriche (EUR €) Belgique (EUR €) Bulgarie (EUR €) Chypre (EUR €) Corée du Sud (EUR €) Croatie (EUR €) Danemark (EUR €) Émirats arabes unis (EUR €) Espagne (EUR €) Estonie (EUR €) État de la Cité du Vatican (EUR €) Finlande (EUR €) France (EUR €) Grèce (EUR €) Guadeloupe (EUR €) Guyane française (EUR €) Hongrie (EUR €) Irlande (EUR €) Israël (EUR €) Italie (EUR €) Japon (EUR €) Kosovo (EUR €) La Réunion (EUR €) Lettonie (EUR €) Lituanie (EUR €) Luxembourg (EUR €) Malaisie (EUR €) Malte (EUR €) Martinique (EUR €) Mayotte (EUR €) Monaco (EUR €) Norvège (EUR €) Nouvelle-Zélande (EUR €) Pays-Bas (EUR €) Pologne (EUR €) Polynésie française (EUR €) Portugal (EUR €) R.A.S. chinoise de Hong Kong (EUR €) Roumanie (EUR €) Royaume-Uni (EUR €) Saint-Barthélemy (EUR €) Saint-Marin (EUR €) Saint-Martin (EUR €) Saint-Pierre-et-Miquelon (EUR €) Singapour (EUR €) Slovaquie (EUR €) Slovénie (EUR €) Suède (EUR €) Suisse (EUR €) Tchéquie (EUR €) Wallis-et-Futuna (EUR €) 📣 BRADERIE NÉOBULLE : une sélection jusqu'à -50% 🚚 Expédition le jour même jusqu'à 12h Accès professionnel | Néobulle, l'univers bébé et maman : porte-bébés et soins",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 300,
+      "preco_mediano": 33.6,
+      "moeda": "EUR",
+      "riscado_frac": 0.33488372093023255,
+      "heroi": {
+        "titulo": "Huile Premières dents, apaise les gencives",
+        "handle": "huile-premieres-dents-apaise-les-gencives",
+        "preco": 9.9,
+        "preco_riscado": null
+      },
+      "preco_eur": 33.6
+    },
+    "formatos": {
+      "video": 6,
+      "imagem": 1,
+      "meme": 1
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "feetzdesigns.com",
+    "domain": "feetzdesigns.com",
+    "primary_url": "https://feetzdesigns.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1099978486529191",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 37.8,
+    "percentil": null,
+    "ads_ativos": 208,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 189,
+    "ads_google": 19,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=feetzdesigns.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Feetz & Co. — Foot Jewelry: Anklets, Toe Rings & Barefoot Sandals",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 14,
+      "preco_max": 200,
+      "preco_mediano": 62,
+      "moeda": "USD",
+      "riscado_frac": 0.37,
+      "heroi": {
+        "titulo": "Halo Anklet",
+        "handle": "halo-anklet-gold",
+        "preco": 62,
+        "preco_riscado": 72
+      },
+      "preco_eur": 57.04
+    },
+    "formatos": {
+      "video": 346,
+      "imagem": 2,
+      "meme": 80
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "bebcare.com",
+    "domain": "bebcare.com",
+    "primary_url": "https://bebcare.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=308779389883936",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 42.6,
+    "percentil": null,
+    "ads_ativos": 205,
+    "lps_unicas": null,
+    "dias_no_ar": 276,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bebcare.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "KOKADI",
+    "domain": "kokadi.de",
+    "primary_url": "https://checkout.kokadi.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=143050405711432",
+    "shop_handle": "kokadi",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 48,
+    "percentil": "p50-p75",
+    "ads_ativos": 202,
+    "lps_unicas": 1,
+    "dias_no_ar": 7,
+    "apps": [
+      "aftersell",
+      "judge_me"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1533169248354738",
+        "inicio": "2026-07-14",
+        "copy": "Der richtige Sitz beginnt mit dem Steg. ❤️\n\nReicht der Steg von Kniekehle zu Kniekehle, unterstützt du eine bequeme und ergonomische Sitzposition deines Babys. Im Reel zeigen wir dir Schritt für Schritt, wie du den Steg "
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kokadi.de",
+    "dominios_alt": [
+      {
+        "domain": "checkout.kokadi.com",
+        "ads": 2
+      }
+    ],
+    "lateralizando": 2,
+    "ads_operacao": 204,
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "Aperolabel",
+    "domain": "aperolabel.com",
+    "primary_url": "https://www.aperolabel.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1930682127146281",
+    "shop_handle": "aperolabel",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 43.9,
+    "percentil": null,
+    "ads_ativos": 172,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [
+      "klaviyo",
+      "pagefly"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 170,
+    "ads_google": 2,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=aperolabel.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784669236/basex-lojas/aperolabel.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784669237/basex-lojas/aperolabel.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous slide SPEND A$250+ GET A FREE APÉRO CAP. WHILST STOCK LASTS. SHOP 30% OFF ALREADY REDUCED STYLES OVER 5000+ 5 STAR REVIEWS SHOP 30% OFF EVERYTHING Next slide | 30% Off Everything | Black Friday – Apéro Label",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 500,
+      "preco_mediano": 85,
+      "moeda": "AUD",
+      "riscado_frac": 0.3592814371257485,
+      "heroi": {
+        "titulo": "Zadie Adjustable Wide Leg Trouser - Black",
+        "handle": "zadie-adjustable-wide-leg-trouser-black",
+        "preco": 129.99,
+        "preco_riscado": 0
+      },
+      "preco_eur": 51
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "Baby Tula",
+    "domain": "babytula.eu",
+    "primary_url": "https://babytula.eu",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=299691780049280",
+    "shop_handle": "babytula",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 54.6,
+    "percentil": "p50-p75",
+    "ads_ativos": 166,
+    "lps_unicas": 2,
+    "dias_no_ar": 12,
+    "apps": [
+      "klaviyo",
+      "rebuy",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "1669708217662101",
+        "inicio": "2026-07-09",
+        "copy": "Babywearing is simple and comfortable with the Explore Baby Carrier."
+      },
+      {
+        "id": "1049351737566451",
+        "inicio": "2026-07-09",
+        "copy": "Reduce carrying fatigue with ergonomic support from the Explore Baby Carrier."
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 80,
+    "ads_google": 86,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=babytula.eu",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664651/basex-lojas/babytula.eu.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664652/basex-lojas/babytula.eu-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 12
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "wardrobeplus.ie",
+    "domain": "wardrobeplus.ie",
+    "primary_url": "https://wardrobeplus.ie",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=458354034279568",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.1,
+    "percentil": null,
+    "ads_ativos": 157,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "gorgias"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 90,
+    "ads_google": 67,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=wardrobeplus.ie",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 134,
+      "imagem": 0,
+      "meme": 26
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "Marryshe",
+    "domain": "marryshe.com",
+    "primary_url": "https://www.marryshe.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101949258656145",
+    "shop_handle": "marryshe",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 45.1,
+    "percentil": "p50-p75",
+    "ads_ativos": 143,
+    "lps_unicas": 2,
+    "dias_no_ar": 1,
+    "apps": [
+      "loox",
+      "pagefly"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1760800741764698",
+        "inicio": "2026-07-02",
+        "copy": "From birthday parties to everyday outings🎀 princess dresses for every moment that needs a little sparkle.✨🛍️"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "angulo": "women-fashion · comfort-fit · vintage-dress",
+    "no_notion": true,
+    "ads_meta": 127,
+    "ads_google": 16,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=marryshe.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786691659/basex-lojas/marryshe.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786691660/basex-lojas/marryshe.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "🎁 BLACK FRIDAY: 15% OFF (CODE: BF15) | FREE SHIPPING OVER $119 | marryshe",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 9.9,
+      "preco_max": 449,
+      "preco_mediano": 79,
+      "moeda": "USD",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Baby Flower Girl Dress Toddler Birthday Party Dress Summer Green Cake Puffy Girl Formal Dresses",
+        "handle": "green-flowers-fluffy-princess-dress",
+        "preco": 59,
+        "preco_riscado": 99.99
+      },
+      "preco_eur": 72.68
+    },
+    "formatos": {
+      "video": 63,
+      "imagem": 56,
+      "meme": 20
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "CuboAi Smart Baby Monitor UK",
+    "domain": "uk.getcubo.com",
+    "primary_url": "https://uk.getcubo.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=117232014303274",
+    "shop_handle": "uk",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 37.7,
+    "percentil": "p50-p75",
+    "ads_ativos": 142,
+    "lps_unicas": 6,
+    "dias_no_ar": 0,
+    "apps": [
+      "privy"
+    ],
+    "tracking": [
+      "fb_pixel_id",
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "4022623531365439",
+        "inicio": "2026-07-24",
+        "copy": "Loved by new parents and praised by experts 👶✨. Voted the Best Smart Baby Monitor, CuboAi eases anxiety for 80% of first-time parents with thoughtful features like Covered-Face & Rollover Detection, Sleep Analytics, and "
+      },
+      {
+        "id": "1029860516357570",
+        "inicio": "2026-07-24",
+        "copy": "This baby monitor was very heavily recommended and I’m excited to see how it goes for us once baby arrives. \n\nCuboAi has given me a discount code for $20 off! BRE2026 \n\n@bountyparents @cuboai_australia \n\n#bountyparents #"
+      }
+    ],
+    "ads_meta": 142,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=uk.getcubo.com",
+    "dominios_alt": [
+      {
+        "domain": "us.getcubo.com",
+        "ads": 32
+      },
+      {
+        "domain": "fr.getcubo.com",
+        "ads": 9
+      }
+    ],
+    "lateralizando": 3,
+    "ads_operacao": 142,
+    "marca_propria": false,
+    "momento": "Parou de anunciar",
+    "vitrine": {
+      "oferta_texto": "Black Friday Starts Now! Sign up & get a £15 code for extra savings. 🎉 | CuboAi | Smart Baby Monitor for Safer Sleep & Proactive Alerts – CuboAi",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 19,
+      "preco_max": 299,
+      "preco_mediano": 38,
+      "moeda": "GBP",
+      "riscado_frac": 0.11538461538461539,
+      "heroi": {
+        "titulo": "CuboAi Smart Baby Monitor 3",
+        "handle": "cuboai-smart-baby-monitor",
+        "preco": 219,
+        "preco_riscado": 279
+      },
+      "preco_eur": 44.46
+    },
+    "formatos": {
+      "video": 98,
+      "imagem": 0,
+      "meme": 72
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "Breccia",
+    "domain": "brecciaindust.com",
+    "primary_url": "https://www.brecciaindust.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=460868207745436",
+    "shop_handle": "brecciaindust",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 70.2,
+    "percentil": "p75-plus",
+    "ads_ativos": 133,
+    "lps_unicas": 5,
+    "dias_no_ar": 71,
+    "apps": [
+      "hextom",
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1926457708234912",
+        "inicio": "2026-04-22",
+        "copy": "Tap and get your Newborn Set 100% organic otton with a KNITTED BLANKET as a GIFT 🎁 So you have the most special arrival from the hospital and if you have any doubts you can just text me! ❤️\nhttps://www.brecciaindust.com/"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "angulo": "urgency-scarcity · limited-drop · streetwear-apparel",
+    "no_notion": true,
+    "ads_meta": 58,
+    "ads_google": 75,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=brecciaindust.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280747/basex-lojas/brecciaindust.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280748/basex-lojas/brecciaindust.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 59,
+      "imagem": 12,
+      "meme": 0
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "Mama Tobe",
+    "domain": "mama-tobe.de",
+    "primary_url": "https://mama-tobe.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106445734137844",
+    "shop_handle": "mama-tobe",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 52,
+    "percentil": null,
+    "ads_ativos": 130,
+    "lps_unicas": null,
+    "dias_no_ar": 236,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 130,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mama-tobe.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547384/basex-lojas/mama-tobe.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547385/basex-lojas/mama-tobe.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 15,
+      "imagem": 24,
+      "meme": 43
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "modelchic.co.uk",
+    "domain": "modelchic.co.uk",
+    "primary_url": "https://modelchic.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=263356787058930",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 52.8,
+    "percentil": null,
+    "ads_ativos": 125,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "stamped",
+      "track17"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 110,
+    "ads_google": 15,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=modelchic.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 41,
+      "imagem": 0,
+      "meme": 8
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "uk.momanda.cc",
+    "domain": "uk.momanda.cc",
+    "primary_url": "https://uk.momanda.cc",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=418464594675847",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 65.1,
+    "percentil": null,
+    "ads_ativos": 120,
+    "lps_unicas": null,
+    "dias_no_ar": 29,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 120,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=uk.momanda.cc",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous Sitewide Event | 15% Off any 1 item, 20% Off £70+, 30% Off £135+ BF Flash Sale Collection | Up to 50% OFF Next | Momanda Chic Nursing & Maternity Wear | Comfort Meets Style",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 12.5,
+      "preco_max": 46,
+      "preco_mediano": 27,
+      "moeda": "GBP",
+      "riscado_frac": 0.17894736842105263,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 31.59
+    },
+    "formatos": {
+      "video": 53,
+      "imagem": 0,
+      "meme": 10
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "eu.momanda.cc",
+    "domain": "eu.momanda.cc",
+    "primary_url": "https://eu.momanda.cc",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=418464594675847",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 69.3,
+    "percentil": null,
+    "ads_ativos": 120,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 120,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=eu.momanda.cc",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547378/basex-lojas/eu.momanda.cc.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547380/basex-lojas/eu.momanda.cc-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous Sitewide Event | 15% Off any 1 item, 20% Off €75+, 30% Off €140+ BF Flash Sale Collection | Up to 50% OFF Next | Momanda Chic Nursing & Maternity Wear | Comfort Meets Style",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 13,
+      "preco_max": 45,
+      "preco_mediano": 28,
+      "moeda": "EUR",
+      "riscado_frac": 0.13541666666666666,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 28
+    },
+    "formatos": {
+      "video": 53,
+      "imagem": 0,
+      "meme": 10
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "Bumpbabe",
+    "domain": "bumpbabe.com",
+    "primary_url": "https://bumpbabe.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=720012047858187",
+    "shop_handle": "bumpbabe",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 53.5,
+    "percentil": "p75-plus",
+    "ads_ativos": 110,
+    "lps_unicas": 8,
+    "dias_no_ar": 4,
+    "apps": [
+      "judge_me",
+      "klaviyo",
+      "simprosys_feed"
+    ],
+    "tracking": [
+      "ga4_id",
+      "lucky_orange"
+    ],
+    "criativos": [
+      {
+        "id": "1540265287640371",
+        "inicio": "2026-07-18",
+        "copy": "Your New Favorite Maternity Dress 💃💕\nSoft, stretchy, and perfectly flattering. Whether it’s a brunch date or a quick errand, this is the one you’ll live in all through your pregnancy. 🤰💖"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 48,
+    "ads_google": 62,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bumpbabe.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547383/basex-lojas/bumpbabe.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547383/basex-lojas/bumpbabe.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 6,
+      "imagem": 11,
+      "meme": 10
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "kooden.co",
+    "domain": "kooden.co",
+    "primary_url": "https://kooden.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1091086887410736",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 44.1,
+    "percentil": null,
+    "ads_ativos": 102,
+    "lps_unicas": null,
+    "dias_no_ar": 32,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 100,
+    "ads_google": 2,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kooden.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "tushbaby.com",
+    "domain": "tushbaby.com",
+    "primary_url": "https://tushbaby.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1854216391562948",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57,
+    "percentil": null,
+    "ads_ativos": 98,
+    "lps_unicas": null,
+    "dias_no_ar": 158,
+    "apps": [
+      "klaviyo",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 25,
+    "ads_google": 73,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=tushbaby.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "babysensemonitors.co.uk",
+    "domain": "babysensemonitors.co.uk",
+    "primary_url": "https://babysensemonitors.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=584190398104017",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.4,
+    "percentil": null,
+    "ads_ativos": 97,
+    "lps_unicas": null,
+    "dias_no_ar": 15,
+    "apps": [
+      "klaviyo",
+      "yotpo",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 11,
+    "ads_google": 86,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=babysensemonitors.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 10,
+      "imagem": 0,
+      "meme": 9
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "mumshape.com",
+    "domain": "mumshape.com",
+    "primary_url": "https://mumshape.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=411112498750380",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 63.1,
+    "percentil": null,
+    "ads_ativos": 92,
+    "lps_unicas": null,
+    "dias_no_ar": 173,
+    "apps": [
+      "klaviyo",
+      "loox"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 49,
+    "ads_google": 43,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mumshape.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547381/basex-lojas/mumshape.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547381/basex-lojas/mumshape.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 12,
+      "meme": 1
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "tryodorable.com",
+    "domain": "tryodorable.com",
+    "primary_url": "https://tryodorable.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1354005461125917",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 38.7,
+    "percentil": null,
+    "ads_ativos": 90,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 90,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=tryodorable.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "fidella.org",
+    "domain": "fidella.org",
+    "primary_url": "https://fidella.org",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=173005472883561",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 35.2,
+    "percentil": null,
+    "ads_ativos": 89,
+    "lps_unicas": null,
+    "dias_no_ar": 800,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 67,
+    "ads_google": 22,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=fidella.org",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 40
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "vava.com",
+    "domain": "vava.com",
+    "primary_url": "https://www.vava.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1626536400967893",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.9,
+    "percentil": null,
+    "ads_ativos": 75,
+    "lps_unicas": null,
+    "dias_no_ar": 18,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "privy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 71,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=vava.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "30 Days Free Trial & 12 Months Warranty Free shipping for order over $35 Free shipping for order over $35 Pause slideshow Play slideshow | VAVA Official Website | Baby Monitors, Baby Thermometer, Night Lights",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 1.48,
+      "preco_max": 3999,
+      "preco_mediano": 89.99,
+      "moeda": "USD",
+      "riscado_frac": 0.8947368421052632,
+      "heroi": {
+        "titulo": "VAVA 720P Video Baby Monitor",
+        "handle": "720p-hd-video-baby-monitor",
+        "preco": 144.99,
+        "preco_riscado": 199.99
+      },
+      "preco_eur": 82.79
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "nanit.de",
+    "domain": "nanit.de",
+    "primary_url": "https://nanit.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=430988876764864",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.8,
+    "percentil": null,
+    "ads_ativos": 69,
+    "lps_unicas": null,
+    "dias_no_ar": 52,
+    "apps": [
+      "klaviyo",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 20,
+    "ads_google": 49,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nanit.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Facebook Instagram TikTok Black Friday Deals: Jetzt 30 % sparen! Nur solange der Vorrat reicht. Black Friday Deals: Jetzt 30 % sparen! Nur solange der Vorrat reicht. | Nanit.de | Smartes Babyphone – Sensorfreie Atembewegungsüberwachung & Schlaf‑Insights",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 29,
+      "preco_max": 314,
+      "preco_mediano": 129,
+      "moeda": "EUR",
+      "riscado_frac": 0.5,
+      "heroi": {
+        "titulo": "Nanit Pro Kamera Babyphone mit App + Bodenständer",
+        "handle": "babyphone-mit-bodenstaender-und-atemueberwachung",
+        "preco": 279,
+        "preco_riscado": 399
+      },
+      "preco_eur": 129
+    },
+    "formatos": {
+      "video": 16,
+      "imagem": 0,
+      "meme": 9
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "uk.flybaby.berlin",
+    "domain": "uk.flybaby.berlin",
+    "primary_url": "https://uk.flybaby.berlin",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=108860038818657",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.1,
+    "percentil": null,
+    "ads_ativos": 65,
+    "lps_unicas": null,
+    "dias_no_ar": 33,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 65,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=uk.flybaby.berlin",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 33,
+      "imagem": 0,
+      "meme": 16
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "renuethelabel.com",
+    "domain": "renuethelabel.com",
+    "primary_url": "https://renuethelabel.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104185328198664",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.2,
+    "percentil": null,
+    "ads_ativos": 58,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 37,
+    "ads_google": 21,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=renuethelabel.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547392/basex-lojas/renuethelabel.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547393/basex-lojas/renuethelabel.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 13,
+      "imagem": 0,
+      "meme": 22
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "momsbae.com",
+    "domain": "momsbae.com",
+    "primary_url": "https://momsbae.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=130738060124233",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 41.9,
+    "percentil": null,
+    "ads_ativos": 54,
+    "lps_unicas": null,
+    "dias_no_ar": 13,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 49,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=momsbae.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547389/basex-lojas/momsbae.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547389/basex-lojas/momsbae.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "Sustainabub",
+    "domain": "sustainabub.com",
+    "primary_url": "https://sustainabub.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=143864682151625",
+    "shop_handle": "sustainabub",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 55.1,
+    "percentil": "p75-plus",
+    "ads_ativos": 52,
+    "lps_unicas": 1,
+    "dias_no_ar": 130,
+    "apps": [
+      "hextom",
+      "klaviyo",
+      "loox",
+      "vitals"
+    ],
+    "tracking": [
+      "ga4_id",
+      "lucky_orange"
+    ],
+    "criativos": [
+      {
+        "id": "1224475829890807",
+        "inicio": "2026-03-13",
+        "copy": "Baby settled and close. Your hands free to move. That's what motherhood with a Sustainabub wrap feels like 🤍\nMade from bamboo and organic cotton for exceptional softness and breathability - the kind of quality that doesn"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 49,
+    "ads_google": 3,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sustainabub.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784734542/basex-lojas/sustainabub.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664650/basex-lojas/sustainabub.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 29,
+      "imagem": 0,
+      "meme": 16
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "owletcare.com",
+    "domain": "owletcare.com",
+    "primary_url": "https://owletcare.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=314944768605525",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.5,
+    "percentil": null,
+    "ads_ativos": 51,
+    "lps_unicas": null,
+    "dias_no_ar": 35,
+    "apps": [
+      "klaviyo",
+      "rebuy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 8,
+    "ads_google": 43,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=owletcare.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "IMPORTANT SAFETY UPDATE FOR OWLET CAMERA USERS • Learn More | Owlet Baby Monitor: First-of-its-kind FDA-cleared smart baby monitor – Owlet US",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 10,
+      "preco_max": 699,
+      "preco_mediano": 49.99,
+      "moeda": "USD",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Dream Sock®",
+        "handle": "owlet-dream-sock",
+        "preco": 299.99,
+        "preco_riscado": 299.99
+      },
+      "preco_eur": 45.99
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "mamarella.com",
+    "domain": "mamarella.com",
+    "primary_url": "https://mamarella.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1680566982246020",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 24.1,
+    "percentil": null,
+    "ads_ativos": 48,
+    "lps_unicas": null,
+    "dias_no_ar": 96,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 11,
+    "ads_google": 37,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mamarella.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547395/basex-lojas/mamarella.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547396/basex-lojas/mamarella.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 3,
+      "meme": 0
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "Mini Milkys",
+    "domain": "minimilkys.com",
+    "primary_url": "https://minimilkys.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=241126009086392",
+    "shop_handle": "minimilkys",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 63.6,
+    "percentil": "p75-plus",
+    "ads_ativos": 39,
+    "lps_unicas": 8,
+    "dias_no_ar": 232,
+    "apps": [
+      "klaviyo",
+      "loox"
+    ],
+    "tracking": [
+      "ga4_id",
+      "hotjar_id"
+    ],
+    "criativos": [
+      {
+        "id": "687521447748407",
+        "inicio": "2025-11-12",
+        "copy": "Eltern kennen das: Wickeln mitten in der Nacht – endlose Knöpfe, kalte Reißverschlüsse, ein weinendes Baby.\nMit dem Mini Milkys Strampler geht das in Sekunden – ohne Aufwachen, ohne Stress, ohne Tränen.\n\nDie Vorteile auf"
+      },
+      {
+        "id": "25370884292528604",
+        "inicio": "2025-12-11",
+        "copy": "💕 Wickeln ohne Tränen\nBei vielen Stramplern wird jeder Knopf und jede kleine Bewegung zur Geduldsprobe: Das An- und Ausziehen beim Wickeln dauert viel zu lange.\n\nDer Mini Milkys Strampler macht es dir endlich leicht. Das"
+      },
+      {
+        "id": "1799530750718462",
+        "inicio": "2026-03-13",
+        "copy": "Schluss mit nervigen Druckknöpfen! 🛑 Dieser Strampler macht Wickeln fast schon zu einfach:\n\nHinten öffnen, Windel wechseln, schließen. Fertig. Ganz ohne das Baby komplett auszuziehen.\n\nDas Ganze dauert keine 60 Sekunden."
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "angulo": "baby-soft · newborn-cute · photo-UGC",
+    "no_notion": true,
+    "ads_meta": 32,
+    "ads_google": 7,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=minimilkys.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787337039/basex-lojas/minimilkys.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787337041/basex-lojas/minimilkys.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Zurück 30 Tage Zufriedenheits-Garantie Kostenloser Versand ab 99€ (DE) LIEFERUNG 1-3 WERKTAGE von hebammen empfohlen 🖤 ⭐⭐⭐⭐⭐ 4,9 (10.000+ zufriedene Eltern) Vor | Home - Mini Milkys",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 179.6,
+      "preco_mediano": 44.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.09433962264150944,
+      "heroi": {
+        "titulo": "Mitwachsender Einteiler - Jade",
+        "handle": "einteiler-jade",
+        "preco": 44.9,
+        "preco_riscado": null
+      },
+      "preco_eur": 44.9
+    },
+    "formatos": {
+      "video": 11,
+      "imagem": 0,
+      "meme": 24
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "jartoo.com",
+    "domain": "jartoo.com",
+    "primary_url": "https://jartoo.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=170626499469730",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.1,
+    "percentil": null,
+    "ads_ativos": 39,
+    "lps_unicas": null,
+    "dias_no_ar": 37,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 35,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=jartoo.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "pheromen.com",
+    "domain": "pheromen.com",
+    "primary_url": "https://pheromen.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1363077083552221",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57,
+    "percentil": null,
+    "ads_ativos": 38,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "pagefly",
+      "growave",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 38,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=pheromen.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 2,
+      "meme": 2
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "shapsee.com",
+    "domain": "shapsee.com",
+    "primary_url": "https://shapsee.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1009966945543431",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.5,
+    "percentil": null,
+    "ads_ativos": 34,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 34,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shapsee.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous Free shipping on all orders. Buy 2, Get 1 FREE | Add 3 to qualify ✅ 30-Day Hassle-Free Returns Next | Shapsee| Women’s best shapewear, underwear, pants and yoga clothing",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 20,
+      "preco_max": 96,
+      "preco_mediano": 42,
+      "moeda": "USD",
+      "riscado_frac": 0.25675675675675674,
+      "heroi": {
+        "titulo": "Shapsee Compression Double Full Body Stage 2 Faja With Bra Shapewear",
+        "handle": "compression-double-full-body-stage-2-faja-with-bra-shapewear",
+        "preco": 55,
+        "preco_riscado": null
+      },
+      "preco_eur": 38.64
+    },
+    "formatos": {
+      "video": 27,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "mamafique.com",
+    "domain": "mamafique.com",
+    "primary_url": "https://mamafique.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=207826779072076",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 78.4,
+    "percentil": null,
+    "ads_ativos": 33,
+    "lps_unicas": null,
+    "dias_no_ar": 62,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 33,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mamafique.com",
+    "marca_propria": false,
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "sensitest.nl",
+    "domain": "sensitest.nl",
+    "primary_url": "https://www.sensitest.nl/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101761676598743",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 37.4,
+    "percentil": null,
+    "ads_ativos": 33,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 22,
+    "ads_google": 11,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sensitest.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "20% KORTING OP ALLES | CODE: BF20 20% KORTING OP ALLES | CODE: BF20 | Kinderwens, Zwangerschap & Babyproducten | Sensitest",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 0.49,
+      "preco_max": 179.95,
+      "preco_mediano": 19.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.021052631578947368,
+      "heroi": {
+        "titulo": "Zwangerschapstest Extra Vroeg 6 Dagen – Dipstick 10 mIU/ml hCG Test – Sensitest",
+        "handle": "sensitest-zwangerschapstest-extra-vroeg-6-dagen-dipstick",
+        "preco": 4.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 19.95
+    },
+    "formatos": {
+      "video": 17,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "happibub.com",
+    "domain": "happibub.com",
+    "primary_url": "https://happibub.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=984113311442245",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.8,
+    "percentil": null,
+    "ads_ativos": 31,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [
+      "klaviyo",
+      "vitals",
+      "track17",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 31,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=happibub.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551361/basex-lojas/happibub.com.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 33,
+      "imagem": 0,
+      "meme": 8
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "Izmi Baby",
+    "domain": "izmibaby.co.uk",
+    "primary_url": "https://izmibaby.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=326029164234434",
+    "shop_handle": "izmibaby",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 43.6,
+    "percentil": "p25-p50",
+    "ads_ativos": 30,
+    "lps_unicas": 11,
+    "dias_no_ar": 12,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1070246662347993",
+        "inicio": "2026-07-09",
+        "copy": "Hot day. Big kid. Tired legs. You need this! The Izmi Breeze Adventure Carrier is the compact 3-in-1 front, back and hip carrier for 1 to 6-year-olds, up to 32kg."
+      },
+      {
+        "id": "1709866230245212",
+        "inicio": "2026-07-09",
+        "copy": "Holiday with a 1 to 6-year-old? You need the Izmi Adventure Carrier. The compact front, back and hip carrier for toddlers and big kids. Up to 32kg."
+      },
+      {
+        "id": "1719728882569198",
+        "inicio": "2026-07-13",
+        "copy": "Think they're too big for a carrier? Think again. Izmi Adventure Carriers are perfect for tired legs, big feelings and family adventures."
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 18,
+    "ads_google": 12,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=izmibaby.co.uk",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664664/basex-lojas/izmibaby.co.uk.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664666/basex-lojas/izmibaby.co.uk-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 12,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "themamaset.com",
+    "domain": "themamaset.com",
+    "primary_url": "https://themamaset.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=115491766523857",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Perene funciona sempre",
+    "score": 58.5,
+    "percentil": null,
+    "ads_ativos": 27,
+    "lps_unicas": null,
+    "dias_no_ar": 185,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 22,
+    "ads_google": 5,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=themamaset.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547386/basex-lojas/themamaset.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547387/basex-lojas/themamaset.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 6,
+      "imagem": 0,
+      "meme": 9
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "budblossomslings.com",
+    "domain": "budblossomslings.com",
+    "primary_url": "https://budblossomslings.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=565926787169830",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.3,
+    "percentil": null,
+    "ads_ativos": 25,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 18,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=budblossomslings.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Le Black Friday est en ligne ! NEW : le porte-bébé de hanche Swing Payez en 3x avec Klarna 💳 Livraison gratuite à partir de 200€ 📦 Livraison dans le monde entier 🌍 -5% en s'inscrivant à notre Newsletter Des milliers de parents satisfaits , consultez les avis de nos clients Tout le nécessaire pour le portage physiologique de bébé Cours de portage en visio offert avec une monitrice de portage pour l’achat d’un moyen de portage. Réservez votre créneau ici Pour les femmes, par les femmes Portage Physiologique Éthique et durable Validé par les pros | Porte bébé physiologique Oeko-tex et éthique, installation en 30 sec !",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 16.95,
+      "preco_max": 434.8,
+      "preco_mediano": 99.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.32653061224489793,
+      "heroi": {
+        "titulo": "Porte-bébé Exquis Taupe",
+        "handle": "exquis-baby-carrier",
+        "preco": 184.95,
+        "preco_riscado": 174.95
+      },
+      "preco_eur": 99.95
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 3
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "Amber and Noah",
+    "domain": "amberandnoah.co.uk",
+    "primary_url": "https://www.amberandnoah.co.uk/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1320856871401957",
+    "shop_handle": "amberandnoah",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 55.7,
+    "percentil": "p75-plus",
+    "ads_ativos": 21,
+    "lps_unicas": 2,
+    "dias_no_ar": 17,
+    "apps": [
+      "growave",
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1747698246543728",
+        "inicio": "2026-06-15",
+        "copy": "Packing your hospital bag?\n\nDon't forget his coming home outfit. \n\nOur personalised knitted rompers are embroidered with his name."
+      },
+      {
+        "id": "2198135844365070",
+        "inicio": "2026-06-28",
+        "copy": "The personalised baby romper everyone is talking about 💕\n\n✨ Custom embroidered name\n✨100% cotton\n✨Loved by 30,000+ families world wide\n\nMade especially for your little one"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "angulo": "baby-essentials · newborn-gift · problem-solution",
+    "no_notion": true,
+    "ads_meta": 21,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=amberandnoah.co.uk",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787288986/basex-lojas/amberandnoah.co.uk.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787288987/basex-lojas/amberandnoah.co.uk-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow FREE PERSONALISATION | WE SHIP WORLDWIDE | FREE UK SHIPPING ON ALL ORDERS OVER £60 SHOP OUR BRAND NEW CHRISTMAS COLLECTION | Luxury Personalised Baby Clothes, Gifts & Knitwear – Amber and Noah",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": "christmas",
+      "preco_min": 0.8,
+      "preco_max": 200,
+      "preco_mediano": 18,
+      "moeda": "GBP",
+      "riscado_frac": 0.9936708860759493,
+      "heroi": {
+        "titulo": "Blue Knitted Baby Hat",
+        "handle": "baby-knitted-pom-hat-3-colours",
+        "preco": 10.4,
+        "preco_riscado": 13
+      },
+      "preco_eur": 21.06
+    },
+    "formatos": {
+      "video": 16,
+      "imagem": 0,
+      "meme": 18
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "3babies.de",
+    "domain": "3babies.de",
+    "primary_url": "https://3babies.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=667364816450784",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 34.7,
+    "percentil": null,
+    "ads_ativos": 21,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 9,
+    "ads_google": 12,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=3babies.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 9
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "mayan-fashion.de",
+    "domain": "mayan-fashion.de",
+    "primary_url": "https://mayan-fashion.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101847042702707",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.5,
+    "percentil": null,
+    "ads_ativos": 20,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "klaviyo",
+      "loox"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 11,
+    "ads_google": 9,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mayan-fashion.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787288989/basex-lojas/mayan-fashion.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787288990/basex-lojas/mayan-fashion.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 3
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "bumpsuit.co",
+    "domain": "bumpsuit.com",
+    "primary_url": "https://www.bumpsuit.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111100387093972",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 54.8,
+    "percentil": null,
+    "ads_ativos": 16,
+    "lps_unicas": null,
+    "dias_no_ar": 138,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "okendo",
+      "tapcart",
+      "pagefly"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 16,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bumpsuit.com",
+    "marca_propria": false,
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "June 22",
+    "domain": "june-22.com",
+    "primary_url": "https://www.june-22.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2021798371478426",
+    "shop_handle": "june-22",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 51.3,
+    "percentil": "p50-p75",
+    "ads_ativos": 16,
+    "lps_unicas": 5,
+    "dias_no_ar": 18,
+    "apps": [
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "2128789318521107",
+        "inicio": "2026-07-03",
+        "copy": "Profitez de nos offres du moment.\nUne fois les stocks partis, c'est terminé.\n→ Découvrir les promotions"
+      },
+      {
+        "id": "1555373702984351",
+        "inicio": "2026-07-08",
+        "copy": "☀️ Le soleil vous va si bien.\n\nEasy Baby Mimosa.\nLe porte-bébé qui sent déjà les vacances.\n\n👉 Découvrir"
+      },
+      {
+        "id": "2052533878806424",
+        "inicio": "2026-07-08",
+        "copy": "🌸 Et si la couleur changeait votre journée ?\n\nDes fleurs, des câlins et des souvenirs à créer.\nFabriqué à Barcelone, pensé pour votre quotidien.\n\n👉 Découvrir Easy Baby"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 10,
+    "ads_google": 6,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=june-22.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664647/basex-lojas/june-22.com-en.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664649/basex-lojas/june-22.com-en-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Made in Barcelona · Free babywearing coaching · 🍂 A little hug: 10% off orders over €59 with code JUNE10 · 🎁 Bundles: save 15% on 2 eligible items or 20% on 3 or more. | June 22 | Stylish ergonomic baby carriers – Made in Barcelona",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 6,
+      "preco_max": 159,
+      "preco_mediano": 75,
+      "moeda": "EUR",
+      "riscado_frac": 0.21904761904761905,
+      "heroi": {
+        "titulo": "Couverture - Extension de Portage | Cuddle Flocon",
+        "handle": "pre-commande-couverture-de-portage-snuggle-flocon",
+        "preco": 85,
+        "preco_riscado": 85
+      },
+      "preco_eur": 75
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 1,
+      "meme": 3
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "mikucare.com",
+    "domain": "mikucare.com",
+    "primary_url": "https://mikucare.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=114881739201353",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.6,
+    "percentil": null,
+    "ads_ativos": 16,
+    "lps_unicas": null,
+    "dias_no_ar": 44,
+    "apps": [
+      "klaviyo",
+      "stamped",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 15,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mikucare.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "lazybaby.co.uk",
+    "domain": "lazybaby.co.uk",
+    "primary_url": "https://www.lazybaby.co.uk/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=594033177424503",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 29.1,
+    "percentil": null,
+    "ads_ativos": 15,
+    "lps_unicas": null,
+    "dias_no_ar": 13,
+    "apps": [
+      "loox",
+      "mailchimp"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 11,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lazybaby.co.uk",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280753/basex-lojas/lazybaby.co.uk.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280754/basex-lojas/lazybaby.co.uk-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "📦 FREE UK DELIVERY WHEN YOU SPEND £30! SAME WORKING DAY DISPATCH - ORDER BY 2PM ⏰ | Lazy Baby | Lazy Baby Clothing | Baby Shower Gift Bundles",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 100,
+      "preco_mediano": 20,
+      "moeda": "GBP",
+      "riscado_frac": 0.46153846153846156,
+      "heroi": {
+        "titulo": "Just Done 9 Months Inside® New Born Baby Grow | Baby Shower Gift | New Baby Girl Gift Idea",
+        "handle": "funny-baby-baby-grow-for-boy-or-girl-just-done-9-months-inside-baby-shower-gift-pregnancy-reveal-coming-home-outfit-baby-announcement-lazy-baby",
+        "preco": 30,
+        "preco_riscado": null
+      },
+      "preco_eur": 23.4
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "yewendress.com",
+    "domain": "yewendress.com",
+    "primary_url": "https://yewendress.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=613107841896599",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 36.4,
+    "percentil": null,
+    "ads_ativos": 15,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "loox",
+      "simprosys_feed",
+      "gempages",
+      "kiwi_size"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 11,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=yewendress.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547391/basex-lojas/yewendress.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547392/basex-lojas/yewendress.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "kissminis.com",
+    "domain": "kissminis.com",
+    "primary_url": "https://kissminis.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102521149467436",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 17.4,
+    "percentil": null,
+    "ads_ativos": 9,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 9,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kissminis.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280766/basex-lojas/kissminis.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280767/basex-lojas/kissminis.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 3,
+      "meme": 15
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "Feedmethreads",
+    "domain": "feedmethreads.com",
+    "primary_url": "https://feedmethreads.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=164712033382626",
+    "shop_handle": "feedmethreads",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 30.9,
+    "percentil": null,
+    "ads_ativos": 9,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 8,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=feedmethreads.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784669238/basex-lojas/feedmethreads.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784669239/basex-lojas/feedmethreads.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Welcome to Feed Me Threads a stylish, affordable brand specialising in nursing clothing FREE UK, EU AND INTERNATIONAL SHIPPING Designed by mothers and made in England BUY 2 GET 5% OFF / BUY 3 GET 10% OFF / BUY 4 OR MORE GET 15% OFF | Affordable breastfeeding nursing clothes – FEED ME THREADS",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 12.99,
+      "preco_max": 41.99,
+      "preco_mediano": 17.99,
+      "moeda": "GBP",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Black Under-Bust Nursing Vest",
+        "handle": "black-under-bust-nursing-vest",
+        "preco": 14.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 21.05
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "cuboai.com",
+    "domain": "us.getcubo.com",
+    "primary_url": "https://us.getcubo.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1159056454264051",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45,
+    "percentil": null,
+    "ads_ativos": 9,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [
+      "klaviyo",
+      "privy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 9,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=us.getcubo.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Sale ends Nov 30 🔥 Subscribe for an extra discount code! | CuboAi | Smart Baby Monitor for Newborn Sleep & Safety Alerts – CuboAi",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 10,
+      "preco_max": 1000,
+      "preco_mediano": 65,
+      "moeda": "USD",
+      "riscado_frac": 0.17142857142857143,
+      "heroi": {
+        "titulo": "CuboAi Smart Baby Monitor 3",
+        "handle": "cuboai-smart-baby-monitor",
+        "preco": 239,
+        "preco_riscado": 359
+      },
+      "preco_eur": 59.8
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "CuboAi",
+    "domain": "cuboai.com",
+    "primary_url": "https://us.getcubo.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1159056454264051",
+    "shop_handle": "cuboai",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 45,
+    "percentil": "p75-plus",
+    "ads_ativos": 9,
+    "lps_unicas": 1,
+    "dias_no_ar": 16,
+    "apps": [
+      "klaviyo",
+      "privy"
+    ],
+    "tracking": [
+      "fb_pixel_id",
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "2491620037951211",
+        "inicio": "2026-07-08",
+        "copy": "Maximale Sicherheit für dein Baby – rund um die Uhr. Erlebe branchenführende Technologie und smarte Babyüberwachung für nur 1,06€ pro Tag – eine kleine Investition für grenzenlose Ruhe und Sicherheit."
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 9,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=cuboai.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Sale ends Nov 30 🔥 Subscribe for an extra discount code! | CuboAi | Smart Baby Monitor for Newborn Sleep & Safety Alerts – CuboAi",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 10,
+      "preco_max": 1000,
+      "preco_mediano": 65,
+      "moeda": "USD",
+      "riscado_frac": 0.17142857142857143,
+      "heroi": {
+        "titulo": "CuboAi Smart Baby Monitor 3",
+        "handle": "cuboai-smart-baby-monitor",
+        "preco": 239,
+        "preco_riscado": 359
+      },
+      "preco_eur": 59.8
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "Arenti Europe",
+    "domain": "de.arenti.com",
+    "primary_url": "https://de.arenti.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=211287728726366",
+    "shop_handle": "de",
+    "platform": "shopify",
+    "shopify_confidence": 0.3333333333333333,
+    "trilho": "Descoberta rara",
+    "score": 33.6,
+    "percentil": "p50-p75",
+    "ads_ativos": 9,
+    "lps_unicas": 1,
+    "dias_no_ar": 11,
+    "apps": [
+      "simprosys_feed"
+    ],
+    "tracking": [
+      "ga4_id",
+      "hotjar_id"
+    ],
+    "criativos": [
+      {
+        "id": "2337532083723128",
+        "inicio": "2026-07-13",
+        "copy": "😔 Too many WiFi baby monitors get hacked.\n💞 Arenti AInanny 2K UHD Baby Monitor keeps your baby safe with a local screen that works privately and securely — no WiFi required.\n📱 Requires WiFi for both camera and app — only"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 9,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=de.arenti.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784942991/basex-lojas/de.arenti.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784942992/basex-lojas/de.arenti.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 7
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "elsara.de",
+    "domain": "elsara.de",
+    "primary_url": "https://elsara.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=119758647778770",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.1,
+    "percentil": null,
+    "ads_ativos": 8,
+    "lps_unicas": null,
+    "dias_no_ar": 48,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=elsara.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280750/basex-lojas/elsara.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280751/basex-lojas/elsara.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 19
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "thegraybearcompany.com",
+    "domain": "thegraybearcompany.com",
+    "primary_url": "https://thegraybearcompany.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100965244608918",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 35.8,
+    "percentil": null,
+    "ads_ativos": 7,
+    "lps_unicas": null,
+    "dias_no_ar": 34,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 6,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=thegraybearcompany.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "fr.getcubo.com",
+    "domain": "fr.getcubo.com",
+    "primary_url": "https://fr.getcubo.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103639645679919",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 39.3,
+    "percentil": null,
+    "ads_ativos": 7,
+    "lps_unicas": null,
+    "dias_no_ar": 17,
+    "apps": [
+      "privy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=fr.getcubo.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Le Black Friday est là ! 10 € de réduction en plus ! 🎉 | CuboAi Babyphone Intelligent | Sécurité, Sommeil et Sérénité – CuboAi",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 21,
+      "preco_max": 375,
+      "preco_mediano": 50.995000000000005,
+      "moeda": "EUR",
+      "riscado_frac": 0.10344827586206896,
+      "heroi": {
+        "titulo": "Babyphone Intelligent CuboAi 3",
+        "handle": "cuboai-smart-baby-monitor",
+        "preco": 259,
+        "preco_riscado": 325
+      },
+      "preco_eur": 51
+    },
+    "formatos": {
+      "video": 7,
+      "imagem": 0,
+      "meme": 3
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "Drevara",
+    "domain": "drevara.co.uk",
+    "primary_url": "https://www.drevara.co.uk/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1075117452355584",
+    "shop_handle": "drevara",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 48.4,
+    "percentil": "p75-plus",
+    "ads_ativos": 7,
+    "lps_unicas": 1,
+    "dias_no_ar": 13,
+    "apps": [
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "1774615327052955",
+        "inicio": "2026-07-11",
+        "copy": "It only takes one moment — one cry you didn’t hear, one night you woke up too late — to realise how fragile peace of mind really is.\n\nThis monitor is built for those moments.\nCrystal‑clear video, instant alerts, and a se"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=drevara.co.uk",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784942982/basex-lojas/drevara.co.uk.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784942983/basex-lojas/drevara.co.uk-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles Black Friday Sale Ends In 3 days - Don't Miss Out. Shop Now. Pay Later with Klarna Buy More, Save More - 15% Off On Bundles | Drevara | Baby Sleep Essentials",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 24.99,
+      "preco_max": 79.95,
+      "preco_mediano": 27.49,
+      "moeda": "GBP",
+      "riscado_frac": 0.2,
+      "heroi": {
+        "titulo": "Smart Baby Monitor",
+        "handle": "wouwon-smart-baby-monitor-babyphone-video-baby-camera-bebe-nanny-hd-4-3-inch-lcd-two-way-talk-ptz-lullabies-for-new-born",
+        "preco": 79.95,
+        "preco_riscado": 114.99
+      },
+      "preco_eur": 32.16
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "trycupre.com",
+    "domain": "trycupre.com",
+    "primary_url": "https://trycupre.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1149601011564446",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 58.1,
+    "percentil": null,
+    "ads_ativos": 6,
+    "lps_unicas": null,
+    "dias_no_ar": 15,
+    "apps": [
+      "loox",
+      "zipify_ocu",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 6,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=trycupre.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "Yaxa premium baby carriers",
+    "domain": "withyaxa.com",
+    "primary_url": "https://www.withyaxa.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=875536445652372",
+    "shop_handle": "withyaxa",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 49.6,
+    "percentil": "p50-p75",
+    "ads_ativos": 6,
+    "lps_unicas": 1,
+    "dias_no_ar": 39,
+    "apps": [
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "27520439880883435",
+        "inicio": "2026-06-12",
+        "copy": "One carrier, two completely different looks. Flip it and wear it differently every day."
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 4,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=withyaxa.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664661/basex-lojas/withyaxa.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664661/basex-lojas/withyaxa.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "FREE SHIPPING ACROSS EUROPE | Yaxa | Portabebés ergonómicos premium – Yaxa · Premium Baby carriers",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 99.5,
+      "preco_max": 115,
+      "preco_mediano": 107.25,
+      "moeda": "EUR",
+      "riscado_frac": 0.8,
+      "heroi": {
+        "titulo": "Yaxa Heritage Forest",
+        "handle": "yaxa-baby-carrier-heritage-forest",
+        "preco": 99.5,
+        "preco_riscado": 199
+      },
+      "preco_eur": 107.25
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "www.doubletapind.com",
+    "domain": "www.doubletapind.com",
+    "primary_url": "https://www.doubletapind.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=214859411715131",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 5,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "judge_me",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 0,
+    "ads_google": 5,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=doubletapind.com",
+    "ad_library_fonte": "descobrir-pagina-dominio 2026-11-04",
+    "marca_propria": false,
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "Coshen",
+    "domain": "coshen.com",
+    "primary_url": "https://www.coshen.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=462952320574548",
+    "shop_handle": "coshen",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 42.1,
+    "percentil": "p25-p50",
+    "ads_ativos": 5,
+    "lps_unicas": 6,
+    "dias_no_ar": 2,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "862347723346144",
+        "inicio": "2026-07-19",
+        "copy": "On the move? Make it effortless! ✨ Lightweight, active, and perfect for busy parents who refuse to compromise on style.\n\n-3D Knit for Real Ergonomics\n-Support for your arms and back \n-Premium single-handed support\n🚚 Free"
+      },
+      {
+        "id": "1037711272047097",
+        "inicio": "2026-07-19",
+        "copy": "Nurse & feed with absolute peace of mind on the go. Enjoy comfortable, single-handed structural support anywhere you are. 🤍\n-3D Knit for Real Ergonomics\n-Support for your arms and back \n-Easy single-handed structural sup"
+      },
+      {
+        "id": "1561647825510947",
+        "inicio": "2026-07-19",
+        "copy": "Das Zahnen ist für Babys oft schmerzhaft und sorgt für schlaflose Nächte. Das ständige Tragen auf dem Arm führt bei Eltern jedoch schnell zu Rückenschmerzen.\nUnsere ergonomische Coshen Hüfttrage gibt deinem Kind genau di"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 3,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=coshen.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664668/basex-lojas/coshen.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664669/basex-lojas/coshen.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Worldwide Express Shipping Orders placed before 2 PM on weekdays will be shipped the same day. | Baby Carrier & Toddler Carrier | Coshen",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 29,
+      "preco_max": 250,
+      "preco_mediano": 89,
+      "moeda": "EUR",
+      "riscado_frac": 0.36363636363636365,
+      "heroi": {
+        "titulo": "Coshen Icon Seamless Toddler Carrier | Beige",
+        "handle": "coshen-icon-seamless-toddler-carrier-beige-1",
+        "preco": 89,
+        "preco_riscado": null
+      },
+      "preco_eur": 89
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "Momo baby carriers",
+    "domain": "momobabycarriers.com",
+    "primary_url": "https://momobabycarriers.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=988877094315888",
+    "shop_handle": "momobabycarriers",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 55.8,
+    "percentil": "p75-plus",
+    "ads_ativos": 5,
+    "lps_unicas": 4,
+    "dias_no_ar": 40,
+    "apps": [
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1364806605747867",
+        "inicio": "2026-06-11",
+        "copy": "Diseñada para el calor. Creada para durar. Sofène llega con todo lo que necesitas este verano: ☀️ Capota con protección UPF 50+ 🌿 Tejido de algodón y lino de bajo gramaje — fresco, transpirable, ligero 👶 Newborn Fit Syst"
+      },
+      {
+        "id": "1556967282772618",
+        "inicio": "2026-06-30",
+        "copy": "Mömo Solène — limited edition, ergonomic from newborn to toddler"
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=momobabycarriers.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664653/basex-lojas/momobabycarriers.com-en.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664654/basex-lojas/momobabycarriers.com-en-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "FREE SHIPPING TO SPAIN - 14-DAY RETURNS NEW IN - mömo Soléne Cacao. Click here NEW IN - mömo Soléne Cacao. Click here BLACK FRIDAY - UP TO -50% BLACK FRIDAY - UP TO -50% | mömo baby carriers",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 269.95,
+      "preco_mediano": 101.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.48148148148148145,
+      "heroi": {
+        "titulo": null,
+        "handle": "the-summer-baby-carrier-momo-solene-en",
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 101.95
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 5
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "charlieandthefox.com",
+    "domain": "charlieandthefox.com",
+    "primary_url": "https://charlieandthefox.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1123060940900711",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.1,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=charlieandthefox.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping All PreOrders Due mid December 1 - 3 Business day turn around on orders World wide Shipping | Charlie and The Fox",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 10,
+      "preco_max": 157,
+      "preco_mediano": 62.95,
+      "moeda": "AUD",
+      "riscado_frac": 0.32222222222222224,
+      "heroi": {
+        "titulo": "Blue Baby Beanie",
+        "handle": "blue-baby-beanie",
+        "preco": 19.95,
+        "preco_riscado": null
+      },
+      "preco_eur": 37.77
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "kozyclub.com.au",
+    "domain": "kozyclub.com.au",
+    "primary_url": "https://www.kozyclub.com.au/password",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=627323943805402",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 22.9,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kozyclub.com.au",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280756/basex-lojas/kozyclub.com.au-password.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787280757/basex-lojas/kozyclub.com.au-password-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Facebook Instagram TikTok ✈️ FREE AU SHIPPING ORDERS $150+ ✈️ FREE INTERNATIONAL SHIPPING ORDERS $350+ ✈️ Country/region Australia | AUD $ Search Albania ALL L Andorra EUR € Argentina AUD $ Armenia AMD դր. Australia AUD $ Austria EUR € Bahrain AUD $ Barbados BBD $ Belarus AUD $ Belgium EUR € Belize BZD $ Bolivia BOB Bs. Bosnia & Herzegovina BAM КМ Bulgaria EUR € Canada CAD $ Costa Rica CRC ₡ Croatia EUR € Czechia CZK Kč Denmark DKK kr. Egypt EGP ج.م Estonia EUR € Faroe Islands DKK kr. Finland EUR € France EUR € Georgia AUD $ Germany EUR € Gibraltar GBP £ Greece EUR € Guernsey GBP £ Haiti AUD $ Hong Kong SAR HKD $ Hungary HUF Ft Iceland ISK kr Iraq AUD $ Ireland EUR € Isle of Man GBP £ Israel ILS ₪ Italy EUR € Japan JPY ¥ Jersey AUD $ Jordan AUD $ Kosovo EUR € Kuwait AUD $ Laos LAK ₭ Latvia EUR € Lebanon LBP ل.ل Liechtenstein CHF CHF Lithuania EUR € Luxembourg EUR € Madagascar AUD $ Malaysia MYR RM Malta EUR € Mexico AUD $ Moldova MDL L Monaco EUR € Montenegro EUR € Morocco MAD د.م. Netherlands EUR € New Caledonia XPF Fr New Zealand NZD $ North Macedonia MKD ден Norway AUD $ Oman AUD $ Paraguay PYG ₲ Poland PLN zł Portugal EUR € Romania RON Lei Russia AUD $ San Marino EUR € Saudi Arabia SAR ر.س Serbia RSD РСД Singapore SGD $ Slovakia EUR € Slovenia EUR € Solomon Islands SBD $ South Korea KRW ₩ Spain EUR € Sweden SEK kr Switzerland CHF CHF Türkiye AUD $ Ukraine UAH ₴ United Arab Emirates AED د.إ United Kingdom GBP £ United States USD $ ANNOUNCEMENT PLAQUES ANNOUNCEMENT PLAQUES | Kozy Club",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 200,
+      "preco_mediano": 33,
+      "moeda": "AUD",
+      "riscado_frac": 0.937984496124031,
+      "heroi": {
+        "titulo": "MYSTERY BAG - GIRLS",
+        "handle": "mystery-bag-girls",
+        "preco": 89.95,
+        "preco_riscado": 120
+      },
+      "preco_eur": 19.8
+    },
+    "formatos": {
+      "video": 4,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "soreacare.com",
+    "domain": "soreacare.com",
+    "primary_url": "https://www.soreacare.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1286825771173137",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 37.6,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=soreacare.com",
+    "marca_propria": false,
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "shop.sense-u.com",
+    "domain": "shop.sense-u.com",
+    "primary_url": "https://shop.sense-u.com/pt-br",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104052008090569",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.6,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 43,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "privy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shop.sense-u.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Exclusivo no Sense-U.com! 30% de desconto no Pro Bundle com o código: 30%OFF ➔ 20% de desconto no pacote Sock O2 com o código: 20%OFF 45 noites sem risco | Frete grátis | Compre agora, pague depois | Rastreie mais, preocupe-se menos | Monitor inteligente para bebês Sense-U",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": "summer",
+      "preco_min": 0.99,
+      "preco_max": 299.99,
+      "preco_mediano": 149.99,
+      "moeda": "BRL",
+      "riscado_frac": 0.7428571428571429,
+      "heroi": {
+        "titulo": "Smart Sock Shoe O2",
+        "handle": "sense-u-smart-sock-shoe",
+        "preco": 149.99,
+        "preco_riscado": 199.99
+      },
+      "preco_eur": 24.75
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "besitobaby.com",
+    "domain": "besitobaby.com",
+    "primary_url": "https://www.besitobaby.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1377855382067189",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 38.2,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=besitobaby.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "The Gift Shop is open – order before December 17 for Christmas The Gift Shop is open – order before December 17 for Christmas 10% welcome discount ♡ Use code NEW-FRIEND-10. Valid on your first purchase only. Order before 4 PM on weekdays for same-day shipping | Free shipping from €65 (NL) and €100 (EU) | Besito Baby | Premium baby essentials",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "christmas",
+      "preco_min": 25,
+      "preco_max": 200,
+      "preco_mediano": 36.5,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "The Wrap Bodysuit in Chocolate Bordeaux",
+        "handle": "baby-overslagromper-in-chocolate-bordeaux",
+        "preco": 36.5,
+        "preco_riscado": null
+      },
+      "preco_eur": 36.5
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 18
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "lulalittleones.com",
+    "domain": "lulalittleones.com",
+    "primary_url": "https://lulalittleones.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100704752856450",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.4,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 13,
+    "apps": [
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lulalittleones.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "FREE UK DELIVERY ON ORDERS OVER £60 ✨ LIMITED BLACK FRIDAY OFFER - Receive a FREE Personalised Baby Blanket when you spend £100+ ✨ ✨ BLACK FRIDAY SALE IS HERE ✨ | Lula Little Ones: Beautiful Personalised Baby Clothing & Accessories",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 2,
+      "preco_max": 45,
+      "preco_mediano": 19,
+      "moeda": "GBP",
+      "riscado_frac": 0.9651741293532339,
+      "heroi": {
+        "titulo": "Personalised Chunky Knit Baby Romper | Full Length | Ivory",
+        "handle": "personalised-chunky-knit-baby-romper-full-length-ivory",
+        "preco": 25.5,
+        "preco_riscado": 34
+      },
+      "preco_eur": 22.23
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "uk.hatley.com",
+    "domain": "uk.hatley.com",
+    "primary_url": "https://uk.hatley.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=14609394366",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.1,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=uk.hatley.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Hatley UK | Premium Quality Apparel for Kids & Women – Hatley Little Blue House",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9,
+      "preco_max": 52.5,
+      "preco_mediano": 17.5,
+      "moeda": "GBP",
+      "riscado_frac": 0.996,
+      "heroi": {
+        "titulo": "Red Farm Tractors Wellies",
+        "handle": "red-farm-tractors-rain-boots",
+        "preco": 17.5,
+        "preco_riscado": 35
+      },
+      "preco_eur": 20.47
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "littlefashion.co.uk",
+    "domain": "littlefashion.co.uk",
+    "primary_url": "https://littlefashion.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=291141527417710",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.8,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=littlefashion.co.uk",
+    "marca_propria": false,
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "beautyandthebumpmaternity.com",
+    "domain": "beautyandthebumpmaternity.com",
+    "primary_url": "https://beautyandthebumpmaternity.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=414410191989737",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 39.8,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 13,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=beautyandthebumpmaternity.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "tilbea.com",
+    "domain": "tilbea.com",
+    "primary_url": "https://tilbea.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1278756982181060",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.2,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=tilbea.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY . 25%+ OFF 0 Day 0 0 Hour 0 0 Min 0 0 Sec | Tilbea | Award-winning Nursing Essentials | Breastfeeding Clothes",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 18,
+      "preco_max": 100,
+      "preco_mediano": 21.75,
+      "moeda": "GBP",
+      "riscado_frac": 0.9444444444444444,
+      "heroi": {
+        "titulo": "Under Bust Nursing Vest",
+        "handle": "under-bust-nursing-vest",
+        "preco": 18,
+        "preco_riscado": 24
+      },
+      "preco_eur": 25.45
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "angelmaternity.com",
+    "domain": "angelmaternity.com",
+    "primary_url": "https://angelmaternity.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=844827265723043",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 58.3,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 33,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=angelmaternity.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "kokadi.de",
+    "domain": "checkout.kokadi.com",
+    "primary_url": "https://checkout.kokadi.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=143050405711432",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [
+      "judge_me",
+      "aftersell"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=checkout.kokadi.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Baby Carrier"
+    ]
+  },
+  {
+    "page_name": "www.bucketculture.com",
+    "domain": "www.bucketculture.com",
+    "primary_url": "https://www.bucketculture.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106398341956704",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "loox",
+      "areviews",
+      "aftersell",
+      "pagefly",
+      "growave",
+      "wetracked",
+      "recharge"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 0,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bucketculture.com",
+    "ad_library_fonte": "descobrir-pagina-dominio 2026-11-04",
+    "marca_propria": false,
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "novasta.ch",
+    "domain": "novasta.ch",
+    "primary_url": "https://novasta.ch",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101071665288835",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles",
+      "parcel_panel",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 0,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=novasta.ch",
+    "ad_library_fonte": "descobrir-pagina-dominio 2026-11-05",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Novasta",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 1,
+      "preco_max": 199.9,
+      "preco_mediano": 39.95,
+      "moeda": "CHF",
+      "riscado_frac": 0.9408284023668639,
+      "heroi": {
+        "titulo": "EkoShower™ - Druck Erhöhen, Weniger Wasser",
+        "handle": "ekoshower",
+        "preco": 29.9,
+        "preco_riscado": 59.9
+      },
+      "preco_eur": 41.95
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "girlyglam.co",
+    "domain": "girlyglam.co",
+    "primary_url": "https://girlyglam.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1282352774970263",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.1,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=girlyglam.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 11.78,
+      "preco_max": 73.6,
+      "preco_mediano": 36.8,
+      "moeda": null,
+      "riscado_frac": 0.23529411764705882,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "valkidsworld.com",
+    "domain": "valkidsworld.com",
+    "primary_url": "https://valkidsworld.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1271963905998904",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 42.6,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 14,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=valkidsworld.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "VAL Kids World",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 3,
+      "preco_max": 235,
+      "preco_mediano": 27,
+      "moeda": "USD",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Essentīals Cable Romper",
+        "handle": "essentials-cable-romper",
+        "preco": 54.95,
+        "preco_riscado": null
+      },
+      "preco_eur": 24.84
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "kozycuddle.com",
+    "domain": "kozycuddle.com",
+    "primary_url": "https://kozycuddle.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=446796485187531",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [
+      "loox",
+      "vitals",
+      "track17",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kozycuddle.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "HUGE SALE- 40% OFF TODAY !🐾 FREE FULLY TRACKED SHIPPING EXTENDED RETURNS / LIFETIME GUARANTEE ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 ⭐️⭐️⭐️⭐️⭐️ 47,500+ HAPPY CUSTOMERS / BLACK FRIDAY SALE 🐾 FREE FULLY TRACKED SHIPPING 📦 EXTENDED RETURNS / LIFETIME GUARANTEE 🐾 | Kozycuddle",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "GBP",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "mutterkleid.de",
+    "domain": "mutterkleid.de",
+    "primary_url": "https://mutterkleid.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101632031808260",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 36.6,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mutterkleid.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "junojacks.co.uk",
+    "domain": "junojacks.co.uk",
+    "primary_url": "https://junojacks.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=257576561304570",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.7,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "omnisend",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=junojacks.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow BLACK FRIDAY SALE - UP TO 70% OFF | Juno Jack's - Stylish Breastfeeding Clothes and Nursing Outfits – Juno Jack's Limited",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "GBP",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "ingridandisabel.com",
+    "domain": "ingridandisabel.com",
+    "primary_url": "https://www.ingridandisabel.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=91965984834",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.1,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 33,
+    "apps": [
+      "klaviyo",
+      "omnisend",
+      "rebuy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ingridandisabel.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow 30% OFF SITEWIDE SHOP NOW ★★★★★ Loved by Moms. Backed by 3,000+ 5-Star Reviews. | Stylish Maternity Clothes + Postpartum Essentials | Ingrid+Isabel – Ingrid & Isabel",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 1.79,
+      "preco_max": 455.19,
+      "preco_mediano": 98,
+      "moeda": "USD",
+      "riscado_frac": 0.2,
+      "heroi": {
+        "titulo": "Bellaband® - The Original Pregnancy Belly Band for Pants and Jeans",
+        "handle": "bellaband-maternity-belly-band",
+        "preco": 30,
+        "preco_riscado": null
+      },
+      "preco_eur": 90.16
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "flairfutbolsocks.com",
+    "domain": "flairfutbolsocks.com",
+    "primary_url": "https://flairfutbolsocks.com",
+    "ad_library_url": "",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 0,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "kaching_bundles",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=flairfutbolsocks.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Roupa Infantil"
+    ]
+  },
+  {
+    "page_name": "By Kate Olivia",
+    "domain": "bykateolivia.com",
+    "primary_url": "https://bykateolivia.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=By%20Kate%20Olivia&search_type=keyword_unordered",
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bykateolivia.com",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": null,
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 0,
+    "ads_google": 0,
+    "ads_meta": null,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "wetracked",
+      "klaviyo"
+    ],
+    "tracking": [
+      "wetracked"
+    ],
+    "criativos": null,
+    "momento": "",
+    "angulo": "rede Empire Avenue · macacão e roupa de gestante · USD",
+    "fonte": "central-google:empire-avenue",
+    "no_notion": false,
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 0,
+      "preco_mediano": 0,
+      "moeda": null,
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "www.mybambinis.ch",
+    "domain": "www.mybambinis.ch",
+    "primary_url": "https://www.mybambinis.ch",
+    "ad_library_url": "",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 0,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mybambinis.ch",
+    "marca_propria": false,
+    "tags": [
+      "Baby Carrier"
+    ]
+  }
+]

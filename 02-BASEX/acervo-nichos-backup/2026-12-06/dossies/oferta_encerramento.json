@@ -1,0 +1,231 @@
+[
+  {
+    "nicho_slug": "leggings_fit",
+    "arquivo_origem": "Leggings Fit.md",
+    "ordem": 1,
+    "dominio": "thepeachlift.com",
+    "page_id": "101183715362183",
+    "page_name": "The Peach Lift",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "> ⚠️ **Sinal-chave:** o domínio do anúncio `thepeachlift.com` faz redirecionamento (301) para `peachactive.com`. O anúncio usa um domínio com nome do produto (\"the peach lift\") mas joga o cliente na loja-mãe Peach Active. A venda de verdade acontece em `peachactive.com`."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "marca / private label (não é drop puro). A Peach Active se posiciona como marca própria (\"Peach Active™ / The Peach Lift™\", tecnologia \"Lift\" registrada, linha coesa). O produto (legging anti-celulite que levanta o bumbum) é do tipo que também roda muito em drop, então é uma marca construída em cima de um produto campeão de dropshipping."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "The Peach Lift Anti-Cellulite Leggings (legging que \"levanta\" o bumbum), a $39.99 (de $64.99)."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "- Preço: legging $39.99 (riscado $64.99, cerca de 38% off). Sutiãs $34.99 a $35.99.\n- Bundle: \"Compre 2, leve 3\" (mix & match, pode misturar cores e modelos).\n- Frete grátis express. Sem garantia longa em destaque, sem contador regressivo (oferta mais \"limpa\" que a das concorrentes)."
+      },
+      {
+        "titulo": "4. Ângulo dominante:",
+        "texto": "efeito push-up / levanta bumbum (\"the peach lift\", curvas realçadas). Confirma o padrão do nicho: o gancho principal é o bumbum levantado, não conforto nem squat-proof."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "24 anúncios ativos. Anúncio mais antigo: 157 dias no ar (cerca de 5 meses, sinal de que dá lucro). Padrão provável do nicho: vídeo mostrando o \"antes e depois\" do bumbum na legging."
+      },
+      {
+        "titulo": "6. Stack de apps:",
+        "texto": "Klaviyo (email e SMS pra carrinho abandonado), Loox (avaliações com foto), Zipify OneClickUpsell (oferta de 1 clique depois da compra). Stack de marca que escala, não de drop iniciante. Nenhum sinal clássico de drop (sem Vitals, sem Ali Reviews)."
+      },
+      {
+        "titulo": "7. Replicar + gap:",
+        "texto": "- **Replicar:** o truque do domínio com nome do produto (`thepeachlift.com`) apontando pra loja-mãe (você anuncia o produto e leva pra marca). E o bundle \"compre 2 leve 3\" pra subir o ticket médio (quanto cada cliente gasta por compra).\n- **Gap:** oferta pouco agressiva na home (sem urgência forte). Um concorrente com contador de tempo + garantia de 90 dias (tipo Olora) rouba a conversão de quem está em dúvida."
+      }
+    ],
+    "nichos_atuais": [
+      "oferta_encerramento",
+      "a_classificar"
+    ]
+  },
+  {
+    "nicho_slug": "relogio_drop",
+    "arquivo_origem": "Relogio Drop (Ad Library 2026-08-12).md",
+    "ordem": 3,
+    "dominio": "usemegir.com",
+    "page_id": "usemegir.com",
+    "page_name": null,
+    "rotulo": "novo — Ad Library",
+    "formato": "curto",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Catálogo (conferido):** \"Santos\", \"Vantage Sport\", \"Meridian\", \"Sterling\" + \"Silver Bracelet Free\". Megir (marca AliExpress) com homenagem Santos e brinde de pulseira, o mesmo playbook do Lucky Fours. Klaviyo + 17TRACK (rastreio de drop)."
+      }
+    ],
+    "nichos_atuais": [
+      "joias_acessorios",
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 4,
+    "dominio": "megelin.com",
+    "page_id": null,
+    "page_name": "Megelin",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 3,
+    "dominio": "veras-copper.com",
+    "page_id": null,
+    "page_name": "Veras Copper",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 1,
+    "dominio": "carla-jewelry.com",
+    "page_id": null,
+    "page_name": "Carla Jewelry",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 2,
+    "dominio": "libracases.com",
+    "page_id": null,
+    "page_name": "Libra Cases",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 5,
+    "dominio": "ryer.de",
+    "page_id": null,
+    "page_name": "RYER Germany",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 6,
+    "dominio": "estellabartlett.com",
+    "page_id": null,
+    "page_name": "Estellabartlett",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 7,
+    "dominio": "alfredandwarren.com",
+    "page_id": null,
+    "page_name": "Alfred and Warren",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 8,
+    "dominio": "edithflorence.com",
+    "page_id": null,
+    "page_name": "Edith & Florence",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 9,
+    "dominio": "ellieandmae.com",
+    "page_id": null,
+    "page_name": "Ellie & Mae",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 10,
+    "dominio": "miriam-london.com",
+    "page_id": null,
+    "page_name": "Miriam London",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 11,
+    "dominio": "movshoes.com",
+    "page_id": null,
+    "page_name": "MOV Shoes",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  },
+  {
+    "nicho_slug": "oferta_encerramento",
+    "arquivo_origem": "debriefings/oferta_encerramento.md",
+    "ordem": 12,
+    "dominio": "vanefield.com",
+    "page_id": null,
+    "page_name": "Vanefield",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-11-14",
+      "conferente": "agente conferente, sessão 1a8aa39e (14/11/2026)"
+    },
+    "nichos_atuais": [
+      "oferta_encerramento"
+    ]
+  }
+]

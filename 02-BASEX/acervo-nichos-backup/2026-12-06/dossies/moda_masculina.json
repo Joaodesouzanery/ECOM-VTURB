@@ -1,0 +1,1121 @@
+[
+  {
+    "nicho_slug": "chapeus_boinas",
+    "arquivo_origem": "Chapeus Boinas.md",
+    "ordem": 2,
+    "dominio": "callawayapparel.com",
+    "page_id": "312961329282143",
+    "page_name": "Callaway Apparel",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Resumo rápido (3 linhas):** Callaway Apparel é a linha de roupas e acessórios de golfe da marca Callaway (marca americana famosa de tacos e equipamento de golfe), então aqui os chapéus e bonés entram como parte de uma marca de vestuário esportivo já consolidada, não como produto principal. Público: golfistas e fãs de moda esportiva que já conhecem e confiam na marca. O anúncio mais antigo tem 67 dias no ar, mas são só 8 anúncios ativos, o que combina mais com uma marca grande fazendo divulgação leve do que com um drop escalando agressivo."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "Marca (não é dropshipping). Evidência: Callaway é uma marca real e antiga de golfe, com linha de vestuário licenciada e distribuição própria. O uso de Cloudflare, o app Yotpo (plataforma de avaliação usada por marcas maiores) e o volume baixo de anúncios reforçam que é operação de marca, não de importação genérica. Chapéus e bonés aqui são um item dentro de um catálogo grande de roupa de golfe, não o carro-chefe."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "Provavelmente bonés e viseiras de golfe com o logo Callaway, vendidos junto de camisas polo e casacos."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "Marcas desse porte costumam trabalhar com preço cheio de marca (boné de golfe geralmente na faixa de US$25 a US$35) e promoções sazonais em vez de desconto agressivo permanente."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante:",
+        "texto": "Autoridade e pertencimento à marca. Diferente das lojas de drop deste nicho, que vendem estilo ou urgência, aqui a força é o nome Callaway em si: quem joga golfe já confia. O posicionamento é performance esportiva mais lifestyle de golfe. Público: golfistas homens adultos e entusiastas do esporte."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": ""
+      },
+      {
+        "titulo": "6. Stack/apps:",
+        "texto": "klaviyo (email e SMS para relacionamento e recuperação de carrinho) e yotpo (plataforma robusta de avaliações e conteúdo de clientes, comum em marcas médias e grandes, mais completa que os apps de review baratos usados pelos drops)."
+      },
+      {
+        "titulo": "7. O que replicar / gap de mercado:",
+        "texto": "Para o aluno iniciante, esta loja serve mais de contraexemplo do que de molde para copiar: é uma marca consolidada, não uma operação replicável do zero. O que dá para aprender: como uma marca forte vende com poucos anúncios porque o nome já faz o trabalho de convencer. Gap: não há gap para \"copiar melhor\", porque a vantagem dela (a marca Callaway) não se copia. Dificuldade de copiar: 5 de 5. Exige uma marca já reconhecida; um iniciante não reproduz isso, deveria estudar as lojas 1 e 3 desta ficha, que são operações de drop de verdade."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "loafer_old_money",
+    "arquivo_origem": "Loafer Old Money - Referências.md",
+    "ordem": 4,
+    "dominio": "crosscrownclothing.com",
+    "page_id": "ref-cross-crown",
+    "page_name": "Cross & Crown",
+    "rotulo": null,
+    "formato": "curto",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Referência indicada pelo dono.** Drop com narrativa de marca de herança, coleção \"Old Money\" com 130 produtos, \"The Euro Summer Edit\"."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "Old Money Essential Polo na coleção \"Euro Summer\". Field jacket de $300 como âncora de alto valor."
+      },
+      {
+        "titulo": "Faixa de venda",
+        "texto": "$49 a $97 (preço cheio $40 a $300)."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "\"até 60% off\" com ancoragem extrema, preço cheio riscado + \"SAVE $X\" (jaqueta $300 vira $97, economia $203). Frete grátis acima de $120."
+      },
+      {
+        "titulo": "Ângulo",
+        "texto": "\"Crafted for Legacy. Worn with Purpose.\" Herança, autoridade discreta, legado."
+      },
+      {
+        "titulo": "O que copiar",
+        "texto": "item herói de altíssimo valor usado como âncora, copy de legado (não só preço), coleções com nome sazonal forte (\"Euro Summer\"), serif nas headlines + sans no corpo."
+      }
+    ],
+    "nichos_atuais": [
+      "calcados",
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "loafer_old_money",
+    "arquivo_origem": "Loafer Old Money - Referências.md",
+    "ordem": 6,
+    "dominio": "wearoldmoney.com",
+    "page_id": "ref-wear-old-money",
+    "page_name": "Wear Old Money",
+    "rotulo": null,
+    "formato": "curto",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "Drop enxuto, catálogo ancorado no polo. Multi-idioma EN/IT/ES/DE. Serve de contra-exemplo: tema quase default e copy fraca, o teto que o aluno supera fácil."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "polos (V Collar Polo €36, Quarter Zip €70). ~15 SKUs de polo dominam."
+      },
+      {
+        "titulo": "Faixa de venda",
+        "texto": "€32 a €70."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "frete grátis acima de €100, \"satisfeito ou reembolsado 14 dias\", suporte 7/7 no header. Redução de risco, não desconto agressivo."
+      },
+      {
+        "titulo": "Ângulo",
+        "texto": "elegância atemporal e herança preppy, sem storytelling de fundador. Direto e funcional."
+      },
+      {
+        "titulo": "O que copiar",
+        "texto": "catálogo enxuto focado num vencedor (polo), garantias de redução de risco fixas no header que derrubam objeção antes da página de produto."
+      }
+    ],
+    "nichos_atuais": [
+      "calcados",
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "loafer_old_money",
+    "arquivo_origem": "Loafer Old Money - Referências.md",
+    "ordem": 7,
+    "dominio": "parijanofficial.com",
+    "page_id": "ref-parijan",
+    "page_name": "Parijan",
+    "rotulo": null,
+    "formato": "curto",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**A maior operação de ads do nicho** (58 ads Meta + 300 Google, multicanal, 190 dias). Escreve o ângulo exato da BaseX na home. Atenção: teve ordem judicial (Loro Piana, Turim, 2026) por lookalike explícito, copiar estética/mecânica sim, marca registrada não."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "look \"Old Money\" de verão nomeado por cidade (St. Tropez, Lake Como), €49,95 a €89,95."
+      },
+      {
+        "titulo": "Faixa de venda",
+        "texto": "€34,95 a €223,95 (AOV ~€49,95). Bundle \"Pack of 5\" €299,95 por €149,95."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "\"Summer Sale up to 60% off\", ancoragem riscada + \"Save €X\" em todo item, frete grátis acima de €100, bundle como alavanca de AOV."
+      },
+      {
+        "titulo": "Ângulo (literal)",
+        "texto": "\"Everyone deserves to dress classy, without overpaying\". Luxo acessível + comunidade (\"75.000+ clientes\") + locação italiana."
+      },
+      {
+        "titulo": "O que copiar",
+        "texto": "o positioning statement, vender o LOOK COMPLETO nomeado por cidade (não peça avulsa), bundle \"Pack of X\", multicanal Meta + Google."
+      }
+    ],
+    "nichos_atuais": [
+      "calcados",
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "loafer_old_money",
+    "arquivo_origem": "Loafer Old Money - Referências.md",
+    "ordem": 10,
+    "dominio": "givalli-lifestyle.com",
+    "page_id": "ref-givalli",
+    "page_name": "Givalli Lifestyle",
+    "rotulo": null,
+    "formato": "curto",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**O benchmark de entrada mais direto pro aluno.** Loafer masculino de couro, AOV ~€49,95, só Meta, e a maior longevidade do nicho: 252 dias no ar (8+ meses = prova de lucro sustentado na faixa de entrada)."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "loafer/mocassim masculino de couro na faixa de entrada."
+      },
+      {
+        "titulo": "Faixa de venda",
+        "texto": "AOV ~€49,95."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "ticket de entrada, operação Meta-only enxuta."
+      },
+      {
+        "titulo": "Ângulo",
+        "texto": "old money acessível, provado por longevidade."
+      },
+      {
+        "titulo": "O que copiar",
+        "texto": "é o modelo mais próximo do que o aluno vai operar (Meta only, ticket baixo, longevidade). Estudar criativo e página como benchmark direto de entrada."
+      }
+    ],
+    "nichos_atuais": [
+      "calcados",
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "vestuario_tech",
+    "arquivo_origem": "Vestuário Tech.md",
+    "ordem": 3,
+    "dominio": "swolepanda.com",
+    "page_id": "685815891278096",
+    "page_name": "Swole Panda Sustainable Accessories",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Resumo rápido (3 linhas):** Marca inglesa de meia de bambu (mais cueca de bambu e cinto reciclado), com pegada sustentável e estampas divertidas, vendida para homem que quer conforto, durabilidade e um pé estiloso sem pesar no bolso. Funciona porque junta produto barato de repetição (meia a £11,95) com marca já consolidada (mais de 100 mil clientes) e monta pacotes para vender vários pares de uma vez. O anúncio mais antigo tem 30 dias no ar, sinal de campanha que já provou que roda."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "marca de verdade. Evidências: fornecedor próprio (\"Swole Panda\"), linha de produto coerente e manufaturada (bambu para meia, cueca e boxer, cinto de material reciclado), mais de 100 mil clientes declarados, frete grátis e catálogo grande de estampas próprias. Não é loja de dropshipping genérica, é uma marca de moda masculina sustentável que também investe em tráfego pago."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "a meia de bambu a £11,95, o item de entrada e de recompra da marca. Evidência do catálogo da loja: dezenas de variações (\"Sustainable Bamboo Socks, Made to Last\" é a listagem carro-chefe, mais Panda, Flamingo, T-Rex, Shark e outras estampas), quase todas a £11,95, com algumas em liquidação a £5,95 (preço riscado de £11,95). Boxers de bambu (£17,95 a £29,95) e cintos (£39,95) entram como venda casada."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "faixa de £5,95 (meia em liquidação) a £39,95 (cinto). Gancho central: bundle montável (o app `kaching_bundles` deixa o cliente montar um combo de X pares com desconto progressivo) mais oferta de produto extra logo após a compra (o app `aftersell`). Descontos: preço riscado nas estampas em saída (£11,95 por £5,95, 50% off). O jogo aqui é vender muitos pares por pedido, já que a margem de uma meia sozinha é pequena."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante:",
+        "texto": "sustentabilidade e durabilidade, embrulhadas em diversão. O mote é \"meia de bambu sustentável, feita para durar\", com bambu como material eco e reforço no calcanhar e na ponta. Gatilho emocional: consumo consciente (comprar sem culpa) somado a identificação e humor pelas estampas (bicho, dinossauro, formas). Também vende bem como presente para homem."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "São 47 anúncios ativos, o mais antigo com 30 dias no ar."
+      },
+      {
+        "titulo": "6. Stack/apps:",
+        "texto": "`klaviyo` (email e SMS de carrinho abandonado e de recompra, que é o ouro de uma marca de item que se compra de novo), `judge_me` (avaliações com foto), `aftersell` (oferece um produto extra na tela pós-compra, sem atrapalhar a primeira venda) e `kaching_bundles` (monta combos \"leve X pares por Y\", que é o motor de subir o valor de cada pedido)."
+      },
+      {
+        "titulo": "7. O que replicar / gap de mercado:",
+        "texto": "copiável, o combo de bundle montável + oferta pós-compra para transformar um produto de margem pequena (meia de bambu) em pedido de ticket decente, e o casamento com cueca e cinto do mesmo público. Gap: a marca é generalista de moda masculina eco; dá para atacar mais fundo um subnicho (só meia de bambu com estampa de hobby específico, por exemplo) ou um mercado fora do Reino Unido. Dificuldade de copiar: 3 de 5. A meia de bambu em si tem fornecedor acessível, mas competir com uma marca de 100 mil clientes exige criativo forte e diferenciação de estampa/nicho."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "verao_mediterraneo",
+    "arquivo_origem": "Verao Mediterraneo - Referências.md",
+    "ordem": 2,
+    "dominio": "azzurromilano.com",
+    "page_id": "ref-azzurro",
+    "page_name": "Azzurro Milano",
+    "rotulo": null,
+    "formato": "curto",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Referência de posicionamento, indicada pelo dono.** Herança milanesa no nome, quiet luxury declarado."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "knitwear e camisas; grosso do catálogo €39 a €69, âncora Monte Carlo Cashmere €250."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "\"Spring Sale: up to 50% OFF\" com escassez narrativa (\"Once they're gone, they're gone. No restocking\"), frete expresso grátis."
+      },
+      {
+        "titulo": "Ângulo (literal)",
+        "texto": "\"Disrupting expensive quiet luxury brands by offering the same experience for less\"."
+      },
+      {
+        "titulo": "O que copiar",
+        "texto": "o positioning statement, cidade europeia no nome da marca, âncora premium no catálogo, escassez com narrativa (não só timer), \"Styled by the Community\"."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 3,
+    "dominio": "dubinik.com",
+    "page_id": null,
+    "page_name": "Dubinik",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "vestuario_tech",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 1,
+    "dominio": "es.boxrstore.com",
+    "page_id": "es",
+    "page_name": null,
+    "rotulo": "es.boxrstore.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## BOXR (es.boxrstore.com)\n\n**Tipo de operação:** explicação de como funciona (educational) + problema e solução (problem-agitate-solve) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 410\n**Páginas de Facebook da marca:** 1 analisada (a marca também roda lojas separadas por país, cada mercado no seu endereço, tipo o `es.` pra Espanha)\n**Site:** [es.boxrstore.com](https://es.boxrstore.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=109674854803408)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende cueca boxer de bambu pra homem, vendida em pacotão (3, 6 ou 9 de uma vez). A ideia central é simples: cueca básica boa, sem estampa, sem marca gigante na cintura, macia e que não fura. Está rodando 410 anúncios ativos ao mesmo tempo em vários países, o que só acontece quando a conta fecha e sobra pra escalar. Não é uma lojinha de teste: é marca de verdade, com garantia própria e loja traduzida por país.\n\n### O que ela vende\n\n**Produto principal:** cueca boxer de bambu, linha \"Original\" (confirmado)\n**Categoria:** roupa íntima masculina básica (cueca boxer de fibra de bambu)\n**Preço:** de 35,94 € (pacote de 3) até 59,40 € (pacote de 9) no mercado da Espanha, em euros (confirmado). O Shopify troca preço e moeda conforme o país que abre o site; estes são os preços da loja espanhola.\n**Tipo de oferta:** o carro-chefe é o combo (vários produtos vendidos juntos por um preço). Os pacotes têm preço \"de\" riscado (o preço mais alto que aparece cortado do lado do preço real): o pacote de 9 sai por 59,40 € com o \"de\" marcado em 84,96 €; o pacote de 6 por 47,94 €; e tem o combo \"6+2 GRÁTIS\" por 59,95 € (leva 8, paga como se fossem menos). Fora a cueca, a loja também empurra polo com 30% de desconto e uma linha \"Pro\" mais cara.\n\n### A promessa\n\n> \"A gente faz o básico bem feito. Cueca de bambu confortável de verdade, sem marca estampada, com preço justo e garantia de que não fura.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** cueca comum é cara pelo que entrega, incomoda, esquenta e fura rápido; e ainda vem com logo enorme na cintura que ninguém pediu.\n**Pra quem vende:** homem adulto prático, mais ou menos dos 25 aos 50, que quer resolver a gaveta de uma vez e não liga pra moda, liga pra conforto e durar (dedução a partir do posicionamento do site).\n**Emoção principal:** vontade de resolver e parar de pensar no assunto (comprar o pacotão e não precisar comprar cueca de novo por meses).\n**Como o texto é montado:** ensina por que o bambu é melhor (mais macio, respira, não fica com cheiro) e ataca o problema da cueca cara que decepciona, oferecendo o pacote como a solução definitiva.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** o volume alto de anúncios ativos indica teste pesado de vários ângulos ao mesmo tempo, girando em torno de: por que bambu é melhor que algodão, a garantia de \"não fura em 6 meses\", o preço do pacotão contra comprar cueca de marca, e o \"chega de logo na cintura\".\n**Formato que mais aparece:** no nicho de roupa íntima o que costuma dominar é vídeo curto mostrando o tecido de perto (a maciez, o elástico, o caimento) misturado com demonstração de uso. É o padrão que uma marca desse tamanho roda.\n**Gancho provável de abertura:** algo que cutuca o incômodo do dia a dia (\"sua cueca esquenta e incomoda?\") ou que joga o preço/quantidade na cara (\"8 cuecas de bambu pelo preço de poucas de marca\"). Um pacotão com preço riscado é o tipo de oferta que costuma abrir esse tipo de anúncio.\n**Ideia que mais aparece:** o combo com desconto (o pacote como oferta principal) é o que sustenta o volume.\n\n**Ver os criativos no ar agora:** abra a biblioteca de anúncios no botão do topo. Lá dá pra ver os 410 anúncios ativos, com o vídeo e o texto de cada um, exatamente como o cliente vê.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** a loja quase não vende cueca avulsa. Tudo é pacote de 3, 6, 9, ou o \"6+2 grátis\". Isso força o cliente a gastar mais numa compra só, em vez de levar uma peça (confirmado no catálogo).\n- **Empurrar o carrinho pra cima:** frete grátis a partir de 30 € (confirmado no site). Quem ia gastar menos que isso adiciona mais uma coisa pra não pagar entrega, e a marca ganha um item extra por venda.\n- **Fazer o preço parecer promoção:** todo pacote tem o preço \"de\" riscado do lado do preço real (por exemplo, 84,96 € cortado, pagando 59,40 €). Isso mostra desconto na cara e dá sensação de oportunidade (confirmado).\n- **Criar pressa sem mentir:** a home avisa \"peça antes das 15h, chega quinta\" (confirmado). Prazo concreto empurra a decisão pra agora.\n- **Quebrar a desconfiança:** garantia de caimento perfeito e garantia de \"não fura em 6 meses\" (confirmado na página da marca). Isso tira o medo de comprar roupa íntima pela internet sem experimentar.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- É marca montada, não loja de teste: tem linha própria (Original e Pro), nome, garantia e loja traduzida por país. Isso passa confiança que a concorrência genérica não passa.\n- Vende quase sempre em pacote grande, então o ticket de cada venda é alto e o custo do anúncio se dilui melhor.\n- Usa garantia concreta e específica (\"não fura em 6 meses\") em vez de promessa vaga, o que responde direto o medo de quem vai comprar cueca online.\n- Roda em vários países ao mesmo tempo com a loja no idioma e na moeda de cada um, o que multiplica o alcance da mesma oferta.\n\n### Apps e ferramentas que dá pra ver\n\n**Plataforma:** loja Shopify.\n**Estrutura por país:** endereços separados por mercado (a versão espanhola vive em `es.boxrstore.com`, com o site todo em espanhol e preço em euro).\n**Idioma e país principal desta loja:** espanhol, moeda euro (EUR), mercado Espanha.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o formato de vender só em pacote com preço riscado e um combo \"leve mais, pague menos\" (o 6+2 grátis), somado a uma garantia específica que mata o medo de comprar roupa íntima online.\n**Dificuldade de copiar (1 a 5):** 4. A cueca de bambu se compra barato em fornecedor, então o produto é fácil; difícil é montar a marca, a garantia e a operação de vários países que fazem ela vender.\n**O que ela deixou de fazer (a brecha):** a página da marca vende no produto e na garantia, mas quase não usa história de gente real nem rosto de cliente. Quem entrar com o mesmo produto puxando prova social forte (muitos clientes reais, avaliação com foto, gente comum usando) ataca justamente onde ela é mais fraca.\n**Como reaplicar essa ideia:** pega qualquer produto básico que a pessoa usa em quantidade e repõe sempre (meia, camiseta branca, absorvente, escova de dente). Monta o pacotão com preço riscado, joga um \"leve X, ganhe Y\", põe frete grátis a partir de um valor pra puxar o carrinho pra cima, e fecha com uma garantia específica que mate o medo de comprar sem ver. É o mesmo motor: ticket alto por venda + oferta que parece promoção + confiança na hora certa.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 4,
+    "dominio": "wearbreeze.co",
+    "page_id": null,
+    "page_name": "Wearbreeze",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 6,
+    "dominio": "legendlondon.co",
+    "page_id": null,
+    "page_name": "Legendlondon",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 1,
+    "dominio": "coofandy.com",
+    "page_id": null,
+    "page_name": "coofandy.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 2,
+    "dominio": "oxknit.com",
+    "page_id": null,
+    "page_name": "oxknit.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 5,
+    "dominio": "uspoloassn.co.uk",
+    "page_id": null,
+    "page_name": "Uspoloassn",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 7,
+    "dominio": "mauvais.co.uk",
+    "page_id": null,
+    "page_name": "mauvais.co.uk",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 8,
+    "dominio": "fioboc.com",
+    "page_id": null,
+    "page_name": "Fioboc",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 9,
+    "dominio": "theperfectjean.nyc",
+    "page_id": null,
+    "page_name": "theperfectjean.nyc",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 10,
+    "dominio": "velthentic.com",
+    "page_id": null,
+    "page_name": "velthentic.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 11,
+    "dominio": "followyourlegend.com",
+    "page_id": null,
+    "page_name": "followyourlegend.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 12,
+    "dominio": "getwildnest.com",
+    "page_id": null,
+    "page_name": "getwildnest.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 13,
+    "dominio": "notresucces.com",
+    "page_id": null,
+    "page_name": "notresucces.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 14,
+    "dominio": "raisedbysociety.com",
+    "page_id": null,
+    "page_name": "raisedbysociety.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 15,
+    "dominio": "alinapparel.ie",
+    "page_id": null,
+    "page_name": "ál'in Apparel",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 16,
+    "dominio": "menvault.com",
+    "page_id": null,
+    "page_name": "Menvault",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 17,
+    "dominio": "trycompresfit.com",
+    "page_id": null,
+    "page_name": "Compresfit",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 18,
+    "dominio": "zentiver.com",
+    "page_id": null,
+    "page_name": "Zentiver",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 19,
+    "dominio": "21gramsgolf.com",
+    "page_id": null,
+    "page_name": "21 Grams Golf",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 20,
+    "dominio": "alphabonix.com",
+    "page_id": null,
+    "page_name": "Alphabonix",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 21,
+    "dominio": "andreferran.com",
+    "page_id": null,
+    "page_name": "André Ferran",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 22,
+    "dominio": "aresunderwear.com",
+    "page_id": null,
+    "page_name": "Ares Underwear",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 23,
+    "dominio": "balinaro.com",
+    "page_id": null,
+    "page_name": "Balinaro",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 24,
+    "dominio": "biggmans.com",
+    "page_id": null,
+    "page_name": "Biggmans",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 25,
+    "dominio": "birdietee.com",
+    "page_id": null,
+    "page_name": "BirdieTee",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 26,
+    "dominio": "bleamme.com",
+    "page_id": null,
+    "page_name": "Bleamme",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 27,
+    "dominio": "bonlax.com",
+    "page_id": null,
+    "page_name": "Bonlax",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 28,
+    "dominio": "brianoak.com",
+    "page_id": null,
+    "page_name": "Brian Oak",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 29,
+    "dominio": "cloudnineclothing.ca",
+    "page_id": null,
+    "page_name": "Cloud Nine Clothing",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 30,
+    "dominio": "fiorinni.com",
+    "page_id": null,
+    "page_name": "Fiorinni",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 31,
+    "dominio": "fireflylabsin.com",
+    "page_id": null,
+    "page_name": "Fireflylabsin",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 32,
+    "dominio": "gabicci.com",
+    "page_id": null,
+    "page_name": "Gabicci",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 33,
+    "dominio": "kervinstyleco.com",
+    "page_id": null,
+    "page_name": "kervinstyleco",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 34,
+    "dominio": "kurashiliving.com",
+    "page_id": null,
+    "page_name": "Kurashi Living",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 35,
+    "dominio": "labfresh.eu",
+    "page_id": null,
+    "page_name": "LABFRESH",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 36,
+    "dominio": "mavinoirco.com",
+    "page_id": null,
+    "page_name": "Mavinoir",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 37,
+    "dominio": "mentalmens.com",
+    "page_id": null,
+    "page_name": "Mentalmens",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 38,
+    "dominio": "mercerandfifth.com",
+    "page_id": null,
+    "page_name": "Mercer & Fifth",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 39,
+    "dominio": "minimalvintage.com",
+    "page_id": null,
+    "page_name": "Minimal Vintage",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 40,
+    "dominio": "mivanity.com",
+    "page_id": null,
+    "page_name": "Mivanity",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 41,
+    "dominio": "mivolux.com",
+    "page_id": null,
+    "page_name": "Mivolux",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 42,
+    "dominio": "norvianwear.com",
+    "page_id": null,
+    "page_name": "Norvian",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 43,
+    "dominio": "oakandweston.com",
+    "page_id": null,
+    "page_name": "Oak & Weston",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 44,
+    "dominio": "omnivanguard.eu",
+    "page_id": null,
+    "page_name": "Omni Vanguard",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 45,
+    "dominio": "paire.com.au",
+    "page_id": null,
+    "page_name": "Paire",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 46,
+    "dominio": "samicce.com",
+    "page_id": null,
+    "page_name": "Samicce",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 47,
+    "dominio": "saphed.com",
+    "page_id": null,
+    "page_name": "Saphed",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 48,
+    "dominio": "shadanico.com",
+    "page_id": null,
+    "page_name": "Shadani & Co",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 49,
+    "dominio": "skullfurymerch.com",
+    "page_id": null,
+    "page_name": "SKULLFURY MERCH",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 50,
+    "dominio": "teerific.co.uk",
+    "page_id": null,
+    "page_name": "teerific",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 51,
+    "dominio": "thekingsmontt.boutique",
+    "page_id": null,
+    "page_name": "KINGSMONT",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 52,
+    "dominio": "thekzz.com",
+    "page_id": null,
+    "page_name": "KZZ",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 53,
+    "dominio": "trynadura.store",
+    "page_id": null,
+    "page_name": "Nadura",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 54,
+    "dominio": "vaylaclo.com",
+    "page_id": null,
+    "page_name": "VAYLA",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 55,
+    "dominio": "vemano-fashion.com",
+    "page_id": null,
+    "page_name": "Vemano",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 56,
+    "dominio": "welovestreets.com",
+    "page_id": null,
+    "page_name": "We Love Street",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 57,
+    "dominio": "zeeyr.com",
+    "page_id": null,
+    "page_name": "Zeeyr",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 58,
+    "dominio": "zivolir.com",
+    "page_id": null,
+    "page_name": "Zivolir",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 59,
+    "dominio": "boxhero.co",
+    "page_id": null,
+    "page_name": "Boxhero",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 60,
+    "dominio": "jackarcher.com",
+    "page_id": null,
+    "page_name": "Jack Archer",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 61,
+    "dominio": "stateandliberty.com",
+    "page_id": null,
+    "page_name": "State and Liberty",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_masculina",
+    "arquivo_origem": "debriefings/moda_masculina.md",
+    "ordem": 62,
+    "dominio": "adam-westcott.com",
+    "page_id": null,
+    "page_name": "Adam & Westcott",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-30",
+      "conferente": "conferente do workflow dossies-lojas-jeans-referencia (30/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_masculina"
+    ]
+  }
+]

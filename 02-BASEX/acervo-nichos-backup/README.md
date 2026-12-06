@@ -1,0 +1,2 @@
+# Backup do Acervo de Nichos BaseX (dados da BaseX, uso interno/estudo)
+Cada pasta `AAAA-MM-DD/` é um snapshot: `completo/DB.json` (nichos + todas as lojas), `completo/DBR.json` (dossiês completos), `pagina-bruta.html` (página original), `nichos.json`, `lojas/`, `dossies/` (listas do leitor; `lojas/moda_feminina.json` do snapshot 2026-12-06 foi cortado em 500 — a versão completa está em `completo/DB.json`). Gerado por `bash ferramentas/backup_acervo.sh`. Dossiês nomeiam lojas reais: não copiar para materiais públicos.

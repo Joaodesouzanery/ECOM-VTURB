@@ -1,0 +1,2646 @@
+[
+  {
+    "nicho_slug": "casacos_tecnicos",
+    "arquivo_origem": "Casacos Tecnicos.md",
+    "ordem": 1,
+    "dominio": "yoocci.com",
+    "page_id": "1104494589403708",
+    "page_name": "Yoocci",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Resumo rápido (3 linhas):** Loja de moda masculina que vende jaqueta, blazer, sobretudo, jaqueta jeans e cardigã, com foco em quem gosta de look arrumado a preço médio. Funciona porque monta um catálogo grande, oferece frete grátis a partir de 2 peças e desconto de 12% no primeiro pedido, empurrando o cliente a comprar mais de uma coisa. Sinal de lucro: o anúncio mais antigo está no ar há 54 dias, quase 2 meses, a maior longevidade das 4 lojas analisadas (loja de teste ruim não fica tanto tempo pagando anúncio)."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "Drop real (dropshipping de marca própria, estilo operação da China). Evidências: a loja NÃO roda em Shopify, roda em Shopline (plataforma parecida com a Shopify, muito usada por vendedores da China), com imagens hospedadas no CDN `img-va.myshopline.com`. Os nomes dos produtos são longos e gerados em série (\"Men's Business Casual Solid Color Notched Lapel Loose Single Breasted Blazer\") e os links dos produtos terminam com um código aleatório (UUID), assinatura clássica de catálogo importado em massa de fornecedor. Catálogo largo e sem foco (Tops, Denim, Outerwear, Blazers, Sets, Belts) e configuração de venda pra 26 países com moeda trocando por país."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "a loja aparece na busca por \"casacos técnicos\" pela coleção Jackets & Coats, mas na prática é moda masculina, não casaco técnico de frio ou outdoor. Dentro de outerwear, o que domina são blazers e jaquetas casuais. Peças confirmadas no catálogo com preço: \"Men's Business Casual Notched Lapel Blazer\" US$ 69,99, \"Denim PU Leather Patchwork Jacket\" US$ 78,99, \"Navy Blue Pinstripe 2Pcs Suit\" US$ 119,99 (todos em USD, confirmado no catálogo da loja)."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "Faixa de preço US$ 38,99 a US$ 119,99 no mercado dos Estados Unidos (confirmado, moeda USD padrão; muda por país). Gancho central: frete grátis a partir de 2 peças (empurra o cliente a levar mais de um item, o que aumenta o valor de cada compra) somado a \"12% de desconto no primeiro pedido\" que pode ser acumulado com as promoções do site. Não apareceu preço riscado agressivo, o motor da oferta é o combo frete grátis + desconto empilhável, não o \"de/por\"."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante:",
+        "texto": "Desejo de se vestir bem gastando pouco. Posicionamento de moda masculina acessível e variada, sem história de dono nem escassez. O gatilho é aspiracional (parecer arrumado, estiloso) combinado com a economia do frete grátis quando leva 2 peças."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "São 20 anúncios ativos e o mais antigo tem 54 dias no ar, então já passou da fase de teste e sustenta veiculação há quase dois meses."
+      },
+      {
+        "titulo": "6. Stack/apps:",
+        "texto": "a base é a própria Shopline, que já traz carrinho, multi-moeda e captura de email nativos. A captura de email (pop-up dos 12% de desconto) e o multi-idioma/multi-moeda para 26 países são recursos da plataforma, não apps extras."
+      },
+      {
+        "titulo": "7. O que replicar / gap de mercado:",
+        "texto": "Copiar: a mecânica de frete grátis a partir de 2 peças casada com o desconto de 12% no primeiro email, que junta duas alavancas (aumentar o valor da compra e capturar contato) numa oferta só. Gap: a loja é genérica demais, não conta nenhuma história e não foca num tipo de casaco; dá pra pegar UMA jaqueta campeã, dar nome próprio, criar uma página só pra ela e um ângulo (frio, estilo, ocasião) e vender muito melhor que o catálogo espalhado dela. Dificuldade de copiar: 2 de 5 (produtos comuns de fornecedor, fácil de achar; o difícil é sustentar 54 dias no ar dando lucro, o que exige criativo bom)."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "casacos_tecnicos",
+    "arquivo_origem": "Casacos Tecnicos.md",
+    "ordem": 2,
+    "dominio": "chevignon.fr",
+    "page_id": "72153029302",
+    "page_name": "Chevignon",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Resumo rápido (3 linhas):** Marca de roupa francesa de verdade, existe desde 1979, vende no site próprio jaquetas de couro, parkas, camisetas e acessórios para o público que gosta de uma grife de herança com pegada casual/motoqueiro. Funciona porque é uma marca conhecida rodando anúncios pra empurrar a liquidação (soldes) com até 50% de desconto, não é dropshipping. Sinal de escala: 147 anúncios ativos, de longe o maior volume das 4 lojas, com o mais antigo há 20 dias no ar (típico de campanha de saldão de marca grande)."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "Marca real (grife estabelecida), não é drop. Evidências: fundação declarada em 1979, lojas físicas com localizador de loja, discurso de eco-design e durabilidade (\"roupas feitas para durar uma vida inteira\"), parcelamento em 3x sem juros, e um catálogo coerente de coleção própria (30 produtos com fotos profissionais, vendor \"Chevignon\" em tudo). Preços vão de acessório de 20€ até jaqueta de couro de 1.100€, faixa que dropshipping não pratica. Roda em Shopify. Não aparecem apps de review ou upsell, o que faz sentido: a força vem do nome da marca, não de gatilhos de loja de drop."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "Para o nicho \"casacos técnicos\", a peça relevante é a PARKA M65 BEIGE (350€), descrita como inspirada na jaqueta militar de combate do exército americano (confirmado no catálogo da loja). O verdadeiro carro-chefe histórico da marca, porém, é a jaqueta de couro Teddy (BLOUSON TEDDY 90 APOCALYPSE BEIGE, 390€, riscada de 780€) e a jaqueta de couro V-Shearling (1.100€). Ou seja, a marca aparece aqui pela parka, mas o coração dela é jaqueta de couro."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "Faixa de preço de 20€ a 1.100€ no mercado francês (confirmado, moeda EUR). Gancho central: liquidação (soldes) com até 50% de desconto e preço riscado real em vários itens (exemplos confirmados: Teddy 90 de 780€ por 390€, camiseta de 55€ por 27,50€, cinto de 60€ por 30€). Frete grátis acima de 150€. O motor aqui é o desconto de saldão de fim de estação, não bundle nem escassez artificial."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante:",
+        "texto": "Herança e durabilidade. O posicionamento é \"grife francesa desde 1979, peças que duram a vida toda\". O gatilho emocional é pertencer a uma marca com história e comprar qualidade que dura, reforçado agora pela urgência natural da liquidação de coleção."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "São 147 anúncios ativos, o mais antigo com 20 dias no ar. Esse volume alto com idade baixa é padrão de marca grande que sobe muitos criativos de uma vez para a liquidação."
+      },
+      {
+        "titulo": "6. Stack/apps:",
+        "texto": "Loja Shopify apoiada na reputação da marca, com parcelamento 3x, localizador de lojas físicas, FAQ e canais de atendimento (chat) nativos ou integrados. A ausência de apps de review/upsell reforça que é operação de marca, não de drop otimizado por gatilhos."
+      },
+      {
+        "titulo": "7. O que replicar / gap de mercado:",
+        "texto": "Copiar: a estratégia de usar liquidação de fim de estação com preço riscado verdadeiro como motivo do anúncio (dá urgência honesta sem inventar escassez falsa) e o discurso de durabilidade (\"dura a vida toda\") que justifica preço mais alto. Gap: pouco aproveitável para um aluno iniciante, porque o que faz a Chevignon vender é 40 anos de marca e loja física, coisa que não se copia. Dificuldade de copiar: 5 de 5 (é uma grife com herança, estrutura própria e coleção autoral; serve como referência de posicionamento, não como produto pra clonar)."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "casacos_tecnicos",
+    "arquivo_origem": "Casacos Tecnicos.md",
+    "ordem": 3,
+    "dominio": "liberaturs.com",
+    "page_id": "752378117950932",
+    "page_name": "Liberaturs",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "**Resumo rápido (3 linhas):** Loja de roupa masculina \"workwear e urbano outdoor\" (estilo cargo, jaqueta utilitária, peça resistente do dia a dia) montada como se fosse uma marca, mas operada a partir da China. Funciona no papel do posicionamento, mas está no comecinho: só 2 anúncios ativos e o mais antigo com 5 dias no ar, ou seja, ainda testando, sem sinal de lucro comprovado. É a loja mais fraca em sinal das 4."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "Drop real (dropshipping de marca própria, operação da China com fachada de marca). Evidências fortes: NÃO é Shopify, roda em Shopline (imagens em `img-va.myshopline.com`, rodapé \"Powered by front.myshopline.com\"); no rodapé aparecem dois endereços na China, \"Liberaturs GuangZhou\" (Guangzhou) e \"Liberaturs ShenZhen\" (Shenzhen); tem widget do Google Translate e venda em várias moedas e idiomas. Ao mesmo tempo, ela caprichou na fachada de marca (páginas \"Our Story\", \"Sustainability\", \"Careers\", \"Affiliate Program\", \"Journal/Blog\"), o que é típico de drop querendo passar credibilidade. Usa o app `simprosys_feed`."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "O posicionamento é \"workwear e urbano outdoor\", então a peça de vitrine tende a ser jaqueta utilitária/cargo ou calça cargo pesada. Produto confirmado no site com preço: \"Cargo Canvas Pants\" / \"Men's Heavyweight Cargo Pants\" a US$ 119,95. Como só há 2 anúncios rodando, o herói provavelmente é uma dessas peças cargo."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "Preço observado em torno de US$ 119,95 no mercado dos Estados Unidos (confirmado num produto; moeda USD padrão, com opção de GBP, EUR, JPY, AUD, CAD). Gancho: frete grátis em pedidos de 2 peças ou mais (empurra o cliente a levar mais de um item) e captura de email prometendo \"ofertas especiais e promoções únicas\". Preço de 120 dólares numa calça é posicionamento premium para uma operação de drop."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante:",
+        "texto": "Estilo utilitário resistente. Posicionamento de \"workwear premium e outdoor urbano\", vendendo a ideia de roupa durável e funcional com cara de marca de nicho. O gatilho é identidade/estilo (parecer da tribo urban outdoor) mais a promessa de qualidade robusta."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "São apenas 2 anúncios ativos, o mais antigo com 5 dias no ar. Esse volume mínimo e a idade curta indicam loja em fase de teste inicial, ainda não escalada."
+      },
+      {
+        "titulo": "6. Stack/apps:",
+        "texto": "`simprosys_feed`. É um app de feed de produtos para o Google Shopping / Google Merchant Center, ou seja, além dos anúncios do Facebook a loja também alimenta os anúncios de compras do Google. A base é Shopline (carrinho, multi-moeda, multi-idioma e captura de email nativos)."
+      },
+      {
+        "titulo": "7. O que replicar / gap de mercado:",
+        "texto": "Copiar: o capricho da fachada de marca (páginas \"Nossa História\", \"Sustentabilidade\", blog) que faz um drop parecer marca de verdade e reduz a desconfiança na hora de cobrar US$ 120 por uma peça. Gap: a loja é novíssima e ainda não provou que vende (2 anúncios, 5 dias), então tem espaço pra fazer melhor com mais volume de criativo e uma página de produto herói mais forte; e a origem na China exposta no rodapé pode assustar comprador ocidental, dá pra tratar isso melhor. Dificuldade de copiar: 2 de 5 (produto de fornecedor comum e plataforma acessível; o trabalho está na fachada de marca e no criativo, não no produto). Atenção didática: não copie a loja achando que ela é campeã; ela ainda é um teste no início, sem lucro comprovado."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "leggings_fit",
+    "arquivo_origem": "Leggings Fit.md",
+    "ordem": 2,
+    "dominio": "oloraofficial.com",
+    "page_id": "101766318970080",
+    "page_name": "Olorawear",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "1. Classificação:",
+        "texto": "marca em construção com sinais de drop. O produto herói (a calcinha \"invisible camel toe\") aparece no catálogo da loja com fornecedor \"Aura\" (nome diferente de \"Olora\"), sinal clássico de produto importado / private label. O app Vitals (canivete-suíço de dropshipping) reforça o DNA de drop. Vende com cara de marca, engrenagem de drop por trás."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "NÃO é a legging. O herói da home é a **Olora Invisible Camel Toe Thong** (calcinha sem costura que esconde o \"camel toe\", aquela marca constrangedora que a legging deixa aparecer). A legging push-up (Olora High Rise Seamless Lifting) entra como produto secundário / venda casada."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "- Preços: calcinha/thong €35,95. Legging €29,95 (de €59,95, 50% off). Nipple covers €12,95 (de €23,95).\n- Bundle: \"Compre 3, leve 3 grátis\" (bem agressivo).\n- Garantia: 90 dias com dinheiro de volta (garantia longa que quebra objeção).\n- Frete grátis acima de €45. Rótulo \"Spring Sale\"."
+      },
+      {
+        "titulo": "4. Ângulo dominante:",
+        "texto": "problema e solução (não é push-up). A dor específica: a legging marca o \"camel toe\" e a calcinha normal aparece por baixo. A solução: calcinha invisível sem costura. Ângulo diferente do resto do nicho, ataca o constrangimento. A legging push-up entra depois como cross-sell (produto que combina com o que a pessoa já vai levar)."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "53 anúncios em todas as regiões. Mais antigo: 215 dias no ar (cerca de 7 meses, o mais longevo dos 5, por isso o trilho EVERGREEN = oferta comprovada). Provavelmente demonstração visual do \"antes e depois\" da marca aparecendo na legging."
+      },
+      {
+        "titulo": "6. Stack de apps:",
+        "texto": "Klaviyo + Vitals. Vitals é sinal forte de drop (junta avaliações, upsell, bundle e timer num app só). Stack enxuto e barato."
+      },
+      {
+        "titulo": "7. Replicar + gap:",
+        "texto": "- **Replicar:** o ângulo \"problema escondido da legging\" (camel toe, marca de calcinha, transparência no agachamento). É um oceano menos disputado que \"levanta bumbum\". Copiar também a garantia de 90 dias + bundle 3x3.\n- **Gap:** catálogo pequeno (5 produtos). Dá pra expandir a linha de \"problemas da legging\" (anti-transparência, sutiã sem marca) e virar marca de solução completa, subindo o LTV (quanto o cliente gasta ao longo do tempo)."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina",
+      "modelo_kits",
+      "modelo_google"
+    ]
+  },
+  {
+    "nicho_slug": "leggings_fit",
+    "arquivo_origem": "Leggings Fit.md",
+    "ordem": 4,
+    "dominio": "truefeat.com",
+    "page_id": "663054443845609",
+    "page_name": "TrueFeat",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "1. Classificação:",
+        "texto": "drop real disfarçado de marca (é a loja com mais \"cara de drop\" dos 5). O stack entrega: Ali Reviews (importa avaliação do AliExpress), PageFly (montador de página de venda), Zipify OCU (upsell). Legging anti-celulite com bolso é produto clássico de AliExpress/CJ. O naming (\"TrueFeat\", \"TrueSculpt\") tenta dar cara de marca, mas a engrenagem é drop."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "TrueSculpt Leggings with Pockets, Anti-Cellulite Technology (legging anti-celulite com bolso). Preço alto pro nicho: $90.00 a versão cheia, $67.99 a versão \"bundle\"."
+      },
+      {
+        "titulo": "3. Oferta:",
+        "texto": "- Preço premium: $67.99 a $90 na legging (bem acima dos ~$35 a $40 das concorrentes). Aposta em margem, não em preço baixo.\n- Upsell embutido: produto \"Complete Care Coverage\" a $9.99 (uma proteção/seguro de pedido que soma no carrinho e sobe o ticket sem esforço).\n- Garantia: \"100% de satisfação\". Oferta fraca na home (sem bundle claro, sem urgência visível)."
+      },
+      {
+        "titulo": "4. Ângulo dominante:",
+        "texto": "\"feita pra te deixar com cara de fit\" somado à tecnologia anti-celulite / sculpting. Mistura push-up com o gancho anti-celulite (educacional: por que a compressão disfarça a celulite)."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "só 8 anúncios, mais antigo 36 dias. Operação pequena e nova, ainda testando."
+      },
+      {
+        "titulo": "6. Stack de apps:",
+        "texto": "Judge.me + Ali Reviews (avaliações, uma delas importada do AliExpress), Zipify OCU (upsell de 1 clique), PageFly (landing page, página feita só pra receber o anúncio), Growave (avaliações, fidelidade, wishlist). Vários apps de review empilhados = quer parecer confiável rápido."
+      },
+      {
+        "titulo": "7. Replicar + gap:",
+        "texto": "- **Replicar:** o preço premium num produto de drop barato (prova que dá pra vender legging anti-celulite a $90 se a página parecer marca). E o upsell de \"proteção de pedido\" a $9.99, que sobe o ticket automaticamente.\n- **Gap:** oferta fraca e poucos anúncios (8). Falta bundle e urgência. É a loja mais fácil de superar: mesmo produto, oferta melhor (bundle + garantia longa + contador) provavelmente converte mais."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "leggings_fit",
+    "arquivo_origem": "Leggings Fit.md",
+    "ordem": 5,
+    "dominio": "leonieandco.fr",
+    "page_id": "516773251528508",
+    "page_name": "Leonie & Co",
+    "rotulo": null,
+    "formato": "tatico",
+    "secoes": [
+      {
+        "titulo": "1. Classificação:",
+        "texto": "drop real (loja de 1 produto). O catálogo tem essencialmente UM produto herói (o \"3D anti-celulite / drainant\" em versão legging e short), com 55 variações de cor e tamanho. Legging anti-celulite drenante é produto clássico de AliExpress/CJ. Loja toda localizada pro mercado francês, oferta agressiva de desconto. Modelo one-product de manual."
+      },
+      {
+        "titulo": "2. Produto herói:",
+        "texto": "Legging/Short 3D anti-celulite \"drainant\" (tecido 3D que promete drenar, disfarçar celulite e dar efeito push-up). Um produto, muitas cores."
+      },
+      {
+        "titulo": "3. Oferta (agressiva):",
+        "texto": "- Preço: 29,90€ (de 59,90€, 50% off).\n- Bundle: 2 leggings por 47,90€ (de 119,80€, \"-60%\"), desconto automático no carrinho.\n- Urgência: \"Frete GRÁTIS só hoje ⏳\", \"Soldes Été 2026 até -70%\".\n- Garantia: troca e devolução em 30 dias."
+      },
+      {
+        "titulo": "4. Ângulo dominante:",
+        "texto": "anti-celulite + drenagem linfática (\"drainant\", \"3D nova geração\") somado ao efeito push-up. Gancho educacional (explica a tecnologia 3D que \"drena\") junto do push-up. Diferente do puro \"levanta bumbum\": vende benefício de estética/saúde (celulite)."
+      },
+      {
+        "titulo": "5. Criativos:",
+        "texto": "232+ anúncios, mas o mais antigo tem só 16 dias. Ou seja, lançamento novo e MUITO agressivo (muito criativo em pouco tempo = teste pesado de escala)."
+      },
+      {
+        "titulo": "6. Stack de apps:",
+        "texto": "Klaviyo + Judge.me. Stack enxuto. Menos \"cara de drop\" que a TrueFeat, mas o modelo de 1 produto entrega o jogo."
+      },
+      {
+        "titulo": "7. Replicar + gap:",
+        "texto": "- **Replicar:** o modelo loja-de-1-produto localizado por país (tudo em francês, preço em euro, oferta \"só hoje\"). E o ângulo anti-celulite/drenante, que foge do \"push-up\" saturado e ataca uma dor real (celulite).\n- **Gap:** depende de um produto só e de desconto permanente (margem apertada). Se o custo por venda subir, quebra rápido. Falta linha de produtos pra reter cliente e subir o LTV."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "loafer_old_money",
+    "arquivo_origem": "Loafer Old Money - Referências.md",
+    "ordem": 5,
+    "dominio": "oldmoneybrand.com",
+    "page_id": "ref-old-money-brand",
+    "page_name": "Old Money Brand",
+    "rotulo": null,
+    "formato": "curto",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "Marca DTC italiana (VAT real), multi-idioma IT/FR/EN/ES, seletor de 40+ regiões."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "polo de manga curta e a linha de linho."
+      },
+      {
+        "titulo": "Faixa de venda",
+        "texto": "€32,90 a €99,90 (polo €39,90, calça social €34,90 de €50, sapato camurça €69,90 de €99,90)."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "frete grátis acima de €100 + \"10% OFF acima de €100\" (empurra AOV), markdown por produto."
+      },
+      {
+        "titulo": "Ângulo",
+        "texto": "\"Official Brand\", herança italiana, elegância discreta, férias mediterrâneas. Usa oficialidade (®) como autoridade."
+      },
+      {
+        "titulo": "O que copiar",
+        "texto": "prova social robusta (JudgeMe, 744 reviews na home), símbolo ® e \"Official Brand\" pra blindar contra percepção de drop genérico, mecânica \"10% acima de €100\"."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "swimwear",
+    "arquivo_origem": "Swimwear.md",
+    "ordem": 3,
+    "dominio": "comfit-underwear.de",
+    "page_id": "102911901639333",
+    "page_name": "Comfit-DE",
+    "rotulo": null,
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "> ⚠️ **NÃO é swimwear.** É **lingerie/roupa íntima**: sutiãs sem aro, bodies e calcinhas sem costura. Caiu no nicho por proximidade (corpo, conforto, \"confiança\"). O maior escalador do grupo (250+ anúncios)."
+      },
+      {
+        "titulo": "Resumo rápido (3 linhas)",
+        "texto": "Vende sutiã confortável sem aro (o Comfit Original, com sustentação e \"efeito push-up\") pra mulher que odeia o aro do sutiã tradicional que machuca o ombro e as costas. Loja alemã, escalando forte (250+ anúncios). Funciona por atacar uma dor física clara (dor de ombro/aro apertado) e vender em pacotes com desconto grande."
+      },
+      {
+        "titulo": "Classificação: **marca (branded drop)**",
+        "texto": "Usa a marca registrada Comfit® em todos os produtos, tem catálogo coerente de roupa íntima (sutiãs, bodies, calcinhas em pack de 3) e opera em 2 países (Alemanha e Áustria). Produtos são de fornecedor genérico, mas o embrulho de marca é sólido. É drop com cara de marca, escalado."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "**Comfit® Original** (sutiã sem aro, confortável e com sustentação), €34,95 de €70,00. No catálogo também aparece forte o **Comfit® Amber - Body de manga longa** (€59,95 de €120,00) e os packs de 3 calcinhas/strings sem costura (€34,95 de €49,95). Confirmado no site/catálogo."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "- **Preço herói:** €34,95 com preço riscado de €70,00 (confirmado). Também trabalha packs de 3 (aumenta o valor da compra sem parecer caro).\n- **Desconto de campanha:** \"Frühsommer-Sale, até 70% de desconto\"\n- **Urgência:** \"Solange der Vorrat reicht\" (enquanto durar o estoque)\n- **Garantia:** 30 dias com dinheiro de volta\n- **Frete grátis** em todos os pedidos\n- **Prova:** 4,7/5 estrelas com avaliações verificadas"
+      },
+      {
+        "titulo": "Ângulo dominante (verificado)",
+        "texto": "Conforto sem aro + fim da dor do sutiã + confiança no dia a dia. **Confirmado:** hero \"Bleib kühl, bequem und selbstbewusst\" (fique fresca, confortável e confiante) e a copy que posiciona o produto como solução pra dor de ombro do aro. Público: mulher 40-65 anos, incomodada com sutiã de aro, que quer conforto. NÃO é praia/modelador."
+      },
+      {
+        "titulo": "Criativos",
+        "texto": "- **Nº de anúncios:** 250+ (soma cross-country). Anúncio mais antigo: ~7 dias. Volume alto de anúncios ativos = escala pesada.\n- **Países:** provável DACH (site em alemão).\n- **Formato provável:** demonstração do sutiã vestido + comparação com o aro que machuca, formato problema/solução comum em roupa íntima de conforto."
+      },
+      {
+        "titulo": "Stack de apps (sinais de drop)",
+        "texto": "- **klaviyo** = email/SMS de recuperação e pós-venda\n- **judge_me** = avaliações com foto pra quebrar desconfiança\n- **kaching_bundles** = motor dos packs de 3 e das ofertas casadas (o coração do ticket médio aqui)\n\nMesmo stack enxuto da beloraz, mas girando muito mais volume de anúncio. Prova que dá pra escalar pesado com stack simples."
+      },
+      {
+        "titulo": "O que replicar + gap",
+        "texto": "- **Replicar:** a venda em pack de 3 (a pessoa acha justo comprar 3 calcinhas de uma vez) e a copy de dor física concreta (\"o aro machuca seu ombro\") em vez de benefício vago. Esse é o ângulo mais copiável do grupo depois do beloraz.\n- **Gap (brecha):** sem upsell pós-compra (aftersell) e sem programa de recompra. Roupa íntima é recompra natural; falta email de \"reponha suas calcinhas\". Quem adicionar isso fatura mais em cima da mesma base.\n- **Dificuldade de copiar:** 3/5. Produto de fornecedor, mas escalar 250 anúncios exige orçamento e esteira de criativos."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "swimwear",
+    "arquivo_origem": "Swimwear.md",
+    "ordem": 5,
+    "dominio": "donna-london.com",
+    "page_id": "1061647617038407",
+    "page_name": "Donna London",
+    "rotulo": null,
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "> ⚠️ **Quase nada de swimwear.** É uma **loja de moda feminina** (vestidos, sapatos, sets, bolsas), com swimwear só como uma categoria menor. Caiu no nicho pela categoria. Loja britânica, aparentemente no começo da escala (14 anúncios, o mais novo com ~1 dia)."
+      },
+      {
+        "titulo": "Resumo rápido (3 linhas)",
+        "texto": "Loja de moda feminina britânica que vende vestidos e sapatos \"estilo boutique\" com preços de liquidação agressiva (de £200 por £49). Vive de \"queima de estoque acabando hoje à meia-noite\". Funciona por escassez falsa (o relógio sempre está \"acabando\") e por preço riscado bem inflado que faz o desconto parecer enorme."
+      },
+      {
+        "titulo": "Classificação: **drop real (loja de moda com liquidação falsa)**",
+        "texto": "Catálogo de moda genérica de fornecedor (vestidos, mules, bolsas), com tags de coleção que denunciam origem de catálogo importado. Sem marca própria, sem história. Os preços \"de\" gigantes ($199,99 num sapato) são o clássico preço-âncora inflado do drop de moda."
+      },
+      {
+        "titulo": "Produto herói",
+        "texto": "Sem herói único claro. Em destaque: **Freya - Woven Square-Toe Mules** ($49,99 de $199,99), **Vivienne - Satin Midi Dress** ($39,99 de $79,99) e sets de vestido. Confirmado no catálogo. É uma vitrine de vários \"campeões\" de moda, não um produto só."
+      },
+      {
+        "titulo": "Oferta",
+        "texto": "- **Preço:** vestidos ~$39,99 (de $79,99), sapatos ~$49,99 (de até $199,99). Moeda GBP (£) na home. (Confirmado; note que catálogo mostra $ e home mostra £, então o preço muda por país.)\n- **Urgência forte:** \"CLEARANCE SALE, até 80% OFF, acaba hoje 23:59\"\n- **Garantia:** 30 dias com dinheiro de volta\n- **Frete grátis** em todos os pedidos\n- **Prova:** depoimentos 5 estrelas na home"
+      },
+      {
+        "titulo": "Ângulo dominante (verificado)",
+        "texto": "Escassez falsa / liquidação encerrando + preço âncora inflado. **Confirmado** pelo banner \"Clearance Sale ends tonight\". Público: mulher que gosta de moda de boutique a preço baixo, sensível a \"queima de estoque\". Emoção: medo de perder a promoção. NÃO é praia/modelador."
+      },
+      {
+        "titulo": "Criativos",
+        "texto": "- **Nº de anúncios:** 14 (soma cross-country). Anúncio mais antigo: ~1 dia. Loja nova ou acabou de começar a escalar; ainda não provou que os criativos duram.\n- **Países:** provável Reino Unido (home em inglês e preços em GBP).\n- **Formato provável:** carrossel ou vídeo de vestido no corpo/catálogo, típico de moda."
+      },
+      {
+        "titulo": "Stack de apps (sinais de drop)",
+        "texto": "- **areviews (Ali Reviews)** = avaliações importadas (sinal forte de drop de moda)\n- **kaching_bundles** = combos e \"complete o look\"\n\nSem klaviyo (não captura email). Depende do anúncio pra vender e da urgência pra fechar na hora."
+      },
+      {
+        "titulo": "O que replicar + gap",
+        "texto": "- **Replicar:** a mecânica de urgência \"acaba hoje à meia-noite\" combinada com preço riscado alto. Funciona muito bem em moda de impulso. E a vitrine de vários campeões (não aposta tudo num produto só).\n- **Gap (brecha):** liquidação que \"acaba hoje\" todo dia queima a confiança e pode dar dor de cabeça com plataforma de anúncio. Sem captura de email, perde a segunda venda. É a loja mais frágil e menos provada das 5 (só 1 dia de anúncio no ar).\n- **Dificuldade de copiar:** 2/5. Modelo de moda com liquidação falsa é fácil de montar; o risco é a sustentabilidade e a política do anúncio."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "swimwear",
+    "arquivo_origem": "Swimwear.md",
+    "ordem": 8,
+    "dominio": "leishape.com",
+    "page_id": "874625149071588",
+    "page_name": "Leishape",
+    "rotulo": null,
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "> ⚠️ **NÃO é swimwear.** É **shapewear** (modelador que afina a cintura e disfarça a barriga por baixo da roupa): vestidos modeladores, sutiãs e calcinhas de compressão. Caiu no nicho por proximidade (corpo, curva, \"modelar\"). Escalador forte do grupo (166 anúncios, o segundo mais antigo no ar)."
+      },
+      {
+        "titulo": "Resumo rápido (3 linhas)",
+        "texto": "Vende shapewear para mulher de qualquer manequim (S a 5XL) que quer se sentir firme e confiante no dia a dia sem o aperto do modelador tradicional. O gancho é conforto: \"modelador que parece que você não está vestindo nada\". Roda muito anúncio (166) e o mais antigo já tem ~54 dias no ar, sinal claro de que dá lucro e já passou da fase de teste."
+      },
+      {
+        "titulo": "1. Classificação: **marca (branded drop / shapewear)**",
+        "texto": "Não é swimwear, é shapewear. Usa o vendor \"Leishape\" em todos os produtos e nomes com marca registrada (Jelly-Sculpt™, SculptDress™), catálogo coerente de modeladores, e uma loja multi-moeda (USD, EUR, GBP, CAD, AUD), ou seja, vende pro mundo todo. Os produtos são genéricos de fornecedor, mas o embrulho de marca é sólido. Com 166 anúncios e ~54 dias de vida no criativo mais antigo, é um branded drop escalado e provado."
+      },
+      {
+        "titulo": "2. Produto herói",
+        "texto": "A home destaca como novidade o **Jelly-Sculpt™ Full Cover Bra** (sutiã de cobertura total), com a promessa \"sustenta como aro, mas com gel de silicone macio no lugar do metal\". No catálogo da loja os campeões de venda confirmados são: **SculptDress™ Seamless V-Neck Midi** (vestido modelador sem costura, $40,00), **x6 High-Waist Cross-Compression Shaping Panties** (pack de 6 calcinhas modeladoras de cintura alta, $49,99) e **Front-Closure Mesh Support Bra** (sutiã de fecho frontal, $37,99 de $57,99). Tudo com vendor \"Leishape\" e tag \"Shapewear\". Não há um herói único: é uma linha inteira de modeladores."
+      },
+      {
+        "titulo": "3. Oferta",
+        "texto": "- **Preço:** faixa de ~$36,99 a ~$98,00 (preços de promoção; o \"de\" chega a $98). Multi-moeda (USD, EUR, GBP, CAD, AUD). Confirmado.\n- **Gancho central:** **\"BUY 2 GET 1 FREE\"** (compre 2, leve 3, o terceiro sai grátis). É o BOGO turbinado que empurra o carrinho pra 3 peças de uma vez.\n- **Preço riscado:** ex. o sutiã de fecho frontal a $37,99 de $57,99. Confirmado.\n- **Frete grátis** acima de €39 + **devolução grátis**.\n- **Tamanho inclusivo:** S a 5XL (inclui plus size), o que amplia bastante o público."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante (verificado)",
+        "texto": "Conforto acima de tudo: \"Shapewear que parece que você não está usando nada\". O gatilho não é \"fique magra\", é \"fique firme e confortável ao mesmo tempo\", tirando a dor do modelador que aperta e incomoda. No herói (Jelly-Sculpt) o ângulo vira \"sustentação sem o aro de metal que machuca\". Público: mulher que quer modelar o corpo no dia a dia por baixo da roupa, de qualquer manequim, já frustrada com modelador apertado. Emoção: alívio e confiança, não vergonha do corpo."
+      },
+      {
+        "titulo": "5. Criativos",
+        "texto": "- **Nº de anúncios:** 166 (soma cross-country do cluster). Anúncio mais antigo: ~54 dias, o segundo maior tempo de vida do grupo (perde só pro snatchkini), forte sinal de criativo vencedor que já provou.\n- **Formato provável:** vídeo de \"vestir e mostrar\" (a peça por baixo da roupa, efeito antes/depois da silhueta) e demonstração do gel de silicone do sutiã, típico de shapewear."
+      },
+      {
+        "titulo": "7. O que replicar / gap de mercado",
+        "texto": "- **Replicar:** o ângulo de **conforto** no lugar de \"emagrecer\" (\"parece que você não está vestindo nada\") somado à faixa de tamanho ampla (S a 5XL), que abre o público. E o BOGO \"compre 2 leve 3\", que faz sentido em modelador (a pessoa quer uma peça pra cada look).\n- **Gap (brecha):** sem apps de retenção (email/pós-venda), a loja parece depender só do anúncio. Shapewear é recompra e tem upsell natural (sutiã + calcinha + vestido do mesmo sistema). Quem montar captura de email e um kit \"sistema completo\" fatura mais em cima da mesma base.\n- **Dificuldade de copiar:** 3/5. Produto de fornecedor, mas escalar 166 anúncios em vários países exige esteira de criativos e orçamento, e os nomes com marca registrada dão um verniz de marca que leva trabalho."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "swimwear",
+    "arquivo_origem": "Swimwear.md",
+    "ordem": 9,
+    "dominio": "snatchkini.com",
+    "page_id": "1032357256635532",
+    "page_name": "Snatchkini",
+    "rotulo": null,
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "Resumo rápido (3 linhas)",
+        "texto": "Provável loja de peça única de biquíni/maiô que \"afina\" a cintura (pelo nome \"snatch\", cintura marcada, mais \"kini\", de bikini). O sinal mais forte é a idade: o anúncio mais antigo tem ~61 dias, o mais alto do grupo, o que sugere que, mesmo com poucos anúncios ativos (4), há um criativo que já provou e segura no ar."
+      },
+      {
+        "titulo": "1. Classificação:",
+        "texto": "Pelo nome de marca de produto único (\"Snatchkini\") e pelo nicho, o padrão mais provável é o drop de um único produto herói (one-product store), formato clássico pra um biquíni modelador."
+      },
+      {
+        "titulo": "2. Produto herói",
+        "texto": "Provavelmente um **biquíni ou maiô que modela a cintura** (\"snatched waist\", cintura afinada, gíria de shapewear, mais \"kini\" de bikini). Se a leitura do nome estiver certa, seria a segunda loja de swimwear de verdade da lista, ao lado da beloraz."
+      },
+      {
+        "titulo": "4. Ângulo/narrativa dominante",
+        "texto": "Provável ângulo de **transformação da silhueta na praia** (cintura afinada, barriga disfarçada), o mesmo território emocional da beloraz: mulher que quer se sentir bem de biquíni. Gatilho: confiança no corpo."
+      },
+      {
+        "titulo": "5. Criativos",
+        "texto": "- **Nº de anúncios:** 4. Volume baixo: ou é loja pequena, ou está no fim da escala, ou opera com pouquíssimos criativos vencedores. Anúncio mais antigo: ~61 dias, o MAIS VELHO do grupo. Poucos anúncios somados a muito tempo no ar sugerem um criativo único que funciona e é mantido, em vez de uma esteira de testes.\n- **Formato provável:** vídeo ou foto de biquíni no corpo mostrando o efeito na cintura, típico de swimwear."
+      },
+      {
+        "titulo": "6. Stack/apps",
+        "texto": "- Não aparece nenhum app de terceiros, nem ferramenta de email nem app de avaliação, o que sugere uma operação bem enxuta."
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "legging_fitness",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 1,
+    "dominio": "au.yeoreo.com",
+    "page_id": "au",
+    "page_name": null,
+    "rotulo": "au.yeoreo.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Yeoreo (au.yeoreo.com)\n\n⚠️ Esta é a loja da Austrália (preços em dólar australiano, AUD). A Yeoreo também tem a loja dos Estados Unidos em yeoreo.com. Marca que vende em vários países costuma usar mais de uma página de Facebook, então o anúncio que mais vende pode estar rodando numa outra página regional, não só na que está no botão de anúncios aqui.\n\n**Tipo de operação:** prova social forte (social-proof) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 390\n**Site:** [au.yeoreo.com](https://au.yeoreo.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=325450353982376)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nA Yeoreo vende roupa de academia feminina, principalmente legging (calça de ginástica justa), com foco em modelar o corpo. Ela não vende \"um produto só\": é uma marca com catálogo grande, nomes próprios de tecido (SoftHue, CoreFlex) e um mar de avaliações no site, 5.081 no total com nota 4,6. Está rodando 390 anúncios ao mesmo tempo, o que mostra que testa muita coisa e escala o que funciona, apostando pesado na confiança que os milhares de clientes passam.\n\n### O que ela vende\n\n**Produto principal:** legging feminina (vários modelos: capri, flare, cintura baixa, modeladora) (confirmado)\n**Categoria:** roupa de academia feminina (activewear), com legging no centro, mais top de academia, short, macacão e sutiã esportivo\n**Preço:** de $38,99 a $57,99 AUD no mercado da Austrália (confirmado), atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado australiano. Sutiã esportivo sai por $38,99; a maioria das leggings fica entre $46,99 e $57,99.\n**Tipo de oferta:** catálogo grande, com dezenas de modelos. Tem preço riscado (o preço \"de\", mais alto, que aparece cortado do lado do preço real) em parte dos produtos, por exemplo a legging Eddiy que aparece de $60,99 por $54,99 AUD, e uma faixa de \"até 25% de desconto\" nos itens em destaque. Frete grátis acima de $69,99 AUD, o que empurra a cliente a colocar mais de uma peça no carrinho.\n\n### A promessa\n\n> \"Roupa de academia profissional que modela o corpo, com preço que cabe no bolso, aprovada por milhares de mulheres.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** querer uma legging que veste bem, modela e não fica transparente ou desconfortável no treino, sem pagar o preço de marca cara tipo Lululemon.\n**Pra quem vende:** mulher que treina ou usa roupa esportiva no dia a dia, provavelmente de 20 a 40 anos, que se importa com o caimento e a aparência da peça, não só com performance.\n**Emoção principal:** desejo de se ver e se sentir melhor no corpo, somado à segurança que vem de ver milhares de outras compradoras aprovando.\n**Como o texto é montado:** demonstração do produto vestido no corpo, com apelo de caimento e conforto, apoiado na prova social (quantidade de avaliações e nota alta).\n\n### Padrão dos anúncios\n\nCom 390 anúncios ativos ao mesmo tempo, a marca claramente testa muitos ângulos e escala os que dão retorno, esse volume por si só já é o sinal mais forte de que a operação é lucrativa e está madura.\n\n**Formato que mais aparece:** vídeo caseiro de mulher vestindo e mostrando a legging no corpo (UGC, o vídeo estilo \"gravei no meu quarto\") é o padrão dominante desse nicho de activewear.\n**Ideia central provável:** mostrar o caimento e o efeito modelador da peça no corpo, reforçando com a nota e o número de avaliações.\n\nPra ver os criativos exatos que estão no ar agora, com o texto e o gancho de cada um, abra a biblioteca de anúncios no botão do topo: são 390 anúncios ativos, dá pra ler quais ângulos a marca está rodando em maior volume e copiar a estrutura do que ela mais repete.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** frete grátis acima de $69,99 AUD faz a cliente adicionar uma segunda peça pra \"não pagar frete\". Como a legging média custa em torno de $50, quase sempre compensa levar mais uma.\n- **Fazer o preço parecer promoção:** preço riscado em vários itens (a Eddiy de $60,99 por $54,99, por exemplo) e a faixa de \"até 25% de desconto\" fazem o valor parecer oportunidade, mesmo o preço final sendo o normal da marca.\n- **Quebrar a desconfiança:** um selo de avaliações bem visível no topo, 4,6 estrelas com 5.081 avaliações. Isso é o coração da operação: quem chega pelo anúncio vê que milhares já compraram e aprovaram.\n- **Vender no idioma e na moeda certos:** loja separada só pra Austrália, com preço em AUD. A cliente não vê preço em dólar americano nem calcula câmbio, o que aumenta a conversão.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- É uma marca de verdade com catálogo profundo, não uma loja de um produto só. Tem dezenas de modelos com nomes próprios, o que faz a pessoa voltar e comprar de novo.\n- Batizou os tecidos (SoftHue, CoreFlex, Sculpting) pra soar tecnologia exclusiva, quando a maioria das concorrentes só escreve \"legging de alta compressão\".\n- Acumulou 5.081 avaliações. Isso leva meses ou anos pra construir e é o que mais derruba a objeção de quem nunca ouviu falar da marca.\n- Opera loja regional por país (Estados Unidos e Austrália separadas), com preço local, coisa que loja de dropshipping iniciante quase nunca monta.\n\n### Apps e ferramentas que dá pra ver\n\n**No site:** widget de avaliações com nota e contagem no topo (5.081 avaliações), seletor de país e moeda (Austrália, AUD), preço riscado nos produtos e barra de frete grátis por valor mínimo.\n**Idioma e país principal:** inglês, moeda AUD, mercado Austrália (loja separada da versão americana em yeoreo.com).\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** a estrutura de confiança e de valor, ou seja, juntar avaliações rápido e deixá-las bem visíveis no topo, usar preço riscado honesto e colocar frete grátis a partir de um valor um pouco acima do preço de um produto pra empurrar a segunda peça.\n**Dificuldade de copiar (1 a 5):** 4. O produto em si (uma legging) é fácil de comprar barato em fornecedor tipo AliExpress ou CJ. O que é difícil de copiar é a máquina: milhares de avaliações, catálogo de marca, lojas por país e 390 anúncios em rotação.\n**O que ela deixou de fazer (a brecha):** a comunicação dela é bem genérica (\"roupa profissional, com desconto\"). Uma marca nova pode ganhar espaço com um gancho afiado e específico, por exemplo \"legging que não fica transparente no agachamento\", atacando uma dor exata em vez de vender \"legging bonita\" pra todo mundo.\n**Como reaplicar essa ideia:** escolhe uma única legging com um benefício visível e fácil de mostrar em vídeo (não fica transparente, segura a barriga, não sobe no treino). Junta o máximo de avaliações reais logo nas primeiras vendas e deixa o selo no topo do site. Grava vários vídeos caseiros mostrando a peça no corpo, testa uns 5 a 10 ângulos diferentes e escala o que vender. Coloca frete grátis a partir de um valor que force a segunda peça e, quando começar a vender fora do país, cria uma loja separada com preço na moeda local.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 10,
+    "dominio": "bellunashop.com",
+    "page_id": null,
+    "page_name": "Bellunashop",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "lingerie_premium",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 2,
+    "dominio": "comfitunderwear.nl",
+    "page_id": "comfitunderwear",
+    "page_name": null,
+    "rotulo": "comfitunderwear.nl",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Comfit Underwear (comfitunderwear.nl)\n\n⚠️ O anúncio leva pra uma página de produto dedicada (por exemplo `comfitunderwear.nl/products/comfit-bh-1`), não pra página inicial. A venda de verdade acontece nessa página do sutiã, não na home. A página inicial mostra a \"Zomersale\" (promoção de verão) e serve mais de vitrine.\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + prova social (social-proof) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 500\n**Páginas de Facebook da marca:** 1\n**Site:** [comfitunderwear.nl](https://comfitunderwear.nl) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102574967750737)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende sutiã de conforto sem aro (aquele arame duro que aperta e machuca) pra mulher que odeia usar sutiã comum o dia todo. Funciona porque ataca uma dor bem concreta, o incômodo do aro e das alças que cortam, e promete no lugar disso apoio firme com a sensação de \"não estar usando nada\". É uma operação grande e madura: são 500 anúncios no ar ao mesmo tempo e uma marca própria (Comfit) com vários modelos batizados com nome, sinal claro de que já achou o que vende e está escalando forte.\n\n### O que ela vende\n\n**Produto principal:** Comfit® Original, um sutiã sem aro com efeito de leve realce (confirmado, é o produto em destaque na home e o mais repetido nos anúncios)\n**Categoria:** sutiã de conforto, sem aro, para o dia todo (a loja também tem uma linha de conjuntos de renda, mas os anúncios empurram o sutiã de conforto)\n**Preço:** €34,95, com o preço \"de\" €70,00 riscado do lado, no mercado da Holanda (confirmado). Atenção: o Shopify troca preço e moeda conforme o país de quem acessa, este é o preço mostrado pra Holanda em euro.\n**Tipo de oferta:** um produto carro-chefe com vários modelos irmãos (Original, Tamara, Alice, Olivia, GetComfy), cada um numa página própria. Sempre com preço riscado: de €70,00 por €34,95, ou seja, metade do preço. Também tem conjuntos de renda de 2 e 4 peças, que servem pra subir o valor da compra.\n\n### A promessa\n\n> \"Um sutiã que segura e levanta o busto de verdade, só que sem o aro que machuca nem a alça que corta o ombro, tão confortável que parece que você não está usando nada.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** o incômodo diário do sutiã comum, o aro que aperta as costelas, a alça que corta o ombro, a marca na pele no fim do dia\n**Pra quem vende:** provavelmente mulher de 40 a 65 anos, muitas com busto maior, que já cansou de tirar o sutiã na primeira hora que chega em casa e quer apoio sem sofrimento (dedução a partir do texto dos anúncios, que fala em costas, postura e fim do desconforto)\n**Emoção principal:** alívio de um incômodo que ela sente todo dia, somado à vontade de se sentir bem consigo mesma (\"zelfverzekerd\", confiante)\n**Como o texto é montado:** primeiro cutuca a dor (chega de aro, chega de alça que corta), depois entrega a solução (apoio firme, tecido macio, efeito natural de realce) e reforça com depoimento de cliente\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** pelo menos cinco, e cada uma com um modelo/nome diferente: dor e solução (\"chega de aro que machuca\"), conforto extremo (\"parece que não estou usando nada\"), apoio e realce sem aro, melhora da postura, e depoimento de cliente em primeira pessoa (a \"Sarah\")\n**Formato que mais aparece:** provavelmente vídeo caseiro de depoimento (UGC), que é o padrão desse nicho de conforto e combina com o texto em primeira pessoa que aparece nos anúncios\n**Frase de abertura que se repete:** \"Ontdek...\" (Descubra o sutiã que...) e a palavra \"beugelloos/beugelvrij\" (sem aro), que volta em quase todo anúncio como o argumento central\n**Ideia que mais aparece:** o combo dor e solução em cima do \"sem aro, mas com apoio firme\", é o eixo de quase tudo\n**Anúncio mais forte (texto exato):**\n```\nWeg met ongemak! De Comfit™ Tamara bh biedt ultiem comfort en ondersteuning zonder beugels. Verwen jezelf en shop nu! 😍\n\n'Ik kan niet geloven hoe comfortabel en ondersteunend het is! Het voelt alsof ik helemaal niets draag en toch de steun krijg die ik nodig heb' - Sarah\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102574967750737)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Fazer o preço parecer promoção:** todo produto tem o preço \"de\" riscado (de €70,00 por €34,95), mostrando desconto de 50%, e a home ainda anuncia \"Zomersale, até 70% de desconto\". Isso empurra a decisão na hora.\n- **Aumentar o valor de cada compra:** além do sutiã, a loja oferece conjuntos de renda de 2 e 4 peças, e cada modelo tem dezenas de variações de tamanho e cor, o que ajuda a pessoa a levar mais de um.\n- **Facilitar o pagamento:** tem Klarna instalado (paga depois ou parcelado), o que derruba a barreira do preço pra quem fica em dúvida.\n- **Quebrar a desconfiança:** usa o Judge.me pra mostrar avaliações de clientes, e reforça isso dentro do próprio anúncio com o depoimento da \"Sarah\".\n- **Pegar contato e trazer de volta:** tem o Klaviyo instalado, que dispara email e mensagem pra quem colocou no carrinho e não comprou.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Não vende um produto solto de fornecedor, vende uma marca própria (Comfit®) com uma linha inteira de modelos nomeados (Original, Tamara, Alice, Olivia, GetComfy). Isso passa cara de marca séria e ainda deixa testar um monte de ângulo diferente sem parecer a mesma coisa.\n- Volume gigante de criativos: são 500 anúncios ativos ao mesmo tempo. Ela testa muita variação e deixa rodar só o que dá lucro.\n- Não depende só do Facebook: tem pixel (o código que mede as vendas do anúncio) de TikTok, Snap e Pinterest instalados também, então busca cliente em vários lugares.\n- Pega uma dor universal e específica (o incômodo do aro) em vez de vender \"sutiã bonito\", que é o que a maioria das lojas genéricas faz.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Judge.me (avaliações de clientes), Klaviyo (email e SMS), Klarna (pagar depois)\n**Rastreamento:** pixel do Facebook/Meta, TikTok, Snap e Pinterest, mais Google Analytics (gtag e Google Tag Manager)\n**Idioma e país principal:** holandês, moeda euro, mercado da Holanda (e provavelmente Bélgica, que fala a mesma língua)\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o jeito de vender, atacar uma dor física concreta que a pessoa sente todo dia (\"chega do aro que machuca\") em vez de elogiar o produto. E transformar um produto comum numa marca com vários modelos nomeados, pra testar muitos ângulos sem cansar o público.\n**Dificuldade de copiar (1 a 5):** 2. O produto (sutiã de conforto sem aro) se acha fácil e barato em fornecedor tipo AliExpress ou CJ, é produto comum. O difícil não é o produto, é montar a operação no tamanho deles.\n**O que ela deixou de fazer (a brecha):** a história da marca não está clara no site (as páginas \"sobre\" não estão no ar). Quem entrar com uma história de dono verdadeira, uma mulher que criou o sutiã porque sofria com o aro, cria uma conexão que essa loja ainda não explora.\n**Como reaplicar essa ideia:** pega qualquer produto de conforto do corpo (palmilha, cinta, meia de compressão, sutiã, cueca), acha a dor física que ele resolve, e escreve o anúncio no formato \"chega de [dor], agora tem [solução], parece que você não está usando nada\". Junta um depoimento curto de cliente em primeira pessoa e um preço com desconto claro. Testa três ou quatro variações desse mesmo esqueleto e deixa rodar só a que vender.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 1,
+    "dominio": "creamyfabrics.com",
+    "page_id": null,
+    "page_name": "Creamyfabrics",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "vestuario_feminino",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 2,
+    "dominio": "eggka.com",
+    "page_id": "eggka",
+    "page_name": null,
+    "rotulo": "eggka.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## EGGKA (eggka.com)\n\n**Tipo de operação:** prova social forte (social-proof) + loja de catálogo grande com novidade constante · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 420\n**Página de Facebook da marca:** EGGKA (a loja anuncia pela conta oficial da marca)\n**Site:** [eggka.com](https://www.eggka.com/) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=202589986271604)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende roupa feminina da moda (blusas, vestidos, calças, casacos, conjuntinhos) num catálogo gigante de mais de mil peças, com preço baixo, entre 20 e 52 dólares na maioria. Funciona porque é uma marca de verdade, no ar desde 2020, com muita novidade toda semana (a aba \"NEW IN\"), programa de pontos e programa de afiliados que fazem o cliente voltar. Com 420 anúncios rodando ao mesmo tempo, a loja coloca uma peça diferente na frente de cada tipo de mulher e persegue quem já olhou o produto.\n\n### O que ela vende\n\n**Produto principal:** roupa feminina da moda, com forte presença de tricô, renda e peças transparentes (confirmado)\n**Categoria:** moda feminina de tendência (estilo elegante e delicado, com pegada jovem), dividida em blusas, vestidos, calças, casacos, conjuntinhos e acessórios\n**Preço:** de 19,95 a 106,40 dólares, com a maioria das peças entre 20 e 52 dólares, no mercado dos Estados Unidos (confirmado), atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado dos EUA\n**Tipo de oferta:** catálogo enorme (mais de 1.000 peças, confirmado). Quase tudo aparece com um pequeno desconto de 5% e o preço \"de\" riscado do lado (por exemplo, 45,60 dólares no lugar de 48,00), pra dar sensação de promoção o tempo todo.\n\n### A promessa\n\n> \"Se você quer se vestir na moda, bonita e feminina sem gastar muito, aqui tem peça nova toda semana pra escolher e receber.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** querer roupa bonita e da moda pra usar agora, sem pagar caro e sem ter que garimpar em várias lojas\n**Pra quem vende:** mulher de 18 a 35 anos, que gosta de moda, curte um estilo feminino e delicado (renda, tricô, transparência), compra pela internet e presta atenção no preço. A loja fala inglês e vende no mundo todo (Estados Unidos, Reino Unido, Austrália, Canadá, França, Alemanha, Vietnã, Tailândia, Japão)\n**Emoção principal:** desejo e vontade de se sentir bonita e atualizada\n**Como o texto é montado:** a venda gira em torno da própria peça. Cada anúncio mostra uma roupa específica numa modelo, com um preço convidativo, empurrando quem gosta daquele estilo direto pra página do produto.\n\n### Padrão dos anúncios\n\n**Quantos ao mesmo tempo:** 420 anúncios ativos. Isso não é um produto só sendo empurrado, é a loja testando muitas peças do catálogo ao mesmo tempo, cada uma pra um tipo diferente de cliente.\n**Formato que mais aparece:** foto e vídeo curto da própria roupa numa modelo, mostrando o caimento e os detalhes. É venda pelo visual da peça, não por história longa.\n**A lógica por trás do volume:** com mais de mil peças no site e centenas de anúncios no ar, a loja descobre sozinha quais roupas vendem melhor, coloca mais dinheiro nas campeãs e continua puxando novidade na aba \"NEW IN\". Quem entrou no site e não comprou é perseguido depois por anúncios da mesma peça (retargeting).\n**Anúncio mais forte (texto exato):** abra a biblioteca de anúncios no botão do topo pra ver os criativos que estão no ar agora, com as peças e preços que a loja está empurrando neste momento.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Fazer o cliente voltar a comprar:** tem programa de pontos (Rewards) e uma área de membros (\"Join Us\"). O cliente junta pontos e ganha vantagem pra comprar de novo, então uma pessoa vira várias compras ao longo do tempo.\n- **Trazer venda sem pagar anúncio:** tem programa de afiliados. Outras pessoas divulgam a loja e ganham comissão por venda, o que traz tráfego que a loja não pagou direto no anúncio.\n- **Perseguir quem olhou e não comprou:** tem pixel do Facebook, TikTok, Pinterest, Google Analytics e Google Tag Manager instalados. Isso registra quem passou pela peça e mostra o anúncio dela de novo até a pessoa comprar.\n- **Facilitar a compra maior:** aceita Klarna e PayPal (parcelar e pagar depois), o que ajuda a pessoa a fechar um carrinho de mais de uma peça.\n- **Fazer o preço parecer promoção:** quase tudo tem o \"5% OFF\" com o preço antigo riscado do lado, então o site inteiro parece estar em oferta.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Catálogo gigante com mais de 1.000 peças e novidade constante na aba \"NEW IN\", enquanto o dropshipper comum vive de um produto só. Sempre tem algo novo pra anunciar e pra o cliente voltar a ver.\n- É uma marca de verdade, no ar desde 2020, com história própria (começou como marca de roupa de yoga, a \"eggkayoga\", e fala em tecido sustentável). Isso passa mais confiança que uma loja anônima.\n- Vende no mundo inteiro, em vários idiomas e moedas, com troca de país e moeda no próprio site.\n- Tem máquina de repetição de compra montada (pontos + membros + afiliados), coisa que quase nenhuma loja iniciante tem.\n\n### Apps e ferramentas que dá pra ver\n\n**Plataforma:** Shopify\n**Recuperar e reter cliente:** programa de pontos (Rewards), área de membros e programa de afiliados\n**Pagamento:** Klarna e PayPal (além do checkout padrão)\n**Rastreamento:** pixel do Facebook (Meta), pixel do TikTok, tag do Pinterest, Google Analytics 4 e Google Tag Manager\n**Extras:** troca de moeda e idioma (Bold / currency switcher) pra vender em vários países\n**Idioma e país principal:** inglês, moeda em dólar, Estados Unidos como mercado principal, mas com loja global em muitos idiomas\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** duas coisas. Primeira, a esteira de novidade: ter sempre peça nova pra anunciar e deixar o pixel perseguir quem olhou e não comprou. Segunda, a máquina de voltar a comprar: programa de pontos e afiliados, pra um cliente virar várias compras em vez de uma só.\n**Dificuldade de copiar (1 a 5):** 4. É operação de marca com escala, catálogo grande, loja em vários idiomas e sistema de fidelidade. Não se monta amanhã.\n**O que ela deixou de fazer (a brecha):** a história da marca no site é institucional e genérica (\"cuidar da comunidade feminina\", \"tecido sustentável\"). Uma marca menor pode ganhar espaço com uma história mais pessoal e específica, que crie conexão de verdade.\n**Como reaplicar essa ideia:** escolha um nicho de roupa com uma estética clara (por exemplo, feminino delicado com renda e tricô, como o dela). Comece com 20 a 40 peças, não com mil. Anuncie foto e vídeo da própria peça na modelo, com preço convidativo, e veja quais vendem. Ligue o retargeting pra perseguir quem olhou. Só depois que achar as campeãs, aumente o catálogo e monte o programa de pontos e de afiliados pra o cliente voltar.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "shapewear",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 2,
+    "dominio": "getheyshape.com",
+    "page_id": "getheyshape",
+    "page_name": null,
+    "rotulo": "getheyshape.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## HEYSHAPE (getheyshape.com)\n\n**Tipo de operação:** prova social forte (social-proof) + transformação (antes e depois) · **Analisado em:** 2026-08-14\n**Anúncios ativos na biblioteca (UE/UK):** 340\n**Site:** [getheyshape.com](https://getheyshape.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=108815292124532)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende cinta modeladora (shapewear) e body que afina a barriga e alisa o corpo por baixo da roupa, feito pra mulher que quer se sentir mais confiante numa roupa justa. O produto carro-chefe é um body com mais de 13 mil avaliações, e a loja empurra ele com uma oferta de \"compre 1, leve 2\" e frete grátis pro mundo todo. São 340 anúncios rodando ao mesmo tempo e uma marca com nome próprio (HEYSHAPE), sinal de que já passou da fase de testar e está vendendo em volume de verdade.\n\n### O que ela vende\n\n**Produto principal:** Snatched Shapewear Bodysuit, o body modelador (confirmado, é o destaque da página inicial com 13.071 avaliações)\n**Categoria:** cinta modeladora e body que afina a cintura e alisa a barriga por baixo da roupa\n**Preço:** $37.99 (de $45.00) no mercado dos Estados Unidos (confirmado), atenção: o Shopify troca o preço e a moeda conforme o país de quem acessa, este é o preço do mercado dos EUA em dólar\n**Tipo de oferta:** catálogo grande girando em torno de um herói. Tem mais de 40 produtos (bodies, fajas de controle de barriga, leggings, sutiãs, conjuntos de pijama, roupa de dormir, moda fitness), mas a máquina de venda gira em cima do body modelador. A oferta que puxa é \"compre 1, leve 2\" nos bodies (a segunda peça sai de graça), e vários produtos têm preço riscado (o preço \"de\", mais alto, cortado do lado), por exemplo o sutiã sem alça a $29.99 vindo de $39.99 e o conjunto legging + top a $54.00 vindo de $69.00.\n\n### A promessa\n\n> \"Vista por baixo e apareça mais firme na hora, sem apertar nem incomodar: o tecido alisa a barriga e a cintura o dia inteiro e ainda tem milhares de mulheres aprovando.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** a barriga e os \"rolinhos\" que aparecem por baixo do vestido ou da calça justa, e o desconforto das cintas antigas que apertam e marcam\n**Pra quem vende:** mulher, mais ou menos de 25 a 45 anos, que se arruma pra sair, tira foto, vai a evento ou casamento, e quer um caimento liso na roupa sem passar aperto\n**Emoção principal:** desejo de se ver bem e confiança na hora de vestir a roupa que gosta\n**Como o texto é montado:** a marca se apoia em prova social pesada (a página inicial abre com \"13.071 avaliações\" no produto herói) e no resultado visível de vestir a peça (o corpo mais liso na hora). O nome da marca vira argumento: \"Não é só cinta. HEYSHAPE é confiança, conforto e comunidade.\"\n\n### Padrão dos anúncios\n\n**Volume no ar:** 340 anúncios ativos ao mesmo tempo. Esse tamanho não se sustenta sem lucro, então o que está no ar é o que está funcionando.\n**Ângulo que a marca repete (o mesmo do site):** a oferta \"compre 1, leve 2\" no body e a montanha de avaliações (13 mil+) como prova de que funciona. Esses dois argumentos aparecem em destaque logo na entrada do site e são o que a loja usa pra transformar interesse em compra.\n**Formato provável:** vídeo caseiro estilo cliente mostrando a peça no corpo e demonstração de \"antes e depois\" do caimento, que é o padrão que domina o nicho de shapewear. A escala de 340 anúncios indica muita variação do mesmo produto herói sendo testada em públicos diferentes.\n**Os criativos no ar agora:** abra a biblioteca de anúncios no botão do topo pra ver os 340 anúncios rodando neste momento, com os vídeos e as frases de abertura de cada um.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** a oferta \"compre 1, leve 2\" nos bodies faz a pessoa levar mais peças de uma vez, e o app de combos (Kaching) monta essas ofertas de \"leve mais, pague menos\" na loja.\n- **Pegar contato e trazer de volta:** tem Klaviyo instalado (ferramenta que manda email e SMS), com desconto de 10% na primeira inscrição por email pra capturar quem ainda não comprou e chamar de volta quem abandonou o carrinho.\n- **Quebrar a desconfiança:** usa o Judge.me (app de avaliações com nota e comentário) pra empilhar prova social, e joga o número de avaliações (13.071 no produto principal) logo na cara de quem entra.\n- **Fazer o preço parecer promoção:** vários produtos aparecem com preço riscado (o valor \"de\", mais alto, cortado ao lado do preço real) e o rótulo \"SUMMER SALE\", pra a compra parecer uma oportunidade que passa.\n- **Vender pro mundo todo:** o site troca moeda e idioma conforme o país (dólar, euro, libra e outras; inglês e espanhol) e promete frete grátis mundial, então o mesmo anúncio pode vender em vários países.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Não é loja de teste: tem nome de marca próprio (HEYSHAPE), catálogo grande de mais de 40 produtos e um posicionamento de \"confiança, conforto e comunidade\", enquanto a maioria das concorrentes vende uma cinta solta sem marca.\n- Concentra o fogo num único produto herói com 13 mil+ avaliações e usa esse número como principal argumento de venda, em vez de espalhar o esforço em vários produtos.\n- Roda uma estrutura de marketing completa (pixel do Facebook, TikTok, Pinterest, Google Ads e análise de dados com Triple Whale), então mede e escala com dados, não no chute.\n- A oferta \"compre 1, leve 2\" é agressiva e fácil de entender, e combina com frete grátis mundial, o que aumenta o número de peças por pedido.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Judge.me (avaliações), Klaviyo (email e SMS), Kaching (combos e ofertas \"leve mais\"), Bold (opções e variações de produto)\n**Rastreamento:** pixel do Facebook, pixel do TikTok, pixel do Pinterest, Google Ads (AW-17199855753) e Google Analytics 4 (G-T3MLRFW2G7) via Gerenciador de Tags, e Triple Whale (painel que junta os números de venda e anúncio)\n**Idioma e país principal:** inglês com preço em dólar no mercado dos Estados Unidos, e troca automática de moeda e idioma (inclui espanhol) pra vender em outros países\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** a jogada de eleger UM produto herói e empurrar ele com prova social gritante (número de avaliações na cara) mais uma oferta simples de \"compre 1, leve 2\". E a captura de email com 10% de desconto pra não perder quem entra e não compra na hora.\n**Dificuldade de copiar (1 a 5):** 2. O produto é fácil de comprar barato em fornecedor tipo AliExpress ou CJ (shapewear é item comum), então dá pra começar. O difícil não é o produto, é chegar nas 13 mil avaliações e no volume de anúncio, que leva tempo e caixa.\n**O que ela deixou de fazer (a brecha):** a página não conta uma história de dono nem mostra um rosto por trás da marca. Quem entrar nesse nicho pode se diferenciar criando uma fundadora com história real (por que criou a cinta, o problema que ela mesma tinha), algo que gera conexão e é difícil de copiar.\n**Como reaplicar essa ideia:** pega qualquer produto que resolve um incômodo visível na hora (barriga, postura, suor, roncos), escolhe UM modelo só como herói, junta o máximo de avaliações com foto que conseguir, monta uma oferta clara de \"compre 1, leve 2\" com frete grátis, e instala um app de email pra capturar quem não compra na primeira visita. Testa vários vídeos curtos do mesmo produto em públicos diferentes e escala só os que dão lucro.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 8,
+    "dominio": "madammuse.co",
+    "page_id": null,
+    "page_name": "Madammuse",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 2,
+    "dominio": "miss-rosier.com",
+    "page_id": null,
+    "page_name": "Miss Rosier",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "vestuario_feminino",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 4,
+    "dominio": "modesees.com",
+    "page_id": "modesees",
+    "page_name": null,
+    "rotulo": "modesees.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Modesees (modesees.com)\n\n⚠️ Provável página dedicada pro anúncio: o anúncio leva pra uma página de produto específica (a loja usa o PageFly, um app de montar página feita só pra receber o anúncio), enquanto a página inicial é uma vitrine com o catálogo inteiro. A venda de verdade acontece na página do vestido que aparece no anúncio, não na página inicial.\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + falsa escassez / encerramento (fake-scarcity) · **Analisado em:** 2026-08-14\n**Anúncio mais antigo:** mais de 12 meses no ar (o mais antigo que ainda roda começou em agosto de 2025, passou de 370 dias)\n**Anúncios ativos na biblioteca (UE/UK):** 640\n**Páginas de Facebook da marca:** 1\n**Site:** [modesees.com](https://modesees.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110290668843715)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende roupa feminina elegante (vestidos longos e conjuntos de duas ou três peças) para mulher mais madura que quer se sentir bonita e confortável ao mesmo tempo. Funciona porque achou uma frase de anúncio que vende (\"chega de roupa sem graça, agora é elegância e conforto\") e aplicou essa mesma frase em dezenas de produtos diferentes, rodando 640 anúncios ao redor do mundo. Está no ar há mais de um ano, o sinal mais claro de que dá lucro.\n\n### O que ela vende\n\n**Produto principal:** vestidos femininos elegantes e conjuntos de duas e três peças, tecido leve tipo algodão e linho (confirmado)\n**Categoria:** roupa feminina elegante e confortável, corte solto, para o dia a dia e ocasiões (trabalho, festa, evento)\n**Preço:** de $119,95 a $199,95 no mercado dos Estados Unidos (confirmado). Atenção: o Shopify troca preço e moeda por país, esse é o preço em dólar americano; o site também abre em francês, italiano, espanhol, norueguês e alemão, com moedas diferentes.\n**Tipo de oferta:** catálogo grande, com muitos modelos. A loja não coloca preço riscado em cada produto; ela cria coleções de promoção (\"Save $70 Instant Deals\", \"Save $50 Flash Sale\") pra dar sensação de desconto. Frete grátis acima de $119, valor que quase todo produto já passa sozinho, então a pessoa sente que \"já ganhou\" o frete.\n\n### A promessa\n\n> \"Troque a roupa sem graça por peças elegantes, macias e soltas que te fazem sentir cara e confiante, com garantia de devolução em 15 dias se não gostar.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** sentir que o guarda-roupa está sem graça e que roupa elegante costuma ser apertada e desconfortável. A loja promete os dois juntos: elegância e conforto (corte solto, tecido que respira).\n**Pra quem vende:** mulher madura, provavelmente de 40 a 60 anos, que quer se vestir bem no trabalho e em ocasiões sem abrir mão do conforto, gosta de estilo \"atemporal\" e mais coberto (manga comprida, comprimento midi e longo) e tem poder de compra pra pagar $120 ou mais numa peça (dedução a partir do produto e do preço).\n**Emoção principal:** desejo de se sentir valorizada e merecedora. As frases batem sempre nessa tecla: \"você merece brilhar\", \"você merece de verdade\", \"se sentir um milhão de dólares\".\n**Como o texto é montado:** primeiro cutuca o problema (\"chega de roupa sem graça\") e logo entrega a solução (\"agora é conforto, elegância e luxo\"), fechando com um convite pra comprar. É a estrutura de problema e solução, curtinha.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** três principais. A primeira, de longe a mais usada, é o \"eleve seu estilo\" (chega de roupa sem graça). A segunda é a de ocasião, roupa de festa (\"você merece arrasar, look perfeito pra uma noite inesquecível\"). A terceira é a sazonal e do dia a dia (\"elegância atemporal, conforto todo dia, do trabalho ao fim de semana\").\n**Formato que mais aparece:** vídeo curto, de cerca de 5 segundos, mostrando a peça. A loja reaproveita a mesma frase de anúncio em vários vídeos de produtos diferentes (a própria biblioteca marca \"esse anúncio tem várias versões\" e \"2 anúncios usam este criativo e texto\").\n**Frase de abertura que se repete:** \"Ready to level up your style game?\" (pronta pra elevar seu estilo?). É o gancho, a primeira linha que prende a atenção, e volta na maioria dos anúncios.\n**Ideia que mais aparece:** a do \"eleve seu estilo, chega de roupa sem graça\". É ela que domina o volume de anúncios.\n**Anúncio mais forte (texto exato):**\n```\nReady to level up your style game? 💃🔥 \nSay goodbye to boring outfits and hello to comfort, elegance, and luxury! 👗\nUnlock a wardrobe that makes you feel like a million bucks. Shop now →\nSoft, breathable, and loose fit\n🤝15 day refund guarantee\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?id=1185063433497595)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Ticket alto de propósito:** cobra de $120 a $200 numa roupa que sai barata pra comprar do fornecedor. Cada venda já entra com boa margem, e como muita coisa é conjunto de duas ou três peças, o valor da compra sobe naturalmente.\n- **Aumentar o valor de cada compra:** tem o app Vitals instalado, que faz oferta de produto extra e combos na hora de pagar. O frete grátis a partir de $119 também empurra a cliente a somar mais uma peça.\n- **Quebrar a desconfiança:** usa Judge.me e Loox, dois apps que mostram avaliações de clientes com foto, o que ajuda quem nunca ouviu falar da marca a se sentir segura pra comprar.\n- **Fazer o preço parecer promoção:** cria coleções de liquidação e \"flash sale\" (\"Save $70\", \"Save $50\") pra dar sensação de desconto e um pouco de pressa, mesmo sem preço riscado no produto.\n- **Página feita pro anúncio:** usa PageFly pra montar páginas de produto dedicadas, mais preparadas pra converter do que uma página comum do tema.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Achou UMA frase de anúncio que funciona e multiplicou ela em dezenas de produtos, rodando 640 anúncios no mundo todo ao mesmo tempo. A maioria das lojas testa pouco e para; essa transformou o criativo em linha de produção.\n- Vende caro ($120 a $200) uma roupa de fornecedor barato. Essa margem gorda é o que banca sustentar centenas de anúncios ativos.\n- Mira mulher madura com poder de compra e estilo \"elegante e atemporal\", não moda jovem descartável. É um público que paga mais e disputa menos por preço.\n- Vídeos de 5 segundos, baratos e rápidos de produzir em escala, ligados a páginas de produto feitas pra vender.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** PageFly (montar páginas de produto pro anúncio), Vitals (oferta extra e combos), Judge.me e Loox (avaliações com foto).\n**Rastreamento:** Google Analytics 4 instalado (código G-F5R3YM4Z73) e etiqueta do Pinterest; acompanha as conversões das campanhas do Facebook.\n**Idioma e país principal:** inglês e dólar americano como base, com versões em francês, italiano, espanhol, norueguês e alemão. Opera vendendo pra vários países ao mesmo tempo.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o pareamento de uma copy vencedora com muitos produtos. Achou a frase que converte, não fica reescrevendo, só troca o produto no vídeo e escala. E o vídeo curto de 5 segundos, fácil de gravar em quantidade.\n**Dificuldade de copiar (1 a 5):** 4. O produto é fácil de achar em fornecedor tipo AliExpress ou CJ (o fornecedor da loja aparece como \"LXY\", chinês), mas a máquina de criativos em volume, o caixa pra sustentar centenas de anúncios e a estrutura em vários idiomas e moedas são difíceis de montar.\n**O que ela deixou de fazer (a brecha):** a marca é anônima, não tem página de história (o endereço \"sobre\" nem existe). Um concorrente pode ganhar construindo uma identidade e uma história de verdade, que gera mais confiança e permite cobrar caro sem parecer só mais uma loja de dropship.\n**Como reaplicar essa ideia:** 1) escolhe um nicho com público de poder de compra (roupa elegante madura, decoração, pet premium); 2) acha um ângulo de autoestima e merecimento (\"você merece\"); 3) grava um vídeo de 5 segundos por produto mostrando a peça; 4) usa a MESMA frase de anúncio em todos, trocando só o produto; 5) manda a pessoa pra uma página feita só pra aquele produto, com avaliações com foto e uma garantia clara pra derrubar o medo de comprar.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "vestuario_feminino",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 5,
+    "dominio": "quantaviron.shop",
+    "page_id": "quantaviron",
+    "page_name": null,
+    "rotulo": "quantaviron.shop",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Quantaviron (quantaviron.shop)\n\n**Tipo de operação:** cópia de marca cara (dupe) + presente / ocasião (gift) · **Analisado em:** 2026-08-14\n**Anúncio mais antigo no ar:** cerca de 8 dias (os primeiros começaram a rodar em 6 de agosto)\n**Anúncios ativos na biblioteca (UE/UK):** 570\n**Páginas de Facebook da marca:** 1, a conta que dispara os anúncios se chama \"Avqelora\" e o link do anúncio leva pra quantaviron.shop (na loja o fornecedor aparece como \"THMVA\"). É a mesma operação usando nomes diferentes.\n**Site:** [quantaviron.shop](https://quantaviron.shop) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1274586695739813)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende vestido de festa e conjunto de duas peças com brilho (miçanga, lantejoula) por 50 libras, com o preço \"de\" 120 libras riscado do lado. A ideia central é fazer a mulher sentir que vai ter um look de tapete vermelho, caro, por uma fração do preço, pronto pra casamento, formatura ou gala. Não é uma loja antiga e provada: são 570 anúncios que começaram todos na última semana, ou seja, é um lançamento agressivo testando muita coisa ao mesmo tempo pra achar o vestido campeão.\n\n### O que ela vende\n\n**Produto principal:** vestidos de festa e conjuntos de duas peças femininos, com destaque pros modelos brilhantes de gala (confirmado)\n**Categoria:** roupa feminina de ocasião (vestido longo de festa, conjunto de duas peças, vestido de miçanga, além de saídas de praia e conjuntos de linho mais casuais)\n**Preço:** £50,00 (de £120,00) no mercado do Reino Unido (confirmado), e US$ 50,00 (de US$ 120,00) nos Estados Unidos (confirmado). Atenção: o Shopify mostra preço e moeda diferentes por país, esse é o preço dos mercados britânico e americano.\n**Tipo de oferta:** um produto por anúncio, sempre com preço riscado. O preço \"de\" (o valor mais alto, cortado) de 120 cai pra 50, um desconto de 58 por cento que a copy chama de \"50% off\".\n\n### A promessa\n\n> \"Você vai ser a mulher mais elegante da festa, com um vestido que parece de grife, gastando pouco.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** tem um evento chegando (casamento, formatura, gala, jantar chique) e a mulher quer causar impacto e sair bem na foto, mas não quer gastar uma fortuna num vestido de loja cara.\n**Pra quem vende:** mulheres de mais ou menos 25 a 45 anos que vão a eventos formais, gostam de moda e de se arrumar, querem ser notadas, com orçamento médio (o preço de 50 libras é acessível, mas o visual promete luxo).\n**Emoção principal:** desejo de brilhar e ser o centro das atenções, mais a sensação de \"parecer cara sem pagar caro\".\n**Como o texto é montado:** frase de impacto que promete dominar o ambiente, seguida de uma lista curta de benefícios com emoji, depois uma lista de ocasiões onde usar (gala, casamento, tapete vermelho) e fecha com o desconto de 50 por cento.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** uma quantidade enorme de variações do mesmo molde de texto, trocando só o vestido (vestido de miçanga com fenda, conjunto brilhante de duas peças, vestido preto, vestido de franjas). É teste em escala: mesmo esqueleto de copy aplicado a dezenas de produtos.\n**Formato que mais aparece:** foto do produto (a modelo vestindo a peça) com texto curto por cima. Não usa vídeo caseiro nem vídeo longo de vendas, é imagem parada.\n**Frase de abertura que se repete:** \"Command every room...\" (domine o ambiente) e a irmã dela \"Steal the spotlight...\" (roube os holofotes). Quase todo anúncio abre prometendo chamar atenção na hora que a pessoa entra no salão.\n**Ideia que mais aparece:** vestido brilhante de ocasião + desconto de 50 por cento. O par \"look de tapete vermelho\" e \"metade do preço\" domina o volume.\n**Anúncio mais forte (texto exato):**\n```\nCommand every room in this breathtaking beaded masterpiece.\n✨ Turn heads with radiant shimmer\n💃 Move gracefully with fringe detailing\n🌟 Feel confident in tailored luxury\n🥂 Exude timeless red-carpet glamour\nPerfect for galas, weddings, black-tie events, and anniversaries.\nElevate your evening elegance with 50% off\n```\n(esse criativo aparece repetido em mais de um anúncio no ar, sinal de que é um dos que estão escalando)\n[Ver esse anúncio](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1274586695739813)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Fazer o preço parecer promoção:** todo produto tem o preço \"de\" 120 riscado caindo pra 50, um desconto de 58 por cento. A copy ainda repete \"50% off\" e \"por tempo limitado\" pra dar pressa.\n- **Aumentar o valor de cada compra:** o frete só fica grátis acima de 80 libras. Como cada vestido custa 50, comprar duas peças passa dos 80 e libera o frete grátis. Isso empurra a cliente a levar duas em vez de uma, aumentando o quanto ela gasta por compra.\n- **Vender pra vários países:** a loja tem conversor de moeda (mostra libra pro Reino Unido e dólar pros Estados Unidos), então o mesmo catálogo atende mercados diferentes sem precisar de loja separada.\n- **Pegar de volta quem não comprou:** tem o pixel do Facebook e o pixel do Snapchat instalados, que servem pra perseguir com anúncio quem entrou no site e saiu sem comprar.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Volume industrial de anúncios. São 570 criativos rodando, quase todos lançados na mesma semana. Enquanto a maioria testa dois ou três anúncios, essa operação joga centenas de uma vez pra descobrir rápido qual vestido vende.\n- Copy que serve pra qualquer vestido. O texto é um molde (gancho de impacto, benefícios com emoji, lista de ocasiões, desconto). Isso deixa lançar um produto novo em minutos, só trocando a foto.\n- Vende a ocasião, não a peça. Em vez de dizer \"vestido bonito\", ela lista onde usar (gala, casamento, formatura, tapete vermelho). A cliente que tem um evento marcado se enxerga na hora.\n- O frete grátis acima de 80 libras faz a segunda peça quase se vender sozinha.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** estrutura enxuta, sem excesso de plugin. Dá pra ver conversor de moeda, botão de compra fixo que acompanha a rolagem (sticky add-to-cart) e Shop Pay pra pagamento rápido. As fotos dos produtos são servidas pelo CDN da CJ Dropshipping, ou seja, os produtos vêm direto de fornecedor.\n**Rastreamento:** pixel do Facebook (Meta) e pixel do Snapchat.\n**Idioma e país principal:** inglês, com libra (GBP) como moeda padrão para o Reino Unido e dólar para os Estados Unidos. Operação internacional focada em mercados de língua inglesa.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o molde de copy (frase de impacto que promete chamar atenção, três ou quatro benefícios com emoji, lista de ocasiões, oferta de 50 por cento) e o hábito de testar uma foto por produto em massa até um vestido se destacar. Enquadrar o produto pela ocasião (\"perfeito pra casamento, formatura, gala\") funciona melhor que só descrever a peça.\n**Dificuldade de copiar (1 a 5):** 2. O produto vem pronto do fornecedor (CJ Dropshipping), a copy é um molde e o tema é simples. O que dá trabalho é o volume de teste de anúncio, não a montagem da loja.\n**O que ela deixou de fazer (a brecha):** quase não tem prova social nem história de marca. Quem entrar no mesmo nicho colocando avaliações reais com foto e uma marca que passa confiança consegue vender o mesmo vestido com margem melhor e menos devolução.\n**Como reaplicar essa ideia:** pega qualquer produto de ocasião (vestido, terno, decoração de festa, presente de aniversário) e monta o mesmo esqueleto: uma frase que promete o resultado emocional, três ou quatro benefícios com emoji, uma lista de ocasiões onde a pessoa vai usar, e fecha com um desconto claro. Sobe uma foto por produto, testa vários ao mesmo tempo com orçamento baixo e escala só o que vender.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "shapewear",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 3,
+    "dominio": "shapellx.com",
+    "page_id": "shapellx",
+    "page_name": null,
+    "rotulo": "shapellx.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Shapellx (shapellx.com)\n\n**Tipo de operação:** prova social forte (social-proof) + problema e solução (problem-agitate-solve) · **Analisado em:** 2026-08-14\n**Anúncio mais antigo ainda no ar:** começou em novembro de 2025, cerca de 9 meses rodando sem parar\n**Anúncios ativos na biblioteca (UE/UK):** 1.600\n**Páginas de Facebook da marca:** 1 página principal, amplificada por um exército de criadoras e afiliadas que rodam os próprios anúncios com o selo da marca (cada uma com seu código de desconto)\n**Site:** [shapellx.com](https://www.shapellx.com/) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112969666739075)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende cinta modeladora (roupa que aperta a barriga, levanta o bumbum e deixa o corpo \"montado\" por baixo da roupa) para mulher, no mercado dos Estados Unidos. O motor de vendas é prova social em escala industrial: a marca diz ter mais de 5 milhões de clientes e 130 mil avaliações, e tem milhares de criadoras gravando vídeo caseiro usando a peça, cada uma com um código de desconto próprio. Com 1.600 anúncios no ar ao mesmo tempo e criativos rodando há 9 meses, é uma operação grande e madura que dá muito lucro.\n\n### O que ela vende\n\n**Produto principal:** body modelador de corpo inteiro (linhas AirSlim® e Bare Essentials™), com destaque também para calcinha e short que levantam o bumbum e sutiã push-up (confirmado pelos anúncios e pelo catálogo)\n**Categoria:** cinta modeladora e lingerie que modela o corpo (shapewear), mais legging, maiô e macacão com modelagem embutida\n**Preço:** de US$ 38 a US$ 78 no mercado dos Estados Unidos (confirmado). Os bodies e shorts campeões ficam entre US$ 39 e US$ 68. Atenção: o Shopify mostra preço e moeda diferentes conforme o país de quem acessa, este é o preço do mercado americano em dólar\n**Tipo de oferta:** catálogo grande de peças próprias, com o desconto vindo de promoção agressiva, não de preço riscado. As ofertas que se repetem são \"compre 2, leve 3\" (Buy 2 Get 1 Free), \"compre 1, leve 2\" (BOGO), US$ 10 de desconto com o código US10, frete grátis acima de US$ 80 e 15% na primeira compra por email ou SMS. Alguns itens têm preço riscado real (o BOOT-YEAH cai de US$ 64 para US$ 59, o Defineline de US$ 38 para US$ 29)\n\n### A promessa\n\n> \"Coloca essa peça por baixo da roupa e seu corpo fica montado na hora: barriga controlada, bumbum levantado e cintura marcada, com conforto o dia todo, e ainda entra em qualquer tamanho, do PP ao 6G.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** a mulher que não se sente confiante com o próprio corpo em roupa justa, vestido ou maiô. Os anúncios cutucam momentos específicos: \"quer ir à praia mas se preocupa com o corpo\", \"diga adeus ao hip dip\" (aquela covinha na lateral do quadril), \"chega de sofrer com maiô\"\n**Pra quem vende:** mulher adulta, de aproximadamente 25 a 55 anos, de todos os tamanhos (a marca faz questão de mostrar corpos plus size e vender do PP ao 6G), que compra roupa para o dia a dia, para ocasião especial e para o verão\n**Emoção principal:** desejo de mudança na hora (ver o corpo diferente no espelho já) somado a pertencer a um grupo enorme de mulheres que aprovam o produto\n**Como o texto é montado:** dois caminhos. No anúncio da própria marca, é demonstração do produto com lista de benefícios em tópicos e emojis. No anúncio de criadora, é história em primeira pessoa (\"testei muitas vezes e nunca me decepcionou\"), a mulher mostrando a peça no próprio corpo e entregando o código de desconto dela\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** pelo menos quatro. 1) Vídeo da marca demonstrando a peça com tópicos de benefício. 2) Vídeo de criadora ou embaixadora usando a peça, com código pessoal de desconto (dezenas de mulheres diferentes: NIC88, iandra15, Kris11, celi88, shelly88 e muitos outros). 3) Campanha de comemoração \"10 milhões de membros\" com \"compre 2, leve 3\" no site inteiro. 4) Anúncio por ocasião, principalmente maiô para o verão atacando o medo da praia\n**Formato que mais aparece:** vídeo. Quase todo anúncio é vídeo (de 30 segundos a quase 2 minutos), dividido entre vídeo caseiro de criadora e vídeo curto de demonstração do produto\n**Frase de abertura que se repete:** o gancho de oferta \"BUY 2 GET 1 FREE\" (compre 2, leve 3) e os ganchos de marca \"Supportive. Comfortable. Flattering.\" e \"Sculpt your curves. Smooth your silhouette.\" aparecem em vários criativos diferentes\n**Ideia que mais aparece:** vídeo de demonstração do produto com lista de benefícios em tópicos e a oferta \"compre 2, leve 3\" logo em seguida. Vários desses criativos estão sendo usados em 10 a 12 anúncios ao mesmo tempo, sinal de que são os que mais convertem\n**Anúncio mais forte (texto exato):**\n```\nSculpt your curves. Smooth your silhouette. 💕\n✨ Powerful tummy control without the squeeze\n🍑 Natural booty-enhancing effect\n👗 Seamless look under every outfit\n🇺🇸 Fast U.S. shipping in 24H\nGET YOURS>>>https://i6t7bx9.short.gy/MBpFfY\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?id=1931275040883335)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** a oferta \"compre 2, leve 3\" e \"compre 1, leve 2\" empurra a cliente a levar mais de uma peça na mesma compra, então o carrinho médio sobe em vez de ficar num item só\n- **Pegar contato e trazer de volta:** usa o Klaviyo (ferramenta de email e SMS) para dar 15% na primeira compra em troca do contato e depois mandar lembrete de carrinho abandonado e novas ofertas. Suporte por chat com Tidio e Zendesk tira a dúvida antes da cliente desistir\n- **Quebrar a desconfiança:** usa Yotpo e Stamped (apps de avaliação) para mostrar montanha de review com foto. A marca declara mais de 130 mil avaliações e mais de 5 milhões de clientes, e transforma isso em anúncio (\"10 milhões de membros\")\n- **Fazer o preço parecer oportunidade:** em vez de preço riscado falso, o desconto vem de cupom (US10 tira US$ 10) e da promoção \"leve 3, pague 2\", que dá a mesma sensação de estar economizando\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Tem um exército de criadoras e afiliadas gravando vídeo caseiro, cada uma com código próprio. Isso gera anúncio novo sem parar e prova social real, coisa que uma loja pequena não consegue montar sozinha\n- Não vende produto genérico de fornecedor: tem linhas próprias registradas (AirSlim®, NeoSweat®, MistWeave™, MeshSmooth™, Bare Essentials™) e conta que levou \"537 dias e 99 rodadas de teste\" para chegar na peça. Isso justifica preço cheio de US$ 50 a US$ 68\n- Vende inclusão de verdade: mostra corpo plus size e oferece do PP ao 6G, num mercado onde a maioria só veste manequim pequeno. Isso abre um público gigante que as concorrentes ignoram\n- Escala de volume que assusta: 1.600 anúncios ativos ao mesmo tempo e criativos campeões rodando há 9 meses. Quem aguenta pagar anúncio por tanto tempo é porque está lucrando\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Klaviyo (email e SMS), Yotpo e Stamped (avaliações com foto), Tidio e Zendesk (chat de atendimento)\n**Rastreamento:** Google Analytics 4, Gerenciador de Tags do Google e pixel do TikTok confirmados. Como a marca roda 1.600 anúncios no Meta, o pixel do Facebook também está ativo (carregado pelo Gerenciador de Tags)\n**Idioma e país principal:** inglês, moeda em dólar americano (USD), foco nos Estados Unidos, com aviso de \"envio só para os EUA\" e entrega em 24 horas\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o formato de anúncio campeão (vídeo curto mostrando a peça no corpo, três a cinco benefícios em tópicos com emoji, e a oferta \"leve 3, pague 2\" no fim) e o modelo de dar um código de desconto pessoal para cada criadora, mesmo que você comece com 3 ou 5 pessoas em vez de milhares\n**Dificuldade de copiar (1 a 5):** 5. É marca madura, com produto próprio, R&D, marcas registradas e um programa de afiliadas construído ao longo de anos. Não é loja de um produto só que você sobe amanhã\n**O que ela deixou de fazer (a brecha):** ela só entrega para os Estados Unidos. Quem montar uma operação de cinta modeladora bem feita para Europa ou América Latina, com entrega local, pega um público que ela não atende\n**Como reaplicar essa ideia:** pegue um produto que resolve uma insegurança visível na hora (não precisa ser cinta, pode ser qualquer coisa que muda a aparência ou o resultado imediatamente). Passo 1: grave ou peça a uma criadora um vídeo caseiro mostrando o antes e o depois no próprio corpo. Passo 2: no texto, liste três benefícios concretos em tópicos com emoji. Passo 3: feche com uma oferta que faça levar mais de uma unidade (\"leve 3, pague 2\"). Passo 4: dê a cada criadora um código só dela, para você medir quem vende e para ela ter motivo de divulgar. É esse ciclo, repetido, que gera anúncio novo sem parar e prova social de graça.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "shapewear",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 4,
+    "dominio": "shecurve.com",
+    "page_id": "shecurve",
+    "page_name": null,
+    "rotulo": "shecurve.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## She Curve (shecurve.com)\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + prova social forte (social-proof) · **Analisado em:** 2026-08-14\n**Nicho:** Shapewear (roupa modeladora e sutiã que \"seguram\" o corpo) · **Mercado:** Estados Unidos, em dólar\n**Anúncios ativos na biblioteca (UE/UK):** 390\n**Página de Facebook da marca:** She Curve (1 página identificada)\n**Site:** [shecurve.com](https://shecurve.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=186811624515955)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende roupa modeladora, calcinha que \"segura\" a barriga e sutiã confortável, tudo do tamanho P até 6XL, ou seja, pensado pra mulher de corpo grande que não acha peça que sirva nas lojas normais. Funciona porque junta duas coisas fortes: milhares de avaliações de clientes (a calcinha campeã tem mais de 3 mil) e uma oferta em kit (a calcinha vem em pacote de 6). Está rodando 390 anúncios ao mesmo tempo, o que só se sustenta quando a conta fecha e dá lucro.\n\n### O que ela vende\n\n**Produto principal:** Calcinha modeladora de cintura alta com cruzamento de compressão, vendida em pacote de 6 (confirmado)\n**Categoria:** roupa íntima que modela o corpo (calcinha de compressão, sutiã sem aro, sutiã de postura), além de vestidos e cardigãs de tamanho grande\n**Preço:** US$ 32,99 a US$ 46,99 no mercado dos Estados Unidos (confirmado). Atenção: o Shopify troca o preço e a moeda conforme o país de quem acessa. Estes são os valores do mercado americano, em dólar. As três peças em destaque: calcinha 6 unidades US$ 42,99 (mais de 3.300 avaliações), sutiã sem aro \"jelly strip\" US$ 32,99 e sutiã de postura US$ 35,99.\n**Tipo de oferta:** catálogo com foco em poucos campeões, e o carro-chefe é vendido em kit (pacote de 6). O sutiã \"jelly strip\" aparece com preço riscado: de US$ 54,99 por US$ 32,99, ou seja, 40% de desconto. Frete grátis acima de US$ 79, o que empurra a pessoa a colocar mais de uma peça no carrinho.\n\n### A promessa\n\n> \"Roupa modeladora e sutiã que servem de verdade e são confortáveis em qualquer corpo, do P ao 6XL.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** mulher de corpo maior que não encontra calcinha e sutiã que sirvam, que modelem a barriga e a cintura sem apertar e sem o aro machucando. As opções das lojas comuns ou não têm o tamanho dela ou são desconfortáveis.\n**Pra quem vende:** mulher, provavelmente dos 30 aos 55 anos ou mais, que usa tamanho grande (plus size), quer se sentir confortável e com o corpo mais firme no dia a dia (dedução, a partir da faixa de tamanho P a 6XL e do tipo de produto)\n**Emoção principal:** vontade de se sentir bem e confiante no próprio corpo, com um empurrão de urgência (\"está com desconto\")\n**Como o texto é montado:** mostra o incômodo (peça que não serve ou aperta) e apresenta a solução confortável, apoiada em muita avaliação de cliente (dedução, a partir do posicionamento e da quantidade de reviews no site)\n\n### Padrão dos anúncios\n\n**Volume de teste:** 390 anúncios no ar ao mesmo tempo. Isso é muito, e significa que a loja testa dezenas de variações de imagem, vídeo e texto em paralelo pra descobrir qual vende mais barato. É o comportamento de quem já está escalando com verba alta.\n**Ângulo provável (lido pela oferta e pelo site):** problema e solução (calcinha que modela, sutiã que não aperta) somado a prova social pesada (milhares de avaliações). O foco em tamanho P a 6XL indica que boa parte dos criativos deve mostrar o produto em corpos reais de tamanho grande, o gancho mais forte desse nicho.\n**Ideia que mais aparece:** o produto em uso, no corpo, com o benefício de conforto e modelagem à mostra (dedução do posicionamento)\n\nPra ler o texto exato de cada criativo e ver quais imagens estão vencendo agora, abra a biblioteca de anúncios no botão do topo desta ficha. São os 390 anúncios no ar neste momento, atualizados pela própria Meta.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** o campeão é vendido em pacote de 6 unidades (US$ 42,99), então cada pedido já entra com ticket alto. A loja usa o Appstle, app que permite venda por assinatura e montagem de kits, para a pessoa recomprar de forma automática. O frete grátis só acima de US$ 79 é um empurrão pra juntar mais peças no mesmo pedido.\n- **Pegar contato e trazer de volta:** usa o Omnisend, que dispara email e SMS. Serve pra recuperar quem colocou no carrinho e não comprou, e pra avisar de promoção quem já é cliente.\n- **Quebrar a desconfiança:** usa o Okendo, app de avaliações com nota e foto. O produto principal exibe mais de 3.300 avaliações e o sutiã mais de 1.100. Muita gente comprando é o que convence quem está em dúvida.\n- **Fazer o preço parecer promoção:** mostra o preço \"de\" riscado ao lado do preço real (o sutiã cai de US$ 54,99 para US$ 32,99, 40% a menos) e usa contador de tempo pra dar sensação de pressa.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Foca de verdade em corpo grande, com tamanhos de P a 6XL. É um público muito mal atendido pelas lojas comuns, então a mensagem \"aqui serve em você\" pega forte.\n- Vende o carro-chefe em kit de 6, o que sobe o valor do pedido e ainda faz o cliente estocar (e voltar).\n- Empilha prova social de verdade: milhares de avaliações num item de roupa íntima, categoria em que as pessoas têm receio de comprar sem ver a opinião de outras.\n- Usa o PageFly (construtor de páginas), então provavelmente o anúncio leva pra uma página feita só pra aquele produto, com texto e fotos montados pra converter, e não pra a página inicial genérica.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Okendo (avaliações), Omnisend (email e SMS), Appstle (assinatura e kits), PageFly (construtor de páginas de produto)\n**Rastreamento:** Google Analytics (confirmado no código do site). Como a loja roda 390 anúncios no Meta, o pixel do Facebook está em uso (a marca depende dele pra medir e otimizar as vendas).\n**Idioma e país principal:** inglês, moeda dólar (USD), Estados Unidos. O site troca a moeda conforme o país de quem acessa.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** vender o produto principal em kit (aqui, pacote de 6) pra subir o ticket, e empilhar avaliações de cliente com foto até virar uma parede de prova social. Os dois juntos sustentam a venda.\n**Dificuldade de copiar (1 a 5):** 3. O produto em si é fácil de achar barato em fornecedor tipo AliExpress ou CJ, mas a operação forte exige página bem feita, muitas avaliações e um público bem escolhido, e isso leva tempo pra montar.\n**O que ela deixou de fazer (a brecha):** a página \"sobre nós\" está vazia, sem história de marca nem de fundadora. Numa marca de corpo plus, uma história real de quem passou pela mesma dor e uma missão de aceitação do corpo criariam uma conexão que a She Curve ainda não tem.\n**Como reaplicar essa ideia:** 1) escolha um produto que resolve um incômodo de corpo ou de rotina de um público mal atendido (aqui, roupa íntima pra corpo grande). 2) monte a oferta principal em kit pra subir o valor do pedido. 3) junte muitas avaliações com foto antes de escalar. 4) faça uma página dedicada só pra esse produto. 5) mire uma dor específica de um grupo específico, não \"todo mundo\".\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "bolsas_femininas",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 1,
+    "dominio": "sofiaandspritz.com",
+    "page_id": "sofiaandspritz",
+    "page_name": null,
+    "rotulo": "sofiaandspritz.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Sofia & Spritz (sofiaandspritz.com)\n\n**Tipo de operação:** cópia de marca cara (dupe) + prova social forte (social-proof) · **Analisado em:** 2026-08-14\n**Anúncio mais antigo:** no ar desde outubro de 2025 (cerca de 10 meses rodando)\n**Anúncios ativos na biblioteca (UE/UK):** 740\n**Páginas de Facebook da marca:** 1\n**Site:** [sofiaandspritz.com](https://sofiaandspritz.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=507898305738395)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende bolsa de couro feminina que parece de grife, mas custa £95 em vez dos £195 que a própria loja mostra como preço \"de\". A ideia central é: você tem o look caro sem pagar preço de luxo, e ainda ganha brindes (alças e chaveiro) que transformam uma bolsa só em vários visuais diferentes. Está no ar há uns 10 meses com 740 anúncios ativos e quase 10 mil avaliações no site, sinal claro de que a conta fecha e sobra.\n\n### O que ela vende\n\n**Produto principal:** Alba Crossbody Bag, uma bolsa de couro de alça transversal (confirmado)\n**Categoria:** bolsa feminina de couro tipo \"transversal\" (crossbody), que pode ser usada de três jeitos: a tiracolo, no ombro ou como carteira de mão\n**Preço:** £95 (com o preço \"de\" mostrado em £195) no mercado do Reino Unido (confirmado), atenção: o Shopify mostra preço e moeda diferentes por país; este é o preço do mercado britânico, mas a loja também vende para vários países da Europa e para os Estados Unidos em moeda local\n**Tipo de oferta:** catálogo enxuto montado em cima de um produto-herói. A bolsa (£95, riscado de £195) é o carro-chefe. Em volta dela tem os acessórios que dão margem e repetição de compra: alças avulsas a £25, estojo de couro para óculos a £28. A oferta que mais aparece é \"compre qualquer bolsa e leve 3 alças + chaveiro grátis\" (valor anunciado de £65 a £100 em brindes).\n\n### A promessa\n\n> \"Tenha uma bolsa de couro que parece de grife e arranca elogios, pagando menos da metade, e ainda leve de brinde as alças que transformam uma bolsa só em vários looks.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** querer o visual de uma bolsa cara de couro sem ter como pagar preço de loja de luxo, e a sensação de que bolsa barata \"entrega\" que é barata\n**Pra quem vende:** mulheres, provavelmente de 30 a 55 anos, que gostam de moda clássica e elegante, valorizam couro de verdade e olham preço; público do Reino Unido, Europa e Estados Unidos (dedução a partir do produto, do tom e dos países atendidos)\n**Emoção principal:** desejo de status que cabe no bolso, mais a vontade de ser elogiada (várias peças de anúncio prometem \"mais elogios que uma bolsa de grife\")\n**Como o texto é montado:** dois caminhos rodando ao mesmo tempo. Na bolsa, comparação com grife somada a prova social (\"milhares de mulheres já trocaram\") e a oferta de brinde com contagem regressiva. No estojo de óculos, mostra o problema, cutuca o problema e apresenta a solução.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** pelo menos quatro. Comparação com bolsa de grife (\"mais elogios que uma bolsa de grife. PONTO.\"); oferta de brindes com escassez (\"3 alças + chaveiro grátis, por tempo limitado\"); prova social pesada (\"junte-se a 13.840+ clientes felizes\", \"milhares de mulheres fazendo a troca\"); e a dor do estojo de óculos (óculos riscando no fundo da bolsa).\n**Formato que mais aparece:** vídeo. A maioria dos criativos é vídeo curto a médio (de 36 segundos a quase 2 minutos), mostrando a bolsa em uso e trocando as alças.\n**Frase de abertura que se repete:** \"All colors are selling out fast\" (todas as cores estão esgotando rápido) e a comparação \"more compliments than a designer bag\" (mais elogios que uma bolsa de grife) voltam em vários anúncios.\n**Ideia que mais aparece:** a bolsa Alba com a oferta de brindes grátis + escassez domina o volume; o estojo de óculos é o segundo gancho mais forte.\n**Anúncio mais forte (texto exato):**\n```\n🎁 LIMITED TIME OFFER: 3 FREE STRAPS & KEYRING WORTH £65 WITH EVERY BAG!\n\nMeet the Alba Crossbody Bag – timeless, elegant, and now better than ever. For a short time, get 3 FREE luxury straps + a free keyring (worth £65) with any Alba bag purchase!\n\nTurn one stunning bag into endless looks.\n\nJoin 13,840+ happy customers!\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?id=24393877373620129)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** as alças são o segredo. A bolsa nasce \"3 em 1\" com alças que se trocam, e a loja dá algumas de brinde para elevar o valor percebido. Depois, quem gostou volta e compra mais alças a £25 cada (é a oferta de produto que combina com o que a pessoa já comprou). O estojo de óculos a £28 entra como item extra fácil de somar no carrinho.\n- **Fazer o preço parecer promoção:** a bolsa aparece a £95 com o preço \"de\" £195 cortado do lado (o preço riscado, mais alto, que dá a sensação de metade do preço). Isso, somado ao \"brindes no valor de £100\", faz a compra parecer um negócio bom demais para deixar passar.\n- **Criar pressa:** contagem regressiva na página inicial e frases de esgotamento (\"esgotando rápido\", \"garanta sua cor antes que acabe\") empurram a decisão para agora.\n- **Quebrar a desconfiança:** o site mostra 9.803 avaliações e os anúncios repetem número de clientes (13.840+). Numa compra de £95, que é cara para uma loja nova, esse volume de avaliação é o que segura a venda.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Tem produto de entrada barato e produto de ticket alto na mesma loja. O estojo de óculos a £28 puxa cliente novo por um preço baixo e por uma dor concreta; a bolsa a £95 é onde está o lucro. Muita loja de bolsa só tem o item caro e queima dinheiro tentando vender de primeira.\n- A bolsa é modular de propósito. Alça que troca vira motivo para o cliente voltar a comprar (cada alça £25). O produto foi desenhado para gerar segunda e terceira compra, não só a primeira.\n- Prova social de marca de verdade, não de dropshipping improvisado: quase 10 mil avaliações e garantia de um ano. Isso destrava a venda de um item de £95.\n- Escala real de teste: 740 anúncios ativos rodando ângulos diferentes ao mesmo tempo. Ela não aposta numa ideia só, testa muitas e deixa a vencedora escalar.\n\n### Apps e ferramentas que dá pra ver\n\n**No site dá pra ver funcionando:** sistema de avaliações com contador (9.803 avaliações), cronômetro de contagem regressiva na promoção, brinde grátis junto da compra (a alça e o chaveiro entram sozinhos ao comprar a bolsa), e parcelamento via Klarna.\n**Formas de pagamento:** Apple Pay, Google Pay, PayPal, American Express, Klarna e cartões principais.\n**Rastreamento:** pixel do Facebook ativo (a loja roda 740 anúncios na Meta, então o rastreamento de quem visita e compra está montado).\n**Idioma e país principal:** inglês britânico, moeda principal libra (£), com venda em vários países da Europa e nos Estados Unidos em moeda local.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o combo de um produto barato de \"dor concreta\" (o estojo de óculos) para trazer cliente novo mais o produto caro modular (a bolsa com alças que trocam) para o lucro e a recompra. E a oferta de brinde com valor alto declarado (\"£65 a £100 de brindes grátis\") em cima de um preço já riscado, que faz a compra parecer imperdível.\n**Dificuldade de copiar (1 a 5):** 4, o ângulo se copia amanhã, mas a operação inteira (produto de couro real, alças próprias, base de milhares de avaliações) é construção de marca, não dropship de um dia.\n**O que ela deixou de fazer (a brecha):** a história da marca é fraca. A página \"sobre\" fala de artesão e couro, mas não tem um dono com nome e rosto contando por que criou. Uma marca com fundador de verdade na frente venderia o mesmo produto com ainda menos objeção.\n**Como reaplicar essa ideia:** pegue qualquer nicho e monte a mesma escada. Passo 1: escolha um item barato que resolve uma dor pequena e óbvia (o \"estojo de óculos\" do seu nicho) para atrair cliente por pouco dinheiro. Passo 2: tenha um produto caro que aceita acessórios (o \"bolsa com alças que trocam\") para o lucro e a recompra. Passo 3: posicione o produto caro como \"parece de grife, custa metade\", coloque o preço riscado do lado, ofereça brindes com valor declarado e acumule avaliações antes de escalar. Passo 4: teste muitos ângulos ao mesmo tempo e deixe escalar só o que vende.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "vestido",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 2,
+    "dominio": "thisisunfolded.com",
+    "page_id": "thisisunfolded",
+    "page_name": null,
+    "rotulo": "thisisunfolded.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## This is Unfolded (thisisunfolded.com)\n\n**Tipo de operação:** explicação de como funciona (educational) + prova social forte (social-proof) · **Analisado em:** 2026-08-14\n**Escala:** operação grande, com anúncio ativo há cerca de 20 meses (no ar desde dezembro de 2024), sinal forte de que dá lucro\n**Anúncios ativos na biblioteca (UE/UK):** 690\n**Páginas de Facebook da marca:** 1\n**Site:** [thisisunfolded.com](https://thisisunfolded.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105058034872689)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende vestido feminino sustentável, feito sob encomenda (a peça só é costurada depois que você compra, pra não sobrar roupa encalhada). Funciona porque o anúncio ensina, passo a passo, por que fabricar sob encomenda deixa a roupa mais barata e ainda faz o bem (paga melhor quem costura e financia escola pra criança na Índia). Está no ar há cerca de 20 meses com centenas de anúncios ativos ao mesmo tempo, o sinal mais claro de que a conta fecha.\n\n### O que ela vende\n\n**Produto principal:** vestido feminino em coleções pequenas, com nomes de gente (Maddie, Alicia, Vera, Ruth, Kirsty) (confirmado)\n**Categoria:** moda feminina sustentável feita sob encomenda (vestido, saia, macacão)\n**Preço:** £54 a £59 por vestido no mercado do Reino Unido (confirmado). Atenção: o Shopify mostra preço e moeda diferentes por país, este é o preço do mercado britânico, em libra.\n**Tipo de oferta:** catálogo de coleções curtas, de 15 a 20 peças por vez, sem preço riscado nas peças normais. O desconto aparece de dois jeitos: o cupom IMPACT15 (15% de desconto na primeira compra) e a \"Archive Sale\", uma seção de peças de sobra e devolução com até 35% a 50% de desconto e entrega rápida.\n\n### A promessa\n\n> \"Roupa bonita e mais barata que a das grandes marcas, feita só depois que você compra pra não gerar desperdício, e que ainda paga melhor quem costura e financia educação de crianças.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** a mulher que quer se vestir bem mas se sente culpada comprando moda descartável (a que polui e explora quem costura), e que acha roupa sustentável cara demais pro bolso.\n**Pra quem vende:** mulher adulta do Reino Unido, provavelmente de 30 a 55 anos, que se importa com meio ambiente e consumo consciente, sensível a preço mas disposta a pagar um pouco mais quando existe um propósito claro.\n**Emoção principal:** vontade de fazer parte de algo do bem sem gastar muito (propósito somado a pertencimento), com um empurrão de urgência nas peças que estão acabando.\n**Como o texto é montado:** ensina como o modelo funciona no formato pergunta e resposta (\"Really? How?\"), joga o número do problema na cara (30% da roupa nova nunca é vendida, 26 bilhões de peças jogadas fora por ano) e fecha com prova de que é confiável (apareceu no Dragons Den, tem Trustpilot, mais de 100 mil clientes).\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** pelo menos quatro. A primeira explica como funciona o \"feito sob encomenda\". A segunda é a Archive Sale, com até 35% a 50% de desconto e entrega rápida. A terceira é aviso de estoque acabando (\"quase esgotado, e a gente não refaz\"). A quarta é problema e solução (\"cansada de moda que custa o planeta?\"). Todas carregam prova social pesada (Trustpilot, \"amado por 75 mil / 100 mil mulheres\", selo de TV Dragons Den).\n**Formato que mais aparece:** foto do produto com texto longo explicando o modelo. Também tem vídeo, como um de 1 minuto e 20 chamado \"Is this the perfect dress?\". Vários anúncios estão rodando em várias versões ao mesmo tempo, sinal de teste constante.\n**Frase de abertura que se repete:** \"At Unfolded we make clothes without the waste and do good with the savings\" (na Unfolded a gente faz roupa sem desperdício e faz o bem com o que economiza). O emoji 🤫 abre boa parte deles.\n**Ideia que mais aparece:** a Archive Sale domina o volume, porque resolve a única objeção do modelo sob encomenda, que é a espera de 4 a 6 semanas. Nela a peça já existe e chega em poucos dias.\n**Anúncio mais forte (texto exato):**\n```\nFancy up to 35% off Sustainable Classics? Then checkout the Unfolded Archive Sale! 🌎\n\nOur clothes are,\n\nBetter for the planet ✅\nBetter for workers ✅\nBetter for you ✅\n\nReally? How? \n\nWell at Unfolded we make clothes without the normal waste of big brands in a way that's miles better! Here's how it works…\n\nThousands of women just like you help us design every item we create👭\n```\n[Ver esse anúncio](https://www.facebook.com/ads/library/?id=595056299603689)\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Pegar contato e trazer de volta:** Klaviyo (ferramenta de email e SMS) somado ao cupom IMPACT15 de 15% na primeira compra. A loja captura o email de quem chega e manda lembrete e oferta pra quem não comprou na hora.\n- **Atendimento que fecha a venda:** Gorgias (central de atendimento ao cliente) responde dúvida rápido, o que importa muito num modelo que tem semanas de espera e gera pergunta.\n- **Entender onde o cliente trava:** Hotjar grava a navegação pra ver em que ponto a pessoa desiste, e assim a loja arruma a página.\n- **Quebrar a desconfiança:** Trustpilot com mais de 900 avaliações 5 estrelas, selos de TV (Dragons Den, This Morning, Lorraine, The Guardian) e o número \"amado por mais de 100 mil mulheres\".\n- **Virar sobra em caixa:** a Archive Sale vende peça de devolução e o excedente de produção com desconto e entrega rápida, transformando o que sobrou em dinheiro e ainda puxando quem não quer esperar.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Modelo feito sob encomenda de verdade: só costura depois da venda, então quase não tem estoque parado nem prejuízo com peça encalhada.\n- História real e verificável: o time veio da Mallzee, apareceu no Dragons Den e em jornal e TV do Reino Unido. Isso é reputação construída em anos, quase impossível de copiar do zero.\n- Comunidade que ajuda a criar: dizem que mais de 10 mil (em alguns anúncios 18 mil) mulheres ajudam a escolher as peças, o que cria dono do produto antes mesmo do lançamento.\n- Propósito com número no lugar de discurso vago: \"financia X crianças na Índia\", \"600 costureiros beneficiados nesta coleção\", em vez de só dizer \"sustentável\".\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Klaviyo (email e SMS), Gorgias (atendimento), Hotjar (gravação de navegação).\n**Rastreamento:** Google Analytics (gtag e Google Tag Manager) e pixel do Facebook (fbevents).\n**Idioma e país principal:** inglês, moeda libra (£), Reino Unido.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** o jeito de ensinar o modelo dentro do próprio anúncio (faz a pergunta \"How?\" e responde em passos curtos com emoji) e transformar propósito em número concreto. E a jogada da Archive Sale, que mata a objeção da espera oferecendo a peça que já existe com entrega rápida.\n**Dificuldade de copiar (1 a 5):** 5. Precisa de produção própria, comunidade e reputação de anos. Não é produto de fornecedor pronto pra revender.\n**O que ela deixou de fazer (a brecha):** a espera de 4 a 6 semanas afasta muita gente. Quem tiver um produto parecido pronto pra enviar em poucos dias, com o mesmo discurso de propósito, pega justamente quem não quer esperar.\n**Como reaplicar essa ideia:** em vez de só mostrar o produto, ensina por que ele é diferente. Escolhe um mecanismo real (como é feito, do que é feito, o que ele evita), explica em 3 ou 4 passos curtos com prova junto (avaliação, número, aparição na mídia) e fecha com uma urgência honesta (lote pequeno de verdade, sobra com desconto). Esse mesmo molde serve pra suplemento, cosmético, item de casa, qualquer nicho onde dá pra explicar um bom \"porquê\".\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "lingerie_premium",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 4,
+    "dominio": "empressmimi.com",
+    "page_id": "empressmimi",
+    "page_name": null,
+    "rotulo": "empressmimi.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Empress Mimi (empressmimi.com)\n\n**Tipo de operação:** problema e solução (problem-agitate-solve) + presente / ocasião (gift) · **Analisado em:** 2026-08-17\n**Anúncios ativos na biblioteca (UE/UK):** ~280\n**Páginas de Facebook da marca:** 1 (a página principal da marca)\n**Site:** [empressmimi.com](https://empressmimi.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1661806894122364)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nEmpress Mimi é uma marca de lingerie de Londres que vende por assinatura: todo mês ela manda pra cliente um conjunto de lingerie de luxo montado pro gosto dela. A caixa de entrada (Queen Box) sai por US$70 por mês e a versão premium (Empress Box) por cerca de US$100. Ela escala porque não vende um produto solto, vende um clube. A mesma cliente paga de novo todo mês, e a marca ainda derruba o maior medo de comprar lingerie pela internet: se o tamanho não servir, troca de graça.\n\n### O que ela vende\n\n**Produto principal:** a assinatura mensal de lingerie (Queen Box e Empress Box). O carro-chefe são conjuntos temáticos de coleção, com nomes de deusa e mitologia (Lilith, Madame X, linha celestial).\n**Categoria:** lingerie de luxo por assinatura (clube mensal), com venda avulsa de conjuntos e acessórios.\n**Preço:** Queen Box US$70 por mês; Empress Box (o plano premium) cerca de US$100 por mês; conjuntos avulsos de assinatura chegam a US$195. Tudo em dólar americano (US$), a moeda padrão da loja, que troca conforme o país de quem acessa (o brasileiro pode ver em real). Frete grátis acima de US$75.\n**Tipo de oferta:** assinatura (clube mensal) como oferta central, mais venda avulsa de conjuntos e acessórios. A promessa da assinatura é direta: um conjunto de lingerie de luxo completo, entregue por menos, com garantia de tamanho e cancelamento a qualquer hora.\n\n### A promessa\n\n> \"Veste uma peça que parece obra de arte e se sente uma deusa. Todo mês chega um conjunto de luxo escolhido pro seu gosto, sem risco de errar o tamanho e sem compromisso de continuar.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** comprar lingerie bonita pela internet é caro, dá medo de errar o tamanho e é chato garimpar peça por peça. Lingerie de marca boa, comprada avulsa, pesa no bolso.\n**Pra quem vende:** mulheres de 25 a 45 anos que gostam de se cuidar e se presentear, curtem estética e querem se sentir bonitas e poderosas pra si mesmas, não só pra alguém. Pega também quem procura presente pra namorada ou esposa, reforçado por uma linha voltada pro Dia dos Namorados.\n**Emoção principal:** desejo e autoestima (a ideia de \"se venerar\", virar uma deusa), com alívio do risco por baixo (a garantia de tamanho tira o medo de comprar errado).\n**Como o texto é montado:** mostra a beleza e o desejo da peça e, na hora da oferta, quebra as objeções uma a uma (sem risco, sem compromisso, garantia de tamanho, cancela quando quiser). Em datas comemorativas, o mesmo produto vira presente.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** provavelmente três famílias de gancho (a primeira frase que prende a atenção). A primeira é a assinatura como oferta (conjunto de luxo completo por menos, com garantia de tamanho). A segunda é o desejo e a estética das coleções temáticas (\"arte pra vestir\", \"vira deusa\"). A terceira é presente em datas comemorativas (a marca já marca peças pra Dia dos Namorados).\n**Formato que mais aparece:** provavelmente foto e vídeo de modelo bem produzidos. A marca usa fotografia de catálogo caprichada e de estilo editorial, e deve levar isso pros anúncios, com try-on (a modelo vestindo a peça) no meio.\n**Frase de abertura que se repete:** a marca repete o próprio bordão em todo lugar. Os dois que aparecem no site são \"lingerie como arte pra vestir\" e \"é o que está por baixo que conta\".\n**Ideia que mais aparece:** quase certamente a oferta da assinatura, o conjunto de luxo completo entregue por menos. É o que sustenta um negócio de clube mensal, então é o que ela mais precisa vender.\n**Os criativos no ar agora:** pra ler o texto exato de cada anúncio que está rodando, abra a biblioteca de anúncios no botão do topo. Ela mostra os ~280 criativos ativos na cobertura UE/UK direto da página da marca.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Faturamento que se repete todo mês (a mina de ouro):** o app de assinatura (Loop) cobra a cliente automaticamente todo mês. Em vez de vender uma vez, a mesma pessoa paga de US$70 a US$100 mês após mês. É isso que faz o negócio aguentar anúncio caro: cada cliente nova vale vários meses de receita, não uma compra só.\n- **Aumentar o valor de cada compra:** o frete grátis acima de US$75 empurra a cliente a somar um acessório (a Queen Box de US$70 fica logo abaixo do corte, um empurrãozinho pra adicionar mais um item). As coleções que combinam entre si (meia-calça, luvas e bodysuit \"complete o look\") puxam venda casada.\n- **Quebrar a desconfiança:** o Judge.me mostra as avaliações das clientes, e a garantia de tamanho (\"se não servir, troca de graça\") remove o maior motivo pra não comprar lingerie online.\n- **Pegar contato e trazer de volta:** o Klaviyo manda email e SMS, que servem pra recuperar carrinho abandonado, avisar de coleção nova e alertar sobre as edições limitadas.\n- **Fazer o preço parecer promoção:** a oferta é sempre \"de luxo, entregue por menos\". O preço de assinante aparece abaixo do valor cheio do conjunto, então a cliente sente que está levando vantagem.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- **Vende assinatura, não peça solta.** A maioria das lojas de lingerie vende conjunto avulso e precisa conquistar o cliente do zero toda vez. Aqui a cliente entra num clube e paga todo mês sozinha. Receita que se repete muda completamente a conta de quanto dá pra gastar em anúncio.\n- **Marca própria com identidade forte.** \"Arte pra vestir\", energia de deusa, coleções com nome de mitologia. Não é o mesmo conjunto genérico de fornecedor que dez outras lojas anunciam ao mesmo tempo.\n- **Garantia de tamanho e curadoria pelo gosto da cliente.** Ela pergunta seu estilo, suas cores e seu conforto e monta a caixa pra você. Isso tira o risco número um de comprar lingerie online e ainda deixa a experiência pessoal.\n- **Escassez de verdade nas coleções.** No máximo 12 designs por ano, feitos em pouca quantidade, que só voltam se as clientes amarem. Isso cria pressa real pra comprar agora, sem precisar do truque de \"loja fechando\".\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** Loop (assinatura e cobrança que se repete todo mês), Judge.me (avaliações com nota), Klaviyo (email e SMS). Também aparecem sinais de Bold e do Shop Pay (pagamento rápido da Shopify).\n**Rastreamento:** pixel do Facebook (ela roda os ~280 anúncios em cima dele) e, com grande chance, Google Analytics.\n**Idioma e país principal:** inglês, com preço padrão em dólar americano (US$). Marca de Londres que vende pro mundo todo e ajusta a moeda conforme o país do visitante.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** duas coisas concretas. Primeira, a mecânica de tirar o risco: garantia de tamanho com troca grátis somada a \"cancela quando quiser\" derruba a objeção que trava a venda, e isso serve pra quase qualquer nicho de roupa ou acessório. Segunda, transformar um produto de compra única em clube por assinatura, pra faturar todo mês da mesma cliente em vez de correr atrás de cliente novo o tempo todo.\n**Dificuldade de copiar (1 a 5):** 5. Precisa de marca própria, estoque, curadoria, fotografia caprichada e o app de assinatura configurado. Não é pegar um produto do fornecedor e subir anúncio, é montar uma marca de verdade.\n**O que ela deixou de fazer (a brecha):** todo clube mensal vive ou morre na experiência depois da venda. O encaixe do tamanho, a logística de entregar todo mês e a devolução são o ponto fraco natural. Quem entregar troca e atendimento mais rápidos fisga a cliente insatisfeita que ela perder.\n**Como reaplicar essa ideia:** pega um produto que a pessoa consome de novo e de novo (café, skincare, meia, suplemento, ração), monta uma marca com identidade clara, embrulha numa assinatura mensal e coloca uma promessa de \"sem risco\" na frente (garantia mais cancela quando quiser). Usa email e SMS pra segurar a cliente. O anúncio vende o desejo; a assinatura segura o dinheiro entrando todo mês.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "shapewear",
+    "arquivo_origem": "aprofundado-top5-adfix",
+    "ordem": 5,
+    "dominio": "toneeskin.com",
+    "page_id": "toneeskin",
+    "page_name": null,
+    "rotulo": "toneeskin.com",
+    "formato": "didatico",
+    "secoes": [
+      {
+        "titulo": "",
+        "texto": "## Tonee Skin (toneeskin.com)\n\n> Aviso de nicho: essa loja não vende a cinta modeladora clássica (a peça de compressão que a pessoa veste por baixo da roupa). Ela vende **fita adesiva que levanta e alisa a pele**, colada direto no corpo. Faz o mesmo trabalho da cinta (deixar o corpo liso e levantado na hora), por isso apareceu na busca de shapewear, e a própria loja se vende como \"sem cirurgia e sem cinta\". Vale muito o estudo, mas registra que o formato do produto é fita, não roupa modeladora.\n\n**Tipo de operação:** transformação (antes e depois) + problema e solução (problem-agitate-solve) · **Analisado em:** 2026-08-17\n**Anúncios ativos na biblioteca (UE/UK):** ~320\n**Páginas de Facebook da marca:** 1 página conhecida (a que veicula os anúncios da marca)\n**Site:** [toneeskin.com](https://toneeskin.com) · **Ver anúncios (Ad Library):** [🔗](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=114743708206150)\n\n### Resumo rápido (o essencial em 3 linhas)\n\nVende uma fita adesiva fininha que cola na pele e levanta na hora (rosto, pescoço, barriga, braços, bumbum, seios). A ideia de venda é a transformação instantânea: cola a fita, a pele repuxa e some a flacidez, tudo sem cirurgia e sem ter que vestir cinta. Está rodando forte com centenas de anúncios ativos, tem marca própria (Tonee), mais de 50 mil clientes no site e uma versão da fita pra cada parte do corpo, o que dá material infinito pra anúncio.\n\n### O que ela vende\n\n**Produto principal:** fita adesiva de levantamento de pele Tonee (linha completa: rosto, pescoço, orelha, barriga, braços, seios, mamilos, bumbum e pernas)\n**Categoria:** fita que levanta e alisa a pele na hora (alternativa à cinta modeladora e à cirurgia estética)\n**Preço:** NZD $36 a NZD $59 (moeda da Nova Zelândia, que é a base da loja). O produto herói fica em NZD $45, com preço riscado de NZD $53. Em cada país o site mostra o valor já convertido pra moeda local, então em dólar americano o herói sai por volta de US$ 27.\n**Tipo de oferta:** marca própria com vários produtos, um pra cada parte do corpo. Cada fita vem em pacote com número de usos limitado (a de pescoço rende 10 usos), e a loja empurra kit com \"monte seu combo\" (Build a Bundle) e opções de 2, 3 e 6 pacotes com o de 2 marcado como \"melhor valor\". Todos os itens têm preço riscado do lado, mostrando desconto.\n\n### A promessa\n\n> \"Cola a fita, a pele levanta e fica lisa na hora. Você aparece mais firme e definida na foto e no evento, sem cirurgia, sem Botox e sem ter que espremer o corpo numa cinta.\"\n\n### Pra quem vende e com que gancho\n\n**A dor que ataca:** pele caída e sem firmeza (papada, pescoço marcado, barriga e braços moles, bumbum sem sustentação) e o incômodo das duas soluções de sempre, que são cirurgia cara e cinta apertada e desconfortável.\n**Pra quem vende:** mulheres, com dois grupos claros. As fitas de rosto e pescoço falam com mulher de 38 a 55 anos preocupada com sinais de idade. As fitas de barriga, braços, seios e bumbum falam com mulher de 25 a 45 anos que quer ficar lisa e levantada numa roupa específica pra uma festa, encontro ou foto, sem vestir cinta.\n**Emoção principal:** desejo de se ver melhor na hora, misturado com alívio (não precisa de agulha, não precisa se apertar numa cinta).\n**Como o texto é montado:** demonstração pura. Mostra a pele antes, cola a fita na frente da câmera e mostra a pele depois, levantada. O gancho ataca a dor (a flacidez), cutuca ela e entrega a fita como o atalho.\n\n### Padrão dos anúncios\n\n**Ideias diferentes sendo testadas:** muitas, porque cada parte do corpo é um anúncio próprio. Tem a linha de rejuvenescimento (rosto e pescoço, contra flacidez e idade) e a linha de corpo (barriga, braços, seios, bumbum, pra ficar liso na roupa). Junto entra a prova social dos mais de 50 mil clientes e a nota 4,9 de 5.\n**Formato que mais aparece:** vídeo curto de demonstração, no estilo caseiro (pessoa filmando a si mesma), mostrando a pele antes e depois de colar a fita. É o formato que naturalmente vende esse produto, porque o resultado é visível na hora.\n**Frase de abertura que se repete:** o gancho gira em torno de \"levanta a pele caída na hora, sem cirurgia e sem cinta\". Na linha de corpo, o gancho é ficar liso e levantado embaixo de qualquer roupa sem vestir cinta.\n**Ideia que mais aparece:** a demonstração de antes e depois é o coração de quase todo criativo, porque é o que prova a promessa em segundos.\n\nPra ler os criativos exatos que estão no ar agora, abre a biblioteca de anúncios no botão de \"Ver anúncios\" lá em cima.\n\n### Como a loja ganha dinheiro (explicado)\n\n- **Aumentar o valor de cada compra:** tem o \"monte seu combo\" (Build a Bundle) e as opções de 2, 3 e 6 pacotes, com o de 2 marcado como \"melhor valor\". Isso empurra o cliente a levar mais de uma fita por pedido, o que faz cada venda valer mais.\n- **Fazer o cliente voltar sempre:** a fita acaba (a de pescoço rende só 10 usos) e ainda vende o spray de remoção \"Unstick It\" e refis. É o modelo do barbeador e da lâmina: vende o aparelho barato e lucra na reposição que nunca para.\n- **Pegar contato e trazer de volta:** usa Klaviyo pra mandar email e mensagem pra quem entrou no site e não comprou, ou pra quem já comprou e pode comprar de novo.\n- **Quebrar a desconfiança:** usa Judge.me pra mostrar as avaliações, apoiado no número forte de mais de 50 mil clientes e na nota 4,9 de 5 estampada na página.\n- **Fazer o preço parecer promoção:** todo produto tem o preço \"de\" riscado do lado (por exemplo, o herói de NZD $53 por NZD $45), então o cliente sente que está pegando desconto.\n- **Ganhar um extra e cobrir problema de entrega:** oferece a proteção de envio paga (ShipProtect) como item somado no carrinho.\n\n### O diferencial (por que ELA vende e as outras não)\n\n- Pegou UMA ideia só (fita que levanta a pele) e transformou numa linha inteira, com uma versão pra cada parte do corpo. Cada versão vira um anúncio novo e um herói novo, então a mesma marca tem material pra testar sem parar. É por isso que ela sustenta centenas de anúncios ao mesmo tempo.\n- Construiu marca de verdade (Tonee), com nome próprio, fotos próprias e embalagem com QR code que leva pro passo a passo de como usar. Não parece um produto solto de fornecedor, parece uma marca de beleza.\n- Se posiciona como a saída pras duas coisas que a cliente não quer: a cirurgia (cara e assustadora) e a cinta (apertada e desconfortável). Ataca dois inimigos de uma vez.\n- Embutiu a recompra dentro do produto: a fita acaba, o spray de remoção e os refis continuam vendendo. O cliente volta sozinho.\n\n### Apps e ferramentas que dá pra ver\n\n**Apps do Shopify:** GemPages e PageFly (construtores de página, usados pra montar as páginas de venda de cada fita), Judge.me (avaliações), Klaviyo (email e mensagem), Rebuy (oferta de produto extra), ShipProtect da Monster (proteção de envio paga) e um bundle builder pro \"monte seu combo\". Atendimento por Gorgias e central de ajuda.\n**Rastreamento:** pixel do Facebook e ferramentas de anúncio ativas (é o que alimenta os centenas de anúncios rodando).\n**Idioma e país principal:** inglês, marca com base na Nova Zelândia (preços em NZD por padrão), mas vendendo pra fora com o site convertendo pra moeda de cada país. O volume de anúncios visível está concentrado na Europa e Reino Unido.\n\n### O que fazer com isso (a lição)\n\n**O que copiar:** a jogada de pegar um mecanismo simples e fatiar ele em um produto por parte do corpo (ou por caso de uso). Cada fatia vira um herói e um anúncio próprio, e a marca nunca fica sem criativo novo pra testar. E o anúncio de demonstração antes e depois, que prova a promessa na hora, é o formato certo pra qualquer produto de resultado visível.\n**Dificuldade de copiar (1 a 5):** 2 pra copiar o produto (a fita adesiva é barata e fácil de achar em fornecedor). 4 pra copiar a operação inteira (marca própria, linha completa, páginas de venda caprichadas, base de avaliações e centenas de anúncios rodando).\n**O que ela deixou de fazer (a brecha):** o produto em si é comum e qualquer um consegue comprar barato no fornecedor. Quem entrar depois pode ganhar dela com uma marca mais forte, um público mais específico (por exemplo, focar só em mãe no pós-parto, ou só em quem vai casar) ou uma prova de resultado mais convincente, tipo depoimento em vídeo de cliente real em vez de só demonstração.\n**Como reaplicar essa ideia:** escolhe um produto de resultado visível na hora (algo que a pessoa vê a diferença em segundos). Cria uma versão dele pra cada situação ou parte do corpo, dá nome de marca, fotografa direito e faz uma página de venda pra cada versão. O anúncio é sempre o antes e depois filmado de perto. Depois soma o combo na hora de pagar e um item de reposição que faça o cliente voltar. É o mesmo esqueleto da Tonee em qualquer nicho de transformação visível.\n\n---"
+      }
+    ],
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 3,
+    "dominio": "the-warmy.com",
+    "page_id": null,
+    "page_name": "the-warmy.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 4,
+    "dominio": "meshki.co.uk",
+    "page_id": null,
+    "page_name": "meshki.co.uk",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 5,
+    "dominio": "luveon.com",
+    "page_id": null,
+    "page_name": "luveon.com",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 6,
+    "dominio": "wearetala.com",
+    "page_id": null,
+    "page_name": "Wearetala",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 7,
+    "dominio": "fanka.com",
+    "page_id": null,
+    "page_name": "Fanka",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 9,
+    "dominio": "dagsmejan.com",
+    "page_id": null,
+    "page_name": "Dagsmejan—Sleepwear reinvented",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 11,
+    "dominio": "aeonathletics.sk",
+    "page_id": null,
+    "page_name": "Aeon Athletics",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 12,
+    "dominio": "fr.silksilky.com",
+    "page_id": null,
+    "page_name": "Fr",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 13,
+    "dominio": "maaji.co",
+    "page_id": null,
+    "page_name": "maaji.co",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 14,
+    "dominio": "tramasmas.com",
+    "page_id": null,
+    "page_name": "Tramasmas",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 15,
+    "dominio": "verameyer.de",
+    "page_id": null,
+    "page_name": "verameyer.de",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 16,
+    "dominio": "ador.com",
+    "page_id": null,
+    "page_name": "ADOR",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 18,
+    "dominio": "amelie-uk.com",
+    "page_id": null,
+    "page_name": "Amelie",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 19,
+    "dominio": "autourdumariage.com",
+    "page_id": null,
+    "page_name": "Autour du Mariage",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 20,
+    "dominio": "babyonlinedress.fr",
+    "page_id": null,
+    "page_name": "Babyonlinedress",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 21,
+    "dominio": "bambambasics.com",
+    "page_id": null,
+    "page_name": "BAMBAM",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 22,
+    "dominio": "bellabarnett.com",
+    "page_id": null,
+    "page_name": "Bella Barnett",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 23,
+    "dominio": "capascapicua.com",
+    "page_id": null,
+    "page_name": "Capas Capicúa",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 24,
+    "dominio": "cellumove.com",
+    "page_id": null,
+    "page_name": "Cellumove",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 25,
+    "dominio": "chicstrends.com",
+    "page_id": null,
+    "page_name": "Chicstrends",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 26,
+    "dominio": "cyberjammies.com",
+    "page_id": null,
+    "page_name": "Cyberjammies",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 27,
+    "dominio": "dollyanddotty.co.uk",
+    "page_id": null,
+    "page_name": "Dolly and Dotty",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 28,
+    "dominio": "dreamylily.com",
+    "page_id": null,
+    "page_name": "Dreamylily",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 29,
+    "dominio": "elleanor-de-provence.com",
+    "page_id": null,
+    "page_name": "Elleanor de Provence",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 30,
+    "dominio": "elysva.com",
+    "page_id": null,
+    "page_name": "Elysva",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 31,
+    "dominio": "fit-tech.shop",
+    "page_id": null,
+    "page_name": "Fit Tech",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 32,
+    "dominio": "flaxmakerswim.com",
+    "page_id": null,
+    "page_name": "Flaxmakerswim",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 33,
+    "dominio": "gaala.com",
+    "page_id": null,
+    "page_name": "Gaâla",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 34,
+    "dominio": "getfitcherries.com",
+    "page_id": null,
+    "page_name": "Cherries",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 35,
+    "dominio": "icowhide.co.uk",
+    "page_id": null,
+    "page_name": "iCowhide UK",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 36,
+    "dominio": "innovaredenim.com",
+    "page_id": null,
+    "page_name": "Innovare Denim",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 37,
+    "dominio": "jardinvue.com",
+    "page_id": null,
+    "page_name": "Jardinvue",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 38,
+    "dominio": "kadewomen.co.uk",
+    "page_id": null,
+    "page_name": "KADE",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 39,
+    "dominio": "lauracalicollection.com",
+    "page_id": null,
+    "page_name": "Laura Calì Collection",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 40,
+    "dominio": "lilycurve.com",
+    "page_id": null,
+    "page_name": "Lilycurve",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 41,
+    "dominio": "luminaros.shop",
+    "page_id": null,
+    "page_name": "Luminaros",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 42,
+    "dominio": "luneeclatfashion.com",
+    "page_id": null,
+    "page_name": "LuneÉclat Fashion",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 43,
+    "dominio": "mallroaddesign.com",
+    "page_id": null,
+    "page_name": "Mall Road Design",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 44,
+    "dominio": "mattuicollection.com",
+    "page_id": null,
+    "page_name": "MATTUÎ Collection",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 45,
+    "dominio": "nobltravel.com",
+    "page_id": null,
+    "page_name": "NOBL Travel",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 46,
+    "dominio": "nottinghamofficial.com",
+    "page_id": null,
+    "page_name": "Nottingham Official",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 47,
+    "dominio": "prettyrobecompany.co.uk",
+    "page_id": null,
+    "page_name": "Pretty Robe Company",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 48,
+    "dominio": "ranates.com",
+    "page_id": null,
+    "page_name": "Ranates",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 49,
+    "dominio": "scraften.com",
+    "page_id": null,
+    "page_name": "Scraften",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 50,
+    "dominio": "seamless-underwear.fr",
+    "page_id": null,
+    "page_name": "Seamless",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 51,
+    "dominio": "secretcoco.com",
+    "page_id": null,
+    "page_name": "SecretCoco",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 52,
+    "dominio": "sixstories.co.uk",
+    "page_id": null,
+    "page_name": "Six Stories",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 53,
+    "dominio": "supacore.com",
+    "page_id": null,
+    "page_name": "Supacore",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 54,
+    "dominio": "ulivarylife.com",
+    "page_id": null,
+    "page_name": "Ulivary",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 55,
+    "dominio": "velobianco.com",
+    "page_id": null,
+    "page_name": "Velo Bianco",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 56,
+    "dominio": "victoria-muse.co",
+    "page_id": null,
+    "page_name": "Victoria Muse",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 57,
+    "dominio": "amaframe.com",
+    "page_id": null,
+    "page_name": "Amaframe",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 58,
+    "dominio": "amberbride.com",
+    "page_id": null,
+    "page_name": "AmberBride",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 59,
+    "dominio": "amourlinen.com",
+    "page_id": null,
+    "page_name": "AmourLinen",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 60,
+    "dominio": "auroraprieto.com",
+    "page_id": null,
+    "page_name": "Aurora Prieto",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 61,
+    "dominio": "bella-fit.nl",
+    "page_id": null,
+    "page_name": "Bella Fit",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 62,
+    "dominio": "brisetasche.de",
+    "page_id": null,
+    "page_name": "Brise",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 63,
+    "dominio": "camfoil.com",
+    "page_id": null,
+    "page_name": "camfoil",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 64,
+    "dominio": "chiccharm.group",
+    "page_id": null,
+    "page_name": "ChicCharm",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 65,
+    "dominio": "clararosecharleston.com",
+    "page_id": null,
+    "page_name": "Clara & Rose Charleston",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 66,
+    "dominio": "dolci-vita.com",
+    "page_id": null,
+    "page_name": "Dolci Vita",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 67,
+    "dominio": "dorothy-mae.com",
+    "page_id": null,
+    "page_name": "Dorothy & Mae",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 68,
+    "dominio": "dressnik.com",
+    "page_id": null,
+    "page_name": "Dressnik",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 69,
+    "dominio": "emma-paris.fr",
+    "page_id": null,
+    "page_name": "Emma Paris",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 70,
+    "dominio": "emrld.co.uk",
+    "page_id": null,
+    "page_name": "EMRLD",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 71,
+    "dominio": "favorednova.com",
+    "page_id": null,
+    "page_name": "Favorednova",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 72,
+    "dominio": "flaurielle.com",
+    "page_id": null,
+    "page_name": "Flaurielle",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 73,
+    "dominio": "floweary.com",
+    "page_id": null,
+    "page_name": "FloWeary",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 74,
+    "dominio": "franku.shop",
+    "page_id": null,
+    "page_name": "FRANKU",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 75,
+    "dominio": "funniss.com",
+    "page_id": null,
+    "page_name": "funniss",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 76,
+    "dominio": "grenivke.com",
+    "page_id": null,
+    "page_name": "Grenivke",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 77,
+    "dominio": "hazelandmary.com",
+    "page_id": null,
+    "page_name": "Hazel & Mary",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 78,
+    "dominio": "helenandmary.com",
+    "page_id": null,
+    "page_name": "Helen & Mary",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 79,
+    "dominio": "hetesoft.com",
+    "page_id": null,
+    "page_name": "Hetesoft",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 80,
+    "dominio": "jeanne-paris.fr",
+    "page_id": null,
+    "page_name": "Jeanne Paris",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 81,
+    "dominio": "justgracegirl.com",
+    "page_id": null,
+    "page_name": "Justgracegirl",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 82,
+    "dominio": "labelantra.in",
+    "page_id": null,
+    "page_name": "Label Antra",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 83,
+    "dominio": "lacemarry.com",
+    "page_id": null,
+    "page_name": "LaceMarry",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 84,
+    "dominio": "lemonadedolls.com",
+    "page_id": null,
+    "page_name": "Lemonade Dolls",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 85,
+    "dominio": "lengillshop.com",
+    "page_id": null,
+    "page_name": "Lengill",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 86,
+    "dominio": "lettoria.com",
+    "page_id": null,
+    "page_name": "Lettoria",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 87,
+    "dominio": "liljathelabel.com",
+    "page_id": null,
+    "page_name": "Lilja the Label",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 88,
+    "dominio": "lohnr.com",
+    "page_id": null,
+    "page_name": "Lohnr",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 89,
+    "dominio": "luxevintage.co",
+    "page_id": null,
+    "page_name": "Luxevintage",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 90,
+    "dominio": "manchester-boutique.com",
+    "page_id": null,
+    "page_name": "Manchester Boutique",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 91,
+    "dominio": "marlowedawn.com",
+    "page_id": null,
+    "page_name": "Marlowe Dawn",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 92,
+    "dominio": "mint-looks.com",
+    "page_id": null,
+    "page_name": "MINT LOOKS",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 93,
+    "dominio": "modernlar.com",
+    "page_id": null,
+    "page_name": "Modern Lar",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 94,
+    "dominio": "moitte.com",
+    "page_id": null,
+    "page_name": "Moitte",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 95,
+    "dominio": "mooyius.com",
+    "page_id": null,
+    "page_name": "Mooyius",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 96,
+    "dominio": "nuvyparis.com",
+    "page_id": null,
+    "page_name": "NUVY Paris",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 97,
+    "dominio": "oliviareedfashion.com",
+    "page_id": null,
+    "page_name": "Olivia Reed Fashion",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 98,
+    "dominio": "olivreqa.shop",
+    "page_id": null,
+    "page_name": "HCSON",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 99,
+    "dominio": "paytonbridal.com",
+    "page_id": null,
+    "page_name": "Payton Bridal",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 100,
+    "dominio": "prettyyoulondon.com",
+    "page_id": null,
+    "page_name": "Pretty You London",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 101,
+    "dominio": "robekimono.com",
+    "page_id": null,
+    "page_name": "Robe Kimono",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 102,
+    "dominio": "rosemaryfaye.com",
+    "page_id": null,
+    "page_name": "Rosemary & Faye",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 103,
+    "dominio": "row.meeloy.com",
+    "page_id": null,
+    "page_name": "Meeloy",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 104,
+    "dominio": "salefunn.com",
+    "page_id": null,
+    "page_name": "salefunn",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 105,
+    "dominio": "saphyrella.com",
+    "page_id": null,
+    "page_name": "Saphyrella",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 106,
+    "dominio": "sculpttouch.com",
+    "page_id": null,
+    "page_name": "Sculpt Touch Official",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 107,
+    "dominio": "shopcelvoria.com",
+    "page_id": null,
+    "page_name": "Celvoria",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 108,
+    "dominio": "softintention.co",
+    "page_id": null,
+    "page_name": "Soft Intention",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 109,
+    "dominio": "tchfashion.com",
+    "page_id": null,
+    "page_name": "TCH",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 110,
+    "dominio": "threesistersandco.com",
+    "page_id": null,
+    "page_name": "Three Sisters & Co",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 111,
+    "dominio": "tooai.com",
+    "page_id": null,
+    "page_name": "TOOAI",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 112,
+    "dominio": "toreloungewear.com",
+    "page_id": null,
+    "page_name": "Toré Loungewear",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 113,
+    "dominio": "trynyth.com",
+    "page_id": null,
+    "page_name": "Nyth",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 114,
+    "dominio": "tulua.store",
+    "page_id": null,
+    "page_name": "TULUA",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 115,
+    "dominio": "uk.thrivin.com",
+    "page_id": null,
+    "page_name": "Thrivin UK",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 116,
+    "dominio": "uptownie.com",
+    "page_id": null,
+    "page_name": "Uptownie",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 117,
+    "dominio": "veloisse.com",
+    "page_id": null,
+    "page_name": "VELOISSE",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 118,
+    "dominio": "vionva.com",
+    "page_id": null,
+    "page_name": "VIONVA",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 119,
+    "dominio": "www.camillathelabel.com",
+    "page_id": null,
+    "page_name": "Camilla The Label",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 120,
+    "dominio": "zelano-kobenhavn.dk",
+    "page_id": null,
+    "page_name": "Zelano København",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 121,
+    "dominio": "gotyu-underwear.com",
+    "page_id": null,
+    "page_name": "Gotyu",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 122,
+    "dominio": "almavalenne.com",
+    "page_id": null,
+    "page_name": "Alma Valenne",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 123,
+    "dominio": "aloria-paris.fr",
+    "page_id": null,
+    "page_name": "Aloria Paris",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 124,
+    "dominio": "atelierdeauville.com",
+    "page_id": null,
+    "page_name": "Atelier Deauville",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 125,
+    "dominio": "aureliamadrid.es",
+    "page_id": null,
+    "page_name": "Aurelia Madrid",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 126,
+    "dominio": "avelineperrin.fr",
+    "page_id": null,
+    "page_name": "Aveline & Perrin Bordeaux",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 127,
+    "dominio": "bymaisonelise.com",
+    "page_id": null,
+    "page_name": "Maison Élise",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 128,
+    "dominio": "francescanapoli.com",
+    "page_id": null,
+    "page_name": "Francesca Napoli",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 129,
+    "dominio": "kiaraferrer.com",
+    "page_id": null,
+    "page_name": "Kiara Ferrer",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 130,
+    "dominio": "kristineeline.dk",
+    "page_id": null,
+    "page_name": "Kristine Eline",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 131,
+    "dominio": "maisonrosiere.com",
+    "page_id": null,
+    "page_name": "Maison Rosière",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 132,
+    "dominio": "margotbordeaux.com",
+    "page_id": null,
+    "page_name": "Margot Bordeaux",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 133,
+    "dominio": "olimpia-milano.com",
+    "page_id": null,
+    "page_name": "Olimpia Milano",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 134,
+    "dominio": "rosevarenne.com",
+    "page_id": null,
+    "page_name": "Rose Varenne",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 135,
+    "dominio": "valeriacastano.com",
+    "page_id": null,
+    "page_name": "Valeria Castaño",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 136,
+    "dominio": "venuswest.com",
+    "page_id": null,
+    "page_name": "Venus West",
+    "rotulo": null,
+    "formato": "didatico",
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 137,
+    "dominio": "bennettandellis.com",
+    "page_id": null,
+    "page_name": "Bennett & Ellis",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-29",
+      "conferente": "agente conferente, workflow wf_ab78ebf6-3e9 (29/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 138,
+    "dominio": "callie-fashion.com",
+    "page_id": null,
+    "page_name": "Callie Fashion",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-29",
+      "conferente": "agente conferente, workflow wf_ab78ebf6-3e9 (29/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 139,
+    "dominio": "irenesolano.com",
+    "page_id": null,
+    "page_name": "Irene Solano",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-29",
+      "conferente": "agente conferente, workflow wf_ab78ebf6-3e9 (29/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 140,
+    "dominio": "livoradanmark.com",
+    "page_id": null,
+    "page_name": "Livora Danmark",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-29",
+      "conferente": "agente conferente, workflow wf_ab78ebf6-3e9 (29/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 141,
+    "dominio": "amarisnova.it",
+    "page_id": null,
+    "page_name": "Amaris Nova",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-30",
+      "conferente": "conferente do workflow dossies-lojas-jeans-referencia (30/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 142,
+    "dominio": "fitjeans.com",
+    "page_id": null,
+    "page_name": "FITJEANS",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-30",
+      "conferente": "conferente do workflow dossies-lojas-jeans-referencia (30/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 143,
+    "dominio": "lonbor.vip",
+    "page_id": null,
+    "page_name": "Lonbor-vip",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-30",
+      "conferente": "conferente do workflow dossies-lojas-jeans-referencia (30/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 144,
+    "dominio": "newyorkessence.com",
+    "page_id": null,
+    "page_name": "New York Essence",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-30",
+      "conferente": "conferente do workflow dossies-lojas-jeans-referencia (30/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  },
+  {
+    "nicho_slug": "moda_feminina",
+    "arquivo_origem": "debriefings/moda_feminina.md",
+    "ordem": 145,
+    "dominio": "softlyes.com",
+    "page_id": null,
+    "page_name": "Softlyes",
+    "rotulo": null,
+    "formato": "didatico",
+    "conferencia": {
+      "veredito": "corrigido",
+      "conferido_em": "2026-10-30",
+      "conferente": "conferente do workflow dossies-lojas-jeans-referencia (30/10/2026)"
+    },
+    "nichos_atuais": [
+      "moda_feminina"
+    ]
+  }
+]

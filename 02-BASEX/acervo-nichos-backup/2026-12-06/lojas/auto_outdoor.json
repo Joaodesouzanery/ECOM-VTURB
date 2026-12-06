@@ -1,0 +1,4052 @@
+[
+  {
+    "page_name": "mindsparkl.com",
+    "domain": "mindsparkl.com",
+    "primary_url": "https://mindsparkl.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1184091564789600",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 22.3,
+    "percentil": null,
+    "ads_ativos": 2500,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "loox"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2500,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mindsparkl.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547297/basex-lojas/mindsparkl.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547298/basex-lojas/mindsparkl.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 1,
+      "meme": 68
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "pinkdiyprint.com",
+    "domain": "pinkdiyprint.com",
+    "primary_url": "https://pinkdiyprint.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1364219690098603",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48.5,
+    "percentil": null,
+    "ads_ativos": 2500,
+    "lps_unicas": null,
+    "dias_no_ar": 50,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2500,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=pinkdiyprint.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 0,
+      "meme": 32
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "kymoonn.com",
+    "domain": "kymoonn.com",
+    "primary_url": "https://kymoonn.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=109275588769101",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 56.7,
+    "percentil": null,
+    "ads_ativos": 1436,
+    "lps_unicas": null,
+    "dias_no_ar": 71,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1436,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kymoonn.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "reactiveoutdoor.com",
+    "domain": "reactiveoutdoor.com",
+    "primary_url": "https://reactiveoutdoor.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101440891500436",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 54,
+    "percentil": null,
+    "ads_ativos": 882,
+    "lps_unicas": null,
+    "dias_no_ar": 74,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 682,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=reactiveoutdoor.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560772/basex-lojas/reactiveoutdoor.com.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "LIMITED TIME only - BLACK FRIDAY CYBER MONDAY SALE! 62% OFF + FREE DOMESTIC SHIPPING | Reactive Outdoor® | Less Hassle, More Camping | Tents & Gear",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 35.95,
+      "preco_max": 499.95,
+      "preco_mediano": 199.95,
+      "moeda": "USD",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Large-Sized 3 Secs Tent + FREE Camping Tarp (Up to 3 Person, US)",
+        "handle": "large-sized-3-secs-tent-free-camping-tarp-for-2-3-person-us",
+        "preco": 149.95,
+        "preco_riscado": 299.9
+      },
+      "preco_eur": 183.95
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 0,
+      "meme": 328
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "thegiftnorth.com",
+    "domain": "thegiftnorth.com",
+    "primary_url": "https://thegiftnorth.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1160007883852689",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.4,
+    "percentil": null,
+    "ads_ativos": 753,
+    "lps_unicas": null,
+    "dias_no_ar": 86,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 753,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=thegiftnorth.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "thestandbysupply.com",
+    "domain": "thestandbysupply.com",
+    "primary_url": "https://thestandbysupply.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1379406858587278",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.8,
+    "percentil": null,
+    "ads_ativos": 721,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [
+      "zipify_ocu",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 720,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=thestandbysupply.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Emergency Sanitation Kit – Standby Supply",
+      "oferta_tipo": [
+        "kit"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 114,
+      "imagem": 215,
+      "meme": 172
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "sterntaler.com",
+    "domain": "sterntaler.com",
+    "primary_url": "https://www.sterntaler.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=381977791814759",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.4,
+    "percentil": null,
+    "ads_ativos": 718,
+    "lps_unicas": null,
+    "dias_no_ar": 60,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 18,
+    "ads_google": 700,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sterntaler.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "★★★★★ 4,8 von 5 Sternen · über 2.000 Bewertungen Verlängerte Rückgabe: Bestellungen bis 24.12. bis 10.01.2027 zurückgeben Bequem auf Rechnung kaufen mit Seit über 60 Jahren aus tiefstem Herzen Black Weekend Extra −20 % auf alles ENDET IN 0 T 00 : 00 : 00 Cyber Monday −20 % + gratis Personalisierung nur noch 0 T 00 : 00 : 00 | Sterntaler Onlineshop - alles für Baby & Kleinkind ⭐️ | sterntaler.com",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "cyber",
+      "preco_min": 3.99,
+      "preco_max": 99.99,
+      "preco_mediano": 12.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.56,
+      "heroi": {
+        "titulo": "Fingerhandschuh",
+        "handle": "fingerhandschuh-aus-microfleece-mit-bundchen",
+        "preco": 12.99,
+        "preco_riscado": 12.99
+      },
+      "preco_eur": 12.99
+    },
+    "formatos": {
+      "video": 11,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "naturvibes.de",
+    "domain": "naturvibes.de",
+    "primary_url": "https://naturvibes.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=357644898657582",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.7,
+    "percentil": null,
+    "ads_ativos": 680,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 480,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=naturvibes.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": ": : | NaturVibes",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 4.95,
+      "preco_max": 499.95,
+      "preco_mediano": 49.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.9869565217391304,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 49.95
+    },
+    "formatos": {
+      "video": 87,
+      "imagem": 2,
+      "meme": 218
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "emmafy.com",
+    "domain": "emmafy.com",
+    "primary_url": "https://emmafy.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=849708234893019",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 56.6,
+    "percentil": null,
+    "ads_ativos": 501,
+    "lps_unicas": null,
+    "dias_no_ar": 23,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 201,
+    "ads_google": 300,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=emmafy.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday - Up to 70% OFF | Emmafy – The Viral Cute, Practical Bags & Essentials",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 4.9,
+      "preco_max": 299.1,
+      "preco_mediano": 49.9,
+      "moeda": "USD",
+      "riscado_frac": 0.14285714285714285,
+      "heroi": {
+        "titulo": "Knitty – The Snap-Shut Makeup Bag",
+        "handle": "knitty-the-snap-shut-makeup-bag",
+        "preco": 39.97,
+        "preco_riscado": null
+      },
+      "preco_eur": 45.91
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 5,
+      "meme": null
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "dallassunny.com",
+    "domain": "dallassunny.com",
+    "primary_url": "https://dallassunny.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100193486275867",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 50.9,
+    "percentil": null,
+    "ads_ativos": 455,
+    "lps_unicas": null,
+    "dias_no_ar": 161,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 455,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dallassunny.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 608,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "elmejorr.com",
+    "domain": "elmejorr.com",
+    "primary_url": "https://elmejorr.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=119389507929127",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 28.4,
+    "percentil": null,
+    "ads_ativos": 452,
+    "lps_unicas": null,
+    "dias_no_ar": 146,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 452,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=elmejorr.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551349/basex-lojas/elmejorr.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551349/basex-lojas/elmejorr.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 142,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "ehrenkind.de",
+    "domain": "ehrenkind.de",
+    "primary_url": "https://www.ehrenkind.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=415064265591733",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.2,
+    "percentil": null,
+    "ads_ativos": 430,
+    "lps_unicas": null,
+    "dias_no_ar": 57,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 130,
+    "ads_google": 300,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ehrenkind.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Hochwertige Produkte für dein Kind | Ehrenkind®",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 1348.9,
+      "preco_mediano": 55.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.96,
+      "heroi": {
+        "titulo": "Walkoverall",
+        "handle": "walkoverall",
+        "preco": 76.4,
+        "preco_riscado": 84.9
+      },
+      "preco_eur": 55.9
+    },
+    "formatos": {
+      "video": 40,
+      "imagem": 2,
+      "meme": 31
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "texassunny.com",
+    "domain": "texassunny.com",
+    "primary_url": "https://texassunny.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107198738849546",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 51.8,
+    "percentil": null,
+    "ads_ativos": 410,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 410,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=texassunny.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 357,
+      "imagem": 0,
+      "meme": 26
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "bisnftwrem.com",
+    "domain": "bisnftwrem.com",
+    "primary_url": "https://www.bisnftwrem.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=296123706906648",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48.5,
+    "percentil": null,
+    "ads_ativos": 404,
+    "lps_unicas": null,
+    "dias_no_ar": 56,
+    "apps": [
+      "loox"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 404,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bisnftwrem.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Bisnftwrem",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 19.99,
+      "preco_max": 124.99,
+      "preco_mediano": 27.54,
+      "moeda": "USD",
+      "riscado_frac": 0.924,
+      "heroi": {
+        "titulo": "[Regain Your Youthful Vision] Smart Zoom Diamond-Cut Reading Glasses",
+        "handle": "regain-your-youthful-vision-smart-zoom-diamond-cut-reading-glasses-5",
+        "preco": 15.99,
+        "preco_riscado": 38.9
+      },
+      "preco_eur": 25.34
+    },
+    "formatos": {
+      "video": 344,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "northpeakgear.com",
+    "domain": "northpeakgear.com",
+    "primary_url": "https://northpeakgear.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1260937607098877",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.5,
+    "percentil": null,
+    "ads_ativos": 397,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Escalando",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 360,
+    "ads_google": 37,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=northpeakgear.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551336/basex-lojas/northpeakgear.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551337/basex-lojas/northpeakgear.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "North Peak Gear",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 19.99,
+      "preco_max": 219.99,
+      "preco_mediano": 69.99,
+      "moeda": "USD",
+      "riscado_frac": 0.8571428571428571,
+      "heroi": {
+        "titulo": "NorthPeak™ Ultralight Mattress Pro",
+        "handle": "mattress-pro",
+        "preco": 69.99,
+        "preco_riscado": 140
+      },
+      "preco_eur": 64.39
+    },
+    "formatos": {
+      "video": 142,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "ozzigear.com",
+    "domain": "ozzigear.com",
+    "primary_url": "https://ozzigear.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=124080020785941",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Escalando",
+    "score": 88,
+    "percentil": null,
+    "ads_ativos": 367,
+    "lps_unicas": null,
+    "dias_no_ar": 240,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "okendo",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 167,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ozzigear.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 169,
+      "imagem": 0,
+      "meme": 62
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "coziya-outdoor.com",
+    "domain": "coziya-outdoor.com",
+    "primary_url": "https://coziya-outdoor.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100352195977218",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 65.1,
+    "percentil": null,
+    "ads_ativos": 343,
+    "lps_unicas": null,
+    "dias_no_ar": 82,
+    "apps": [
+      "klaviyo",
+      "loox"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 255,
+    "ads_google": 88,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=coziya-outdoor.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551321/basex-lojas/coziya-outdoor.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551322/basex-lojas/coziya-outdoor.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 122,
+      "imagem": 0,
+      "meme": 176
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "eu.tentbox.com",
+    "domain": "eu.tentbox.com",
+    "primary_url": "https://eu.tentbox.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104051547073300",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 30.9,
+    "percentil": null,
+    "ads_ativos": 342,
+    "lps_unicas": null,
+    "dias_no_ar": 15,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 342,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=eu.tentbox.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Visit a TentBox showroom - Learn more EU Store – Shipping from Rotterdam, NL | TentBox EU - Roof tents for any car - Award-winning designs",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 7,
+      "preco_max": 2500,
+      "preco_mediano": 149,
+      "moeda": "EUR",
+      "riscado_frac": 0.32098765432098764,
+      "heroi": {
+        "titulo": "Security Nuts",
+        "handle": "security-nuts",
+        "preco": 39,
+        "preco_riscado": 49
+      },
+      "preco_eur": 149
+    },
+    "formatos": {
+      "video": 33,
+      "imagem": 2,
+      "meme": 112
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "housewor.com",
+    "domain": "housewor.com",
+    "primary_url": "https://housewor.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=495404773666320",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Perene funciona sempre",
+    "score": 54.6,
+    "percentil": null,
+    "ads_ativos": 330,
+    "lps_unicas": null,
+    "dias_no_ar": 390,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Escalando",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 330,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=housewor.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551318/basex-lojas/housewor.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787557042/basex-lojas/housewor.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "nakie.co",
+    "domain": "nakie.co",
+    "primary_url": "https://nakie.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=328240861159503",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60,
+    "percentil": null,
+    "ads_ativos": 322,
+    "lps_unicas": null,
+    "dias_no_ar": 73,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 122,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nakie.co",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551319/basex-lojas/nakie.co.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551320/basex-lojas/nakie.co-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 151,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "deigntte.com",
+    "domain": "deigntte.com",
+    "primary_url": "https://deigntte.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=269040566302432",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 44.7,
+    "percentil": null,
+    "ads_ativos": 295,
+    "lps_unicas": null,
+    "dias_no_ar": 87,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 295,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=deigntte.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551327/basex-lojas/deigntte.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551328/basex-lojas/deigntte.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 173,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "militarykart.com",
+    "domain": "militarykart.com",
+    "primary_url": "https://militarykart.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104444346063298",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 71.3,
+    "percentil": null,
+    "ads_ativos": 284,
+    "lps_unicas": null,
+    "dias_no_ar": 82,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "vitals",
+      "hextom",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 200,
+    "ads_google": 84,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=militarykart.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "Clutch",
+    "domain": "clutchcharger.com",
+    "primary_url": "https://clutchcharger.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=346993132837066",
+    "shop_handle": "clutchllc",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": null,
+    "percentil": null,
+    "ads_ativos": 278,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "customily",
+      "loop_returns",
+      "postscript",
+      "tapcart",
+      "carthook",
+      "richpanel"
+    ],
+    "tracking": [
+      "fb_pixel_id",
+      "ga4_id",
+      "triple_whale",
+      "northbeam",
+      "elevar",
+      "microsoft_clarity",
+      "snap_pixel"
+    ],
+    "criativos": [],
+    "momento": "",
+    "angulo": "Carregador portátil de 8 mm com cabo embutido: cabe na carteira, gruda no celular e o par sai 15% mais barato",
+    "fonte": "playbook_bf_2026-10-13",
+    "no_notion": false,
+    "ads_meta": 210,
+    "ads_google": 68,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=clutchcharger.com",
+    "print_home": null,
+    "print_pdp": null,
+    "medido_em": "2026-10-13",
+    "recorte": "Acessórios de Celular e Carregadores",
+    "curadoria": "marca própria: referência de Black Friday antecipada (oferta no ar em 01/11/2025), de desconto por quantidade no carrinho e de página de oferta em lista fora da loja; o formato do produto existe em fábrica, a marca é que é da Clutch",
+    "marca_propria": true,
+    "vitrine": {
+      "oferta_texto": "Back In Stock! \" > New Colors Back In Stock! Black Friday Sale: 20% Off · Buy 3, Get 25% · Buy 4+, Get 30%\" > Black Friday Sale: 20% Off · Buy 3, Get 25% · Buy 4+, Get 30% | Clutch Charger – World’s Thinnest Charger",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 12.99,
+      "preco_max": 100,
+      "preco_mediano": 49.99,
+      "moeda": "USD",
+      "riscado_frac": 0.15151515151515152,
+      "heroi": {
+        "titulo": "Clutch® Max 2",
+        "handle": "clutch-max",
+        "preco": 69.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 45.99
+    },
+    "tags": [
+      "Acessórios de Celular e Carregadores",
+      "Marca própria"
+    ]
+  },
+  {
+    "page_name": "seatosummit.eu",
+    "domain": "seatosummit.eu",
+    "primary_url": "https://seatosummit.eu",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105743144908815",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.8,
+    "percentil": null,
+    "ads_ativos": 277,
+    "lps_unicas": null,
+    "dias_no_ar": 33,
+    "apps": [
+      "klaviyo",
+      "yotpo",
+      "rebuy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 77,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=seatosummit.eu",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 1,
+      "meme": 59
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "virest.de",
+    "domain": "virest.de",
+    "primary_url": "https://virest.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1241103159077943",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 68.9,
+    "percentil": null,
+    "ads_ativos": 267,
+    "lps_unicas": null,
+    "dias_no_ar": 63,
+    "apps": [
+      "klaviyo",
+      "track17",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 250,
+    "ads_google": 17,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=virest.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "60-Tage-Geld-zurück-Garantie NOTFALLVORSORGE | BIS ZU 50% RABATT | Virest",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 19.99,
+      "preco_max": 59.99,
+      "preco_mediano": 29.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.5,
+      "heroi": {
+        "titulo": "HYDRO-X1 Notfall Wasserfilter (1.500 Liter)",
+        "handle": "hydra-x1-notfall-wasserfilter-1-500-liter",
+        "preco": 59.99,
+        "preco_riscado": 74.99
+      },
+      "preco_eur": 29.99
+    },
+    "formatos": {
+      "video": 28,
+      "imagem": 96,
+      "meme": 75
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "showery.co.uk",
+    "domain": "showery.co.uk",
+    "primary_url": "https://showery.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2299812550105996",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 25.1,
+    "percentil": null,
+    "ads_ativos": 235,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 35,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=showery.co.uk",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551359/basex-lojas/showery.co.uk.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551360/basex-lojas/showery.co.uk-produto.jpg",
+    "recorte": "Casa e Decoração",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Sale — Save Up to 65% — While Stock Lasts Fast & Free Delivery on Every Order Black Friday Sale — Save Up to 65% — While Stock Lasts Fast & Free Delivery on Every Order | Showery UK | The UK's Number 1 Shower Heads",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 9.99,
+      "preco_max": 110,
+      "preco_mediano": 29.99,
+      "moeda": "GBP",
+      "riscado_frac": 0.6842105263157895,
+      "heroi": {
+        "titulo": "Showery® EcoFlow - Water Saving & Softening Shower Head",
+        "handle": "ecoflow",
+        "preco": 29.99,
+        "preco_riscado": 60
+      },
+      "preco_eur": 35.09
+    },
+    "formatos": {
+      "video": 46,
+      "imagem": 0,
+      "meme": 7
+    },
+    "tags": [
+      "Casa e Decoração"
+    ]
+  },
+  {
+    "page_name": "chacshop.com",
+    "domain": "chacshop.com",
+    "primary_url": "https://chacshop.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=111130541702252",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 16.3,
+    "percentil": null,
+    "ads_ativos": 230,
+    "lps_unicas": null,
+    "dias_no_ar": 49,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 230,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=chacshop.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547310/basex-lojas/chacshop.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547311/basex-lojas/chacshop.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 214,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "nightcat.com",
+    "domain": "nightcat.com",
+    "primary_url": "https://nightcat.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1476540102478581",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 33.4,
+    "percentil": null,
+    "ads_ativos": 212,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 12,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nightcat.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "knapoutdoors.com",
+    "domain": "knapoutdoors.com",
+    "primary_url": "https://knapoutdoors.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1239229649282637",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 54.2,
+    "percentil": null,
+    "ads_ativos": 200,
+    "lps_unicas": null,
+    "dias_no_ar": 27,
+    "apps": [
+      "loox",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 200,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=knapoutdoors.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "www.ugreenindia.com",
+    "domain": "www.ugreenindia.com",
+    "primary_url": "https://www.ugreenindia.com",
+    "ad_library_url": "",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 0,
+    "percentil": null,
+    "ads_ativos": 200,
+    "lps_unicas": null,
+    "dias_no_ar": null,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "footprint:wetracked",
+    "no_notion": false,
+    "ads_meta": 0,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ugreenindia.com",
+    "recorte": "Tech",
+    "marca_propria": false,
+    "tags": [
+      "Vestuário Tech"
+    ]
+  },
+  {
+    "page_name": "amorcompartido.myshopify.com",
+    "domain": "amorcompartido.myshopify.com",
+    "primary_url": "https://amorcompartido.myshopify.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106757868345271",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 52.7,
+    "percentil": null,
+    "ads_ativos": 187,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "vitals"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 187,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=amorcompartido.myshopify.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "¡OFERTA BLACK FRIDAY Y ENVÍO 24H GRATIS! | TIENDA AC",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 39.99,
+      "preco_mediano": 29.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.7666666666666667,
+      "heroi": {
+        "titulo": "Flash Cut™ ¡OFERTA 2x1!",
+        "handle": "flash-cut-oferta-2x1-ac",
+        "preco": 29.99,
+        "preco_riscado": 60
+      },
+      "preco_eur": 29.99
+    },
+    "formatos": {
+      "video": 339,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "titaner.com",
+    "domain": "titaner.com",
+    "primary_url": "https://titaner.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=148176422428146",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.9,
+    "percentil": null,
+    "ads_ativos": 170,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 130,
+    "ads_google": 40,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=titaner.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "10% Off Over $149 Free Shipping Over $99 Life Time Warranty 丨 30 Days Free Trial Pause slideshow Play slideshow | Titaner",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 0.99,
+      "preco_max": 5499,
+      "preco_mediano": 139,
+      "moeda": "USD",
+      "riscado_frac": 0.2163265306122449,
+      "heroi": {
+        "titulo": "Titanium Belt Keychain",
+        "handle": "titaner-titanium-belt-keychain-end-the-nightmare-of-lost-key",
+        "preco": 79,
+        "preco_riscado": null
+      },
+      "preco_eur": 127.88
+    },
+    "formatos": {
+      "video": 38,
+      "imagem": 39,
+      "meme": 26
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "rovativ.de",
+    "domain": "rovativ.de",
+    "primary_url": "https://rovativ.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104727248120482",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 58.5,
+    "percentil": null,
+    "ads_ativos": 167,
+    "lps_unicas": null,
+    "dias_no_ar": 56,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 160,
+    "ads_google": 7,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=rovativ.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 69,
+      "imagem": 0,
+      "meme": 59
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "fr.pinauto-store.com",
+    "domain": "fr.pinauto-store.com",
+    "primary_url": "https://fr.pinauto-store.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103045869504929",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Perene funciona sempre",
+    "score": 68.2,
+    "percentil": null,
+    "ads_ativos": 152,
+    "lps_unicas": null,
+    "dias_no_ar": 524,
+    "apps": [
+      "klaviyo",
+      "zipify_ocu"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 152,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=fr.pinauto-store.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547282/basex-lojas/fr.pinauto-store.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547282/basex-lojas/fr.pinauto-store.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 2.9,
+      "preco_max": 129.9,
+      "preco_mediano": 14.9,
+      "moeda": null,
+      "riscado_frac": 0.9540229885057471,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 176,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "voited.fr",
+    "domain": "voited.fr",
+    "primary_url": "https://voited.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=927060157443155",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.1,
+    "percentil": null,
+    "ads_ativos": 147,
+    "lps_unicas": null,
+    "dias_no_ar": 12,
+    "apps": [
+      "klaviyo",
+      "yotpo",
+      "wetracked",
+      "gorgias"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 130,
+    "ads_google": 17,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=voited.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 23,
+      "imagem": 2,
+      "meme": 68
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "guecea.com",
+    "domain": "guecea.com",
+    "primary_url": "https://guecea.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1139223429270158",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 42.5,
+    "percentil": null,
+    "ads_ativos": 143,
+    "lps_unicas": null,
+    "dias_no_ar": 25,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 143,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=guecea.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 109,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "forbyshop.com",
+    "domain": "forbyshop.com",
+    "primary_url": "https://forbyshop.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=511079812696104",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43,
+    "percentil": null,
+    "ads_ativos": 141,
+    "lps_unicas": null,
+    "dias_no_ar": 8,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 141,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=forbyshop.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "autovia-fr.com",
+    "domain": "autovia-fr.com",
+    "primary_url": "https://autovia-fr.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=592493223958417",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 41.5,
+    "percentil": null,
+    "ads_ativos": 138,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 137,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=autovia-fr.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547274/basex-lojas/autovia-fr.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547275/basex-lojas/autovia-fr.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "AutoCare FRANCE",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 1.16,
+      "preco_max": 74.9,
+      "preco_mediano": 14.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.48936170212765956,
+      "heroi": {
+        "titulo": "HandGrip PRO | Protections personnalisées pour poignées de porte",
+        "handle": "handgrip-pro",
+        "preco": 10.9,
+        "preco_riscado": 24.9
+      },
+      "preco_eur": 14.9
+    },
+    "formatos": {
+      "video": 79,
+      "imagem": 0,
+      "meme": 49
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "jollein.fr",
+    "domain": "jollein.fr",
+    "primary_url": "https://jollein.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=238904762862965",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.2,
+    "percentil": null,
+    "ads_ativos": 133,
+    "lps_unicas": null,
+    "dias_no_ar": 21,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 38,
+    "ads_google": 95,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=jollein.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 26,
+      "imagem": 4,
+      "meme": 23
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "firemaplegear.com",
+    "domain": "firemaplegear.com",
+    "primary_url": "https://firemaplegear.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=333950639975198",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 51.1,
+    "percentil": null,
+    "ads_ativos": 128,
+    "lps_unicas": null,
+    "dias_no_ar": 32,
+    "apps": [
+      "judge_me",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 42,
+    "ads_google": 86,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=firemaplegear.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "luvianpros.com",
+    "domain": "luvianpros.com",
+    "primary_url": "https://luvianpros.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=854959617709556",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 52.6,
+    "percentil": null,
+    "ads_ativos": 117,
+    "lps_unicas": null,
+    "dias_no_ar": 60,
+    "apps": [
+      "judge_me",
+      "track17"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 117,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=luvianpros.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551323/basex-lojas/luvianpros.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551324/basex-lojas/luvianpros.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 117,
+      "imagem": 2,
+      "meme": 2
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "cezine.com",
+    "domain": "cezine.com",
+    "primary_url": "https://cezine.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1199815576542335",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 32.8,
+    "percentil": null,
+    "ads_ativos": 108,
+    "lps_unicas": null,
+    "dias_no_ar": 12,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 108,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=cezine.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551345/basex-lojas/cezine.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551346/basex-lojas/cezine.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 62,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "woodtowater.co.uk",
+    "domain": "woodtowater.co.uk",
+    "primary_url": "https://www.woodtowater.co.uk/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100244405010797",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.3,
+    "percentil": null,
+    "ads_ativos": 102,
+    "lps_unicas": null,
+    "dias_no_ar": 55,
+    "apps": [
+      "judge_me",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 73,
+    "ads_google": 29,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=woodtowater.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Notice: We cannot ship camping gas, knives or batteries to Northern Ireland, the Scottish Highlands nor the Channel Islands. | Camping Equipment and Outdoor Gear UK | Wood To Water",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 280,
+      "preco_mediano": 19.99,
+      "moeda": "GBP",
+      "riscado_frac": 0.012,
+      "heroi": {
+        "titulo": "Jetboil JetPower Fuel 100g",
+        "handle": "jetboil-100g-jetpower-fuel-gas",
+        "preco": 6.5,
+        "preco_riscado": null
+      },
+      "preco_eur": 23.39
+    },
+    "formatos": {
+      "video": 7,
+      "imagem": 0,
+      "meme": 59
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "olynora.com",
+    "domain": "olynora.com",
+    "primary_url": "https://olynora.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1031342646729198",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 62.2,
+    "percentil": null,
+    "ads_ativos": 92,
+    "lps_unicas": null,
+    "dias_no_ar": 74,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "track17"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 91,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=olynora.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551316/basex-lojas/olynora.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551316/basex-lojas/olynora.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY : Livraison Offerte | OLYNORA",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 2,
+      "preco_max": 169.9,
+      "preco_mediano": 84.9,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Matelas gonflable",
+        "handle": "matelas-gonflable-noratech%E2%84%A2",
+        "preco": 99.9,
+        "preco_riscado": null
+      },
+      "preco_eur": 84.9
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "boxio.de",
+    "domain": "boxio.de",
+    "primary_url": "https://boxio.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101728052409727",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.6,
+    "percentil": null,
+    "ads_ativos": 91,
+    "lps_unicas": null,
+    "dias_no_ar": 50,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 91,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=boxio.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 26,
+      "imagem": 0,
+      "meme": 24
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "autovia-uk.com",
+    "domain": "autovia-uk.com",
+    "primary_url": "https://autovia-uk.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=873815799148211",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32.1,
+    "percentil": null,
+    "ads_ativos": 84,
+    "lps_unicas": null,
+    "dias_no_ar": 258,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 84,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=autovia-uk.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547285/basex-lojas/autovia-uk.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547286/basex-lojas/autovia-uk.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 64,
+      "imagem": 0,
+      "meme": 12
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "equipery.com",
+    "domain": "equipery.com",
+    "primary_url": "https://equipery.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=421295804391303",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Perene funciona sempre",
+    "score": 70.5,
+    "percentil": null,
+    "ads_ativos": 83,
+    "lps_unicas": null,
+    "dias_no_ar": 577,
+    "apps": [
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Escalando",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 83,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=equipery.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560773/basex-lojas/equipery.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560774/basex-lojas/equipery.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 49,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "kingwwy.com",
+    "domain": "kingwwy.com",
+    "primary_url": "https://kingwwy.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=414255352019188",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.9,
+    "percentil": null,
+    "ads_ativos": 65,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "zipify_ocu",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 65,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kingwwy.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 54,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "trustfire.com",
+    "domain": "trustfire.com",
+    "primary_url": "https://trustfire.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=479252428598920",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 27.5,
+    "percentil": null,
+    "ads_ativos": 63,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [
+      "judge_me",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 57,
+    "ads_google": 6,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=trustfire.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551357/basex-lojas/trustfire.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551358/basex-lojas/trustfire.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "techavn.shop",
+    "domain": "techavn.shop",
+    "primary_url": "https://techavn.shop",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=674956532366172",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.3,
+    "percentil": null,
+    "ads_ativos": 60,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 60,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=techavn.shop",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 17,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "baofuj.com",
+    "domain": "baofuj.com",
+    "primary_url": "https://baofuj.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1154262084435757",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.7,
+    "percentil": null,
+    "ads_ativos": 57,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 57,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=baofuj.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "storefront Welcome to BaofuJ – Your Home, Perfectly Equipped | baofuj",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 14.99,
+      "preco_max": 189.99,
+      "preco_mediano": 40.99,
+      "moeda": "USD",
+      "riscado_frac": 0.896,
+      "heroi": {
+        "titulo": "Powerful Blackhead Removal Machine – Skin Care & Pore Cleaner",
+        "handle": "removal-machine",
+        "preco": 35,
+        "preco_riscado": 69.99
+      },
+      "preco_eur": 37.71
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "femzenestore.com",
+    "domain": "femzenestore.com",
+    "primary_url": "https://femzenestore.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=120386174496045",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 64.5,
+    "percentil": null,
+    "ads_ativos": 56,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "pagefly",
+      "growave",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 56,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=femzenestore.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 48,
+      "imagem": 0,
+      "meme": 7
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "thechiputt.com",
+    "domain": "thechiputt.com",
+    "primary_url": "https://thechiputt.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=435286556334402",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 22.4,
+    "percentil": null,
+    "ads_ativos": 54,
+    "lps_unicas": null,
+    "dias_no_ar": 30,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Escalando",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 16,
+    "ads_google": 38,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=thechiputt.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787557050/basex-lojas/thechiputt.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787557051/basex-lojas/thechiputt.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 4,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "tryfuela.com",
+    "domain": "tryfuela.com",
+    "primary_url": "https://tryfuela.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1054086741130941",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 8.4,
+    "percentil": null,
+    "ads_ativos": 41,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Escalando",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 41,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=tryfuela.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787557046/basex-lojas/tryfuela.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787557047/basex-lojas/tryfuela.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 29.99,
+      "preco_max": 42.95,
+      "preco_mediano": 38.45,
+      "moeda": null,
+      "riscado_frac": 0.75,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 24,
+      "meme": 15
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "fashionwov.com",
+    "domain": "fashionwov.com",
+    "primary_url": "https://fashionwov.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=375100045680734",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.9,
+    "percentil": null,
+    "ads_ativos": 38,
+    "lps_unicas": null,
+    "dias_no_ar": 22,
+    "apps": [
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 38,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=fashionwov.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 48,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "bling-furnitureshop.com",
+    "domain": "bling-furnitureshop.com",
+    "primary_url": "https://bling-furnitureshop.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2033755689990100",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.8,
+    "percentil": null,
+    "ads_ativos": 38,
+    "lps_unicas": null,
+    "dias_no_ar": 31,
+    "apps": [
+      "aftersell"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 38,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bling-furnitureshop.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 33,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "rouvenor.com",
+    "domain": "rouvenor.com",
+    "primary_url": "https://rouvenor.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=456241490899803",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 26.2,
+    "percentil": null,
+    "ads_ativos": 36,
+    "lps_unicas": null,
+    "dias_no_ar": 138,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 36,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=rouvenor.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551308/basex-lojas/rouvenor.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551309/basex-lojas/rouvenor.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 35,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "zavrlypro.com",
+    "domain": "zavrlypro.com",
+    "primary_url": "https://zavrlypro.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1070418452824981",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 39.9,
+    "percentil": null,
+    "ads_ativos": 33,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Estável",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 14,
+    "ads_google": 19,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=zavrlypro.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551341/basex-lojas/zavrlypro.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551343/basex-lojas/zavrlypro.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "storefront ✈️Free Shipping Worldwide on Orders Over $50 | zavrlypro",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 9.99,
+      "preco_max": 239.99,
+      "preco_mediano": 36.99,
+      "moeda": "USD",
+      "riscado_frac": 0.676,
+      "heroi": {
+        "titulo": "🔥 Flash Sale-60% Off 🦅250th Anniversary Commemorative Bottle",
+        "handle": "premium-whiskey-decanters",
+        "preco": 36.99,
+        "preco_riscado": 79.99
+      },
+      "preco_eur": 34.03
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "toohap.com",
+    "domain": "toohap.com",
+    "primary_url": "https://toohap.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100792456425643",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.9,
+    "percentil": null,
+    "ads_ativos": 21,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 21,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=toohap.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 28,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "osacrhdz.com",
+    "domain": "osacrhdz.com",
+    "primary_url": "https://osacrhdz.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1194081700459379",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 63.5,
+    "percentil": null,
+    "ads_ativos": 19,
+    "lps_unicas": null,
+    "dias_no_ar": 20,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 19,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=osacrhdz.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 13,
+      "imagem": 0,
+      "meme": 6
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "ourtechaccessories.com",
+    "domain": "ourtechaccessories.com",
+    "primary_url": "https://ourtechaccessories.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1241998482325271",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 21.9,
+    "percentil": null,
+    "ads_ativos": 16,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 16,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ourtechaccessories.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547302/basex-lojas/ourtechaccessories.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547303/basex-lojas/ourtechaccessories.com-produto.jpg",
+    "recorte": "Acessórios de Celular e Carregadores",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Our Tech Accessories | Everyday Charging, Cases & Car Tech",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9.99,
+      "preco_max": 169.99,
+      "preco_mediano": 13.99,
+      "moeda": "GBP",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "GaN Charger with Retractable USB-C Cable",
+        "handle": "80w-gan-fast-charger-with-a-built-in-retractable-cable",
+        "preco": 24.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 16.37
+    },
+    "tags": [
+      "Acessórios de Celular e Carregadores"
+    ]
+  },
+  {
+    "page_name": "golvora.de",
+    "domain": "golvora.de",
+    "primary_url": "https://golvora.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1144527455419927",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 23,
+    "percentil": null,
+    "ads_ativos": 15,
+    "lps_unicas": null,
+    "dias_no_ar": 26,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 15,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=golvora.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787557043/basex-lojas/golvora.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787557044/basex-lojas/golvora.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "gjansh.com",
+    "domain": "gjansh.com",
+    "primary_url": "https://gjansh.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1190500437469654",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.7,
+    "percentil": null,
+    "ads_ativos": 14,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 11,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=gjansh.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 5,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "hesperun.com",
+    "domain": "hesperun.com",
+    "primary_url": "https://hesperun.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1510320925489646",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.7,
+    "percentil": null,
+    "ads_ativos": 11,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "loox",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 11,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hesperun.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "storefront ⭐⭐⭐⭐⭐🛒Over $69.99 Free Shipping ✈︎ | Hesperun",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 9.99,
+      "preco_max": 119.99,
+      "preco_mediano": 30.99,
+      "moeda": "USD",
+      "riscado_frac": 0.648,
+      "heroi": {
+        "titulo": "🎁Hot Sale 49% OFF🔥Manual Garlic Twister & Masher",
+        "handle": "hot-sale-promotion-49-off-manual-garlic-twister-masher",
+        "preco": 19.99,
+        "preco_riscado": 39.99
+      },
+      "preco_eur": 28.51
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "sunnyhaul.com",
+    "domain": "sunnyhaul.com",
+    "primary_url": "https://sunnyhaul.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106897278863631",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 68.5,
+    "percentil": null,
+    "ads_ativos": 10,
+    "lps_unicas": null,
+    "dias_no_ar": 101,
+    "apps": [
+      "klaviyo",
+      "zipify_ocu",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 10,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sunnyhaul.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "alfredasurvivalgear.es",
+    "domain": "alfredasurvivalgear.es",
+    "primary_url": "https://alfredasurvivalgear.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=896033733602515",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.7,
+    "percentil": null,
+    "ads_ativos": 8,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 6,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=alfredasurvivalgear.es",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "🔥 ALFREDA FRIDAY · −15 % en toda la web con el código AF15 🔥 ENVÍO GRATUITO | ALFREDA SURVIVAL GEAR® Supervivencia, Bushcraft, Senderismo Camping",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 9.95,
+      "preco_max": 125.95,
+      "preco_mediano": 18.95,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Botella de Titanio Ultraligera 750 ml para Trekking, Senderismo y Camping",
+        "handle": "botella-titanio-750-ml",
+        "preco": 30.95,
+        "preco_riscado": null
+      },
+      "preco_eur": 18.95
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 3
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "gobargainhunt.com",
+    "domain": "gobargainhunt.com",
+    "primary_url": "https://gobargainhunt.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105499915869126",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.5,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=gobargainhunt.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "copugo.com",
+    "domain": "copugo.com",
+    "primary_url": "https://copugo.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110187408661237",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59.3,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 17,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=copugo.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "gadgetcab.vip",
+    "domain": "gadgetcab.vip",
+    "primary_url": "https://gadgetcab.vip",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107140012199401",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 26.8,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Caindo",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=gadgetcab.vip",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551350/basex-lojas/gadgetcab.vip.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787551351/basex-lojas/gadgetcab.vip-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "mankave.co.uk",
+    "domain": "mankave.co.uk",
+    "primary_url": "https://www.mankave.co.uk/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103915574575707",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.1,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "judge_me",
+      "hextom",
+      "privy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mankave.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Mens Gifts, Accessories & Tech | Gift ideas for Men | Mens Toys",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 5.99,
+      "preco_max": 249.99,
+      "preco_mediano": 30.99,
+      "moeda": "GBP",
+      "riscado_frac": 0.24875621890547264,
+      "heroi": {
+        "titulo": "2023 New KDEAM X8 Mirror Polarised Sunglasses",
+        "handle": "2020-new-kdeam-mirror-polarised-sunglasses",
+        "preco": 39.99,
+        "preco_riscado": 59.99
+      },
+      "preco_eur": 36.26
+    },
+    "tags": [
+      "Camping e Outdoor"
+    ]
+  },
+  {
+    "page_name": "billy-car.myshopify.com",
+    "domain": "billy-car.myshopify.com",
+    "primary_url": "https://billy-car.myshopify.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1048725385001371",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 7.8,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=billy-car.myshopify.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547329/basex-lojas/billy-car.myshopify.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547330/basex-lojas/billy-car.myshopify.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 9.99,
+      "preco_max": 24.99,
+      "preco_mediano": 17.49,
+      "moeda": null,
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "misolikeo.com",
+    "domain": "misolikeo.com",
+    "primary_url": "https://misolikeo.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=158756523968192",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.9,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 81,
+    "apps": [
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=misolikeo.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "welfareis.com",
+    "domain": "welfareis.com",
+    "primary_url": "https://welfareis.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=162323013626548",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 60,
+    "apps": [
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=welfareis.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "kyayu.com",
+    "domain": "kyayu.com",
+    "primary_url": "https://kyayu.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=239602845904236",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.5,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 18,
+    "apps": [
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kyayu.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "esrtech.com",
+    "domain": "esrtech.com",
+    "primary_url": "https://www.esrtech.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112578386792475",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.9,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=esrtech.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "25% Off Sitewide with Code ESR25CB 25% Off Sitewide With Code ESR25CB Shop Black Friday Free shipping on all orders over $50 Free shipping on all orders over $50 | ESR TECH Made Easier | Premium Charging Accessories And More",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 144.99,
+      "preco_mediano": 69.99,
+      "moeda": "USD",
+      "riscado_frac": 0.9109311740890689,
+      "heroi": {
+        "titulo": "iPhone 16 Pro Max Armorite Screen Protector - 3 Pack",
+        "handle": "iphone-16-pro-max-armorite-screen-protector",
+        "preco": 18.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 64.39
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  },
+  {
+    "page_name": "soverich.com",
+    "domain": "soverich.com",
+    "primary_url": "https://soverich.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1223163014205270",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 17.1,
+    "percentil": null,
+    "ads_ativos": 0,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 0,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=soverich.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547308/basex-lojas/soverich.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547309/basex-lojas/soverich.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Soverich",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 7.99,
+      "preco_max": 169.99,
+      "preco_mediano": 24.99,
+      "moeda": "USD",
+      "riscado_frac": 0.8421052631578947,
+      "heroi": {
+        "titulo": "👶 Give Your Arms a Break | Ergonomic Baby Hip Seat Carrier with Storage",
+        "handle": "%F0%9F%91%B6-give-your-arms-a-break-ergonomic-baby-hip-seat-carrier-with-storage",
+        "preco": 49.99,
+        "preco_riscado": 99.99
+      },
+      "preco_eur": 22.99
+    },
+    "tags": [
+      "Acessórios Automotivos"
+    ]
+  }
+]

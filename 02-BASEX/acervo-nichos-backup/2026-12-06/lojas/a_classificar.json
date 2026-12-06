@@ -1,0 +1,5343 @@
+[
+  {
+    "page_name": "metabolae.com",
+    "domain": "metabolae.com",
+    "primary_url": "https://metabolae.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1018883361310799",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 42.7,
+    "percentil": null,
+    "ads_ativos": 25000,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 25000,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=metabolae.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Ceylon Cinnamon Supplement for Blood Sugar & Metabolism | Metabolae",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 3.95,
+      "preco_max": 128.56,
+      "preco_mediano": 85.7,
+      "moeda": "USD",
+      "riscado_frac": 0.8571428571428571,
+      "heroi": {
+        "titulo": "Ceylon Cinnamon 7200mg Equivalent with MCT Oil",
+        "handle": "softgels-ceylon",
+        "preco": 42.84,
+        "preco_riscado": 59.99
+      },
+      "preco_eur": 78.84
+    },
+    "formatos": {
+      "video": 26,
+      "imagem": 41,
+      "meme": 66
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "avera-paris.com",
+    "domain": "avera-paris.com",
+    "primary_url": "https://avera-paris.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1004923669365597",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.9,
+    "percentil": null,
+    "ads_ativos": 13000,
+    "lps_unicas": null,
+    "dias_no_ar": 47,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 13000,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=avera-paris.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY - BUY 1 GET 1 FREE | Avera Paris",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "AED",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 645,
+      "meme": 750
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "leichtkraut.de",
+    "domain": "leichtkraut.de",
+    "primary_url": "https://www.leichtkraut.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1360542633803631",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.1,
+    "percentil": null,
+    "ads_ativos": 3900,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3900,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=leichtkraut.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Leichtkraut® Lymphdrainage-Tropfen | Offizieller Shop",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 29.99,
+      "preco_max": 90,
+      "preco_mediano": 54.989999999999995,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Leichtkraut®",
+        "handle": "leichtkraut",
+        "preco": 69.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 54.99
+    },
+    "formatos": {
+      "video": 5,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "shoppureflow.net",
+    "domain": "shoppureflow.net",
+    "primary_url": "https://shoppureflow.net",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=763528666837514",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59,
+    "percentil": null,
+    "ads_ativos": 3500,
+    "lps_unicas": null,
+    "dias_no_ar": 44,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "track17",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3500,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shoppureflow.net",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "PureFlow",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 4.99,
+      "preco_max": 130,
+      "preco_mediano": 34.99,
+      "moeda": "USD",
+      "riscado_frac": 0.3,
+      "heroi": {
+        "titulo": "PureFlow Emergency Water Filter Straw",
+        "handle": "fnl-pureflow-emergency-water-filter-straw",
+        "preco": 29.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 32.19
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "linjer.co",
+    "domain": "linjer.co",
+    "primary_url": "https://linjer.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=593362580723328",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 29.6,
+    "percentil": null,
+    "ads_ativos": 1200,
+    "lps_unicas": null,
+    "dias_no_ar": 104,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1200,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=linjer.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 473,
+      "imagem": 17,
+      "meme": 272
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "studiodermal.com",
+    "domain": "studiodermal.com",
+    "primary_url": "https://studiodermal.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1029811643552595",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.7,
+    "percentil": null,
+    "ads_ativos": 1200,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "areviews",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1200,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=studiodermal.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Studio Dermal",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 15,
+      "preco_max": 79.99,
+      "preco_mediano": 19.99,
+      "moeda": "GBP",
+      "riscado_frac": 0.4,
+      "heroi": {
+        "titulo": "Precision Applicator Brush",
+        "handle": "precision-applicator-brush",
+        "preco": 15,
+        "preco_riscado": null
+      },
+      "preco_eur": 23.39
+    },
+    "formatos": {
+      "video": 200,
+      "imagem": 1,
+      "meme": 97
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "eric-bompard.com",
+    "domain": "eric-bompard.com",
+    "primary_url": "https://www.eric-bompard.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=127024179124",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 56.5,
+    "percentil": null,
+    "ads_ativos": 1000,
+    "lps_unicas": null,
+    "dias_no_ar": 38,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1000,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=eric-bompard.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Eric Bompard : Maison de cachemire haut de gamme - Site Officiel",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 950,
+      "preco_mediano": 256,
+      "moeda": "EUR",
+      "riscado_frac": 0.936,
+      "heroi": {
+        "titulo": "Pochette cadeau",
+        "handle": "pochette-cadeau-mkbcvad01-001",
+        "preco": 5,
+        "preco_riscado": null
+      },
+      "preco_eur": 256
+    },
+    "formatos": {
+      "video": 128,
+      "imagem": 27,
+      "meme": 750
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "kossdesign.com",
+    "domain": "kossdesign.com",
+    "primary_url": "https://kossdesign.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=353585198996167",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 76.2,
+    "percentil": null,
+    "ads_ativos": 950,
+    "lps_unicas": null,
+    "dias_no_ar": 123,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "aftersell",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 950,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=kossdesign.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow ✨ LAST DAY OF BLACK FRIDAY: Buy 2, Get 1 FREE + a FREE gift ✨ LAST DAY OF BLACK FRIDAY: Buy 2, Get 1 FREE + a FREE gift | Colorful Miyuki bead bracelets inspired by Parisian style – Koss Design",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 4.99,
+      "preco_max": 226.1,
+      "preco_mediano": 56.05,
+      "moeda": "USD",
+      "riscado_frac": 0.104,
+      "heroi": {
+        "titulo": "Lou Set - Beaded Bracelets",
+        "handle": "lou-set-tila-beads-bracelet",
+        "preco": 56.05,
+        "preco_riscado": 41.8
+      },
+      "preco_eur": 51.57
+    },
+    "formatos": {
+      "video": 84,
+      "imagem": 48,
+      "meme": 320
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "en.zede-paris.com",
+    "domain": "en.zede-paris.com",
+    "primary_url": "https://en.zede-paris.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=932886373391054",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 78.8,
+    "percentil": null,
+    "ads_ativos": 760,
+    "lps_unicas": null,
+    "dias_no_ar": 182,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 760,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=en.zede-paris.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous 🎁 BLACK FRIDAY : 30% off the 2nd bag + 3 free gifts worth $93.50 · Ends Nov 30 🎁 ⭐4.5/5⭐ 3,650+ Trustpilot Reviews Next | ZEDE Paris International I Urban Chic Bags",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 199,
+      "preco_mediano": 99,
+      "moeda": "USD",
+      "riscado_frac": 0.1,
+      "heroi": {
+        "titulo": "ZEDE PARIS Gift Card",
+        "handle": "zede-paris-gift-card",
+        "preco": 10,
+        "preco_riscado": null
+      },
+      "preco_eur": 91.08
+    },
+    "formatos": {
+      "video": 154,
+      "imagem": 10,
+      "meme": 43
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "mystershirt.com",
+    "domain": "mystershirt.com",
+    "primary_url": "https://www.mystershirt.com/en-br",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=117200164665324",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.7,
+    "percentil": null,
+    "ads_ativos": 610,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 610,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mystershirt.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "100,000+ happy customers | 4.3/5 rating 100 Days Money Back Guaranteed | Mystery Football Shirts in a Box | Mystershirt",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 4.95,
+      "preco_max": 1000,
+      "preco_mediano": 64.9,
+      "moeda": "BRL",
+      "riscado_frac": 0.875,
+      "heroi": {
+        "titulo": "Premium Football Shirt Mystery Box",
+        "handle": "premium-football-shirt-mystery-box",
+        "preco": 44.95,
+        "preco_riscado": 89.95
+      },
+      "preco_eur": 10.71
+    },
+    "formatos": {
+      "video": 172,
+      "imagem": 1,
+      "meme": 237
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "cuchy.es",
+    "domain": "cuchy.es",
+    "primary_url": "https://cuchy.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103002471483920",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.7,
+    "percentil": null,
+    "ads_ativos": 570,
+    "lps_unicas": null,
+    "dias_no_ar": 8,
+    "apps": [
+      "klaviyo",
+      "hextom",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 570,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=cuchy.es",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Kit de limpieza de REGALO comprando 2 productos | Cuchy | Calzado Joya exclusivo de calidad premium – cuchy.es",
+      "oferta_tipo": [
+        "kit"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 557,
+      "imagem": 1,
+      "meme": 62
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "skullbliss.com",
+    "domain": "skullbliss.com",
+    "primary_url": "https://skullbliss.com/en-int",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=726892050709582",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.6,
+    "percentil": null,
+    "ads_ativos": 510,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 510,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=skullbliss.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE ENDS IN | Carved Animal Skulls for Sale | Unique Skull Decor | Skull Bliss",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 59,
+      "preco_max": 2499,
+      "preco_mediano": 559,
+      "moeda": "USD",
+      "riscado_frac": 0.96,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 514.28
+    },
+    "formatos": {
+      "video": 13,
+      "imagem": 0,
+      "meme": 60
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "lazartigue.com",
+    "domain": "lazartigue.com",
+    "primary_url": "https://lazartigue.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=144363694422894",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 62.2,
+    "percentil": null,
+    "ads_ativos": 480,
+    "lps_unicas": null,
+    "dias_no_ar": 93,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 480,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lazartigue.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Lazartigue : Shampoings, Coloration et Soins Experts & Vegan",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 60,
+      "imagem": 0,
+      "meme": 176
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "getblaster.co",
+    "domain": "shellblaster.co",
+    "primary_url": "https://shellblaster.co/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=597281193470315",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.6,
+    "percentil": null,
+    "ads_ativos": 440,
+    "lps_unicas": null,
+    "dias_no_ar": 117,
+    "apps": [
+      "judge_me",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 440,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shellblaster.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Shellblaster — Realistic Shell-Ejecting Toy Blasters",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 499,
+      "preco_mediano": 39,
+      "moeda": "USD",
+      "riscado_frac": 0.688,
+      "heroi": {
+        "titulo": "Raven Shellblaster",
+        "handle": "raven",
+        "preco": 44,
+        "preco_riscado": 147
+      },
+      "preco_eur": 35.88
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "headcaddy.com",
+    "domain": "headcaddy.com",
+    "primary_url": "https://headcaddy.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=570661612786675",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.4,
+    "percentil": null,
+    "ads_ativos": 300,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "klaviyo",
+      "rebuy",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 300,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=headcaddy.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "HeadCaddy | Premium Golf Headcovers",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 14.95,
+      "preco_max": 99.95,
+      "preco_mediano": 39.95,
+      "moeda": "USD",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Premium Boss Gorilla Headcover",
+        "handle": "boss-gorilla-headcover",
+        "preco": 49.95,
+        "preco_riscado": 83.25
+      },
+      "preco_eur": 36.75
+    },
+    "formatos": {
+      "video": 120,
+      "imagem": 16,
+      "meme": 131
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "closurelondon.com",
+    "domain": "closurelondon.com",
+    "primary_url": "https://closurelondon.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=334418310331553",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 46.7,
+    "percentil": null,
+    "ads_ativos": 290,
+    "lps_unicas": null,
+    "dias_no_ar": 15,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 290,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=closurelondon.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Facebook Instagram Extended returns: shop now, return until 12th January Excellent 4.3 out of 5 on Trustpilot Left Right Currency United Kingdom (GBP £) Down Australia (AUD $) Austria (EUR €) Bahrain (AED د.إ) Belgium (EUR €) Canada (CAD $) Croatia (EUR €) Denmark (DKK kr.) Finland (EUR €) France (EUR €) Germany (EUR €) Gibraltar (GBP £) Greece (EUR €) Guernsey (GBP £) Hong Kong SAR (HKD $) Hungary (HUF Ft) Ireland (EUR €) Isle of Man (GBP £) Italy (EUR €) Japan (JPY ¥) Jersey (GBP £) Luxembourg (EUR €) Netherlands (EUR €) New Zealand (NZD $) Norway (NOK kr) Poland (PLN zł) Portugal (EUR €) Saudi Arabia (SAR ر.س) Singapore (SGD $) Spain (EUR €) Sweden (SEK kr) Switzerland (CHF CHF) United Arab Emirates (AED د.إ) United Kingdom (GBP £) United States (USD $) | Closure London | Black Friday Now Live | Save Up To 75%",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "GBP",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 30,
+      "imagem": 1,
+      "meme": 105
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "trysnatchd.com",
+    "domain": "trysnatchd.com",
+    "primary_url": "https://trysnatchd.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=113823720308713",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 51.9,
+    "percentil": null,
+    "ads_ativos": 280,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [
+      "klaviyo",
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 280,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=trysnatchd.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Snatch'd - Lymphatic Drainage Capsules",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "dermaqlabs.com",
+    "domain": "dermaqlabs.com",
+    "primary_url": "https://dermaqlabs.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1012725645267582",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48.1,
+    "percentil": null,
+    "ads_ativos": 260,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "stamped"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 260,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=dermaqlabs.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "💗 Black Friday: Our Lowest Price Ever • Save 50% now | DermaQ",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 109,
+      "imagem": 0,
+      "meme": 67
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "skulta.co",
+    "domain": "skulta.co",
+    "primary_url": "https://www.skulta.co/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=897659063435810",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 54.8,
+    "percentil": null,
+    "ads_ativos": 150,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 150,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=skulta.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE - UP TO 70% OFF | SKULTA",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 4.99,
+      "preco_max": 64.99,
+      "preco_mediano": 34.99,
+      "moeda": "USD",
+      "riscado_frac": 0.7692307692307693,
+      "heroi": {
+        "titulo": "Free Shipping",
+        "handle": "spedizione-gratuita",
+        "preco": 4.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 32.19
+    },
+    "formatos": {
+      "video": 517,
+      "imagem": 0,
+      "meme": 56
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "hocheparis.com",
+    "domain": "hocheparis.com",
+    "primary_url": "https://hocheparis.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=368985529974030",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.1,
+    "percentil": null,
+    "ads_ativos": 150,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "judge_me",
+      "vitals"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 150,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hocheparis.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Ships From India. Free Shipping. Delivery in 8-12 days (United States/Europe). Ships From India. Free Shipping. Delivery in 6-8 days (UAE). | HOCHE PARIS",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "namilka.com",
+    "domain": "namilka.com",
+    "primary_url": "https://namilka.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=595706333624775",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48.3,
+    "percentil": null,
+    "ads_ativos": 140,
+    "lps_unicas": null,
+    "dias_no_ar": 325,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 140,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=namilka.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "NamilKa",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 77,
+      "imagem": 6,
+      "meme": 30
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "astridochelsa.com",
+    "domain": "astridochelsa.com",
+    "primary_url": "https://astridochelsa.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1422100620985305",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 38.5,
+    "percentil": null,
+    "ads_ativos": 130,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 130,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=astridochelsa.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pausa bildspel Spela bildspel TIDIG BLACK FRIDAY · Upp till 80 % rabatt 2 st. −10 % · 3 st. −15 % · 4 st. −20 % Gratis frakt i hela Sverige | Smycken och presentidéer | Astrid & Elsa",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "SEK",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "maisonguava.com",
+    "domain": "maisonguava.com",
+    "primary_url": "https://maisonguava.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=235941752934157",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 51,
+    "percentil": null,
+    "ads_ativos": 130,
+    "lps_unicas": null,
+    "dias_no_ar": 20,
+    "apps": [
+      "areviews",
+      "carthook"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 130,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=maisonguava.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pay in 3 with Klarna on orders over €100 Free shipping from €200 Unique and limited pieces, curated in Paris Pay in 3 with Klarna on orders over €100 Free shipping from €200 Unique and limited pieces, curated in Paris Pay in 3 with Klarna on orders over €100 Free shipping from €200 Unique and limited pieces, curated in Paris Pay in 3 with Klarna on orders over €100 Free shipping from €200 Unique and limited pieces, curated in Paris Pay in 3 with Klarna on orders over €100 Free shipping from €200 Unique and limited pieces, curated in Paris Pay in 3 with Klarna on orders over €100 Free shipping from €200 Unique and limited pieces, curated in Paris | Maison Guava",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 85,
+      "imagem": 0,
+      "meme": 40
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "sofiavittoria-bijoux.com",
+    "domain": "sofiavittoria-bijoux.com",
+    "primary_url": "https://sofiavittoria-bijoux.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1295951650272862",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 54.2,
+    "percentil": null,
+    "ads_ativos": 110,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [
+      "judge_me",
+      "aftersell"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 110,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sofiavittoria-bijoux.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 12,
+      "meme": 28
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "laparisienne-officielle.com",
+    "domain": "laparisienne-officielle.com",
+    "primary_url": "https://laparisienne-officielle.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100620195798193",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 65,
+    "percentil": null,
+    "ads_ativos": 110,
+    "lps_unicas": null,
+    "dias_no_ar": 176,
+    "apps": [
+      "klaviyo",
+      "track17",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 110,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=laparisienne-officielle.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "La Parisienne | Official Store",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9,
+      "preco_max": 185,
+      "preco_mediano": 49,
+      "moeda": "EUR",
+      "riscado_frac": 0.46987951807228917,
+      "heroi": {
+        "titulo": "Carré 100% Soie Signature | La Parisienne",
+        "handle": "carre-100-soie-signature-la-parisienne",
+        "preco": 59,
+        "preco_riscado": 69
+      },
+      "preco_eur": 49
+    },
+    "formatos": {
+      "video": 62,
+      "imagem": 2,
+      "meme": 48
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "adada-usa.com",
+    "domain": "adada-usa.com",
+    "primary_url": "https://adada-usa.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=900919549782010",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48.4,
+    "percentil": null,
+    "ads_ativos": 110,
+    "lps_unicas": null,
+    "dias_no_ar": 161,
+    "apps": [
+      "klaviyo",
+      "loox"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 110,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=adada-usa.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY: 20% OFF YOUR ORDERS ABOVE 100$ WITH CODE: BF20 | High-quality and designer Plush Toys & Toys",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "us.maison-rinceau.fr",
+    "domain": "us.maison-rinceau.fr",
+    "primary_url": "https://us.maison-rinceau.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103355451100703",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 52.8,
+    "percentil": null,
+    "ads_ativos": 100,
+    "lps_unicas": null,
+    "dias_no_ar": 77,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 100,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=us.maison-rinceau.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "MAISON RINCEAU | Leather Goods &amp; Accessories",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 50,
+      "preco_max": 838.17,
+      "preco_mediano": 550,
+      "moeda": "USD",
+      "riscado_frac": 0.01834862385321101,
+      "heroi": {
+        "titulo": "Le Sac Mona - Smooth Burgundy",
+        "handle": "le-sac-mona-bordeaux",
+        "preco": 580,
+        "preco_riscado": null
+      },
+      "preco_eur": 506
+    },
+    "formatos": {
+      "video": 42,
+      "imagem": 0,
+      "meme": 15
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "alyvera.com",
+    "domain": "alyvera.com",
+    "primary_url": "https://alyvera.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1003939572807476",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.1,
+    "percentil": null,
+    "ads_ativos": 97,
+    "lps_unicas": null,
+    "dias_no_ar": 18,
+    "apps": [
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 97,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=alyvera.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 9,
+      "meme": 67
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "petitemendigote.com",
+    "domain": "petitemendigote.com",
+    "primary_url": "https://petitemendigote.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=192343211094",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 56.6,
+    "percentil": null,
+    "ads_ativos": 96,
+    "lps_unicas": null,
+    "dias_no_ar": 211,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 96,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=petitemendigote.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "OUTLET : UP to 70% OFF OUTLET : UP to 70% OFF | Petite Mendigote - New collection",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 213,
+      "preco_max": 5598,
+      "preco_mediano": 988,
+      "moeda": "BRL",
+      "riscado_frac": 0.236,
+      "heroi": {
+        "titulo": "Jupe Junon",
+        "handle": "fw24-jupe-junon-leopard-midi-beige",
+        "preco": 695,
+        "preco_riscado": 993
+      },
+      "preco_eur": 163.02
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 6,
+      "meme": 81
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "bionicparis.com",
+    "domain": "bionicparis.com",
+    "primary_url": "https://bionicparis.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=312047648664332",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57,
+    "percentil": null,
+    "ads_ativos": 85,
+    "lps_unicas": null,
+    "dias_no_ar": 28,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 85,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bionicparis.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "DESIGNED IN PARIS. PRODUCED IN SMALL BATCHES. | BIONIC | High-Quality Chargers, Trays, Stands and Carry",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 17,
+      "imagem": 0,
+      "meme": 29
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "cecilejeanne.com",
+    "domain": "cecilejeanne.com",
+    "primary_url": "https://cecilejeanne.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=588033451349936",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.7,
+    "percentil": null,
+    "ads_ativos": 64,
+    "lps_unicas": null,
+    "dias_no_ar": 84,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 64,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=cecilejeanne.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "RETOURS PROLONGÉS JUSQU'AU 10/01 Livraison offerte à partir de 200€ en France, Belgique, Suisse Paiement en 3x sans minimum | Cécile & Jeanne – Bijoux fantaisie et joaillerie de Créateur",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 20.16,
+      "preco_max": 1064,
+      "preco_mediano": 91.84,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Collier L'heure Dorée Interchangeable",
+        "handle": "collier-lheure-doree-interchangeable-2-vert-acidule",
+        "preco": 184.8,
+        "preco_riscado": null
+      },
+      "preco_eur": 91.84
+    },
+    "formatos": {
+      "video": 13,
+      "imagem": 4,
+      "meme": 23
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "watchthecarr.com",
+    "domain": "watchthecarr.com",
+    "primary_url": "https://watchthecarr.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=656923534164333",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 61.2,
+    "percentil": null,
+    "ads_ativos": 56,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "zipify_ocu"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 56,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=watchthecarr.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY UP TO 70% OFF 00 d : 00 h : 00 m : 00 s | WTC",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "BRL",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": "%F0%9F%94%A5-the-og-black-spoiler-shelf-with-txt",
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 23,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "maisonhadoro.com",
+    "domain": "maisonhadoro.com",
+    "primary_url": "https://maisonhadoro.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=324600070741158",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.3,
+    "percentil": null,
+    "ads_ativos": 56,
+    "lps_unicas": null,
+    "dias_no_ar": 13,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 56,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=maisonhadoro.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "SHOP YOUR IPHONE 18 & DU0 CASES NOW! | HADORO",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": "Silicone Croco Case",
+        "handle": "silicone-cases",
+        "preco": 125,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 2,
+      "meme": 14
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "nidamija.com",
+    "domain": "nidamija.com",
+    "primary_url": "https://nidamija.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1276283862244658",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 36.7,
+    "percentil": null,
+    "ads_ativos": 54,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 54,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nidamija.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Nida & Mija – Nida & Mija",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 50
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "maellestudio.com",
+    "domain": "maellestudio.com",
+    "primary_url": "https://maellestudio.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1156121134258756",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 51.1,
+    "percentil": null,
+    "ads_ativos": 51,
+    "lps_unicas": null,
+    "dias_no_ar": 48,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 51,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=maellestudio.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "1\"}' > −10 % sur votre 1re commande avec la newsletter | Maelle Studio",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 29,
+      "imagem": 4,
+      "meme": 27
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "apres-london.com",
+    "domain": "apres-london.com",
+    "primary_url": "https://apres-london.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1362938216902341",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 31.8,
+    "percentil": null,
+    "ads_ativos": 46,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 46,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=apres-london.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "CLEARANCE SALE ENDS TODAY | UP TO 70% OFF Buy 2, Get an extra 10% OFF Buy 3, Get an extra 15% OFF Buy 4, Get an extra 20% OFF | Apres London",
+      "oferta_tipo": [
+        "encerramento",
+        "percentual"
+      ],
+      "motivo": "encerramento da loja",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "GBP",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 28,
+      "imagem": 0,
+      "meme": 6
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "mysoda.eu",
+    "domain": "mysoda.eu",
+    "primary_url": "https://mysoda.eu",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100152675692097",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.1,
+    "percentil": null,
+    "ads_ativos": 46,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 46,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mysoda.eu",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Ilmainen toimitus yli 65 €:n tilauksille | Mysoda | Virallinen Verkkokauppa",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9.99,
+      "preco_max": 181.3,
+      "preco_mediano": 46.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.24324324324324326,
+      "heroi": {
+        "titulo": "Juomapullo 1 litra, 2-pack",
+        "handle": "juomapullo-1-litra-2-pack",
+        "preco": 20.9,
+        "preco_riscado": null
+      },
+      "preco_eur": 46.9
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 5
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "emiliaduarteboutique.com",
+    "domain": "emiliaduarteboutique.com",
+    "primary_url": "https://emiliaduarteboutique.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=532520527694699",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 62.4,
+    "percentil": null,
+    "ads_ativos": 45,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "vitals",
+      "aftersell"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 45,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=emiliaduarteboutique.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "100% MONEY BACK GUARANTEE FEBRUARY SALES 90 DAYS FOR EXCHANGES AND RETURNS | EMILIA DUARTE",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 499,
+      "preco_max": 1499,
+      "preco_mediano": 999,
+      "moeda": "MXN",
+      "riscado_frac": 0.992,
+      "heroi": {
+        "titulo": "Collar Amor de Mamá",
+        "handle": "collar-amor-de-mama",
+        "preco": 599.95,
+        "preco_riscado": 1199.95
+      },
+      "preco_eur": 49.95
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "ateliertuffery.com",
+    "domain": "ateliertuffery.com",
+    "primary_url": "https://www.ateliertuffery.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=313303915494943",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 49.3,
+    "percentil": null,
+    "ads_ativos": 45,
+    "lps_unicas": null,
+    "dias_no_ar": 17,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 45,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ateliertuffery.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Profitez des retours et des échanges gratuits pendant 30 jours. | Jean français et vêtements made in France – Atelier TUFFERY",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 1.5,
+      "preco_max": 550,
+      "preco_mediano": 149,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Jean homme droit ajusté Brut - Alphonse",
+        "handle": "jean-homme-droit-ajuste-brut",
+        "preco": 139,
+        "preco_riscado": null
+      },
+      "preco_eur": 149
+    },
+    "formatos": {
+      "video": 17,
+      "imagem": 1,
+      "meme": 12
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "frankstore.es",
+    "domain": "frankstore.es",
+    "primary_url": "https://www.frankstore.es/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=188960647898822",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 61.8,
+    "percentil": null,
+    "ads_ativos": 43,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "pagefly",
+      "growave"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 18,
+    "ads_google": 25,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=frankstore.es",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Frank Store - Comprar Online las mejores marcas para Hombre y Mujer",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 115,
+      "preco_max": 990,
+      "preco_mediano": 220,
+      "moeda": "EUR",
+      "riscado_frac": 0.604,
+      "heroi": {
+        "titulo": "Zapatillas Autry Reelwind Wwlm UT42",
+        "handle": "zapatillas-autry-reelwind-wwlm-ut42-wwlm-ut42-plumbeo-blue-space",
+        "preco": 185,
+        "preco_riscado": null
+      },
+      "preco_eur": 220
+    },
+    "formatos": {
+      "video": 6,
+      "imagem": 0,
+      "meme": 13
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "clara-ines-lisboa.pt",
+    "domain": "clara-ines-lisboa.pt",
+    "primary_url": "https://clara-ines-lisboa.pt",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1402513662940810",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.2,
+    "percentil": null,
+    "ads_ativos": 39,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 39,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=clara-ines-lisboa.pt",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pausar apresentação Pausar apresentação envio grátis para portugal COMPRE 2: -15% EXTRA COMPRE 3: -20% EXTRA COMPRE 4: -25% EXTRA | Clara & Inês Lisboa – Clara & Inês Lisboa",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 10,
+      "meme": 37
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "loravienne.com",
+    "domain": "loravienne.com",
+    "primary_url": "https://loravienne.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1228717810334627",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.8,
+    "percentil": null,
+    "ads_ativos": 39,
+    "lps_unicas": null,
+    "dias_no_ar": 21,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 39,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=loravienne.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "4.79/5 ★ 100,000+ CUSTOMERS | FREE SHIPPING Black Friday Sale Limited-Time Deal 00 Hrs : 00 Min : 00 Sec SHOP THE FINAL COLLECTION | Loravienne",
+      "oferta_tipo": [
+        "encerramento",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 15,
+      "imagem": 0,
+      "meme": 8
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "thepeachlift.com",
+    "domain": "thepeachlift.com",
+    "primary_url": "https://thepeachlift.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101183715362183",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 56.7,
+    "percentil": null,
+    "ads_ativos": 35,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "zipify_ocu"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 35,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=thepeachlift.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 29,
+      "preco_max": 63,
+      "preco_mediano": 39.99,
+      "moeda": null,
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "ignis-shield.com",
+    "domain": "ignis-shield.com",
+    "primary_url": "https://ignis-shield.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1023603277498661",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.2,
+    "percentil": null,
+    "ads_ativos": 32,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 32,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ignis-shield.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Ignis Shield",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 30,
+      "imagem": 0,
+      "meme": 8
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "casahora.co",
+    "domain": "casahora.co",
+    "primary_url": "https://casahora.co",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=496362170233374",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.9,
+    "percentil": null,
+    "ads_ativos": 32,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 32,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=casahora.co",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "CASAHORA",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9,
+      "preco_max": 60,
+      "preco_mediano": 37.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.216,
+      "heroi": {
+        "titulo": "Sartén antiadherente multiusos de 6 capas, se puede utilizar para placas de inducción",
+        "handle": "teppan-es",
+        "preco": 37.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 37.99
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "bestiniparis.com",
+    "domain": "bestiniparis.com",
+    "primary_url": "https://www.bestiniparis.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=107505743259195",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.1,
+    "percentil": null,
+    "ads_ativos": 31,
+    "lps_unicas": null,
+    "dias_no_ar": 73,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 31,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bestiniparis.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACKFRIDAY LIVRAISON BLACK FRIDAY OFFERTE EN POINT RETRAIT À PARTIR DE 40 € D'ACHAT PRÉCOMMANDE : BOWLING & LACET VERSION MINI MINI-SAC BLINDBOX OFFERT DÈS 2 SACS ACHETÉS | BESTINI PARIS – Sacs sans cuir, alliés du quotidien | Site officiel",
+      "oferta_tipo": [],
+      "motivo": "black friday",
+      "preco_min": 3.5,
+      "preco_max": 75,
+      "preco_mediano": 39.9,
+      "moeda": "EUR",
+      "riscado_frac": 0.528,
+      "heroi": {
+        "titulo": "BOWLING & LACET",
+        "handle": "sac-bowling-lacet-chocolat",
+        "preco": 54,
+        "preco_riscado": 60
+      },
+      "preco_eur": 39.9
+    },
+    "formatos": {
+      "video": 24,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "pomara.shop",
+    "domain": "pomara.shop",
+    "primary_url": "https://pomara.shop",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1244417535426823",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.7,
+    "percentil": null,
+    "ads_ativos": 27,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 27,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=pomara.shop",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pomara",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "lisboabyluisa.pt",
+    "domain": "lisboabyluisa.pt",
+    "primary_url": "https://lisboabyluisa.pt",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1378450208687006",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.6,
+    "percentil": null,
+    "ads_ativos": 27,
+    "lps_unicas": null,
+    "dias_no_ar": 5,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 27,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lisboabyluisa.pt",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Lisboa by Luisa | Decoração e peças de cobre",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "sonni24.de",
+    "domain": "sonni24.de",
+    "primary_url": "https://sonni24.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102539424645659",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 46.4,
+    "percentil": null,
+    "ads_ativos": 26,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "loox",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 26,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sonni24.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "10 % Rabatt auf deinen ersten Einkauf: NEU10 (ab 199 €) | Duschkabine, LED Badspiegel &amp; Heizkörper | Online Kaufen - Sonni24",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 5,
+      "imagem": 0,
+      "meme": 21
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "bruna.es",
+    "domain": "bruna.es",
+    "primary_url": "https://www.bruna.es/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=341292532568967",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 54.5,
+    "percentil": null,
+    "ads_ativos": 25,
+    "lps_unicas": null,
+    "dias_no_ar": 36,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 25,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bruna.es",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis Envío gratis a Península y Baleares | Primer cambio de talla gratis El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 El look de la infanta Sofía | Premios Princesa de Asturias 2026 English English Español English français Country selector (EUR €) (AFN ؋) (EUR €) (ALL L) (DZD د.ج) (EUR €) (EUR €) (XCD $) (XCD $) (EUR €) (AMD դր.) (AWG ƒ) (SHP £) (AUD $) (EUR €) (AZN ₼) (BSD $) (EUR €) (BDT ৳) (BBD $) (EUR €) (EUR €) (BZD $) (XOF Fr) (USD $) (EUR €) (BOB Bs.) (BAM КМ) (BWP P) (EUR €) (USD $) (USD $) (BND $) (EUR €) (XOF Fr) (BIF Fr) (KHR ៛) (XAF CFA) (CAD $) (CVE $) (USD $) (KYD $) (XAF CFA) (XAF CFA) (EUR €) (CNY ¥) (AUD $) (AUD $) (EUR €) (KMF Fr) (XAF CFA) (CDF Fr) (NZD $) (CRC ₡) (XOF Fr) (EUR €) (ANG ƒ) (EUR €) (CZK Kč) (DKK kr.) (DJF Fdj) (XCD $) (DOP $) (USD $) (EGP ج.م) (USD $) (XAF CFA) (EUR €) (EUR €) (EUR €) (ETB Br) (FKP £) (DKK kr.) (FJD $) (EUR €) (EUR €) (EUR €) (XPF Fr) (EUR €) (XOF Fr) (GMD D) (EUR €) (EUR €) (EUR €) (GBP £) (EUR €) (DKK kr.) (XCD $) (EUR €) (GTQ Q) (GBP £) (GNF Fr) (XOF Fr) (GYD $) (EUR €) (HNL L) (HKD $) (HUF Ft) (ISK kr) (INR ₹) (IDR Rp) (EUR €) (EUR €) (GBP £) (ILS ₪) (EUR €) (JMD $) (JPY ¥) (EUR €) (EUR €) (KZT ₸) (KES KSh) (EUR €) (EUR €) (EUR €) (KGS som) (LAK ₭) (EUR €) (LBP ل.ل) (EUR €) (EUR €) (EUR €) (CHF CHF) (EUR €) (EUR €) (MOP P) (EUR €) (MWK MK) (MYR RM) (MVR MVR) (XOF Fr) (EUR €) (EUR €) (EUR €) (MUR ₨) (EUR €) (MXN $) (MDL L) (EUR €) (MNT ₮) (EUR €) (XCD $) (MAD د.م.) (EUR €) (MMK K) (EUR €) (AUD $) (NPR Rs.) (EUR €) (XPF Fr) (NZD $) (NIO C$) (XOF Fr) (NGN ₦) (NZD $) (AUD $) (MKD ден) (EUR €) (EUR €) (PKR ₨) (ILS ₪) (USD $) (PGK K) (PYG ₲) (PEN S/) (PHP ₱) (NZD $) (PLN zł) (EUR €) (QAR ر.ق) (EUR €) (RON Lei) (EUR €) (RWF FRw) (WST T) (EUR €) (STD Db) (SAR ر.س) (XOF Fr) (RSD РСД) (EUR €) (SLL Le) (SGD $) (ANG ƒ) (EUR €) (EUR €) (SBD $) (EUR €) (EUR €) (GBP £) (KRW ₩) (EUR €) (EUR €) (LKR ₨) (EUR €) (SHP £) (XCD $) (XCD $) (EUR €) (EUR €) (XCD $) (EUR €) (EUR €) (EUR €) (SEK kr) (CHF CHF) (TWD $) (TJS ЅМ) (TZS Sh) (THB ฿) (USD $) (XOF Fr) (NZD $) (TOP T$) (TTD $) (GBP £) (EUR €) (EUR €) (EUR €) (USD $) (AUD $) (USD $) (UGX USh) (UAH ₴) (AED د.إ) (GBP £) (USD $) (UYU $U) (UZS so'm) (VUV Vt) (EUR €) (USD $) (VND ₫) (XPF Fr) (MAD د.م.) (YER ﷼) (EUR €) (USD $) English English Español English français Country selector (EUR €) (AFN ؋) (EUR €) (ALL L) (DZD د.ج) (EUR €) (EUR €) (XCD $) (XCD $) (EUR €) (AMD դր.) (AWG ƒ) (SHP £) (AUD $) (EUR €) (AZN ₼) (BSD $) (EUR €) (BDT ৳) (BBD $) (EUR €) (EUR €) (BZD $) (XOF Fr) (USD $) (EUR €) (BOB Bs.) (BAM КМ) (BWP P) (EUR €) (USD $) (USD $) (BND $) (EUR €) (XOF Fr) (BIF Fr) (KHR ៛) (XAF CFA) (CAD $) (CVE $) (USD $) (KYD $) (XAF CFA) (XAF CFA) (EUR €) (CNY ¥) (AUD $) (AUD $) (EUR €) (KMF Fr) (XAF CFA) (CDF Fr) (NZD $) (CRC ₡) (XOF Fr) (EUR €) (ANG ƒ) (EUR €) (CZK Kč) (DKK kr.) (DJF Fdj) (XCD $) (DOP $) (USD $) (EGP ج.م) (USD $) (XAF CFA) (EUR €) (EUR €) (EUR €) (ETB Br) (FKP £) (DKK kr.) (FJD $) (EUR €) (EUR €) (EUR €) (XPF Fr) (EUR €) (XOF Fr) (GMD D) (EUR €) (EUR €) (EUR €) (GBP £) (EUR €) (DKK kr.) (XCD $) (EUR €) (GTQ Q) (GBP £) (GNF Fr) (XOF Fr) (GYD $) (EUR €) (HNL L) (HKD $) (HUF Ft) (ISK kr) (INR ₹) (IDR Rp) (EUR €) (EUR €) (GBP £) (ILS ₪) (EUR €) (JMD $) (JPY ¥) (EUR €) (EUR €) (KZT ₸) (KES KSh) (EUR €) (EUR €) (EUR €) (KGS som) (LAK ₭) (EUR €) (LBP ل.ل) (EUR €) (EUR €) (EUR €) (CHF CHF) (EUR €) (EUR €) (MOP P) (EUR €) (MWK MK) (MYR RM) (MVR MVR) (XOF Fr) (EUR €) (EUR €) (EUR €) (MUR ₨) (EUR €) (MXN $) (MDL L) (EUR €) (MNT ₮) (EUR €) (XCD $) (MAD د.م.) (EUR €) (MMK K) (EUR €) (AUD $) (NPR Rs.) (EUR €) (XPF Fr) (NZD $) (NIO C$) (XOF Fr) (NGN ₦) (NZD $) (AUD $) (MKD ден) (EUR €) (EUR €) (PKR ₨) (ILS ₪) (USD $) (PGK K) (PYG ₲) (PEN S/) (PHP ₱) (NZD $) (PLN zł) (EUR €) (QAR ر.ق) (EUR €) (RON Lei) (EUR €) (RWF FRw) (WST T) (EUR €) (STD Db) (SAR ر.س) (XOF Fr) (RSD РСД) (EUR €) (SLL Le) (SGD $) (ANG ƒ) (EUR €) (EUR €) (SBD $) (EUR €) (EUR €) (GBP £) (KRW ₩) (EUR €) (EUR €) (LKR ₨) (EUR €) (SHP £) (XCD $) (XCD $) (EUR €) (EUR €) (XCD $) (EUR €) (EUR €) (EUR €) (SEK kr) (CHF CHF) (TWD $) (TJS ЅМ) (TZS Sh) (THB ฿) (USD $) (XOF Fr) (NZD $) (TOP T$) (TTD $) (GBP £) (EUR €) (EUR €) (EUR €) (USD $) (AUD $) (USD $) (UGX USh) (UAH ₴) (AED د.إ) (GBP £) (USD $) (UYU $U) (UZS so'm) (VUV Vt) (EUR €) (USD $) (VND ₫) (XPF Fr) (MAD د.م.) (YER ﷼) (EUR €) (USD $) | Bruna | Online store for dresses and accessories for guests",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 10,
+      "preco_max": 200,
+      "preco_mediano": 70.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.508,
+      "heroi": {
+        "titulo": "Capa Terciopelo Margaret Azul Marino · Icons ·",
+        "handle": "capa-terciopelo-margaret-navy-muse",
+        "preco": 104.88,
+        "preco_riscado": 148.76
+      },
+      "preco_eur": 70.99
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 0,
+      "meme": 24
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "elvensor.com",
+    "domain": "elvensor.com",
+    "primary_url": "https://elvensor.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1236265079566105",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 59,
+    "percentil": null,
+    "ads_ativos": 25,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [
+      "klaviyo",
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 25,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=elvensor.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "ENVIO GRATIS + 30 DÍAS DE DEVOLUCIÓN 2 ARTICULOS | -10% DESCUENTO 3 ARTICULOS | -15% DESCUENTO 4 ARTICULOS | -20% DESCUENTO +5 ARTICULOS | -25% DESCUENTO | ELVENSOR",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 17.95,
+      "preco_max": 84.95,
+      "preco_mediano": 54.95,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Nella | Jersey de Escote en V",
+        "handle": "nella-jersey-de-escote-en-v",
+        "preco": 39.95,
+        "preco_riscado": 151.9
+      },
+      "preco_eur": 54.95
+    },
+    "formatos": {
+      "video": 33,
+      "imagem": 9,
+      "meme": 9
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "ateliers-auguste.fr",
+    "domain": "ateliers-auguste.fr",
+    "primary_url": "https://ateliers-auguste.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=161951773918401",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 54.1,
+    "percentil": null,
+    "ads_ativos": 25,
+    "lps_unicas": null,
+    "dias_no_ar": 148,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 25,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ateliers-auguste.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Il est recommandé d'utiliser un navigateur comme Edge, Chrome, Safari ou Firefox. BLACK FRIDAY RETOURS PROLONGÉS JUSQU’AU 5 JANVIER DESIGNED IN PARIS / MADE IN ITALY LIVRAISON OFFERTE NOS PRIX INCLUENT LES TAXES ET LES DROITS DE DOUANE NOS PRIX INCLUENT LES TAXES ET LES DROITS DE DOUANE NOS PRIX INCLUENT LES TAXES ET LES DROITS DE DOUANE NOS PRIX INCLUENT LES TAXES ET LES DROITS DE DOUANE NOS PRIX INCLUENT LES TAXES ET LES DROITS DE DOUANE NOS PRIX INCLUENT LES TAXES ET LES DROITS DE DOUANE NOS PRIX INCLUENT LES TAXES ET LES DROITS DE DOUANE | ATELIERS AUGUSTE | Maroquinerie Contemporaine Paris – Ateliers Auguste",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 2,
+      "imagem": 2,
+      "meme": 30
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "craftycatsvg.com",
+    "domain": "craftycatsvg.com",
+    "primary_url": "https://craftycatsvg.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=103509925864789",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 63.8,
+    "percentil": null,
+    "ads_ativos": 24,
+    "lps_unicas": null,
+    "dias_no_ar": 25,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "zipify_ocu",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 24,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=craftycatsvg.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Country/region Australia (AUD $) Austria (EUR €) Belgium (EUR €) Canada (CAD $) Czechia (CZK Kč) Denmark (DKK kr.) Finland (EUR €) France (EUR €) Germany (EUR €) Hong Kong SAR (HKD $) Ireland (EUR €) Israel (ILS ₪) Italy (EUR €) Japan (JPY ¥) Malaysia (MYR RM) Netherlands (EUR €) New Zealand (NZD $) Norway (USD $) Poland (PLN zł) Portugal (EUR €) Singapore (SGD $) South Korea (KRW ₩) Spain (EUR €) Sweden (SEK kr) Switzerland (CHF CHF) United Arab Emirates (AED د.إ) United Kingdom (GBP £) United States (USD $) Update country/region Country/region US ($) AU ($) AT (€) BE (€) CA ($) CZ (Kč) DK (kr.) FI (€) FR (€) DE (€) HK ($) IE (€) IL (₪) IT (€) JP (¥) MY (RM) NL (€) NZ ($) NO ($) PL (zł) PT (€) SG ($) KR (₩) ES (€) SE (kr) CH (CHF) AE (د.إ) GB (£) US ($) Country/region Australia (AUD $) Austria (EUR €) Belgium (EUR €) Canada (CAD $) Czechia (CZK Kč) Denmark (DKK kr.) Finland (EUR €) France (EUR €) Germany (EUR €) Hong Kong SAR (HKD $) Ireland (EUR €) Israel (ILS ₪) Italy (EUR €) Japan (JPY ¥) Malaysia (MYR RM) Netherlands (EUR €) New Zealand (NZD $) Norway (USD $) Poland (PLN zł) Portugal (EUR €) Singapore (SGD $) South Korea (KRW ₩) Spain (EUR €) Sweden (SEK kr) Switzerland (CHF CHF) United Arab Emirates (AED د.إ) United Kingdom (GBP £) United States (USD $) Update country/region AU ($) AT (€) BE (€) CA ($) CZ (Kč) DK (kr.) FI (€) FR (€) DE (€) HK ($) IE (€) IL (₪) IT (€) JP (¥) MY (RM) NL (€) NZ ($) NO ($) PL (zł) PT (€) SG ($) KR (₩) ES (€) SE (kr) CH (CHF) AE (د.إ) GB (£) US ($) | CraftyCatSVG | Cutting Machine Project Downloads",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 8,
+      "imagem": 0,
+      "meme": 11
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "thornleylondon.com",
+    "domain": "thornleylondon.com",
+    "primary_url": "https://thornleylondon.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1063577926830100",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.5,
+    "percentil": null,
+    "ads_ativos": 18,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "klaviyo",
+      "aftersell"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 18,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=thornleylondon.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Buy 2 = 10% off | Buy 3 = 15% off | Buy 4 = 20% off Black Friday sale – up to 60% off | Thornley London",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 24.95,
+      "preco_max": 114.95,
+      "preco_mediano": 49.95,
+      "moeda": "GBP",
+      "riscado_frac": 0.996,
+      "heroi": {
+        "titulo": "Rosamund – Cashmere Lounge Set",
+        "handle": "segolene-cashmere-lounge-set",
+        "preco": 64.95,
+        "preco_riscado": 149.95
+      },
+      "preco_eur": 58.44
+    },
+    "formatos": {
+      "video": 19,
+      "imagem": 3,
+      "meme": 1
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "easyclean-shop.de",
+    "domain": "easyclean-shop.de",
+    "primary_url": "https://www.easyclean-shop.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=133934373316785",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.1,
+    "percentil": null,
+    "ads_ativos": 17,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 17,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=easyclean-shop.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Email Facebook Instagram WhatsApp YouTube 4.89/5 basiert auf 10278 Bewertungen 5% Neukundenrabatt einlösen ❯ Kostenlose Lieferung ab 90 € ⚡️ BLACK WEEK: Bis Sonntag 20% auf alle EASYCLEAN Topseller ❯ ⚡️ | EASYCLEAN-SHOP - Einfach, schnell & sauber – EASYCLEAN-SHOP.de",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 289,
+      "preco_mediano": 95,
+      "moeda": "EUR",
+      "riscado_frac": 0.5735294117647058,
+      "heroi": {
+        "titulo": "MicroPASTE",
+        "handle": "micropaste",
+        "preco": 14.4,
+        "preco_riscado": 18
+      },
+      "preco_eur": 95
+    },
+    "formatos": {
+      "video": 6,
+      "imagem": 0,
+      "meme": 14
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "auribely.com",
+    "domain": "auribely.com",
+    "primary_url": "https://www.auribely.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1176156885588084",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 52.4,
+    "percentil": null,
+    "ads_ativos": 16,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "areviews",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 16,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=auribely.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Auribely.com",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 4.95,
+      "preco_max": 64,
+      "preco_mediano": 21.99,
+      "moeda": "GBP",
+      "riscado_frac": 0.964,
+      "heroi": {
+        "titulo": "Luxury Gift Packaging",
+        "handle": "luxury-gift-packaging",
+        "preco": 4.95,
+        "preco_riscado": null
+      },
+      "preco_eur": 25.73
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "serata.store",
+    "domain": "serata.store",
+    "primary_url": "https://serata.store/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=421357761070035",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 58.1,
+    "percentil": null,
+    "ads_ativos": 15,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "hextom",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 15,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=serata.store",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous Discreet shipping Size calculator on every product page · find your perfect size Next | Serata",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 1,
+      "preco_max": 553,
+      "preco_mediano": 13,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Serata Parfum tester 1.8ML",
+        "handle": "serata-parfum-tester",
+        "preco": 2,
+        "preco_riscado": 3.95
+      },
+      "preco_eur": 13
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 2,
+      "meme": 4
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "mare-amsterdam.nl",
+    "domain": "mare-amsterdam.nl",
+    "primary_url": "https://mare-amsterdam.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1127940177065039",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 54.3,
+    "percentil": null,
+    "ads_ativos": 13,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 13,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=mare-amsterdam.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "biancaravelli.it",
+    "domain": "biancaravelli.it",
+    "primary_url": "https://biancaravelli.it",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1223184590880431",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.7,
+    "percentil": null,
+    "ads_ativos": 10,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 10,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=biancaravelli.it",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": 2.99,
+      "preco_max": 2.99,
+      "preco_mediano": 2.99,
+      "moeda": null,
+      "riscado_frac": 0.996,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "laelaps-paris.com",
+    "domain": "laelaps-paris.com",
+    "primary_url": "https://laelaps-paris.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=518641131333391",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.8,
+    "percentil": null,
+    "ads_ativos": 8,
+    "lps_unicas": null,
+    "dias_no_ar": 64,
+    "apps": [
+      "klaviyo",
+      "loox"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 8,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=laelaps-paris.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Instagram Pinterest Luxury gift packaging included Complimentary shipping from 50 EUR Effortless 14-day returns English Chevron English Nederlands Français Deutsch EUR Chevron Search Close Andorra, EUR Australia, AUD Austria, EUR Belgium, EUR Bulgaria, EUR Canada, CAD Croatia, EUR Cyprus, EUR Czechia, CZK Denmark, DKK Estonia, EUR Finland, EUR France, EUR Germany, EUR Gibraltar, GBP Greece, EUR Hong Kong SAR, HKD Hungary, HUF Ireland, EUR Israel, ILS Italy, EUR Japan, JPY Latvia, EUR Liechtenstein, CHF Lithuania, EUR Luxembourg, EUR Malaysia, MYR Malta, EUR Monaco, EUR Netherlands, EUR New Zealand, NZD Norway, EUR Poland, PLN Portugal, EUR Romania, RON San Marino, EUR Serbia, RSD Singapore, SGD Slovakia, EUR Slovenia, EUR South Korea, KRW Spain, EUR Sweden, SEK Switzerland, CHF United Arab Emirates, AED United Kingdom, GBP United States, USD Vatican City, EUR | Laelaps Paris - Stylish fashion for dogs",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "veldonneparis.fr",
+    "domain": "veldonneparis.fr",
+    "primary_url": "https://www.veldonneparis.fr/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1284877961383590",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 39.8,
+    "percentil": null,
+    "ads_ativos": 7,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=veldonneparis.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "OFFRE LIMITÉE Livraison gratuite en france Livraison gratuite en France | Veldonne Paris",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 13.99,
+      "preco_max": 89.95,
+      "preco_mediano": 38.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.484,
+      "heroi": {
+        "titulo": "SUZANNE | BOTTINES CHIC ET CONFORT",
+        "handle": "suzanne0214",
+        "preco": 44.95,
+        "preco_riscado": 112.25
+      },
+      "preco_eur": 38.99
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 10,
+      "meme": 7
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "nonberry.com",
+    "domain": "nonberry.com",
+    "primary_url": "https://nonberry.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1204143302788245",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32.5,
+    "percentil": null,
+    "ads_ativos": 7,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nonberry.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "nonberry",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 9.99,
+      "preco_max": 29.99,
+      "preco_mediano": 9.99,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Abverkauf – Kuschelig warmer Steppmantel mit Fleecefutter",
+        "handle": "abverkauf-kuschelig-warmer-steppmantel-mit-fleecefutter",
+        "preco": 9.99,
+        "preco_riscado": 194.95
+      },
+      "preco_eur": 9.99
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "perouse.paris",
+    "domain": "perouse.paris",
+    "primary_url": "https://perouse.paris",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=430215607128879",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 54.6,
+    "percentil": null,
+    "ads_ativos": 6,
+    "lps_unicas": null,
+    "dias_no_ar": 101,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 6,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=perouse.paris",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "✦ Livraison offerte en France jusqu’au 24 décembre ✦ | Pérouse - Maison de joaillerie parisienne",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 25,
+      "preco_max": 12541.67,
+      "preco_mediano": 2208.33,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Gravure personnalisée",
+        "handle": "test-gravure",
+        "preco": 25,
+        "preco_riscado": null
+      },
+      "preco_eur": 2208.33
+    },
+    "formatos": {
+      "video": 4,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "jade-emma.com",
+    "domain": "jade-emma.com",
+    "primary_url": "https://jade-emma.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1351725248026528",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40,
+    "percentil": null,
+    "ads_ativos": 6,
+    "lps_unicas": null,
+    "dias_no_ar": 8,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 6,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=jade-emma.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "yave-boutique.fr",
+    "domain": "yave-boutique.fr",
+    "primary_url": "https://yave-boutique.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1388620330999301",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 44.7,
+    "percentil": null,
+    "ads_ativos": 5,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=yave-boutique.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "L'OFFRE SE TERMINE À 23:59! LIVRAISON GRATUITE RETOURS SOUS 30 JOURS | Yavé Boutique",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 29.99,
+      "preco_max": 106.81,
+      "preco_mediano": 39.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.8235294117647058,
+      "heroi": {
+        "titulo": "Cécile – Veste mi-saison élégante",
+        "handle": "cecile",
+        "preco": 39.95,
+        "preco_riscado": 99.95
+      },
+      "preco_eur": 39.95
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "falkenatelier.com",
+    "domain": "falkenatelier.com",
+    "primary_url": "https://www.falkenatelier.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1440146469174333",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 35,
+    "percentil": null,
+    "ads_ativos": 5,
+    "lps_unicas": null,
+    "dias_no_ar": 14,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 5,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=falkenatelier.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday · Upp till 60 % rabatt – rean slutar idag kl. 23:59 Fri frakt med PostNord Handla våra senaste nyheter! | Falken Atelier",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 319,
+      "preco_max": 999,
+      "preco_mediano": 499,
+      "moeda": "SEK",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Nordvik set med vinterjacka ochbyxa",
+        "handle": "nordvik-set-med-vinterjacka-ochbyxa",
+        "preco": 899,
+        "preco_riscado": 1800
+      },
+      "preco_eur": 43.41
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 1,
+      "meme": 11
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "stivalino.com",
+    "domain": "stivalino.com",
+    "primary_url": "https://stivalino.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1032094886648054",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 34.5,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=stivalino.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Stivalino.com - обувки на топ цени",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 6.99,
+      "preco_max": 33.99,
+      "preco_mediano": 16.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.964,
+      "heroi": {
+        "titulo": "Дамски черни дантелени маратонки - Gianna - All Black",
+        "handle": "damski-cherni-danteleni-maratonki-gianna-all-black",
+        "preco": 19,
+        "preco_riscado": 28.99
+      },
+      "preco_eur": 16.99
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "veranzi-milano.it",
+    "domain": "veranzi-milano.it",
+    "primary_url": "https://veranzi-milano.it",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1402338986291610",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=veranzi-milano.it",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "SALDI AUTUNNALI: FINO AL -60% — DISPONIBILITÀ LIMITATA | Veranzi Milano",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 34.95,
+      "preco_max": 89.95,
+      "preco_mediano": 39.95,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Orlando | Giacca In Velluto A Coste Con Colletto Alto",
+        "handle": "orlando0005",
+        "preco": 49.95,
+        "preco_riscado": 124.88
+      },
+      "preco_eur": 39.95
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "flaviaroma.it",
+    "domain": "flaviaroma.it",
+    "primary_url": "https://flaviaroma.it",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1388569897667633",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=flaviaroma.it",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Questo sito non supporta completamente il tuo browser. Ti consigliamo di utilizzare Edge, Chrome, Safari o Firefox. SCONTI IMPERDIBILI FINO AL -80% ACQUISTA 2 → 15% DI SCONTO EXTRA ACQUISTA 3 → 20% DI SCONTO EXTRA ACQUISTA 4+ → 25% DI SCONTO EXTRA | FLAVIA ROMA",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "edelmannatelier.de",
+    "domain": "edelmannatelier.de",
+    "primary_url": "https://www.edelmannatelier.de/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1222778010922346",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=edelmannatelier.de",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Edelmann Atelier",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "annazofia.com",
+    "domain": "annazofia.com",
+    "primary_url": "https://annazofia.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1393095823886933",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=annazofia.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Kup 2: -20% | Kup 3: -25% | Kup 4: -30% Darmowa dostawa na wszystkie zamówienia Nawet 80% rabatu na wybraną biżuterię | Anna & Zofia – Anna & Zofia",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "PLN",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "carols-jewellery.com",
+    "domain": "carols-jewellery.com",
+    "primary_url": "https://carols-jewellery.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=956599927535640",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.8,
+    "percentil": null,
+    "ads_ativos": 4,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 4,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=carols-jewellery.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "celiaroca.com",
+    "domain": "celiaroca.com",
+    "primary_url": "https://celiaroca.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1256335510903435",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 42.8,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=celiaroca.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Tienda Online",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 29.95,
+      "preco_max": 84.99,
+      "preco_mediano": 59.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.96,
+      "heroi": {
+        "titulo": "Robe midi en maille grise brillante à ourlet en dentelle",
+        "handle": "vestido-midi-de-punto-brillante-gris-con-dobladillo-de-encaje",
+        "preco": 59.95,
+        "preco_riscado": 119.95
+      },
+      "preco_eur": 59.95
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "hoffmannberlin.com",
+    "domain": "hoffmannberlin.com",
+    "primary_url": "https://hoffmannberlin.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1049786128228389",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.7,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 7,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hoffmannberlin.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "2 Artikel 10 % Extra Rabatt | 3 Artikel 15 % Extra Rabatt | 4 Artikel 20 % Extra Rabatt | 5 Artikel 25 % Extra Rabatt | Hoffmann Berlin",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "silviaelena.es",
+    "domain": "silviaelena.es",
+    "primary_url": "https://silviaelena.es",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1299044676623026",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 37.1,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=silviaelena.es",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "ENVÍO GRATIS A TODA ESPAÑA LIQUIDACIÓN FINAL hasta-70 % hoy 14 DÍAS PARA CAMBIOS Y DEVOLUCIONES | Silvia Elena",
+      "oferta_tipo": [
+        "encerramento",
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "encerramento da loja",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "maisonlevara-paris.fr",
+    "domain": "maisonlevara-paris.fr",
+    "primary_url": "https://maisonlevara-paris.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1430061323525344",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 39.1,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=maisonlevara-paris.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Maison Lévara Paris",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 24.95,
+      "preco_max": 94.95,
+      "preco_mediano": 42.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.996,
+      "heroi": {
+        "titulo": "Lucien | polo de luxe",
+        "handle": "pietro0265",
+        "preco": 29.95,
+        "preco_riscado": 60
+      },
+      "preco_eur": 42.95
+    },
+    "formatos": {
+      "video": 6,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "rocioferrer.com",
+    "domain": "rocioferrer.com",
+    "primary_url": "https://rocioferrer.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1349197908271795",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.7,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "klaviyo",
+      "vitals"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=rocioferrer.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "annaverona.it",
+    "domain": "annaverona.it",
+    "primary_url": "https://annaverona.it",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1288719021002034",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 37.6,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=annaverona.it",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "juliettemercier.com",
+    "domain": "juliettemercier.com",
+    "primary_url": "https://juliettemercier.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1393270463869630",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 31.8,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=juliettemercier.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Juliette Mercier",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 34.95,
+      "preco_max": 84.95,
+      "preco_mediano": 49.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.9795918367346939,
+      "heroi": {
+        "titulo": "Sabrina | Veste matelassée à capuche",
+        "handle": "sabrina-padded-jacket-with-hood",
+        "preco": 59.95,
+        "preco_riscado": 209.26
+      },
+      "preco_eur": 49.95
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "trynush.com",
+    "domain": "trynush.com",
+    "primary_url": "https://trynush.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1431243680063808",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.7,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "aftersell",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=trynush.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE | UP TO $60 OFF + FREE SHIPPING | LOW STOCK → | Nush",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "slaaphof.nl",
+    "domain": "slaaphof.nl",
+    "primary_url": "https://www.slaaphof.nl/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=526996997444212",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 43.5,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 56,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=slaaphof.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Slaaphof sinds 1989 dé beddenspeciaalzaak van Midden-Nederland",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 15,
+      "preco_max": 14999,
+      "preco_mediano": 199.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.288,
+      "heroi": {
+        "titulo": "M-Line Element Vivid met Auping Topdek - 180x210cm (Harderwijk)",
+        "handle": "m-line-element-vivid-met-auping-topdek-180x210cm-harderwijk",
+        "preco": 3899,
+        "preco_riscado": null
+      },
+      "preco_eur": 199.95
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "onemorewear.nl",
+    "domain": "onemorewear.nl",
+    "primary_url": "https://onemorewear.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=441929052330199",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.1,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 63,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=onemorewear.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Vorige TOT WEL 80% KORTING OP ALLES BETAAL LATER MET KLARNA GRATIS LEVERING VANAF €60 Volgende | Onemore: Trendy Dames Fitness Kleding voor Jouw Actieve Levenstijl",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": null,
+      "preco_min": 8,
+      "preco_max": 100,
+      "preco_mediano": 15,
+      "moeda": "EUR",
+      "riscado_frac": 0.9176470588235294,
+      "heroi": {
+        "titulo": "Smooth - Seamless Scrunch Legging Black",
+        "handle": "smooth-seamless-scrunch-legging-kopie",
+        "preco": 15,
+        "preco_riscado": 49
+      },
+      "preco_eur": 15
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "walasa.com",
+    "domain": "walasa.com",
+    "primary_url": "https://www.walasa.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104081084385593",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 61.8,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 28,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "zipify_ocu",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=walasa.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY BLOWOUT - 70% OFF + BOGO ENDS TODAY! FREE SHIPPING ON ORDERS $250+ | Walasa",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 27.99,
+      "preco_max": 189.99,
+      "preco_mediano": 97.99,
+      "moeda": "USD",
+      "riscado_frac": 0.9333333333333333,
+      "heroi": {
+        "titulo": "Love Bag",
+        "handle": "scarlet",
+        "preco": 89.99,
+        "preco_riscado": 299.99
+      },
+      "preco_eur": 90.15
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "craftandlove.com",
+    "domain": "craftandlove.com",
+    "primary_url": "https://craftandlove.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=137671559423089",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 31.1,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 3,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=craftandlove.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "liora-london.uk",
+    "domain": "liora-london.uk",
+    "primary_url": "https://liora-london.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1206188312578740",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 44.9,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 22,
+    "apps": [
+      "areviews"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=liora-london.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE · 70% OFF Pause slideshow Play slideshow BUY 2, GET AN EXTRA 10% OFF BUY 3, GET AN EXTRA 15%+ OFF 30-DAY MONEY BACK GUARANTEE | Liora London",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": 29.95,
+      "preco_max": 63.95,
+      "preco_mediano": 44.95,
+      "moeda": "GBP",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "GRETA™ – LONG FLORAL DRESS WITH A DEEP NECKLINE",
+        "handle": "greta%E2%84%A2-long-floral-dress-with-a-deep-neckline",
+        "preco": 49.95,
+        "preco_riscado": 166.5
+      },
+      "preco_eur": 52.59
+    },
+    "formatos": {
+      "video": 5,
+      "imagem": 1,
+      "meme": 0
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "sistaparis.com",
+    "domain": "sistaparis.com",
+    "primary_url": "https://sistaparis.com/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=109320611776366",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Consolidada",
+    "score": 53.6,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 211,
+    "apps": [
+      "pagefly"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=sistaparis.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Sista Paris",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 2,
+      "meme": 12
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "maria-dominguez.com",
+    "domain": "maria-dominguez.com",
+    "primary_url": "https://maria-dominguez.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1307436769130194",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 38.1,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "aftersell"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=maria-dominguez.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "useorthovia.com",
+    "domain": "useorthovia.com",
+    "primary_url": "https://useorthovia.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=592424137295489",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 31.1,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=useorthovia.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "ivyandlily-miami.com",
+    "domain": "ivyandlily-miami.com",
+    "primary_url": "https://ivyandlily-miami.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1315888878271773",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 36.8,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 26,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ivyandlily-miami.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow Early black friday sale Enjoy up to 60% OFF Hassle-free returns 30-day Money-Back Guarantee Free Fast shipping Today Only | Ivy & Lily – Ivy & Lily",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "boutiqueoccasions.co.uk",
+    "domain": "boutiqueoccasions.co.uk",
+    "primary_url": "https://www.boutiqueoccasions.co.uk/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101570498384121",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 41.8,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 34,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=boutiqueoccasions.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Boutique Occasions: Imaginative Play, Kids Party Magic & Dress Up",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 0.3,
+      "preco_max": 18,
+      "preco_mediano": 5,
+      "moeda": "GBP",
+      "riscado_frac": 0.96,
+      "heroi": {
+        "titulo": "Bat Wing Shoe Accessories",
+        "handle": "bat-wing-shoe-accessories",
+        "preco": 8,
+        "preco_riscado": 10
+      },
+      "preco_eur": 5.85
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "wargrove.com",
+    "domain": "wargrove.com",
+    "primary_url": "https://wargrove.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=999872336523309",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32.7,
+    "percentil": null,
+    "ads_ativos": 2,
+    "lps_unicas": null,
+    "dias_no_ar": 10,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=wargrove.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "wargrove",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 21.59,
+      "preco_max": 52.99,
+      "preco_mediano": 21.59,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "🔥RIESEN-RABATT – NUR FÜR KURZE ZEIT",
+        "handle": "kompressionsshirt-fur-herren-de",
+        "preco": 21.59,
+        "preco_riscado": 129.99
+      },
+      "preco_eur": 21.59
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "hans-mariajuwelen.nl",
+    "domain": "hans-mariajuwelen.nl",
+    "primary_url": "https://hans-mariajuwelen.nl",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=739392965919821",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 47.8,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 14,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hans-mariajuwelen.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "noelie-christine.com",
+    "domain": "noelie-christine.com",
+    "primary_url": "https://noelie-christine.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1103573592847407",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.3,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 9,
+    "apps": [
+      "klaviyo",
+      "aftersell"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=noelie-christine.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Noélie & Christine | Robes, chaussures, mode féminine et masculine en",
+      "oferta_tipo": [],
+      "motivo": "christmas",
+      "preco_min": 39.95,
+      "preco_max": 89.95,
+      "preco_mediano": 59.95,
+      "moeda": "EUR",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Marion | Robe Maxi Oversize à Col Montant et Poches",
+        "handle": "marion-robe-maxi-oversize-a-col-montant-et-poches",
+        "preco": 59.95,
+        "preco_riscado": 119.95
+      },
+      "preco_eur": 59.95
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "lorene-paris.fr",
+    "domain": "lorene-paris.fr",
+    "primary_url": "https://lorene-paris.fr",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1461143367076541",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 32.2,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=lorene-paris.fr",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "< LIVRAISON GRATUITE LIQUIDATION FINALE ! OFFRE LIMITÉE > | Lorene Paris",
+      "oferta_tipo": [
+        "encerramento",
+        "frete_gratis"
+      ],
+      "motivo": "encerramento da loja",
+      "preco_min": 19.95,
+      "preco_max": 119.95,
+      "preco_mediano": 49.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.996,
+      "heroi": {
+        "titulo": "Noëlle | Pull de Noël à Col V et Bonhomme de Neige",
+        "handle": "dames-kersttrui-met-v-hals-en-sneeuwpop-print",
+        "preco": 39.95,
+        "preco_riscado": 79.95
+      },
+      "preco_eur": 49.95
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 1,
+      "meme": 0
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "brivell.com",
+    "domain": "brivell.com",
+    "primary_url": "https://brivell.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1214605895060001",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 42.2,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 126,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=brivell.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": null,
+      "oferta_tipo": null,
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "amo-azzani.com",
+    "domain": "amo-azzani.com",
+    "primary_url": "https://amo-azzani.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=538143182723663",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 30.9,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=amo-azzani.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Versandkostenfrei ab 75,00€ | Amo Azzani – Exklusive Mode, Schmuck & Accessoires",
+      "oferta_tipo": [
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "scintira.com",
+    "domain": "scintira.com",
+    "primary_url": "https://scintira.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1380382115159559",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 30.9,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=scintira.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "scintira",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": 3.99,
+      "preco_max": 35,
+      "preco_mediano": 19.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.717948717948718,
+      "heroi": {
+        "titulo": "BLACK FRIDAY MEGA SALE – Warme Damen-Steppjacke | Winter-Räumungsverkauf",
+        "handle": "black-friday-mega-sale-warme-damen-steppjacke-winter-raumungsverkauf",
+        "preco": 26.98,
+        "preco_riscado": null
+      },
+      "preco_eur": 19.99
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "neweave.com",
+    "domain": "neweave.com",
+    "primary_url": "https://www.neweave.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=110965317058270",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 53.9,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "judge_me",
+      "stamped",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=neweave.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Spedizione gratis sopra i 39€ | Neweave Milano - accessori di abbigliamento perfetti per ogni look",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "bijoux-basques-rodon.com",
+    "domain": "bijoux-basques-rodon.com",
+    "primary_url": "https://bijoux-basques-rodon.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=872270226259358",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 30.9,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bijoux-basques-rodon.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Diaporama Pause Lire le diaporama Frais de port gratuits à partir de 75€ BLACK FRIDAY -15% SUR TOUT LE SITE CODE BF15 | Bijoux Rodon – Maison Rodon",
+      "oferta_tipo": [
+        "percentual"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 0,
+      "meme": 2
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "rotanspeciaalzaak.nl",
+    "domain": "rotanspeciaalzaak.nl",
+    "primary_url": "https://www.rotanspeciaalzaak.nl/password",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=189854351112904",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 33.3,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 76,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=rotanspeciaalzaak.nl",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "– C&J Rotan",
+      "oferta_tipo": [],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  }
+]

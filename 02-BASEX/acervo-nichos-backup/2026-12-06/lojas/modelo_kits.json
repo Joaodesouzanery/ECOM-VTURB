@@ -1,0 +1,2554 @@
+[
+  {
+    "page_name": "avera-paris.com",
+    "domain": "avera-paris.com",
+    "primary_url": "https://avera-paris.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1004923669365597",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 50.9,
+    "percentil": null,
+    "ads_ativos": 13000,
+    "lps_unicas": null,
+    "dias_no_ar": 47,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 13000,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=avera-paris.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY - BUY 1 GET 1 FREE | Avera Paris",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "AED",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 645,
+      "meme": 750
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "the-warmy.com",
+    "domain": "the-warmy.com",
+    "primary_url": "https://the-warmy.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=105948504547722",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 74,
+    "percentil": null,
+    "ads_ativos": 2416,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "kaching_bundles",
+      "upcart",
+      "parcel_panel",
+      "kiwi_size"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 2216,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=the-warmy.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787463052/basex-lojas/the-warmy.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787463053/basex-lojas/the-warmy.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE BUNDLE DEALS 70% OFF FREE SHIPPING OVER $75 BLACK FRIDAY SALE BUNDLE DEALS 70% OFF FREE SHIPPING OVER $75 BLACK FRIDAY SALE BUNDLE DEALS 70% OFF FREE SHIPPING OVER $75 BLACK FRIDAY SALE BUNDLE DEALS 70% OFF FREE SHIPPING OVER $75 BLACK FRIDAY SALE BUNDLE DEALS 70% OFF FREE SHIPPING OVER $75 BLACK FRIDAY SALE BUNDLE DEALS 70% OFF FREE SHIPPING OVER $75 | The Warmy",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": "black friday",
+      "preco_min": 29.95,
+      "preco_max": 118,
+      "preco_mediano": 50,
+      "moeda": "USD",
+      "riscado_frac": 0.8888888888888888,
+      "heroi": {
+        "titulo": "Oversized Hoodie Dress",
+        "handle": "ovrs",
+        "preco": 50,
+        "preco_riscado": 109
+      },
+      "preco_eur": 46
+    },
+    "formatos": {
+      "video": 750,
+      "imagem": 7,
+      "meme": 750
+    },
+    "tags": [
+      "Legging Fitness"
+    ]
+  },
+  {
+    "page_name": "Judy Noelle",
+    "domain": "everstridesocks.com",
+    "primary_url": "https://everstridesocks.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=948235345033740",
+    "shop_handle": "everstridesocks",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 52.7,
+    "percentil": "p50-p75",
+    "ads_ativos": 2200,
+    "lps_unicas": 2,
+    "dias_no_ar": 206,
+    "apps": [
+      "kaching_bundles",
+      "klaviyo",
+      "loox"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1584617682567289",
+        "inicio": "2026-01-16",
+        "copy": "I’ve always struggled with swelling and poor circulation, especially after long days on my feet. Most socks I tried were way too tight and made it worse.\n\nEverstride socks actually improve my circulation and keep the swe"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 2000,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=everstridesocks.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786338269/basex-lojas/everstridesocks.com-produto.jpg",
+    "medido_em": "2026-08-26",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE BUY 3, GET 6 FREE + FREE GIFT 00 Hr : 00 Min : 00 Sec VIP Black Friday - Buy 2 Get 2 + Free Gift | Everstride Compression Socks",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 4,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Saude Ortopedico"
+    ]
+  },
+  {
+    "page_name": "hugsleep.com",
+    "domain": "hugsleep.com",
+    "primary_url": "https://hugsleep.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100369868726770",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 69.1,
+    "percentil": null,
+    "ads_ativos": 1400,
+    "lps_unicas": null,
+    "dias_no_ar": 178,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "zipify_ocu",
+      "rebuy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1400,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hugsleep.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE IS LIVE: BOGO 50% Off / Buy 2 Get 1 Free + Free Gifts Buy one Sleep Pod, get another 50% OFF! | SHOP NOW | Hug Sleep - Swaddle Blanket for Adults – Hug Sleep Inc.",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 17.49,
+      "preco_max": 200,
+      "preco_mediano": 74.99,
+      "moeda": "USD",
+      "riscado_frac": 0.43333333333333335,
+      "heroi": {
+        "titulo": "Sleep Pod",
+        "handle": "sleep-pod-move-adult",
+        "preco": 89.99,
+        "preco_riscado": 109.99
+      },
+      "preco_eur": 68.99
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Viasox",
+    "domain": "viasox.com",
+    "primary_url": "https://uk.viasox.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=739902469197367",
+    "shop_handle": "viasox",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 54.7,
+    "percentil": null,
+    "ads_ativos": 1011,
+    "lps_unicas": null,
+    "dias_no_ar": 18,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 920,
+    "ads_google": 91,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=viasox.com",
+    "medido_em": "2026-08-26",
+    "dominios_alt": [
+      {
+        "domain": "uk.viasox.com",
+        "ads": 1
+      }
+    ],
+    "lateralizando": 2,
+    "ads_operacao": 202,
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Sale BUY 3 GET 5 FREE 0 0 DAY 0 0 HR : 0 0 MIN : 0 0 SEC BR · USD Shop in United States USD Canada CAD International USD | Viasox - The World's Comfiest Socks!",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Saude Ortopedico"
+    ]
+  },
+  {
+    "page_name": "theperfectjean.nyc",
+    "domain": "theperfectjean.nyc",
+    "primary_url": "https://theperfectjean.nyc",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1131411810375596",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.9,
+    "percentil": null,
+    "ads_ativos": 748,
+    "lps_unicas": null,
+    "dias_no_ar": 29,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 348,
+    "ads_google": 400,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=theperfectjean.nyc",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787248648/basex-lojas/theperfectjean.nyc.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787248650/basex-lojas/theperfectjean.nyc-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "💰 Black Friday Sale! 20%+ Off Reg Prices! 💰 🤯 25% off Shirt Jackets! 🤯 🔥 Bundle and Save Up to 45% on Tees! 🔥 Country/region Australia (AUD $) Austria (EUR €) Belgium (EUR €) Bulgaria (EUR €) Canada (CAD $) Croatia (EUR €) Cyprus (EUR €) Czechia (CZK Kč) Denmark (DKK kr.) Estonia (EUR €) Finland (EUR €) France (EUR €) Germany (EUR €) Greece (EUR €) Hungary (HUF Ft) Ireland (EUR €) Italy (EUR €) Latvia (EUR €) Lithuania (EUR €) Luxembourg (EUR €) Malta (EUR €) Netherlands (EUR €) New Zealand (NZD $) Philippines (PHP ₱) Poland (PLN zł) Portugal (EUR €) Romania (RON Lei) Slovakia (EUR €) Slovenia (EUR €) Spain (EUR €) Sweden (SEK kr) United Kingdom (GBP £) United States (USD $) Update country/region Australia Austria Belgium Bulgaria Canada Croatia Cyprus Czechia Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Latvia Lithuania Luxembourg Malta Netherlands New Zealand Philippines Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom United States | The Perfect Jean | Unbelievably Comfortable Stretch Denim by TPJ",
+      "oferta_tipo": [
+        "percentual",
+        "kit"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0.99,
+      "preco_max": 134.96,
+      "preco_mediano": 53.99,
+      "moeda": "USD",
+      "riscado_frac": 0.984,
+      "heroi": {
+        "titulo": "Shipping Protection",
+        "handle": "navidium-shipping-protection",
+        "preco": 0.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 49.67
+    },
+    "tags": [
+      "Vestuário Masculino"
+    ]
+  },
+  {
+    "page_name": "wildlywestern.com",
+    "domain": "wildlywestern.com",
+    "primary_url": "https://www.wildlywestern.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1126690647190537",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 69.8,
+    "percentil": null,
+    "ads_ativos": 660,
+    "lps_unicas": null,
+    "dias_no_ar": 56,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "aftersell",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 660,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=wildlywestern.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Free Worldwide Shipping Buy 2 Get 2 Free SALE code: BF2026 | Premium Western Jewelry & Accessories – Wildly Western",
+      "oferta_tipo": [
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 19.99,
+      "preco_max": 119.99,
+      "preco_mediano": 49.99,
+      "moeda": "USD",
+      "riscado_frac": 0.8203592814371258,
+      "heroi": {
+        "titulo": "Country Bead Ring",
+        "handle": "country-bead-ring",
+        "preco": 29.99,
+        "preco_riscado": 59.99
+      },
+      "preco_eur": 45.99
+    },
+    "formatos": {
+      "video": 155,
+      "imagem": 34,
+      "meme": 592
+    },
+    "tags": [
+      "Joias e Semijoias"
+    ]
+  },
+  {
+    "page_name": "Zelesta",
+    "domain": "zelesta.de",
+    "primary_url": "https://zelesta.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=102006792090041",
+    "shop_handle": "zelesta",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 48.9,
+    "percentil": null,
+    "ads_ativos": 450,
+    "lps_unicas": null,
+    "dias_no_ar": 45,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Estável",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 450,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=zelesta.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664769/basex-lojas/zelesta.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664770/basex-lojas/zelesta.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Jetzt oder nie Nur dieses Wochenende: 2 für 1 auf ALLES Gut auf Trusted Shops Genieße 30 Tage Probeschlafen Über 1.000.000 zufriedene Kunden | Zelesta.de",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 12.95,
+      "preco_max": 159.95,
+      "preco_mediano": 69.96,
+      "moeda": "EUR",
+      "riscado_frac": 0.116,
+      "heroi": {
+        "titulo": "Zelesta Everyday Uni Bettdecke - Anthrazit",
+        "handle": "zelesta-everyday-uni-bettdecke-anthrazit",
+        "preco": 59,
+        "preco_riscado": null
+      },
+      "preco_eur": 69.96
+    },
+    "formatos": {
+      "video": 103,
+      "imagem": 6,
+      "meme": 215
+    },
+    "tags": [
+      "Roupa de Cama Premium"
+    ]
+  },
+  {
+    "page_name": "steadystepinsoles.com",
+    "domain": "steadystepinsoles.com",
+    "primary_url": "https://steadystepinsoles.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1191368967387892",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 62.4,
+    "percentil": null,
+    "ads_ativos": 381,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [
+      "klaviyo",
+      "zipify_ocu",
+      "kaching_bundles",
+      "wetracked"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 380,
+    "ads_google": 1,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=steadystepinsoles.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547340/basex-lojas/steadystepinsoles.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787547341/basex-lojas/steadystepinsoles.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Free Shipping On Orders Over £30 BOGO Deals Ending Soon Country/region Afghanistan (USD $) Åland Islands (USD $) Albania (USD $) Algeria (USD $) Andorra (USD $) Angola (USD $) Anguilla (USD $) Antigua & Barbuda (USD $) Argentina (USD $) Armenia (USD $) Aruba (USD $) Ascension Island (USD $) Australia (USD $) Austria (USD $) Azerbaijan (USD $) Bahamas (USD $) Bahrain (USD $) Bangladesh (USD $) Barbados (USD $) Belarus (USD $) Belgium (USD $) Belize (USD $) Benin (USD $) Bermuda (USD $) Bhutan (USD $) Bolivia (USD $) Bosnia & Herzegovina (USD $) Botswana (USD $) Brazil (USD $) British Indian Ocean Territory (USD $) British Virgin Islands (USD $) Brunei (USD $) Bulgaria (USD $) Burkina Faso (USD $) Burundi (USD $) Cambodia (USD $) Cameroon (USD $) Canada (CAD $) Cape Verde (USD $) Caribbean Netherlands (USD $) Cayman Islands (USD $) Central African Republic (USD $) Chad (USD $) Chile (USD $) China (USD $) Christmas Island (USD $) Cocos (Keeling) Islands (USD $) Colombia (USD $) Comoros (USD $) Congo - Brazzaville (USD $) Congo - Kinshasa (USD $) Cook Islands (USD $) Costa Rica (USD $) Côte d’Ivoire (USD $) Croatia (USD $) Curaçao (USD $) Cyprus (USD $) Czechia (USD $) Denmark (USD $) Djibouti (USD $) Dominica (USD $) Dominican Republic (USD $) Ecuador (USD $) Egypt (USD $) El Salvador (USD $) Equatorial Guinea (USD $) Eritrea (USD $) Estonia (USD $) Eswatini (USD $) Ethiopia (USD $) Falkland Islands (USD $) Faroe Islands (USD $) Fiji (USD $) Finland (USD $) France (USD $) French Guiana (USD $) French Polynesia (USD $) French Southern Territories (USD $) Gabon (USD $) Gambia (USD $) Georgia (USD $) Germany (USD $) Ghana (USD $) Gibraltar (USD $) Greece (USD $) Greenland (USD $) Grenada (USD $) Guadeloupe (USD $) Guatemala (USD $) Guernsey (USD $) Guinea (USD $) Guinea-Bissau (USD $) Guyana (USD $) Haiti (USD $) Honduras (USD $) Hong Kong SAR (USD $) Hungary (USD $) Iceland (USD $) India (USD $) Indonesia (USD $) Iraq (USD $) Ireland (USD $) Isle of Man (USD $) Israel (USD $) Italy (USD $) Jamaica (USD $) Japan (USD $) Jersey (USD $) Jordan (USD $) Kazakhstan (USD $) Kenya (USD $) Kiribati (USD $) Kosovo (USD $) Kuwait (USD $) Kyrgyzstan (USD $) Laos (USD $) Latvia (USD $) Lebanon (USD $) Lesotho (USD $) Liberia (USD $) Libya (USD $) Liechtenstein (USD $) Lithuania (USD $) Luxembourg (USD $) Macao SAR (USD $) Madagascar (USD $) Malawi (USD $) Malaysia (USD $) Maldives (USD $) Mali (USD $) Malta (USD $) Martinique (USD $) Mauritania (USD $) Mauritius (USD $) Mayotte (USD $) Mexico (USD $) Moldova (USD $) Monaco (USD $) Mongolia (USD $) Montenegro (USD $) Montserrat (USD $) Morocco (USD $) Mozambique (USD $) Myanmar (Burma) (USD $) Namibia (USD $) Nauru (USD $) Nepal (USD $) Netherlands (USD $) New Caledonia (USD $) New Zealand (USD $) Nicaragua (USD $) Niger (USD $) Nigeria (USD $) Niue (USD $) Norfolk Island (USD $) North Macedonia (USD $) Norway (USD $) Oman (USD $) Pakistan (USD $) Palestinian Territories (USD $) Panama (USD $) Papua New Guinea (USD $) Paraguay (USD $) Peru (USD $) Philippines (USD $) Pitcairn Islands (USD $) Poland (USD $) Portugal (USD $) Qatar (USD $) Réunion (USD $) Romania (USD $) Russia (USD $) Rwanda (USD $) Samoa (USD $) San Marino (USD $) São Tomé & Príncipe (USD $) Saudi Arabia (USD $) Senegal (USD $) Serbia (USD $) Seychelles (USD $) Sierra Leone (USD $) Singapore (USD $) Sint Maarten (USD $) Slovakia (USD $) Slovenia (USD $) Solomon Islands (USD $) Somalia (USD $) South Africa (USD $) South Georgia & South Sandwich Islands (USD $) South Korea (USD $) South Sudan (USD $) Spain (USD $) Sri Lanka (USD $) St. Barthélemy (USD $) St. Helena (USD $) St. Kitts & Nevis (USD $) St. Lucia (USD $) St. Martin (USD $) St. Pierre & Miquelon (USD $) St. Vincent & Grenadines (USD $) Sudan (USD $) Suriname (USD $) Svalbard & Jan Mayen (USD $) Sweden (USD $) Switzerland (USD $) Taiwan (USD $) Tajikistan (USD $) Tanzania (USD $) Thailand (USD $) Timor-Leste (USD $) Togo (USD $) Tokelau (USD $) Tonga (USD $) Trinidad & Tobago (USD $) Tristan da Cunha (USD $) Tunisia (USD $) Türkiye (USD $) Turkmenistan (USD $) Turks & Caicos Islands (USD $) Tuvalu (USD $) U.S. Outlying Islands (USD $) Uganda (USD $) Ukraine (USD $) United Arab Emirates (USD $) United Kingdom (GBP £) United States (USD $) Uruguay (USD $) Uzbekistan (USD $) Vanuatu (USD $) Vatican City (USD $) Venezuela (USD $) Vietnam (USD $) Wallis & Futuna (USD $) Western Sahara (USD $) Yemen (USD $) Zambia (USD $) Zimbabwe (USD $) Update country/region Country/region USD $ | Brazil USD $ | Afghanistan USD $ | Åland Islands USD $ | Albania USD $ | Algeria USD $ | Andorra USD $ | Angola USD $ | Anguilla USD $ | Antigua & Barbuda USD $ | Argentina USD $ | Armenia USD $ | Aruba USD $ | Ascension Island USD $ | Australia USD $ | Austria USD $ | Azerbaijan USD $ | Bahamas USD $ | Bahrain USD $ | Bangladesh USD $ | Barbados USD $ | Belarus USD $ | Belgium USD $ | Belize USD $ | Benin USD $ | Bermuda USD $ | Bhutan USD $ | Bolivia USD $ | Bosnia & Herzegovina USD $ | Botswana USD $ | Brazil USD $ | British Indian Ocean Territory USD $ | British Virgin Islands USD $ | Brunei USD $ | Bulgaria USD $ | Burkina Faso USD $ | Burundi USD $ | Cambodia USD $ | Cameroon CAD $ | Canada USD $ | Cape Verde USD $ | Caribbean Netherlands USD $ | Cayman Islands USD $ | Central African Republic USD $ | Chad USD $ | Chile USD $ | China USD $ | Christmas Island USD $ | Cocos (Keeling) Islands USD $ | Colombia USD $ | Comoros USD $ | Congo - Brazzaville USD $ | Congo - Kinshasa USD $ | Cook Islands USD $ | Costa Rica USD $ | Côte d’Ivoire USD $ | Croatia USD $ | Curaçao USD $ | Cyprus USD $ | Czechia USD $ | Denmark USD $ | Djibouti USD $ | Dominica USD $ | Dominican Republic USD $ | Ecuador USD $ | Egypt USD $ | El Salvador USD $ | Equatorial Guinea USD $ | Eritrea USD $ | Estonia USD $ | Eswatini USD $ | Ethiopia USD $ | Falkland Islands USD $ | Faroe Islands USD $ | Fiji USD $ | Finland USD $ | France USD $ | French Guiana USD $ | French Polynesia USD $ | French Southern Territories USD $ | Gabon USD $ | Gambia USD $ | Georgia USD $ | Germany USD $ | Ghana USD $ | Gibraltar USD $ | Greece USD $ | Greenland USD $ | Grenada USD $ | Guadeloupe USD $ | Guatemala USD $ | Guernsey USD $ | Guinea USD $ | Guinea-Bissau USD $ | Guyana USD $ | Haiti USD $ | Honduras USD $ | Hong Kong SAR USD $ | Hungary USD $ | Iceland USD $ | India USD $ | Indonesia USD $ | Iraq USD $ | Ireland USD $ | Isle of Man USD $ | Israel USD $ | Italy USD $ | Jamaica USD $ | Japan USD $ | Jersey USD $ | Jordan USD $ | Kazakhstan USD $ | Kenya USD $ | Kiribati USD $ | Kosovo USD $ | Kuwait USD $ | Kyrgyzstan USD $ | Laos USD $ | Latvia USD $ | Lebanon USD $ | Lesotho USD $ | Liberia USD $ | Libya USD $ | Liechtenstein USD $ | Lithuania USD $ | Luxembourg USD $ | Macao SAR USD $ | Madagascar USD $ | Malawi USD $ | Malaysia USD $ | Maldives USD $ | Mali USD $ | Malta USD $ | Martinique USD $ | Mauritania USD $ | Mauritius USD $ | Mayotte USD $ | Mexico USD $ | Moldova USD $ | Monaco USD $ | Mongolia USD $ | Montenegro USD $ | Montserrat USD $ | Morocco USD $ | Mozambique USD $ | Myanmar (Burma) USD $ | Namibia USD $ | Nauru USD $ | Nepal USD $ | Netherlands USD $ | New Caledonia USD $ | New Zealand USD $ | Nicaragua USD $ | Niger USD $ | Nigeria USD $ | Niue USD $ | Norfolk Island USD $ | North Macedonia USD $ | Norway USD $ | Oman USD $ | Pakistan USD $ | Palestinian Territories USD $ | Panama USD $ | Papua New Guinea USD $ | Paraguay USD $ | Peru USD $ | Philippines USD $ | Pitcairn Islands USD $ | Poland USD $ | Portugal USD $ | Qatar USD $ | Réunion USD $ | Romania USD $ | Russia USD $ | Rwanda USD $ | Samoa USD $ | San Marino USD $ | São Tomé & Príncipe USD $ | Saudi Arabia USD $ | Senegal USD $ | Serbia USD $ | Seychelles USD $ | Sierra Leone USD $ | Singapore USD $ | Sint Maarten USD $ | Slovakia USD $ | Slovenia USD $ | Solomon Islands USD $ | Somalia USD $ | South Africa USD $ | South Georgia & South Sandwich Islands USD $ | South Korea USD $ | South Sudan USD $ | Spain USD $ | Sri Lanka USD $ | St. Barthélemy USD $ | St. Helena USD $ | St. Kitts & Nevis USD $ | St. Lucia USD $ | St. Martin USD $ | St. Pierre & Miquelon USD $ | St. Vincent & Grenadines USD $ | Sudan USD $ | Suriname USD $ | Svalbard & Jan Mayen USD $ | Sweden USD $ | Switzerland USD $ | Taiwan USD $ | Tajikistan USD $ | Tanzania USD $ | Thailand USD $ | Timor-Leste USD $ | Togo USD $ | Tokelau USD $ | Tonga USD $ | Trinidad & Tobago USD $ | Tristan da Cunha USD $ | Tunisia USD $ | Türkiye USD $ | Turkmenistan USD $ | Turks & Caicos Islands USD $ | Tuvalu USD $ | U.S. Outlying Islands USD $ | Uganda USD $ | Ukraine USD $ | United Arab Emirates GBP £ | United Kingdom USD $ | United States USD $ | Uruguay USD $ | Uzbekistan USD $ | Vanuatu USD $ | Vatican City USD $ | Venezuela USD $ | Vietnam USD $ | Wallis & Futuna USD $ | Western Sahara USD $ | Yemen USD $ | Zambia USD $ | Zimbabwe LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO LOGO Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement Write any text here for the announcement | Steady Step Insoles",
+      "oferta_tipo": [
+        "encerramento",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "christmas",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": 0.08333333333333333,
+      "heroi": {
+        "titulo": "Steady Step Slim - Arch Support Insoles",
+        "handle": "steady-step-insoles",
+        "preco": 29.99,
+        "preco_riscado": 0
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 96,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Saude Ortopedico"
+    ]
+  },
+  {
+    "page_name": "Ares Underwear",
+    "domain": "aresunderwear.com",
+    "primary_url": "https://aresunderwear.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=799953973194097",
+    "shop_handle": "aresunderwear",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 57.6,
+    "percentil": "p75-plus",
+    "ads_ativos": 368,
+    "lps_unicas": 2,
+    "dias_no_ar": 178,
+    "apps": [
+      "kaching_bundles",
+      "klaviyo",
+      "loox",
+      "vitals",
+      "zipify_ocu"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "936080312093304",
+        "inicio": "2026-02-11",
+        "copy": "Finally, underwear that feels as good as it looks.\nStay cool. Stay fresh. Feel unstoppable—all day.\n\nThe #1 Men’s Underwear of 2026\n\n✅ Luxury Blended Silk Feel — ultra-soft, smooth, zero friction\n✅ Temperature-Regulating"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 168,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=aresunderwear.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786245461/basex-lojas/aresunderwear.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786245462/basex-lojas/aresunderwear.com-produto.jpg",
+    "recorte": "Underwear Masculino",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "🎉 BLACK FRIDAY EARLY ACCESS | BUY 3 GET 5 FREE JOIN +65K MEN WHO SWITCHED 30-DAY PERFECT FIT WARRANTY FREE SHIPPING OVER $45! | Ares Underwear",
+      "oferta_tipo": [
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 9.99,
+      "preco_max": 49.99,
+      "preco_mediano": 29.99,
+      "moeda": "USD",
+      "riscado_frac": 0.9545454545454546,
+      "heroi": {
+        "titulo": "Premium Silk Boxer | All-Day Comfort",
+        "handle": "ares-premium-silk-boxers-all-day-comfort",
+        "preco": 29.99,
+        "preco_riscado": 50
+      },
+      "preco_eur": 27.59
+    },
+    "formatos": {
+      "video": 81,
+      "imagem": 1,
+      "meme": 178
+    },
+    "tags": [
+      "Underwear Masculino"
+    ]
+  },
+  {
+    "page_name": "Estellabartlett",
+    "domain": "estellabartlett.com",
+    "primary_url": "https://estellabartlett.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=151360638276837",
+    "shop_handle": "estellabartlett",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 49.8,
+    "percentil": null,
+    "ads_ativos": 335,
+    "lps_unicas": null,
+    "dias_no_ar": 0,
+    "apps": [
+      "judge_me",
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Caindo",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 35,
+    "ads_google": 300,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=estellabartlett.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785441679/basex-lojas/estellabartlett.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785441680/basex-lojas/estellabartlett.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "✨ 25% OFF EVERYTHING + FREE CARD PURSE WHEN YOU SPEND £50+ ✨ SHOP NOW FREE UK DELIVERY OVER £45 | EXTENDED RETURNS - UNTIL 31ST JAN STUDENTS & KEY WORKERS GET EXTRA PERK THIS BLACK FRIDAY | VERIFY NOW 42% off | black friday exclusive set Our Celestial Black Friday Gift Set has just landed: 50 sets only and a whopping 42% off ✨ Get a best-selling bracelet, necklace, and jewellery box for just £48 (worth £83) – the perfect gift set, just in time for Christmas. Get yours before they're gone! GET YOURS WITH 42% OFF advent calendars As seen in Vogue, featuring 12 EB best sellers in either gold or silver plating – worth up to £422, but yours for only £195. Guaranteed to SELL OUT for the sixth year running! SHOP NOW meaningful gifts For the perfect Christmas gift, add your own Personalised Message with a gift bag for just £2.95! Plus, get FREE personalised messages when you buy 5+ eligible products. Shop now exclusive perk for students and key workers 🖤 A little thank you for all your hard work: Students, Teachers and Health Workers get a FREE CARD PURSE when you spend £40+ as an exclusive Black Friday perk! Tap below to verify your status and get your exclusive perk. get your perk now win a prize worth over £800 🧖‍♀️ We've teamed up with Careys Manor Hotel & SenSpa to give you the chance to win a prize worth over £800! ENTER NOW FREE CARD PURSE WHEN YOU SPEND £50+ | Estella Bartlett | 25% Off Everything + FREE GIFT",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 81,
+      "imagem": 1,
+      "meme": 16
+    },
+    "tags": [
+      "Joias e Acessórios"
+    ]
+  },
+  {
+    "page_name": "Yykclot",
+    "domain": "yykclot.com",
+    "primary_url": "https://yykclot.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=416964741503606",
+    "shop_handle": "yykclot",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Explodindo agora",
+    "score": 59.2,
+    "percentil": "p75-plus",
+    "ads_ativos": 250,
+    "lps_unicas": 70,
+    "dias_no_ar": 1,
+    "apps": [
+      "hextom",
+      "okendo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "801034516401847",
+        "inicio": "2026-08-08",
+        "copy": "🌟💎Timeless beauty, forever glowing. ✨\n🔥New Customers Save 20% with --Code: NEW20🔥\n🎉Limited time offer-- BUY 2 GET 30%OFF🎉\n✅ Order now! 🛒 https://bit.ly/3Gi2XtK\n#jewelrylover #daintyjewelry #sparkleandshine #minimalstyle "
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 250,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=yykclot.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786245355/basex-lojas/yykclot.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786245355/basex-lojas/yykclot.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 ☀️BUY 1 GET 20%OFF☀️ 💖BUY 2 GET 30%OFF💖 ⭐BUY 1 GET 20%OFF⭐ 🔥Free Shipping Over $99+🔥 | YYKCLOT",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 89.9,
+      "preco_max": 399.9,
+      "preco_mediano": 199.9,
+      "moeda": "USD",
+      "riscado_frac": 0.916,
+      "heroi": {
+        "titulo": "Green Crystal Multi-layer Stacked Necklace Set",
+        "handle": "green-crystal-multi-layer-stacked-necklace-set",
+        "preco": 149.9,
+        "preco_riscado": 299.9
+      },
+      "preco_eur": 183.91
+    },
+    "tags": [
+      "Joias e Semijoias"
+    ]
+  },
+  {
+    "page_name": "blackroll.com",
+    "domain": "blackroll.com",
+    "primary_url": "https://blackroll.com/eu/en",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=115161700414997",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Explodindo agora",
+    "score": 47.4,
+    "percentil": null,
+    "ads_ativos": 246,
+    "lps_unicas": null,
+    "dias_no_ar": 26,
+    "apps": [
+      "yotpo"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 246,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=blackroll.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560808/basex-lojas/blackroll.com-eu-en.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787560809/basex-lojas/blackroll.com-eu-en-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACKROLL Official Website | Recovery, Training & Sleep Products Skip to main content Skip to navigation Skip to search Skip to footer BLACK WEEK is here! BLACK WEEK is here! 01d 16h 25m 44s get up to 40% off get up to 40% off 01d:16h:25m:44s Shop Exercises Knowledge Stories Blackroll Logo Account Search Your browser does not support the video format. Play Black Week final push – ends Monday. Discover a selection of favourites for training, recovery and sleep, now with up to 40% discount. Add to basket Discover Our Bestsellers Black Week Massage gun Fascia Gun €149.90 €109.90 -27% View more Black Week Pillow Recovery Pillow €99.90 €79.90 -20% View more Black Week Pillow Recovery Pillow Kids €79.90 €63.90 -20% View more Black Week Compression boots Compression Boots 2.0 Available in multiple variants €499.90 €399.90 -20% View more Black Week Mattress Recovery Base 2.0 Available in multiple variants €649.90 €519.90 -20% View more Black Week Pillow Recovery Pillow Plus €199.90 €159.90 -20% View more Black Week Blanket Recovery Blanket All Year Available in multiple variants €179.90 €143.90 -20% View more Black Week Topper Comfort Topper 2.0 Available in multiple variants €279.90 €223.90 -20% View more Black Week Blanket Recovery Blanket Winter Available in multiple variants €229.90 €183.90 -20% View more Black Week Fascia set Blackbox Standard €59.90 €44.90 -25% View more Everything you need for Pillows, Blankets & Covers Vibration & Compression Fascia Tools Office FASCIA GUN Discover our new products Mattress Recovery Base Elite Available in multiple variants from €1,249.90 View more Mattress Recovery Base Balance Available in multiple variants from €949.90 View more RECOVERY SYSTEM SHIFTWAVE PRO Available in multiple variants €11,900.00 View more Black Week Slope Recovery Slopes Core Available in multiple variants €69.90 €58.90 -16% View more BLACKROLL I HYROX Globale Partnerschaft FEEL GREATER Train, recover, and become more flexible Neck exercises Back exercises Abdominal exercises Discover our expert knowledge Recovery Discover how important proper recovery is for your health and performance improvement Sleep Find out how to improve the sleep quality so you can fall asleep more easily and sleep through the night Fascia & Self-massage Find out everything you need to know about Fascia and fascia training Understanding Pain Learn how pain develops and what you can do about it. All exercises in our App Download our free app to find more than 500 exercises and configure your own workouts, track your trainings and progress. Save your favorite routines and exercises and learn how to recover, train your flexibility and strength as well as your athletic capabilities. Try for free Recovery made simple. Customer Service FAQ Delivery & Shipping Returns Contact Newsletter subscription Press About Values and Culture The Team Jobs Our Experts Events Campus Roller B2B Shop Become a retailer Customer Service FAQ Delivery & Shipping Returns Contact Newsletter subscription Press About Values and Culture The Team Jobs Our Experts Events Campus Roller B2B Shop Become a retailer Payment Methods Download app Europe © 2026. All rights reserved. Delivery & Shipping Right of Withdrawal Legal Notice GTC Data Policy Accessibility Statement Cookie Settings © 2026. All rights reserved. | BLACKROLL Official Website | Recovery, Training & Sleep Products",
+      "oferta_tipo": [
+        "encerramento",
+        "percentual",
+        "kit"
+      ],
+      "motivo": "autumn",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": null,
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 81,
+      "imagem": 0,
+      "meme": 241
+    },
+    "tags": [
+      "Sono Relaxamento"
+    ]
+  },
+  {
+    "page_name": "Velezeco",
+    "domain": "velezeco.com",
+    "primary_url": "https://www.velezeco.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=635955796274783",
+    "shop_handle": "velezeco",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 51.4,
+    "percentil": "p75-plus",
+    "ads_ativos": 227,
+    "lps_unicas": 10,
+    "dias_no_ar": 4,
+    "apps": [
+      "kaching_bundles",
+      "klaviyo",
+      "simprosys_feed"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1353818510242955",
+        "inicio": "2026-08-06",
+        "copy": "Limited time ⏳ More looks, same price. Take yours today and get 2 FREE!"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 27,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=velezeco.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786334507/basex-lojas/velezeco.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786334508/basex-lojas/velezeco.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE | BUY 1 GET 2 FREE 00 Hours : 00 Min : 00 Sec Shop sale | Polarized Sunglasses for Men & Women | Velezeco",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 119.85,
+      "preco_mediano": 119.85,
+      "moeda": "EUR",
+      "riscado_frac": 0.012048192771084338,
+      "heroi": {
+        "titulo": "The Nimbus",
+        "handle": "the-nimbus",
+        "preco": 119.85,
+        "preco_riscado": null
+      },
+      "preco_eur": 119.85
+    },
+    "formatos": {
+      "video": 10,
+      "imagem": 0,
+      "meme": 5
+    },
+    "tags": [
+      "Óculos de Sol"
+    ]
+  },
+  {
+    "page_name": "eunoiacopenhagen.com",
+    "domain": "eunoiacopenhagen.com",
+    "primary_url": "https://eunoiacopenhagen.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=401589063031988",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 37.4,
+    "percentil": null,
+    "ads_ativos": 204,
+    "lps_unicas": null,
+    "dias_no_ar": 4,
+    "apps": [
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 204,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=eunoiacopenhagen.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! Black Friday: Extra 10% off on top of bundle deals. Applied automatically at checkout. Limited stock. Buy 2, get free shipping! | Eunoia Copenhagen",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": "black friday",
+      "preco_min": 24.75,
+      "preco_max": 143,
+      "preco_mediano": 44,
+      "moeda": "USD",
+      "riscado_frac": 0.004,
+      "heroi": {
+        "titulo": "Alfonso Wrinkle-Free Button-down Shirt",
+        "handle": "alfonso-wrinkle-free-button-down-shirt",
+        "preco": 39.26,
+        "preco_riscado": null
+      },
+      "preco_eur": 40.48
+    },
+    "formatos": {
+      "video": 20,
+      "imagem": 170,
+      "meme": 89
+    },
+    "tags": [
+      "Casacos Técnicos"
+    ]
+  },
+  {
+    "page_name": "york-miller.com",
+    "domain": "york-miller.com",
+    "primary_url": "https://york-miller.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=407062125827399",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.7,
+    "percentil": null,
+    "ads_ativos": 200,
+    "lps_unicas": null,
+    "dias_no_ar": 1,
+    "apps": [
+      "klaviyo",
+      "vitals",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 200,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=york-miller.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Previous BLACK FRIDAY SALE • UP TO 60% OFF BUY 2 GET 1 FREE • ON ALL SHADES FREE SHIPPING • ALL ORDERS OVER $100 Next | York Miller",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 28,
+      "meme": 8
+    },
+    "tags": [
+      "Vestuário Feminino"
+    ]
+  },
+  {
+    "page_name": "Olorawear",
+    "domain": "oloraofficial.com",
+    "primary_url": "https://oloraofficial.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101766318970080",
+    "shop_handle": "oloraofficial",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Perene funciona sempre",
+    "score": 70,
+    "percentil": "p75-plus",
+    "ads_ativos": 200,
+    "lps_unicas": 20,
+    "dias_no_ar": 215,
+    "apps": [
+      "klaviyo",
+      "vitals"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1149647270260557",
+        "inicio": "2025-11-30",
+        "copy": "Say goodbye to restrictive workout wear! 🚫\nEvery color is now your color. 💃\n\nExperience technical comfort that lets you celebrate your workout, not worry about it:\n✨ Zero distractions under any leggings - focus on your f"
+      }
+    ],
+    "momento": "",
+    "angulo": "shaping · seamless · everyday-fit",
+    "no_notion": true,
+    "ads_meta": 0,
+    "ads_google": 200,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=oloraofficial.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783880206/basex-lojas/oloraofficial.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783880208/basex-lojas/oloraofficial.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY SALE BUY 3 GET 3 FREE 00 HR : 00 MIN : 00 SEC | Olora",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 6.95,
+      "preco_max": 48.95,
+      "preco_mediano": 36.95,
+      "moeda": "EUR",
+      "riscado_frac": 0.5625,
+      "heroi": {
+        "titulo": "Camel Toe Proof High Rise Thong",
+        "handle": "olora-invisible-camel-toe-thong-high-rise",
+        "preco": 48.95,
+        "preco_riscado": null
+      },
+      "preco_eur": 36.95
+    },
+    "tags": [
+      "Legging Fitness"
+    ]
+  },
+  {
+    "page_name": "arausi.com",
+    "domain": "arausi.com",
+    "primary_url": "https://arausi.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=817859068069126",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 56.8,
+    "percentil": null,
+    "ads_ativos": 120,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "areviews",
+      "pagefly",
+      "growave",
+      "kaching_bundles",
+      "upcart"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 120,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=arausi.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "EARLY BLACK FRIDAY - BUY 1 GET 1 FREE | Arausi",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "USD",
+      "riscado_frac": 0.1111111111111111,
+      "heroi": {
+        "titulo": "The Original Persimmon Soap",
+        "handle": "soap",
+        "preco": 29.99,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Joias e Semijoias"
+    ]
+  },
+  {
+    "page_name": "malennachzahlen-experte.de",
+    "domain": "malennachzahlen-experte.de",
+    "primary_url": "https://malennachzahlen-experte.de",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106155121443978",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 64.3,
+    "percentil": null,
+    "ads_ativos": 111,
+    "lps_unicas": null,
+    "dias_no_ar": 50,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 61,
+    "ads_google": 50,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=malennachzahlen-experte.de",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787539616/basex-lojas/malennachzahlen-experte.de.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787539617/basex-lojas/malennachzahlen-experte.de-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Diese Seite unterstützt deinen Browser nur begrenzt. Wir empfehlen dir, zu Edge, Chrome, Safari oder Firefox zu wechseln. 1\"}'> 🖤 BLACK FRIDAY: 2+1 GRATIS · Kaufe 3 Bilder, zahle nur 2 | Malen nach Zahlen für Erwachsene kaufen | Lieferung 1–3 Tage",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 9.95,
+      "preco_max": 644.99,
+      "preco_mediano": 82.99,
+      "moeda": "EUR",
+      "riscado_frac": 0.948,
+      "heroi": {
+        "titulo": "Malen nach Zahlen eigenes Bild",
+        "handle": "eigenes-foto",
+        "preco": 33.99,
+        "preco_riscado": 47.99
+      },
+      "preco_eur": 82.99
+    },
+    "formatos": {
+      "video": 78,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Puzzles e DIY"
+    ]
+  },
+  {
+    "page_name": "paint.craft-hub.com",
+    "domain": "paint.craft-hub.com",
+    "primary_url": "https://paint.craft-hub.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=106387569054849",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48.9,
+    "percentil": null,
+    "ads_ativos": 97,
+    "lps_unicas": null,
+    "dias_no_ar": 189,
+    "apps": [
+      "klaviyo",
+      "vitals"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 97,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=paint.craft-hub.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786930127/basex-lojas/paint.craft-hub.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786930129/basex-lojas/paint.craft-hub.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "🎁 Buy 2 Get 1 Free • Free Ship $70+ | Crafthub - Premium Paint by Numbers Kits For All Skill Levels – Crafthub Paint By Numbers",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 12.99,
+      "preco_max": 39.99,
+      "preco_mediano": 29.99,
+      "moeda": "USD",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "Batman Gotham's Vigilante",
+        "handle": "batman-gothams-vigilante-paint-by-numbers-kit",
+        "preco": 29.99,
+        "preco_riscado": 59.99
+      },
+      "preco_eur": 27.59
+    },
+    "formatos": {
+      "video": 24,
+      "imagem": 0,
+      "meme": 4
+    },
+    "tags": [
+      "Puzzles e DIY"
+    ]
+  },
+  {
+    "page_name": "aurenovastore.com",
+    "domain": "aurenovastore.com",
+    "primary_url": "https://aurenovastore.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=578598962001571",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 47.5,
+    "percentil": null,
+    "ads_ativos": 92,
+    "lps_unicas": null,
+    "dias_no_ar": 18,
+    "apps": [
+      "vitals",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 92,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=aurenovastore.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY: BOGO FREE To pay with HSA/FSA, pick Truemed at checkout. Free International Shipping | Aurenova",
+      "oferta_tipo": [
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 29,
+      "preco_max": 139,
+      "preco_mediano": 76.5,
+      "moeda": "USD",
+      "riscado_frac": 0.7,
+      "heroi": {
+        "titulo": "Sereni Stim™",
+        "handle": "sereni-stim",
+        "preco": 99,
+        "preco_riscado": 119
+      },
+      "preco_eur": 70.38
+    },
+    "formatos": {
+      "video": 68,
+      "imagem": 2,
+      "meme": 75
+    },
+    "tags": [
+      "Sono e Casa"
+    ]
+  },
+  {
+    "page_name": "artemis-jewels.com",
+    "domain": "artemis-jewels.com",
+    "primary_url": "https://artemis-jewels.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=636776146195220",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 61.1,
+    "percentil": null,
+    "ads_ativos": 73,
+    "lps_unicas": null,
+    "dias_no_ar": 300,
+    "apps": [
+      "judge_me",
+      "kaching_bundles",
+      "simprosys_feed"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 73,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=artemis-jewels.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Sale · Buy 1 Get 2 Free Buy 1 Get 2 Free | Artemis Jewels",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 18.9,
+      "preco_max": 39.9,
+      "preco_mediano": 39.9,
+      "moeda": "USD",
+      "riscado_frac": 0.9292929292929293,
+      "heroi": {
+        "titulo": "Mystery Ring",
+        "handle": "mystery-ring",
+        "preco": 18.9,
+        "preco_riscado": 70
+      },
+      "preco_eur": 36.71
+    },
+    "formatos": {
+      "video": 3,
+      "imagem": 0,
+      "meme": 7
+    },
+    "tags": [
+      "Joias e Semijoias"
+    ]
+  },
+  {
+    "page_name": "NUVY Paris",
+    "domain": "nuvyparis.com",
+    "primary_url": "https://nuvyparis.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=675844588945716",
+    "shop_handle": "nuvyparis",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 54.9,
+    "percentil": "p75-plus",
+    "ads_ativos": 72,
+    "lps_unicas": 4,
+    "dias_no_ar": 36,
+    "apps": [
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "1537830291186492",
+        "inicio": "2026-06-23",
+        "copy": "Fini le cameltoe avec le tanga NUVY : invisible, sans couture et gousset 100% coton 🌸"
+      }
+    ],
+    "momento": "Escalando",
+    "no_notion": true,
+    "ads_meta": 72,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=nuvyparis.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785367327/basex-lojas/nuvyparis.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785367328/basex-lojas/nuvyparis.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday · jusqu'à -70% sur les packs ✦ Jusqu'à 7 tangas offerts ✦ Cadeau offert avec le Super Pack ✦ Livraison offerte dès 50€ ✦ Black Friday · jusqu'à -70% sur les packs ✦ Jusqu'à 7 tangas offerts ✦ Cadeau offert avec le Super Pack ✦ Livraison offerte dès 50€ ✦ Black Friday · jusqu'à -70% sur les packs ✦ Jusqu'à 7 tangas offerts ✦ Cadeau offert avec le Super Pack ✦ Livraison offerte dès 50€ ✦ Black Friday · jusqu'à -70% sur les packs ✦ Jusqu'à 7 tangas offerts ✦ Cadeau offert avec le Super Pack ✦ Livraison offerte dès 50€ ✦ Black Friday · jusqu'à -70% sur les packs ✦ Jusqu'à 7 tangas offerts ✦ Cadeau offert avec le Super Pack ✦ Livraison offerte dès 50€ ✦ Black Friday · jusqu'à -70% sur les packs ✦ Jusqu'à 7 tangas offerts ✦ Cadeau offert avec le Super Pack ✦ Livraison offerte dès 50€ ✦ Offre du moment · jusqu'à -50% ✦ Livraison 48h ✦ Livraison offerte dès 50€ ✦ Offre du moment · jusqu'à -50% ✦ Livraison 48h ✦ Livraison offerte dès 50€ ✦ Offre du moment · jusqu'à -50% ✦ Livraison 48h ✦ Livraison offerte dès 50€ ✦ Offre du moment · jusqu'à -50% ✦ Livraison 48h ✦ Livraison offerte dès 50€ ✦ Offre du moment · jusqu'à -50% ✦ Livraison 48h ✦ Livraison offerte dès 50€ ✦ Offre du moment · jusqu'à -50% ✦ Livraison 48h ✦ Livraison offerte dès 50€ ✦ | Tanga Anti Camel Toe Invisible | NUVY",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 24.9,
+      "preco_mediano": 24.9,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Tanga anti-cameltoe",
+        "handle": "tanga-invisible-anti-cameltoe",
+        "preco": 24.9,
+        "preco_riscado": null
+      },
+      "preco_eur": 24.9
+    },
+    "formatos": {
+      "video": 43,
+      "imagem": 0,
+      "meme": 38
+    },
+    "tags": [
+      "Underwear Feminino"
+    ]
+  },
+  {
+    "page_name": "Awakentoday",
+    "domain": "awakentoday.co.uk",
+    "primary_url": "https://awakentoday.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100874612587430",
+    "shop_handle": "awakentoday",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 53.6,
+    "percentil": null,
+    "ads_ativos": 69,
+    "lps_unicas": null,
+    "dias_no_ar": 21,
+    "apps": [
+      "klaviyo",
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "espiritual · mindful · gift-significado",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 57,
+    "ads_google": 12,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=awakentoday.co.uk",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783880151/basex-lojas/awakentoday.co.uk.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783880152/basex-lojas/awakentoday.co.uk-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Extended Return Window until Jan 4th T&Cs apply Unlock 10% off your first order >> SIGN ME UP Free UK delivery over £90. Apply: FREESHIP 15% Off on sunburst and protective eye necklace bundle CLICK HERE Unlock 10% off your first order >> SIGN ME UP &times; | Buy Crystal Jewellery Online | Handmade Healing | Awaken",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": null,
+      "preco_min": 2.99,
+      "preco_max": 1000,
+      "preco_mediano": 145.99,
+      "moeda": "GBP",
+      "riscado_frac": 0.045,
+      "heroi": {
+        "titulo": "Dalmatian Jasper Bracelet | Inner Child | Negativity | Harmony",
+        "handle": "dalmatian-jasper-bracelet-inner-child-negativity-harmony",
+        "preco": 22,
+        "preco_riscado": null
+      },
+      "preco_eur": 170.81
+    },
+    "formatos": {
+      "video": 22,
+      "imagem": 0,
+      "meme": 11
+    },
+    "tags": [
+      "Joias e Semijoias"
+    ]
+  },
+  {
+    "page_name": "cutethingscommin.com",
+    "domain": "cutethingscommin.com",
+    "primary_url": "https://cutethingscommin.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1549908121965853",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 39.9,
+    "percentil": null,
+    "ads_ativos": 68,
+    "lps_unicas": null,
+    "dias_no_ar": 0,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 68,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=cutethingscommin.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "20% OFF Sitewide No Code Needed❤️‍🔥 🎄 Advent Calendar | Extra 50% OFF 🎁 Build Yours Here! Buy 3 Get 25% OFF!💫 🎁 Free Mystery Jewelry ✨ on Orders Over $100! 💖 | Cute Things Commin' | Collectible Y2K Jewelry",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 170.04,
+      "preco_mediano": 26.99,
+      "moeda": "USD",
+      "riscado_frac": 0.232,
+      "heroi": {
+        "titulo": "18K Real Gold Plated Sparkle Rose Moon Necklace",
+        "handle": "18k-real-gold-plated-sparkle-rose-moon-necklace",
+        "preco": 28.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 24.83
+    },
+    "formatos": {
+      "video": 63,
+      "imagem": 4,
+      "meme": 11
+    },
+    "tags": [
+      "Joias e Semijoias"
+    ]
+  },
+  {
+    "page_name": "YOUKI HOME",
+    "domain": "youki-shop.com",
+    "primary_url": "https://www.youki-shop.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=680494641813723",
+    "shop_handle": "youki-shop",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 36.1,
+    "percentil": "p50-p75",
+    "ads_ativos": 66,
+    "lps_unicas": 3,
+    "dias_no_ar": 21,
+    "apps": [],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "1634271394329716",
+        "inicio": "2026-06-30",
+        "copy": "Dein neuer Begleiter für jeden Tag 🤎\n\nDie YOUKI Handtücher verbinden weiche Baumwolle mit zeitloser Ästhetik — für alle, die aus kleinen Alltagsmomenten etwas Besonderes machen möchten.\n\n✔️ kuschelig & weich\n✔️ 100% Baum"
+      },
+      {
+        "id": "1920823018584038",
+        "inicio": "2026-07-20",
+        "copy": "Manche Lieblingsstücke begleiten dich jeden Tag. \n\nYOUKI verbindet Qualität, Komfort und Persönlichkeit – für kleine Wohlfühlmomente im Alltag.\n\n☑️ Zeitlose Ästhetik\n☑️ Hochwertig gewebt\n☑️ Mit Liebe in Deutschland gefer"
+      }
+    ],
+    "momento": "Estável",
+    "no_notion": true,
+    "ads_meta": 25,
+    "ads_google": 41,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=youki-shop.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664813/basex-lojas/youki-shop.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784664813/basex-lojas/youki-shop.com-produto.jpg",
+    "recorte": "Toalhas e Roupões",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Facebook Instagram Pinterest BLACK WEEK 2026: 50% auf dein 3. Set 100% Made in Germany. 10% Rabattcode bei Newsletteranmeldung Kostenfreier Versand ab 50€. | YOUKI - Persönliche Handtücher und Textilien online kaufen",
+      "oferta_tipo": [
+        "percentual",
+        "kit"
+      ],
+      "motivo": null,
+      "preco_min": 20,
+      "preco_max": 20,
+      "preco_mediano": 20,
+      "moeda": "EUR",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "2er Set - Kleines Handtuch mit Buchstabe \"M\" – Beige / Dunkelgrau",
+        "handle": "2er-set-kleines-handtuch-mit-buchstabe-m-natur-dunkelgrau",
+        "preco": 20,
+        "preco_riscado": null
+      },
+      "preco_eur": 20
+    },
+    "formatos": {
+      "video": 7,
+      "imagem": 0,
+      "meme": 17
+    },
+    "tags": [
+      "Toalhas e Roupões"
+    ]
+  },
+  {
+    "page_name": "miicreative.com",
+    "domain": "miicreative.com",
+    "primary_url": "https://www.miicreative.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=2236014266695782",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 55.7,
+    "percentil": null,
+    "ads_ativos": 56,
+    "lps_unicas": null,
+    "dias_no_ar": 19,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 38,
+    "ads_google": 18,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=miicreative.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "🎁 BUY 2 GET 1 FREE | MiiCreative - Custom Art – miicreative",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 14.95,
+      "preco_max": 194.95,
+      "preco_mediano": 39.95,
+      "moeda": "USD",
+      "riscado_frac": 0.992,
+      "heroi": {
+        "titulo": "Pet Portrait Paint by Numbers from Your Photo",
+        "handle": "pet-portrait-paint-by-numbers-from-your-photo",
+        "preco": 39.99,
+        "preco_riscado": 79.99
+      },
+      "preco_eur": 36.75
+    },
+    "formatos": {
+      "video": 15,
+      "imagem": 0,
+      "meme": 6
+    },
+    "tags": [
+      "Casa e Decoração"
+    ]
+  },
+  {
+    "page_name": "Philip Nibosi | Handmade Watches",
+    "domain": "philipnibosi.com",
+    "primary_url": "https://philipnibosi.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1270630499469707",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": null,
+    "percentil": null,
+    "ads_ativos": 45,
+    "lps_unicas": null,
+    "dias_no_ar": 0,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Parou de anunciar",
+    "angulo": "✨ Handcrafted style for less: Phillip Nibosi's closing sale is 80% off. Shop the closing sale and get: 🎁 FREE silver bracelet to complete the look 💰 79.90 instead of 399.95 — save 320.05 🚚 FREE shipping For style with substance: ✅ Automatic movement ✅ Handcrafted watches ✅ 1-year",
+    "fonte": "mineracao_closing_r5_2026-09-16",
+    "no_notion": false,
+    "ads_meta": 36,
+    "ads_google": 9,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=philipnibosi.com",
+    "print_home": null,
+    "print_pdp": null,
+    "ad_library_fonte": "descobrir-pagina-dominio 2026-11-04",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "THE LAST BLACK FRIDAY: 2 FOR $99.90 — DAY : — HR : — MIN : — SEC | Philip Nibosi | Handmade Watches",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 99.9,
+      "preco_mediano": 99.9,
+      "moeda": "USD",
+      "riscado_frac": 0.88,
+      "heroi": {
+        "titulo": "Phillip Nibosi® President Black",
+        "handle": "phillip-nibosi-president-black",
+        "preco": 99.9,
+        "preco_riscado": 149.9
+      },
+      "preco_eur": 91.91
+    },
+    "tags": [
+      "Joias e Acessórios",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "Margaret Miller",
+    "domain": "morganandmiller.com",
+    "primary_url": "https://morganandmiller.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1140211299180810",
+    "shop_handle": "morganandmiller",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": null,
+    "percentil": null,
+    "ads_ativos": 40,
+    "lps_unicas": 10,
+    "dias_no_ar": null,
+    "apps": [
+      "klaviyo"
+    ],
+    "tracking": [],
+    "criativos": [
+      {
+        "id": "1051189477957136",
+        "inicio": "2026-10-26",
+        "copy": "💔 With a heart full of memories, it’s time to say goodbye…\n\nAfter years of creating pieces filled with meaning, Morgan & Miller Jewelry is closing its doors as we step into retirement 😢\n\nEvery design you see was made with intention — inspired by love, connection, and the moments that matter most.\n\nT"
+      },
+      {
+        "id": "1753373562389458",
+        "inicio": "2026-10-26",
+        "copy": "💔 With a heart full of memories, it’s time to say goodbye…\n\nAfter years of creating pieces filled with meaning, Morgan & Miller Jewelry is closing its doors as we step into retirement 😢\n\nEvery design you see was made with intention — inspired by love, connection, and the moments that matter most.\n\nT"
+      },
+      {
+        "id": "2888383101518958",
+        "inicio": "2026-10-26",
+        "copy": "💔 With a heart full of memories, it’s time to say goodbye…\n\nAfter years of creating pieces filled with meaning, Morgan & Miller Jewelry is closing its doors as we step into retirement 😢\n\nEvery design you see was made with intention — inspired by love, connection, and the moments that matter most.\n\nT"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "angulo": "Fundadora se aposenta após 55 anos e liquida joias de pérola com até 80% off, degraus por quantidade e todo 10º pedido grátis",
+    "fonte": "encerramento_mundo_2026-10-29",
+    "no_notion": false,
+    "ads_meta": 40,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=morganandmiller.com",
+    "print_home": null,
+    "print_pdp": null,
+    "medido_em": "2026-10-29",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow WE'RE CLOSING | BLACK FRIDAY SALE ENDS TONIGHT : UP TO 80% OFF Bundle discounts apply automatically ✓ Congratulations, you've got the last stock! | Morgan & Miller – Morgan & Miller",
+      "oferta_tipo": [
+        "encerramento",
+        "percentual",
+        "kit"
+      ],
+      "motivo": "black friday",
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "tags": [
+      "Joias e Acessórios",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "clara-ines-lisboa.pt",
+    "domain": "clara-ines-lisboa.pt",
+    "primary_url": "https://clara-ines-lisboa.pt",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=1402513662940810",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 40.2,
+    "percentil": null,
+    "ads_ativos": 39,
+    "lps_unicas": null,
+    "dias_no_ar": 16,
+    "apps": [],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 39,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=clara-ines-lisboa.pt",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pausar apresentação Pausar apresentação envio grátis para portugal COMPRE 2: -15% EXTRA COMPRE 3: -20% EXTRA COMPRE 4: -25% EXTRA | Clara & Inês Lisboa – Clara & Inês Lisboa",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": null,
+      "preco_max": null,
+      "preco_mediano": null,
+      "moeda": "EUR",
+      "riscado_frac": null,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": null
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 10,
+      "meme": 37
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "tryskinform.com",
+    "domain": "tryskinform.com",
+    "primary_url": "https://tryskinform.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=911138665414038",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 45.9,
+    "percentil": null,
+    "ads_ativos": 33,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [
+      "klaviyo",
+      "zipify_ocu",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 33,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=tryskinform.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787463069/basex-lojas/tryskinform.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787463070/basex-lojas/tryskinform.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Free Shipping Worldwide Buy 1 Get 1 Free - Until Midnight Fall Sale - Up to 40% Off | SkinForm",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "autumn",
+      "preco_min": 2.7,
+      "preco_max": 44.9,
+      "preco_mediano": 29.9,
+      "moeda": "GBP",
+      "riscado_frac": 0.625,
+      "heroi": {
+        "titulo": "SkinForm 3D MicroSculpt™ Contour Leggings",
+        "handle": "pureleggings",
+        "preco": 39.9,
+        "preco_riscado": null
+      },
+      "preco_eur": 34.98
+    },
+    "formatos": {
+      "video": 18,
+      "imagem": 0,
+      "meme": 13
+    },
+    "tags": [
+      "Legging Fitness"
+    ]
+  },
+  {
+    "page_name": "Samicce",
+    "domain": "samicce.com",
+    "primary_url": "https://www.samicce.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=100436295944214",
+    "shop_handle": "samicce",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 79,
+    "percentil": null,
+    "ads_ativos": 30,
+    "lps_unicas": null,
+    "dias_no_ar": 0,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "private label · A Samicce é o padrão ouro do drop escalado brasileiro que virou marca própria: p",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 7,
+    "ads_google": 23,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=samicce.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783961300/basex-lojas/samicce.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783961301/basex-lojas/samicce.com-produto.jpg",
+    "recorte": "Old Money",
+    "ad_library_fonte": "raio-x vestuario-masculino 04/11/2026",
+    "meta_mais_antigo": "2026-06-18",
+    "medido_em": "2026-11-04",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Use o app e economize Consiga mais ofertas em nosso app (100k+) Abrir COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS COMPRE 2 PEÇAS - GANHE 1 BRINDE COMPRE 3 PEÇAS - GANHE 2 BRINDES FRETE GRÁTIS | samicce",
+      "oferta_tipo": [
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "summer",
+      "preco_min": 129,
+      "preco_max": 879,
+      "preco_mediano": 329,
+      "moeda": "BRL",
+      "riscado_frac": 0.864,
+      "heroi": {
+        "titulo": "Camisa Samicce Pipa®️",
+        "handle": "camisa-listrada-samicce-pipa",
+        "preco": 219,
+        "preco_riscado": 289
+      },
+      "preco_eur": 54.29
+    },
+    "tags": [
+      "Old Money"
+    ]
+  },
+  {
+    "page_name": "Myvitalflows",
+    "domain": "myvitalflows.com",
+    "primary_url": "https://myvitalflows.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=299377883262811",
+    "shop_handle": "myvitalflows",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 44.5,
+    "percentil": null,
+    "ads_ativos": 28,
+    "lps_unicas": null,
+    "dias_no_ar": 8,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "Escalando",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 28,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=myvitalflows.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785367294/basex-lojas/myvitalflows.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1785367299/basex-lojas/myvitalflows.com-produto.jpg",
+    "medido_em": "2026-08-26",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Black Friday Buy 2 Get 1 Free + Free Shipping Shop now | My Vital Flows – MVF",
+      "oferta_tipo": [
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 0,
+      "preco_max": 249,
+      "preco_mediano": 39.99,
+      "moeda": "USD",
+      "riscado_frac": 0.9466666666666667,
+      "heroi": {
+        "titulo": "Vital Flows Compression Socks (20-30 mmHg)",
+        "handle": "vital-flows-compression-socks-20-30-mmhg-copy",
+        "preco": 22,
+        "preco_riscado": null
+      },
+      "preco_eur": 36.79
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 1,
+      "meme": 39
+    },
+    "tags": [
+      "Saude Ortopedico"
+    ]
+  },
+  {
+    "page_name": "The Peach Lift",
+    "domain": "peachactive.com",
+    "primary_url": "https://peachactive.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=101183715362183",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 71.5,
+    "percentil": null,
+    "ads_ativos": 20,
+    "lps_unicas": null,
+    "dias_no_ar": 157,
+    "apps": [
+      "klaviyo",
+      "loox",
+      "zipify_ocu"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 16,
+    "ads_google": 4,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=peachactive.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783880248/basex-lojas/peachactive.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1783880249/basex-lojas/peachactive.com-produto.jpg",
+    "dominios_alt": [
+      {
+        "domain": "thepeachlift.com",
+        "ads": 19
+      }
+    ],
+    "lateralizando": 2,
+    "ads_operacao": 41,
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Facebook Instagram BUY 2 GET 1 FREE - SHOP NOW FREE EXPRESS SHIPPING Country/Region Brazil (USD $) Brazil (USD $) | Peach Active™",
+      "oferta_tipo": [
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 29,
+      "preco_max": 63,
+      "preco_mediano": 39.99,
+      "moeda": "USD",
+      "riscado_frac": 1,
+      "heroi": {
+        "titulo": "The Peach Lift Anti Cellulite Leggings",
+        "handle": "the-peach-lift-leggings",
+        "preco": 39,
+        "preco_riscado": 64.99
+      },
+      "preco_eur": 36.79
+    },
+    "tags": [
+      "Legging Fitness"
+    ]
+  },
+  {
+    "page_name": "hushlystore.com",
+    "domain": "hushlystore.com",
+    "primary_url": "https://hushlystore.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=989725940901048",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48.9,
+    "percentil": null,
+    "ads_ativos": 19,
+    "lps_unicas": null,
+    "dias_no_ar": 6,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 19,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=hushlystore.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "sleep SALE ENDS MIDNIGHT - BUY 1 GET 1 FREE! | Hushly® | Anti Snoring Mouthpiece",
+      "oferta_tipo": [
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 0,
+      "preco_max": 59.95,
+      "preco_mediano": 29.95,
+      "moeda": "USD",
+      "riscado_frac": 0.8,
+      "heroi": {
+        "titulo": "Hushly® Anti Snoring Mouthpiece",
+        "handle": "hushly%C2%AE-anti-snoring-mouthpiece",
+        "preco": 39.95,
+        "preco_riscado": 49.95
+      },
+      "preco_eur": 27.55
+    },
+    "formatos": {
+      "video": 12,
+      "imagem": 3,
+      "meme": 25
+    },
+    "tags": [
+      "Sono e Casa"
+    ]
+  },
+  {
+    "page_name": "Bleem",
+    "domain": "bleemmshop.com",
+    "primary_url": "https://www.bleemmshop.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=981939261678817",
+    "shop_handle": "bleemmshop",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 42.7,
+    "percentil": "p50-p75",
+    "ads_ativos": 18,
+    "lps_unicas": 1,
+    "dias_no_ar": 1,
+    "apps": [
+      "kaching_bundles",
+      "klaviyo"
+    ],
+    "tracking": [
+      "lucky_orange"
+    ],
+    "criativos": [
+      {
+        "id": "2831280763909305",
+        "inicio": "2026-08-10",
+        "copy": "😴 Snoring doesn't just steal your sleep — it steals your partner's too.\n\n🌙 Quiet Haven is the dentist-approved mouthpiece that stops snoring at the source. No machine, no straps, no molding — you just slip it in before b"
+      }
+    ],
+    "momento": "Parou de anunciar",
+    "no_notion": true,
+    "ads_meta": 18,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=bleemmshop.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786523691/basex-lojas/bleemmshop.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786523692/basex-lojas/bleemmshop.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "✨ BLACK FRIDAY | 50% OFF | BUY 2 GET 1 FREE Country/region Afghanistan (AFN ؋) Åland Islands (EUR €) Albania (ALL L) Algeria (DZD د.ج) Andorra (EUR €) Angola (USD $) Anguilla (XCD $) Antigua & Barbuda (XCD $) Argentina (USD $) Armenia (AMD դր.) Aruba (AWG ƒ) Ascension Island (SHP £) Australia (AUD $) Austria (EUR €) Azerbaijan (AZN ₼) Bahamas (BSD $) Bahrain (USD $) Bangladesh (BDT ৳) Barbados (BBD $) Belarus (USD $) Belgium (EUR €) Belize (BZD $) Benin (XOF Fr) Bermuda (USD $) Bhutan (USD $) Bolivia (BOB Bs.) Bosnia & Herzegovina (BAM КМ) Botswana (BWP P) Brazil (USD $) British Indian Ocean Territory (USD $) British Virgin Islands (USD $) Brunei (BND $) Bulgaria (EUR €) Burkina Faso (XOF Fr) Burundi (BIF Fr) Cambodia (KHR ៛) Cameroon (XAF CFA) Canada (CAD $) Cape Verde (CVE $) Caribbean Netherlands (USD $) Cayman Islands (KYD $) Central African Republic (XAF CFA) Chad (XAF CFA) Chile (USD $) China (CNY ¥) Christmas Island (AUD $) Cocos (Keeling) Islands (AUD $) Colombia (USD $) Comoros (KMF Fr) Congo - Brazzaville (XAF CFA) Congo - Kinshasa (CDF Fr) Cook Islands (NZD $) Costa Rica (CRC ₡) Côte d’Ivoire (XOF Fr) Croatia (EUR €) Curaçao (ANG ƒ) Cyprus (EUR €) Czechia (CZK Kč) Denmark (DKK kr.) Djibouti (DJF Fdj) Dominica (XCD $) Dominican Republic (DOP $) Ecuador (USD $) Egypt (EGP ج.م) El Salvador (USD $) Equatorial Guinea (XAF CFA) Eritrea (USD $) Estonia (EUR €) Eswatini (USD $) Ethiopia (ETB Br) Falkland Islands (FKP £) Faroe Islands (DKK kr.) Fiji (FJD $) Finland (EUR €) France (EUR €) French Guiana (EUR €) French Polynesia (XPF Fr) French Southern Territories (EUR €) Gabon (XOF Fr) Gambia (GMD D) Georgia (USD $) Germany (EUR €) Ghana (USD $) Gibraltar (GBP £) Greece (EUR €) Greenland (DKK kr.) Grenada (XCD $) Guadeloupe (EUR €) Guatemala (GTQ Q) Guernsey (GBP £) Guinea (GNF Fr) Guinea-Bissau (XOF Fr) Guyana (GYD $) Haiti (USD $) Honduras (HNL L) Hong Kong SAR (HKD $) Hungary (HUF Ft) Iceland (ISK kr) India (INR ₹) Indonesia (IDR Rp) Iraq (USD $) Ireland (EUR €) Isle of Man (GBP £) Israel (ILS ₪) Italy (EUR €) Jamaica (JMD $) Japan (JPY ¥) Jersey (USD $) Jordan (USD $) Kazakhstan (KZT ₸) Kenya (KES KSh) Kiribati (USD $) Kosovo (EUR €) Kuwait (USD $) Kyrgyzstan (KGS som) Laos (LAK ₭) Latvia (EUR €) Lebanon (LBP ل.ل) Lesotho (USD $) Liberia (USD $) Libya (USD $) Liechtenstein (CHF CHF) Lithuania (EUR €) Luxembourg (EUR €) Macao SAR (MOP P) Madagascar (USD $) Malawi (MWK MK) Malaysia (MYR RM) Maldives (MVR MVR) Mali (XOF Fr) Malta (EUR €) Martinique (EUR €) Mauritania (USD $) Mauritius (MUR ₨) Mayotte (EUR €) Mexico (USD $) Moldova (MDL L) Monaco (EUR €) Mongolia (MNT ₮) Montenegro (EUR €) Montserrat (XCD $) Morocco (MAD د.م.) Mozambique (USD $) Myanmar (Burma) (MMK K) Namibia (USD $) Nauru (AUD $) Nepal (NPR Rs.) Netherlands (EUR €) New Caledonia (XPF Fr) New Zealand (NZD $) Nicaragua (NIO C$) Niger (XOF Fr) Nigeria (NGN ₦) Niue (NZD $) Norfolk Island (AUD $) North Macedonia (MKD ден) Norway (USD $) Oman (USD $) Pakistan (PKR ₨) Palestinian Territories (ILS ₪) Panama (USD $) Papua New Guinea (PGK K) Paraguay (PYG ₲) Peru (PEN S/) Philippines (PHP ₱) Pitcairn Islands (NZD $) Poland (PLN zł) Portugal (EUR €) Qatar (QAR ر.ق) Réunion (EUR €) Romania (RON Lei) Russia (USD $) Rwanda (RWF FRw) Samoa (WST T) San Marino (EUR €) São Tomé & Príncipe (STD Db) Saudi Arabia (SAR ر.س) Senegal (XOF Fr) Serbia (RSD РСД) Seychelles (USD $) Sierra Leone (SLL Le) Singapore (SGD $) Sint Maarten (ANG ƒ) Slovakia (EUR €) Slovenia (EUR €) Solomon Islands (SBD $) Somalia (USD $) South Africa (USD $) South Georgia & South Sandwich Islands (GBP £) South Korea (KRW ₩) South Sudan (USD $) Spain (EUR €) Sri Lanka (LKR ₨) St. Barthélemy (EUR €) St. Helena (SHP £) St. Kitts & Nevis (XCD $) St. Lucia (XCD $) St. Martin (EUR €) St. Pierre & Miquelon (EUR €) St. Vincent & Grenadines (XCD $) Sudan (USD $) Suriname (USD $) Svalbard & Jan Mayen (USD $) Sweden (SEK kr) Switzerland (CHF CHF) Taiwan (TWD $) Tajikistan (TJS ЅМ) Tanzania (TZS Sh) Thailand (THB ฿) Timor-Leste (USD $) Togo (XOF Fr) Tokelau (NZD $) Tonga (TOP T$) Trinidad & Tobago (TTD $) Tristan da Cunha (GBP £) Tunisia (USD $) Türkiye (USD $) Turkmenistan (USD $) Turks & Caicos Islands (USD $) Tuvalu (AUD $) U.S. Outlying Islands (USD $) Uganda (UGX USh) Ukraine (UAH ₴) United Arab Emirates (AED د.إ) United Kingdom (GBP £) United States (USD $) Uruguay (UYU $U) Uzbekistan (UZS so'm) Vanuatu (VUV Vt) Vatican City (EUR €) Venezuela (USD $) Vietnam (VND ₫) Wallis & Futuna (XPF Fr) Western Sahara (MAD د.م.) Yemen (YER ﷼) Zambia (USD $) Zimbabwe (USD $) Update country/region Country/region USD $ | Brazil AFN ؋ | Afghanistan EUR € | Åland Islands ALL L | Albania DZD د.ج | Algeria EUR € | Andorra USD $ | Angola XCD $ | Anguilla XCD $ | Antigua & Barbuda USD $ | Argentina AMD դր. | Armenia AWG ƒ | Aruba SHP £ | Ascension Island AUD $ | Australia EUR € | Austria AZN ₼ | Azerbaijan BSD $ | Bahamas USD $ | Bahrain BDT ৳ | Bangladesh BBD $ | Barbados USD $ | Belarus EUR € | Belgium BZD $ | Belize XOF Fr | Benin USD $ | Bermuda USD $ | Bhutan BOB Bs. | Bolivia BAM КМ | Bosnia & Herzegovina BWP P | Botswana USD $ | Brazil USD $ | British Indian Ocean Territory USD $ | British Virgin Islands BND $ | Brunei EUR € | Bulgaria XOF Fr | Burkina Faso BIF Fr | Burundi KHR ៛ | Cambodia XAF CFA | Cameroon CAD $ | Canada CVE $ | Cape Verde USD $ | Caribbean Netherlands KYD $ | Cayman Islands XAF CFA | Central African Republic XAF CFA | Chad USD $ | Chile CNY ¥ | China AUD $ | Christmas Island AUD $ | Cocos (Keeling) Islands USD $ | Colombia KMF Fr | Comoros XAF CFA | Congo - Brazzaville CDF Fr | Congo - Kinshasa NZD $ | Cook Islands CRC ₡ | Costa Rica XOF Fr | Côte d’Ivoire EUR € | Croatia ANG ƒ | Curaçao EUR € | Cyprus CZK Kč | Czechia DKK kr. | Denmark DJF Fdj | Djibouti XCD $ | Dominica DOP $ | Dominican Republic USD $ | Ecuador EGP ج.م | Egypt USD $ | El Salvador XAF CFA | Equatorial Guinea USD $ | Eritrea EUR € | Estonia USD $ | Eswatini ETB Br | Ethiopia FKP £ | Falkland Islands DKK kr. | Faroe Islands FJD $ | Fiji EUR € | Finland EUR € | France EUR € | French Guiana XPF Fr | French Polynesia EUR € | French Southern Territories XOF Fr | Gabon GMD D | Gambia USD $ | Georgia EUR € | Germany USD $ | Ghana GBP £ | Gibraltar EUR € | Greece DKK kr. | Greenland XCD $ | Grenada EUR € | Guadeloupe GTQ Q | Guatemala GBP £ | Guernsey GNF Fr | Guinea XOF Fr | Guinea-Bissau GYD $ | Guyana USD $ | Haiti HNL L | Honduras HKD $ | Hong Kong SAR HUF Ft | Hungary ISK kr | Iceland INR ₹ | India IDR Rp | Indonesia USD $ | Iraq EUR € | Ireland GBP £ | Isle of Man ILS ₪ | Israel EUR € | Italy JMD $ | Jamaica JPY ¥ | Japan USD $ | Jersey USD $ | Jordan KZT ₸ | Kazakhstan KES KSh | Kenya USD $ | Kiribati EUR € | Kosovo USD $ | Kuwait KGS som | Kyrgyzstan LAK ₭ | Laos EUR € | Latvia LBP ل.ل | Lebanon USD $ | Lesotho USD $ | Liberia USD $ | Libya CHF CHF | Liechtenstein EUR € | Lithuania EUR € | Luxembourg MOP P | Macao SAR USD $ | Madagascar MWK MK | Malawi MYR RM | Malaysia MVR MVR | Maldives XOF Fr | Mali EUR € | Malta EUR € | Martinique USD $ | Mauritania MUR ₨ | Mauritius EUR € | Mayotte USD $ | Mexico MDL L | Moldova EUR € | Monaco MNT ₮ | Mongolia EUR € | Montenegro XCD $ | Montserrat MAD د.م. | Morocco USD $ | Mozambique MMK K | Myanmar (Burma) USD $ | Namibia AUD $ | Nauru NPR Rs. | Nepal EUR € | Netherlands XPF Fr | New Caledonia NZD $ | New Zealand NIO C$ | Nicaragua XOF Fr | Niger NGN ₦ | Nigeria NZD $ | Niue AUD $ | Norfolk Island MKD ден | North Macedonia USD $ | Norway USD $ | Oman PKR ₨ | Pakistan ILS ₪ | Palestinian Territories USD $ | Panama PGK K | Papua New Guinea PYG ₲ | Paraguay PEN S/ | Peru PHP ₱ | Philippines NZD $ | Pitcairn Islands PLN zł | Poland EUR € | Portugal QAR ر.ق | Qatar EUR € | Réunion RON Lei | Romania USD $ | Russia RWF FRw | Rwanda WST T | Samoa EUR € | San Marino STD Db | São Tomé & Príncipe SAR ر.س | Saudi Arabia XOF Fr | Senegal RSD РСД | Serbia USD $ | Seychelles SLL Le | Sierra Leone SGD $ | Singapore ANG ƒ | Sint Maarten EUR € | Slovakia EUR € | Slovenia SBD $ | Solomon Islands USD $ | Somalia USD $ | South Africa GBP £ | South Georgia & South Sandwich Islands KRW ₩ | South Korea USD $ | South Sudan EUR € | Spain LKR ₨ | Sri Lanka EUR € | St. Barthélemy SHP £ | St. Helena XCD $ | St. Kitts & Nevis XCD $ | St. Lucia EUR € | St. Martin EUR € | St. Pierre & Miquelon XCD $ | St. Vincent & Grenadines USD $ | Sudan USD $ | Suriname USD $ | Svalbard & Jan Mayen SEK kr | Sweden CHF CHF | Switzerland TWD $ | Taiwan TJS ЅМ | Tajikistan TZS Sh | Tanzania THB ฿ | Thailand USD $ | Timor-Leste XOF Fr | Togo NZD $ | Tokelau TOP T$ | Tonga TTD $ | Trinidad & Tobago GBP £ | Tristan da Cunha USD $ | Tunisia USD $ | Türkiye USD $ | Turkmenistan USD $ | Turks & Caicos Islands AUD $ | Tuvalu USD $ | U.S. Outlying Islands UGX USh | Uganda UAH ₴ | Ukraine AED د.إ | United Arab Emirates GBP £ | United Kingdom USD $ | United States UYU $U | Uruguay UZS so'm | Uzbekistan VUV Vt | Vanuatu EUR € | Vatican City USD $ | Venezuela VND ₫ | Vietnam XPF Fr | Wallis & Futuna MAD د.م. | Western Sahara YER ﷼ | Yemen USD $ | Zambia USD $ | Zimbabwe | Obsurb – BLEEMM",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x"
+      ],
+      "motivo": "black friday",
+      "preco_min": 19,
+      "preco_max": 199,
+      "preco_mediano": 69,
+      "moeda": "USD",
+      "riscado_frac": 0.3333333333333333,
+      "heroi": {
+        "titulo": "BLEEMM Pumpkin Seed Oil",
+        "handle": "bleemm-botanical-pumpkin-seed-oil-with-saw-palmetto",
+        "preco": 69,
+        "preco_riscado": null
+      },
+      "preco_eur": 63.48
+    },
+    "tags": [
+      "Sono e Casa"
+    ]
+  },
+  {
+    "page_name": "floweary.com",
+    "domain": "floweary.com",
+    "primary_url": "https://floweary.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=122098674098009599",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 29.9,
+    "percentil": null,
+    "ads_ativos": 11,
+    "lps_unicas": null,
+    "dias_no_ar": 0,
+    "apps": [
+      "judge_me"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "Parou de anunciar",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 8,
+    "ads_google": 3,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=floweary.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787248620/basex-lojas/floweary.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1787248621/basex-lojas/floweary.com-produto.jpg",
+    "recorte": "Moda Feminina Multicategoria",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "🎉 Buy 2 for FREE SHIPPING and 6%OFF | FloWeary – FLOWEARY",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 23,
+      "preco_max": 88.99,
+      "preco_mediano": 49.98,
+      "moeda": "USD",
+      "riscado_frac": 0.46,
+      "heroi": {
+        "titulo": "Shipping Protection",
+        "handle": "shipping-protection",
+        "preco": 2.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 45.98
+    },
+    "formatos": {
+      "video": 0,
+      "imagem": 15,
+      "meme": 0
+    },
+    "tags": [
+      "Moda Feminina Multicategoria"
+    ]
+  },
+  {
+    "page_name": "Feedmethreads",
+    "domain": "feedmethreads.com",
+    "primary_url": "https://feedmethreads.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=164712033382626",
+    "shop_handle": "feedmethreads",
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": null,
+    "score": 30.9,
+    "percentil": null,
+    "ads_ativos": 9,
+    "lps_unicas": null,
+    "dias_no_ar": 2,
+    "apps": [],
+    "tracking": [],
+    "criativos": [],
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 8,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=feedmethreads.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784669238/basex-lojas/feedmethreads.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1784669239/basex-lojas/feedmethreads.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Welcome to Feed Me Threads a stylish, affordable brand specialising in nursing clothing FREE UK, EU AND INTERNATIONAL SHIPPING Designed by mothers and made in England BUY 2 GET 5% OFF / BUY 3 GET 10% OFF / BUY 4 OR MORE GET 15% OFF | Affordable breastfeeding nursing clothes – FEED ME THREADS",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 12.99,
+      "preco_max": 41.99,
+      "preco_mediano": 17.99,
+      "moeda": "GBP",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Black Under-Bust Nursing Vest",
+        "handle": "black-under-bust-nursing-vest",
+        "preco": 14.99,
+        "preco_riscado": null
+      },
+      "preco_eur": 21.05
+    },
+    "tags": [
+      "Maternidade"
+    ]
+  },
+  {
+    "page_name": "walasa.com",
+    "domain": "walasa.com",
+    "primary_url": "https://www.walasa.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104081084385593",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 61.8,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 28,
+    "apps": [
+      "klaviyo",
+      "areviews",
+      "zipify_ocu",
+      "hextom"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=walasa.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BLACK FRIDAY BLOWOUT - 70% OFF + BOGO ENDS TODAY! FREE SHIPPING ON ORDERS $250+ | Walasa",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "black friday",
+      "preco_min": 27.99,
+      "preco_max": 189.99,
+      "preco_mediano": 97.99,
+      "moeda": "USD",
+      "riscado_frac": 0.9333333333333333,
+      "heroi": {
+        "titulo": "Love Bag",
+        "handle": "scarlet",
+        "preco": 89.99,
+        "preco_riscado": 299.99
+      },
+      "preco_eur": 90.15
+    },
+    "tags": [
+      "Outros Recortes",
+      "Oferta de Encerramento"
+    ]
+  },
+  {
+    "page_name": "Forever Femme: Queer Jewelry",
+    "domain": "foreverfemmeshop.com",
+    "primary_url": "https://www.foreverfemmeshop.com/",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=112493688581971",
+    "shop_handle": "foreverfemmeshop",
+    "platform": "shopify",
+    "shopify_confidence": 1,
+    "trilho": "Descoberta rara",
+    "score": 46.6,
+    "percentil": "p75-plus",
+    "ads_ativos": 3,
+    "lps_unicas": 1,
+    "dias_no_ar": 5,
+    "apps": [
+      "judge_me",
+      "klaviyo"
+    ],
+    "tracking": [
+      "ga4_id"
+    ],
+    "criativos": [
+      {
+        "id": "2867891263570284",
+        "inicio": "2026-08-04",
+        "copy": "🌈 Made for lesbians, bi women & queer people who want others to know - without changing their style. No carabiner or eyebrow slit needed.\n\nforever femme creates pride jewelry for femmes who want to feel seen while still "
+      }
+    ],
+    "momento": "",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=foreverfemmeshop.com",
+    "print_home": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786245374/basex-lojas/foreverfemmeshop.com.jpg",
+    "print_pdp": "https://res.cloudinary.com/ytocgbzm/image/upload/c_fill,g_north,w_1200,h_750,q_auto,f_auto/v1786245375/basex-lojas/foreverfemmeshop.com-produto.jpg",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "BF2026: 20% OFF, Buy 2 for 20% off + Free Shipping + Pride Gift | Pride Jewelry for Queer Women – forever femme",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": null,
+      "preco_min": 42,
+      "preco_max": 97,
+      "preco_mediano": 47,
+      "moeda": "USD",
+      "riscado_frac": 0,
+      "heroi": {
+        "titulo": "Rainbow Charm Necklace",
+        "handle": "rainbow-charm-necklace",
+        "preco": 58,
+        "preco_riscado": null
+      },
+      "preco_eur": 43.24
+    },
+    "formatos": {
+      "video": 4,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Joias e Semijoias"
+    ]
+  },
+  {
+    "page_name": "shop.sense-u.com",
+    "domain": "shop.sense-u.com",
+    "primary_url": "https://shop.sense-u.com/pt-br",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=104052008090569",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 60.6,
+    "percentil": null,
+    "ads_ativos": 3,
+    "lps_unicas": null,
+    "dias_no_ar": 43,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "privy"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 3,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=shop.sense-u.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Exclusivo no Sense-U.com! 30% de desconto no Pro Bundle com o código: 30%OFF ➔ 20% de desconto no pacote Sock O2 com o código: 20%OFF 45 noites sem risco | Frete grátis | Compre agora, pague depois | Rastreie mais, preocupe-se menos | Monitor inteligente para bebês Sense-U",
+      "oferta_tipo": [
+        "percentual",
+        "frete_gratis",
+        "kit"
+      ],
+      "motivo": "summer",
+      "preco_min": 0.99,
+      "preco_max": 299.99,
+      "preco_mediano": 149.99,
+      "moeda": "BRL",
+      "riscado_frac": 0.7428571428571429,
+      "heroi": {
+        "titulo": "Smart Sock Shoe O2",
+        "handle": "sense-u-smart-sock-shoe",
+        "preco": 149.99,
+        "preco_riscado": 199.99
+      },
+      "preco_eur": 24.75
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 1
+    },
+    "tags": [
+      "Puericultura"
+    ]
+  },
+  {
+    "page_name": "ardenoptics.com",
+    "domain": "ardenoptics.com",
+    "primary_url": "https://ardenoptics.com",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=759845107217057",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 48,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 384,
+    "apps": [
+      "klaviyo",
+      "judge_me",
+      "kaching_bundles"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=ardenoptics.com",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Anniversary Sale Buy 1 Get 1 + FREE Shipping - Ends Sunday 12th Oct Anniversary Sale Buy 1 Get 1 + FREE Shipping - Ends Sunday 12th Oct | Arden Optics | Premium Blue Light Blocking Glasses",
+      "oferta_tipo": [
+        "leve_x",
+        "frete_gratis"
+      ],
+      "motivo": "anniversary",
+      "preco_min": 19.95,
+      "preco_max": 59.95,
+      "preco_mediano": 27.45,
+      "moeda": "USD",
+      "riscado_frac": 0.8,
+      "heroi": {
+        "titulo": "Arden Optics 99.9% Blue Light Glasses - Unisex",
+        "handle": "arden",
+        "preco": 59.95,
+        "preco_riscado": 59.95
+      },
+      "preco_eur": 25.25
+    },
+    "formatos": {
+      "video": 1,
+      "imagem": 0,
+      "meme": 0
+    },
+    "tags": [
+      "Óculos de Sol"
+    ]
+  },
+  {
+    "page_name": "woodbests.co.uk",
+    "domain": "woodbests.co.uk",
+    "primary_url": "https://woodbests.co.uk",
+    "ad_library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&view_all_page_id=516089078264541",
+    "shop_handle": null,
+    "platform": "shopify",
+    "shopify_confidence": null,
+    "trilho": "Descoberta rara",
+    "score": 57.9,
+    "percentil": null,
+    "ads_ativos": 1,
+    "lps_unicas": null,
+    "dias_no_ar": 11,
+    "apps": [
+      "loox",
+      "judge_me",
+      "areviews",
+      "vitals",
+      "pagefly"
+    ],
+    "tracking": [],
+    "criativos": null,
+    "momento": "",
+    "angulo": "",
+    "fonte": "notion",
+    "no_notion": true,
+    "ads_meta": 1,
+    "ads_google": 0,
+    "google_ads_url": "https://adstransparency.google.com/?region=anywhere&domain=woodbests.co.uk",
+    "marca_propria": false,
+    "vitrine": {
+      "oferta_texto": "Pause slideshow Play slideshow Buy 3 Get 8% OFF Buy 5 Get 15% OFF | Woodbests UK Store | Premium Wooden Jigsaw Puzzles for Adults & Kids – uk.woodbests",
+      "oferta_tipo": [
+        "percentual",
+        "leve_x"
+      ],
+      "motivo": null,
+      "preco_min": 6,
+      "preco_max": 44.99,
+      "preco_mediano": 24.9,
+      "moeda": "GBP",
+      "riscado_frac": 0.456,
+      "heroi": {
+        "titulo": null,
+        "handle": null,
+        "preco": null,
+        "preco_riscado": null
+      },
+      "preco_eur": 29.13
+    },
+    "tags": [
+      "Puzzles e DIY"
+    ]
+  }
+]
