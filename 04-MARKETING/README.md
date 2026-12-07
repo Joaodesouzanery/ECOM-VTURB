@@ -7,5 +7,7 @@ Cada caso segue: contexto · processo · ferramentas · resultados · como aplic
 Casos:
 - [Anthropic – Growth Marketing com Claude](casos/anthropic-growth-marketing-claude.md)
 
+- [@olucaspinhas – agente diário que lê Meta/Google/TikTok/Shopify](casos/olucaspinhas-agente-diario.md)
+
 Playbooks:
 - [Anúncios com IA: do CSV à publicação](playbooks/anuncios-com-ia.md)

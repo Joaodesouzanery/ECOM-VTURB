@@ -31,6 +31,8 @@ Esqueletos criados em `.claude/skills/` (1, 3, 4, 5 e 6): usam o RAG (`operacao-
 - **Analista diário:** lê export do Meta/Shopify e aplica regras de corte/escala (+20% 3×/semana; matar CPC>R$5).
 - **Revisor de compliance:** checa páginas, criativos e políticas contra a lista de riscos.
 
+- **Agente das 6h** (caso @olucaspinhas, ver `04-MARKETING/casos/olucaspinhas-agente-diario.md`): lê Meta, Google, TikTok e Shopify todo dia, separa escalar/observar/cortar e entrega relatório; briefing automático do criativo vencedor; análise diária dos flows de e-mail.
+
 ## 11.4 Onde buscar skills prontas
 Marketplace de plugins do Claude Code (`SearchPlugins`/`SuggestSkills` — por palavras como shopify, meta ads, copywriting, video editing, ecommerce), MCPs de Shopify/Notion/Drive, `anthropic-skills` (pdf, xlsx, docx), `claude-code` plugins da comunidade. **Verifique a origem** (código aberto, permissões) antes de instalar e nunca dê senhas/tokens no chat.
 
