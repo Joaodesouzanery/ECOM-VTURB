@@ -7,3 +7,5 @@ processados.txt
 .rag/chunks.jsonl
 .env
 04-MINERACAO/*/*.csv
+_entregas/
+_entregas/
