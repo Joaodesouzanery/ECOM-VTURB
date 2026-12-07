@@ -149,3 +149,7 @@ Boas práticas gerais de segurança. Não vêm da documentação da Meta, são o
 - Guarde em um `.env` local (`META_ACCESS_TOKEN=...`). Coloque `.env` no `.gitignore` antes de criar o arquivo.
 - Os scripts devem ler o token da variável de ambiente.
 - Se o token vazar, revogue-o no painel da Meta e gere outro.
+
+
+## 3b. Guia passo a passo do token (07/12/2026)
+Ver `ferramentas/minerador/LEIA-ME.md` (criar app, usuário do sistema, atribuir conta, gerar token `ads_read` com expiração de 60 dias, guardar em `.env`). Fonte lida: developers.facebook.com/docs/marketing-api/system-users/install-apps-and-generate-tokens/ (acessado 06/12/2026).
