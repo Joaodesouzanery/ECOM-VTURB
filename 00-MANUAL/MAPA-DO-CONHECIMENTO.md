@@ -19,3 +19,8 @@
 | Vídeos VTURB (177) | `01-VTURB/INDEX.md`, `01-VTURB/temas/` | `conhecimento/AAAA.md`, resumos `*-resumo.md` |
 | Guias por assunto | `guias/` | — |
 | O que está/não está no repo | `COBERTURA-GERAL.md` | — |
+
+## Rodada 5
+- [[../05-GUSTAVO/README|05-GUSTAVO]]: conhecimento de @gustavorosouza (transcrição + análise).
+- [[../04-MARKETING/casos/olucaspinhas-agente-diario]]: caso do agente das 6h.
+- [[14-plano-30-dias]], [[15-marca-forte]], [[16-funis]] e `06-MARCA/` (templates e referências).
