@@ -21,6 +21,8 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 15 | [[15-marca-forte]] | Construção de marca forte e uso de referências |
 | 16 | [[16-funis]] | Funis para dropshipping de marca |
 | 17 | [[17-organograma-e-roteiro-mestre]] | Organograma de tudo + lista mestre por etapas |
+| 18 | [[18-devolucoes-e-reembolsos]] | Devoluções, perda e simulação |
+| 19 | [[19-oferta-validada]] | Pegar oferta que já roda (Grisi) |
 | — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).
