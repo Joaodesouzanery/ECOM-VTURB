@@ -24,3 +24,4 @@
 - [[../05-GUSTAVO/README|05-GUSTAVO]]: conhecimento de @gustavorosouza (transcrição + análise).
 - [[../04-MARKETING/casos/olucaspinhas-agente-diario]]: caso do agente das 6h.
 - [[14-plano-30-dias]], [[15-marca-forte]], [[16-funis]] e `06-MARCA/` (templates e referências).
+- [[17-organograma-e-roteiro-mestre]]: organograma e roteiro mestre.
