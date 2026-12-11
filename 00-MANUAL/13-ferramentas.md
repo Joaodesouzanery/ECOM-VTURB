@@ -29,3 +29,4 @@ Regras do ambiente: `02-BASEX/sistema/SistemaBaseX/.claude/rules/` (tema seguro,
 - **Rede em nuvem:** o Node 22 só usa o proxy se `NODE_USE_ENV_PROXY=1`. Sem isso, `fetch failed` mesmo com a rede liberada.
 - **Segredos:** nunca em arquivo versionado (`.env` local, gitignored). Shopify CLI guarda o acesso na máquina.
 - **Minerador próprio:** ver [12](12-mineracao-propria.md) e `ferramentas/minerador/`.
+- Ferramentas usadas na criação: [[24-ferramentas-usadas-na-criacao]]
