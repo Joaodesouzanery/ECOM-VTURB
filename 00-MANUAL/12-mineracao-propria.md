@@ -29,3 +29,7 @@ Status: **especificação** (este arquivo); protótipo só depois de validar com
 
 ## 12.5 Onde os vídeos da VTURB ajudam
 Como minerar e ler criativos/ofertas, quantos dias no ar indicam vencedor, ângulos e formatos: `01-VTURB/temas/Criativos e creators.md`, `Copy.md`, `Tráfego pago.md`, `Escala e faturamento.md`, `Inteligência artificial.md`, `Dropshipping e e-commerce.md`. Leitura de números dos vídeos × BaseX: ver `09` (dias no ar 5–15 candidato, 90 prova — inferência marcada).
+
+
+## Mineração de ofertas (atualização)
+`meta_adlib.py --termos-oferta` busca termos de oferta multilíngues, agrupa por loja e filtra a faixa de anúncios. Contexto e fluxo: [[21-contexto-para-mineracao-com-ia]]. Testado só com fixture.

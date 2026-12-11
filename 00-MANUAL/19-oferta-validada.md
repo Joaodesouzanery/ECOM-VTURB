@@ -22,3 +22,6 @@ Etapa 1 do [17](17-organograma-e-roteiro-mestre.md) e dias de seleção de produ
 
 ## 19.5 Perguntas abertas (para registrar do Grisi)
 Quais critérios ele usa para "validada"? Quantos dias no ar? Quanto adaptar antes de rodar? Isso vale para dropshipping na UE ou só para o mercado dele?
+
+## 19.6 Atualização (mentoria)
+Mineramos **ofertas, não produtos**; método, lista de lojas e divergências em [[../07-GRISI/analise]]; fluxo em [[21-contexto-para-mineracao-com-ia]]; criar uma marca de nicho assim em [[20-como-criar-marca-de-nicho-estilo-hellcat]].

@@ -27,3 +27,5 @@
 - [[17-organograma-e-roteiro-mestre]]: organograma e roteiro mestre.
 
 - [[18-devolucoes-e-reembolsos]] e [[19-oferta-validada]].
+
+- [[../07-GRISI/README|07-GRISI]] (mentoria), [[20-como-criar-marca-de-nicho-estilo-hellcat]], [[21-contexto-para-mineracao-com-ia]], [[../06-MARCA/referencias/hellcatjewels/raio-x]].

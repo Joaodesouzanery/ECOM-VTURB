@@ -61,3 +61,7 @@ Fontes: Bloco 06, Bloco 09 (Funil e Setup Meta), Bid Cap, mapas mentais, `fontes
 | ASD-STE100 | inglês técnico simplificado (o ECOM manda o Claude explicar assim) |
 
 Mais termos: [[glossario]] (canal VTURB).
+
+
+## Funil: referências da mentoria (relato, não verificado)
+Add to cart 10–30% das sessões é saudável; initiate checkout 30–60% do add to cart; CPA ideal 25–30% do ticket (Grisi). Ver [[../07-GRISI/analise]].
