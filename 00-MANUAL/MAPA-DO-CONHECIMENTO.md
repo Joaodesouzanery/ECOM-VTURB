@@ -29,3 +29,4 @@
 - [[18-devolucoes-e-reembolsos]] e [[19-oferta-validada]].
 
 - [[../07-GRISI/README|07-GRISI]] (mentoria), [[20-como-criar-marca-de-nicho-estilo-hellcat]], [[21-contexto-para-mineracao-com-ia]], [[../06-MARCA/referencias/hellcatjewels/raio-x]].
+- Molde de loja: [[22-padrao-de-loja-de-nicho]], [[../06-MARCA/referencias/hellcatjewels/site-anatomia]], [[../06-MARCA/projetos/gotico-romantico/brief|projeto gótico romântico]], [[../07-GRISI/ofertas-catalogo]].

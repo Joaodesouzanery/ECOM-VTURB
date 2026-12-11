@@ -3,7 +3,7 @@
 **Origem:** relato do usuário sobre recomendação do Grisi (operador com operações validadas): *partir de uma oferta validada que já está rodando*. A nota original **não está no repositório**; registrar print/áudio em `04-MARKETING/casos/` quando houver. O que segue é a tradução para o nosso método.
 
 ## 19.1 Por quê
-Menos risco de inventar produto sem demanda. É o mesmo princípio do sinal BaseX: loja com **muitos anúncios ativos e muitos dias no ar** (corte do curso: >500 anúncios como sinal forte) ([07](07-produtos.md), [12](12-mineracao-propria.md)).
+Menos risco de inventar produto sem demanda. É o mesmo princípio do sinal BaseX: loja com **muitos anúncios ativos e muitos dias no ar** (filtro de loja do curso, skill 136: 50–200 anúncios ativos; >500 é sinal de nicho consolidado) ([07](07-produtos.md), [12](12-mineracao-propria.md)).
 
 ## 19.2 Como achar (com o que temos)
 1. Backup do acervo BaseX (`02-BASEX/acervo-nichos-backup/`) e `ferramentas/minerador/minerar.py` (5 perguntas, custo máx. 35%, CPA ideal 30%).

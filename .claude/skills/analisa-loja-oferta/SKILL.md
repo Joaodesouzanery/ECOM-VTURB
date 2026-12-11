@@ -7,3 +7,6 @@ description: Analisa uma loja/oferta candidata (dropshipping) com o pacote de co
 3. Escreva o relatório no formato padrão, com evidência e link por afirmação; marque o que é inferência.
 4. Termine com "o que um humano deve olhar".
 Skills BaseX de apoio: 136, 137, 82 (`02-BASEX/sistema/SistemaBaseX/03. Skills/`).
+
+## Prompts
+Use `ferramentas/minerador/contexto/prompts/01–05` e o molde `00-MANUAL/22-padrao-de-loja-de-nicho.md`.

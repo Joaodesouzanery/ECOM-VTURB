@@ -6,7 +6,7 @@ Fonte: [[notas-mentoria]] (relato) e [[lojas-mapeadas]]. Nada foi verificado por
 | # | Ideia | Como executar (nós) | Ferramenta | Divergência/risco |
 |---|---|---|---|---|
 | 1 | Minerar **ofertas**, não produtos | Gerar lista multilíngue de termos de oferta (buy 1 get 2, 2+1, BOGO, 3 für 2, pack of 3...); buscar na Ad Library; agrupar por loja | `meta_adlib.py --termos-oferta` (novo), [[../00-MANUAL/21-contexto-para-mineracao-com-ia]] | A busca por texto só acha anúncios com o termo no texto; precisa token Meta |
-| 2 | Filtro 50–100 anúncios | Manter lojas nessa faixa; guardar contagem e data | `--min-ads/--max-ads` (novo) | **BaseX usa >500 como sinal forte.** São leituras diferentes: 50–100 = loja pequena e ativa; >500 = loja consolidada. Usar as duas |
+| 2 | Filtro 50–100 anúncios | Manter lojas nessa faixa; guardar contagem e data | `--min-ads/--max-ads` (novo) | **Coincide com o BaseX:** a skill 136 filtra lojas com 50–200 anúncios ativos, preço mediano 49–79, coleção ≥20 produtos e oferta com contexto. >500 anúncios vale para sinal de nicho/loja consolidada, não para o filtro de loja. |
 | 3 | Claude entra na loja e analisa | Rodar `shopify_loja.py` e passar ao Claude o pacote de contexto; saída em relatório padrão | `shopify_loja.py`, contexto/ | Prompts do Grisi **não recebidos** |
 | 4 | Oferta saturada não diferencia | Antes de entrar: ver quantas lojas têm a mesma mecânica; mudar mecânica (pack único, tamanho ajustável, caixa) | [[../00-MANUAL/19-oferta-validada]] | Exemplo "blox": relato |
 | 5 | Skill de criativos (analisa concorrente/site/branding, gera criativos; Claude + Magnific) | Replicar com skills BaseX 137/82/108 + gerador de imagem; revisar claims | skills BaseX | Magnific: custo **[verificar]** |

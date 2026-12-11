@@ -25,6 +25,7 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 19 | [[19-oferta-validada]] | Pegar oferta que já roda (Grisi) |
 | 20 | [[20-como-criar-marca-de-nicho-estilo-hellcat]] | Receita e insumos para marca de nicho com oferta pack |
 | 21 | [[21-contexto-para-mineracao-com-ia]] | Contexto de curso + fluxo IA→revisão humana |
+| 22 | [[22-padrao-de-loja-de-nicho]] | Molde de loja de nicho (seções, imagens, copy, oferta) |
 | — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).

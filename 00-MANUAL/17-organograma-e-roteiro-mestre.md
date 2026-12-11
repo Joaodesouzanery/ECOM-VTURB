@@ -84,7 +84,7 @@ Legenda: **V** = você, **C** = Claude, **T** = terceiro. Dias = [14-plano-30-di
 - [ ] C: reindexar RAG em cada clone (`python3 ferramentas/construir_indice.py`).
 
 ### Etapa 1. Nicho, países e mineração (dias 1–4)
-- [ ] Mineração (BaseX/backup, Ad Library, `minerar.py`) → 5 perguntas por nicho → escolher micronicho. Como: [03 Fase 1](03-fases-e-tarefas.md), [07](07-produtos.md), [12](12-mineracao-propria.md). Regra: partir de oferta que já roda, depois diferenciar ([19](19-oferta-validada.md)); minerar ofertas, não produtos ([21](21-contexto-para-mineracao-com-ia.md)); marca de nicho estilo HellCat: [20](20-como-criar-marca-de-nicho-estilo-hellcat.md). **Gate produto.**
+- [ ] Mineração (BaseX/backup, Ad Library, `minerar.py`) → 5 perguntas por nicho → escolher micronicho. Como: [03 Fase 1](03-fases-e-tarefas.md), [07](07-produtos.md), [12](12-mineracao-propria.md). Regra: partir de oferta que já roda, depois diferenciar ([19](19-oferta-validada.md)); minerar ofertas, não produtos ([21](21-contexto-para-mineracao-com-ia.md)); marca de nicho estilo HellCat: [20](20-como-criar-marca-de-nicho-estilo-hellcat.md). **Gate produto.** Molde de loja: [22](22-padrao-de-loja-de-nicho.md).
 
 ### Etapa 2. Marca e identidade (dias 5–8, em paralelo com a 3)
 - [ ] Posicionamento, arquétipo, nome (5–8 → 3), conferir domínio e marca **à mão**, paleta, tipografia, logo, tom de voz, história. Como: [15](15-marca-forte.md), [03 Fase 2](03-fases-e-tarefas.md), `06-MARCA/`. Entregável: brand book em MD.

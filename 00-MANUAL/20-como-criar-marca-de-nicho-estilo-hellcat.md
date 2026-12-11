@@ -42,3 +42,6 @@ Pack de 3 anéis a **$39,90**, frete embutido. Premissas: anúncio 30%, taxas 10
 2. Eu monto o brief e 8–10 nomes ([06-MARCA/projetos](../06-MARCA/projetos/README.md)).
 3. Você cota 2–3 fornecedores; eu confiro a conta de viabilidade.
 4. Fechamos nome, identidade e linha de peças; entram no [14](14-plano-30-dias.md).
+
+## Atualização 11/12/2026 (oferta real)
+Site da HellCat: US$29,90 por anel com "compra 1 leva 2". Custo máx. do pack de 3 por US$29,90 ≈ US$10,47; por US$39,90 ≈ US$13,97. Detalhes: [[../06-MARCA/referencias/hellcatjewels/site-anatomia]]. Preço real do carrinho: a confirmar.

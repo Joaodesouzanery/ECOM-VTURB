@@ -3,7 +3,7 @@
 Fontes: BaseX (skills 136, 137, 82, 86), ECOM, mentoria Grisi (relato), manual 05/10/18. Valores do manual; o que veio da mentoria está marcado **(Grisi)**.
 
 ## 1. Sinal de demanda
-- Anúncios ativos: **50–100 = loja pequena ativa (Grisi)**; **>500 = sinal forte (BaseX)**. Registrar a contagem e a data.
+- Anúncios ativos: **50–100 (Grisi) e 50–200 (BaseX 136) = faixa de loja; >500 = sinal de nicho consolidado**. Também: preço mediano 49–79, coleção ≥20 produtos, oferta com contexto. Registrar a contagem e a data.
 - Dias no ar do anúncio mais antigo (quanto mais, mais provável que dê lucro). Nº de criativos diferentes.
 - Países alcançados (a Ad Library só mostra o que alcançou a UE/UK sem token especial; ver `00-MANUAL/lacunas/meta-apis.md`).
 

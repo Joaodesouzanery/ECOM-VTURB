@@ -17,7 +17,7 @@ Pergunta aberta: **"o do Guilherme"** (curso ou pessoa?) não está claro; se fo
 
 ## 21.2 Pacote de contexto
 Em `ferramentas/minerador/contexto/`:
-- `criterios-loja.md`: sinais de demanda (50–100 e >500 anúncios), oferta, economia, site/funil, marca, riscos.
+- `criterios-loja.md`: sinais de demanda (50–200 anúncios para lojas; >500 só para nichos), oferta, economia, site/funil, marca, riscos.
 - `formato-relatorio.md`: relatório padrão com evidência por afirmação.
 Skill: `analisa-loja-oferta`. Para aprofundar, a IA lê as skills 136/137/82 do BaseX em vez de reescrevermos.
 
@@ -33,3 +33,8 @@ Skill: `analisa-loja-oferta`. Para aprofundar, a IA lê as skills 136/137/82 do 
 - O minerador não foi testado com token real.
 - Contagens e métricas da mentoria são relato.
 - IA pode errar: o relatório é triagem, não decisão.
+
+## Atualização 11/12/2026
+- "Guilherme" = o curso BaseX / Sistema X / ECOM PDF, já no repositório.
+- Os prompts do Grisi nunca chegaram em texto; os nossos (`ferramentas/minerador/contexto/prompts/01–05`) os substituem e já reúnem as skills 136/137/82 do BaseX.
+- Molde de loja: [[22-padrao-de-loja-de-nicho]].
