@@ -25,3 +25,5 @@ Padrão repetido: lojas pequenas, nicho estreito (joias, óculos, cosméticos, c
 3. O que descartou as 29 lojas?
 4. Gateway 6%: de qual país/plano?
 5. Qual mercado a mentoria recomenda para começar?
+
+**12/12/2026:** primeiro pedido da HellCat: taxa observada de 5,4% + US$0,30 (US$4,36 sobre US$75,31), perto do "6% + 0,30" da mentoria. Ver `06-MARCA/referencias/hellcatjewels/metricas-2026-12-12.md`.

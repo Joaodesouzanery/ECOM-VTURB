@@ -1,0 +1,5 @@
+# BLOX (useblox.com.br) · anatomia (13/12/2026, só estudo)
+Óculos de sol (BRL). Tema **Impact** (loja oficial de temas). 90 produtos, mediana R$179. O nome do tema publicado é a própria campanha: "12.12 - 2º Óculos por R$12".
+**Home em ordem:** barra de anúncio com 5 mensagens (2º óculos por R$12, envio expresso SP, UV400, 6x sem juros, 20% cashback) → cabeçalho com menu de **combos** (em dobro, feminino, masculino, casal) → vídeo hero → coleção da campanha (preço riscado R$299 → R$179, escolha de cor no card) → texto de impacto ("+500.000 óculos entregues") → slider de fotos → coleção de acessórios (cross-sell) → blocos → rodapé com 5 benefícios (frete acima de R$249, troca 7 dias, compra segura, 6 anos de mercado, atendimento humano com horário).
+**Oferta:** "leve o 2º por R$12" (data comemorativa 12.12) + combos fixos + cashback. Confirma a nota do Grisi: **a Blox troca a oferta toda hora** e cria um tema por campanha.
+**Lição:** duplicar o tema por campanha (igual aos rascunhos da HellCat) e mudar só oferta, barra e hero.

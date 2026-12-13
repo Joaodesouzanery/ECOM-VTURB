@@ -44,3 +44,7 @@ Muda: nome, símbolo, paleta, tipografia, voz, vocabulário da tribo, peças, co
 Para cada referência, registrar em [[../07-GRISI/ofertas-catalogo]]: mecânica, preço efetivo, onde aparece, saturação, e a economia (custo máx. por pack com a equação do ticket, cap. 05).
 
 Prompts para aplicar: `ferramentas/minerador/contexto/prompts/`.
+
+## Atualização 13/12/2026
+- Mínimo comprovado: 8 seções (a HellCat ao vivo usa só 8). Matriz com outras 5 lojas: [[25-secoes-essenciais]].
+- Teste por rascunho de tema: duplicar, mudar uma seção, pré-visualizar, publicar; um tema por campanha.

@@ -1,0 +1,5 @@
+# Vista Marini (vistamarini.com.br) · anatomia (13/12/2026, só estudo)
+Sandálias/clogs (BRL). Tema "A Release". 88 produtos, mediana R$249.
+**Home em ordem:** barra de anúncio (Natal: "o par + 3 presentes"; frete grátis acima de R$200) → cabeçalho (modelos, best sellers, acessórios, ajuda) → hero ("O clássico com design moderno") → **compre por estilo** (coleções por modelo) → blocos duplos → best-sellers (preço riscado R$329 → R$289, 3x sem juros) → faixa rolante (1ª troca grátis, garantia, frete, app) → slider de **materiais** (cortiça, EVA, camurça: benefício + sustentabilidade) → banner "Nossa história" → Instagram → blog → FAQ → ícones → rodapé.
+**Oferta:** brinde (3 presentes na compra) + frete grátis acima de valor + preço riscado + parcelamento. Brinde em vez de desconto protege o preço.
+**Página "Nossa história":** origem (Costa Amalfitana), propósito ("uma marca que você sente, não apenas veste"), valores (leveza com propósito…), comunidade. Modelo de "Our story" para o manual 15.

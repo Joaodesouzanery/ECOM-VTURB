@@ -28,6 +28,7 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 22 | [[22-padrao-de-loja-de-nicho]] | Molde de loja de nicho (seções, imagens, copy, oferta) |
 | 23 | [[23-processo-de-criacao-de-loja-de-nicho]] | Processo único de criação, etapa a etapa |
 | 24 | [[24-ferramentas-usadas-na-criacao]] | Ferramentas usadas |
+| 25 | [[25-secoes-essenciais]] | Quais seções bastam (matriz de 6 lojas) |
 | — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).

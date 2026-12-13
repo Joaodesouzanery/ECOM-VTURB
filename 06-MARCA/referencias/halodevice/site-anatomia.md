@@ -1,0 +1,5 @@
+# HALO (halodevice.com.br) · anatomia da home (lida em 13/12/2026, só estudo)
+Anel inteligente e pulseira de saúde (BRL). Tema próprio ("Gentech"). 13 produtos, mediana R$97,90 nos acessórios (o anel principal é mais caro).
+**Seções em ordem:** cabeçalho com menu de ajuda grande (tamanho, trocas, rastreio, modo de uso) → hero com vídeo ("Tecnologia sem distração") → transição → produto em destaque (Ring/Band) → "Transformando vidas" → vídeo → **na mídia** (logos) → **presença global com números** (21 milhões de noites, 12+ países) → app (prints) → stories do Instagram (75 mil) → benefícios por caso de uso (sono, longevidade, performance, ciclo, estresse, cada um com CTA) → destaque (à prova d'água) → **depoimentos de atletas** → B2B (empresas) → FAQ → rodapé.
+**Oferta:** não há oferta agressiva na home; vende autoridade e dado (prova numérica, imprensa, atletas).
+**Lição:** para produto de valor alto, a prova (números, mídia, especialistas) substitui a oferta. Seções "guia de tamanho" e "como usar" no menu reduzem devolução.
