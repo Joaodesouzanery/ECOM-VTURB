@@ -35,6 +35,6 @@ Skill: `analisa-loja-oferta`. Para aprofundar, a IA lê as skills 136/137/82 do 
 - IA pode errar: o relatório é triagem, não decisão.
 
 ## Atualização 11/12/2026
-- "Guilherme" = o curso BaseX / Sistema X / ECOM PDF, já no repositório.
+- "Guilherme" = professor do curso ECOM (`03-ECOM/`); o tema da Jourmier ("Guilherme Sales") é dele, segundo o usuário.
 - Os prompts do Grisi nunca chegaram em texto; os nossos (`ferramentas/minerador/contexto/prompts/01–05`) os substituem e já reúnem as skills 136/137/82 do BaseX.
 - Molde de loja: [[22-padrao-de-loja-de-nicho]].

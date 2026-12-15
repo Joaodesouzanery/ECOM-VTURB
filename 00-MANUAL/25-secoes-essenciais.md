@@ -34,3 +34,7 @@ Lido do HTML das homes (só estudo). HellCat roda com **8 seções** e vende; lo
 Duplicar o tema → mudar **uma** seção ou a campanha (ex.: "cabeçalho (prévia)", "oferta (prévia)", "12.12 - 2º óculos por R$12") → pré-visualizar no celular → publicar → manter o anterior para voltar. Um tema por campanha.
 
 Molde completo: [[22-padrao-de-loja-de-nicho]]. Fichas: `06-MARCA/referencias/<loja>/site-anatomia.md`.
+
+## Resposta direta: são as mesmas? quais no início?
+Cerca de 70% se repete em todas: barra de anúncio, cabeçalho, hero, benefícios, grade, prova, rodapé. O resto muda com o ticket e o estilo.
+**Para começar:** as 8 seções da HellCat + páginas: produto, carrinho com oferta aplicada, envios, devoluções, contato, rastreio, guia de tamanho, sobre/nossa história, privacidade, termos. Prioridade: hero com oferta → grade → confiança → políticas → prova. Acrescentar FAQ, vídeo e história quando houver dado mostrando dúvida ou objeção.
