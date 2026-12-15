@@ -31,4 +31,4 @@ Extração detalhada de cada aula, na ordem do curso, escrita para quem está co
 | 21 | juridico tributario | [Atualização Jurídica e Tributária 2025](12-juridico-tributario/21-atualizacao-2025/extracao.md) | Luan Leal e Caio | 1h19 | 9 |
 | 22 | email marketing | [E-mail Marketing](13-email-marketing/22-email-marketing/extracao.md) | Theo | 2h45 | 4 |
 
-Roadmap: [../ROADMAP.md](../ROADMAP.md). Referências visuais: [referencias/](referencias/).
+Roadmap: [ROADMAP.md](ROADMAP.md). Referências visuais: [referencias/](referencias/).

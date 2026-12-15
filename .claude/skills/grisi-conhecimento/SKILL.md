@@ -4,4 +4,4 @@ description: Responde sobre a mentoria e o curso do Grisi (as 22 aulas da Comuni
 ---
 Leia `07-GRISI/analise.md` primeiro; `lojas-mapeadas.md` para a lista; `notas-mentoria.md` só para citar. Tudo é relato do usuário e não verificado; sinalize divergências com o manual (taxa de 6% x 10%, 50–100 x >500 anúncios).
 
-Aulas do curso: `07-GRISI/ROADMAP.md` (ordem de execução) e `07-GRISI/aulas/README.md` (índice). Cada `extracao.md` tem glossário, minutos do vídeo e checklist; cite aula e minuto. 🇧🇷 = só Brasil. Skills derivadas: `auditoria-de-loja`, `meta-ads-teste-catalogo`, `email-marketing-klaviyo`.
+Aulas do curso: `Comunidade Grisi - Aulas/ROADMAP.md` (ordem de execução) e `Comunidade Grisi - Aulas/README.md` (índice). Cada `extracao.md` tem glossário, minutos do vídeo e checklist; cite aula e minuto. 🇧🇷 = só Brasil. Skills derivadas: `auditoria-de-loja`, `meta-ads-teste-catalogo`, `email-marketing-klaviyo`.
