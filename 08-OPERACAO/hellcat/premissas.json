@@ -1,0 +1,18 @@
+{
+  "_leia": "Premissas do painel. Troque os valores marcados como estimativa quando tiver o número real (DSers/Sanyu).",
+  "cambio_brl_por_usd": 5.75,
+  "custo_por_anel_usd": 3.50,
+  "frete_por_pedido_usd": 5.00,
+  "taxa_gateway_pct": 0.06,
+  "taxa_fixa_por_pedido_usd": 0.30,
+  "cpa_ideal_pct_do_ticket": [0.25, 0.30],
+  "atc_pct_do_cpa_ideal": [0.10, 0.30],
+  "ic_pct_do_cpa_ideal": [0.30, 0.60],
+  "conversao_checkout_minima": 0.25,
+  "ofertas": [
+    {"nome": "1 anel", "aneis": 1, "preco_usd": 29.90},
+    {"nome": "Compra 1 leva 2 (3 anéis)", "aneis": 3, "preco_usd": 39.90},
+    {"nome": "Compra 2 leva 3 (5 anéis)", "aneis": 5, "preco_usd": 69.90}
+  ],
+  "estimativas_pendentes": ["custo_por_anel_usd", "frete_por_pedido_usd", "cambio_brl_por_usd"]
+}
