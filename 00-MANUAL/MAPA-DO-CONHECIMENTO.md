@@ -29,6 +29,7 @@
 - [[18-devolucoes-e-reembolsos]] e [[19-oferta-validada]].
 
 - [[../07-GRISI/README|07-GRISI]] (mentoria), [[20-como-criar-marca-de-nicho-estilo-hellcat]], [[21-contexto-para-mineracao-com-ia]], [[../06-MARCA/referencias/hellcatjewels/raio-x]].
+- Track Hunter: [[../04-MARKETING/ferramentas/trackhunter]]; lucro por anúncio: [[29-lucro-por-anuncio]]; criativos IA: [[30-criativos-com-ia]]; diagnóstico HellCat: [[../06-MARCA/referencias/hellcatjewels/diagnostico-funil-2026-12-16]].
 - Ads e diagnóstico: [[26-quando-as-vendas-param]]; 80/20: [[27-80-20-da-operacao]]; ofertas: [[28-criacao-de-ofertas]]; [[INVENTARIO-DE-ENTREGAS]].
 - Processo único de criação: [[23-processo-de-criacao-de-loja-de-nicho]].
 - Molde de loja: [[22-padrao-de-loja-de-nicho]], [[../06-MARCA/referencias/hellcatjewels/site-anatomia]], [[../06-MARCA/projetos/gotico-romantico/brief|projeto gótico romântico]], [[../07-GRISI/ofertas-catalogo]].

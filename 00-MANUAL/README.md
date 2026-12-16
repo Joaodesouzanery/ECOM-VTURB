@@ -32,6 +32,8 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 26 | [[26-quando-as-vendas-param]] | Lógica dos ads e diagnóstico quando param |
 | 27 | [[27-80-20-da-operacao]] | 80/20 por fase + kit de revisão manual |
 | 28 | [[28-criacao-de-ofertas]] | Criação de ofertas |
+| 29 | [[29-lucro-por-anuncio]] | Lucro por anúncio (script próprio) |
+| 30 | [[30-criativos-com-ia]] | Plano de criativos com IA |
 | — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).

@@ -1,0 +1,274 @@
+{
+ "data": [
+  {
+   "ad_name": "ADS001-BUY1GET2-TRIBO-VIDEO",
+   "date_start": "2026-12-01",
+   "spend": 20,
+   "impressions": 4000,
+   "inline_link_clicks": 40,
+   "frequency": 1.1,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 2
+    },
+    {
+     "action_type": "video_view",
+     "value": 1400
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS001-BUY1GET2-TRIBO-VIDEO",
+   "date_start": "2026-12-02",
+   "spend": 25,
+   "impressions": 4000,
+   "inline_link_clicks": 48,
+   "frequency": 1.3,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 2
+    },
+    {
+     "action_type": "video_view",
+     "value": 1400
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS001-BUY1GET2-TRIBO-VIDEO",
+   "date_start": "2026-12-03",
+   "spend": 30,
+   "impressions": 4000,
+   "inline_link_clicks": 50,
+   "frequency": 1.5,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 3
+    },
+    {
+     "action_type": "video_view",
+     "value": 1400
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS001-BUY1GET2-TRIBO-VIDEO",
+   "date_start": "2026-12-04",
+   "spend": 30,
+   "impressions": 4000,
+   "inline_link_clicks": 38,
+   "frequency": 1.9,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 1
+    },
+    {
+     "action_type": "video_view",
+     "value": 1400
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS001-BUY1GET2-TRIBO-VIDEO",
+   "date_start": "2026-12-05",
+   "spend": 30,
+   "impressions": 4000,
+   "inline_link_clicks": 30,
+   "frequency": 2.3,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 0
+    },
+    {
+     "action_type": "video_view",
+     "value": 1400
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS002-BUY1GET2-PRESENTE-ESTATICO",
+   "date_start": "2026-12-01",
+   "spend": 15,
+   "impressions": 3000,
+   "inline_link_clicks": 25,
+   "frequency": 1.2,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 0
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS002-BUY1GET2-PRESENTE-ESTATICO",
+   "date_start": "2026-12-02",
+   "spend": 15,
+   "impressions": 3000,
+   "inline_link_clicks": 25,
+   "frequency": 1.2,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 0
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS002-BUY1GET2-PRESENTE-ESTATICO",
+   "date_start": "2026-12-03",
+   "spend": 15,
+   "impressions": 3000,
+   "inline_link_clicks": 25,
+   "frequency": 1.2,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 0
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS002-BUY1GET2-PRESENTE-ESTATICO",
+   "date_start": "2026-12-04",
+   "spend": 15,
+   "impressions": 3000,
+   "inline_link_clicks": 25,
+   "frequency": 1.2,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 0
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS002-BUY1GET2-PRESENTE-ESTATICO",
+   "date_start": "2026-12-05",
+   "spend": 15,
+   "impressions": 3000,
+   "inline_link_clicks": 25,
+   "frequency": 1.2,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 0
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS003-BUY1GET2-OFERTA-CARROSSEL",
+   "date_start": "2026-12-01",
+   "spend": 18,
+   "impressions": 3500,
+   "inline_link_clicks": 45,
+   "frequency": 1.1,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 2
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS003-BUY1GET2-OFERTA-CARROSSEL",
+   "date_start": "2026-12-02",
+   "spend": 18,
+   "impressions": 3500,
+   "inline_link_clicks": 45,
+   "frequency": 1.1,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 2
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS003-BUY1GET2-OFERTA-CARROSSEL",
+   "date_start": "2026-12-03",
+   "spend": 18,
+   "impressions": 3500,
+   "inline_link_clicks": 45,
+   "frequency": 1.1,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 2
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS003-BUY1GET2-OFERTA-CARROSSEL",
+   "date_start": "2026-12-04",
+   "spend": 18,
+   "impressions": 3500,
+   "inline_link_clicks": 45,
+   "frequency": 1.1,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 2
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "ad_name": "ADS003-BUY1GET2-OFERTA-CARROSSEL",
+   "date_start": "2026-12-05",
+   "spend": 18,
+   "impressions": 3500,
+   "inline_link_clicks": 45,
+   "frequency": 1.1,
+   "actions": [
+    {
+     "action_type": "purchase",
+     "value": 2
+    },
+    {
+     "action_type": "video_view",
+     "value": 0
+    }
+   ]
+  }
+ ]
+}
