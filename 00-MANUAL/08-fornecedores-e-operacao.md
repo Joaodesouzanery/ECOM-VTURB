@@ -12,6 +12,8 @@ Fonte completa e fiel: [fontes/fatos-fornecedores-logistica.md](fontes/fatos-for
 **Catálogo × fornecedor:** "o catálogo monta a loja; o fornecedor manda a caixa" (Aula Fornecedor). A premissa do módulo: lucra mais quem compra mais barato; o mercado chinês segue o mais vantajoso mesmo com taxações.
 
 ## 8.2 Passo a passo: abrir conta, ligar à loja e cotar
+> Fluxo prático da Maximeta (DSers para montar a loja, Sanyu para processar pedidos): ver [29-conexao-de-produtos-dsers-sanyu](29-conexao-de-produtos-dsers-sanyu.md).
+
 ```mermaid
 flowchart TD
     A[Shopify › Apps › buscar o fornecedor] --> B[Instalar e liberar acesso<br/>ele lê os pedidos da loja]
