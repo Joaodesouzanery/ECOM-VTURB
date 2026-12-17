@@ -26,6 +26,8 @@ Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passo
 ## Contexto e apoio
 - [O projeto em uma página](00-contexto/projeto.md): sócios, loja, oferta, verba, regras com os mentores.
 - [Registro de decisões, testes e aprendizados](00-contexto/decisoes-e-aprendizados.md)
+- [Divisão de tarefas para um time de 3](00-contexto/divisao-de-tarefas-time-de-3.md)
+- [Conversa do grupo com o Grisi (16/12): teste de criativos, estrutura, fornecedor](F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md)
 - [Perguntas para os mentores e para a Ella](00-contexto/perguntas-para-os-mentores.md)
 - [Como trabalhar com o Aure](00-contexto/como-trabalhar-com-o-aure.md)
 - [Métodos de pesquisa que funcionam](ferramentas/metodos-de-pesquisa.md)

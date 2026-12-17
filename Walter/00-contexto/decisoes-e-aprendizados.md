@@ -4,6 +4,10 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 17/12/2026 | Pendência | Divisão de tarefas do time de 3 em papéis A (dados), B (criativos), C (loja e fornecedor) | Proposta, falta decidir quem assume cada papel | `00-contexto/divisao-de-tarefas-time-de-3.md` |
+| 17/12/2026 | Aprendizado | Grupo: ~10 criativos em teste, 2 vendas vieram de criativos com pouco gasto; estrutura 1-1-10 CBO; cortar quem gastou o suficiente; fornecedora deu desconto de US$4 (3 itens) e US$6 (5 itens) | Fase atual é validar criativo e país; desconto sobe o CPA máximo em ~R$23/R$34 (hipótese) | `F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md` |
+| 17/12/2026 | Pendência | Posição do projeto sobre avaliações copiadas e imagens de marcas: não recomendado (risco legal e de bloqueio) | Decidir com Aure e mentores | `F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md` seção 4 |
+| 17/12/2026 | Aprendizado | 3 primeiras vendas: sobra US$117,20; 2 do anúncio = empate (CPA ~R$271) | CPA ideal pack 3: R$57–69; pack 5: R$100–121 | `00-MANUAL/32-ponto-de-equilibrio.md` |
 | 16/12/2026 | Decisão | Todo conhecimento do projeto vai para `Walter/` no repositório; mudanças sérias fora dela só por PR | Centralizar e proteger o conteúdo dos outros | `REGRAS.md` |
 | 15/12/2026 | Aprendizado | Mapeados ~45 criadores de drop global; top 10 definido | Régua de preço de mentoria BR: R$497–648 (curso gravado) | `referencias/quem-seguir.md` |
 | 11/12/2026 | Aprendizado | 11 de 24 lojas do Grisi passam nos filtros; 17+ usam "leve mais" com desconto automático | Padrão: preço 45–55 riscado ~70, prova social com número no topo | `F1-concorrentes-e-paises/mineracao-ofertas-grisi.md` |
