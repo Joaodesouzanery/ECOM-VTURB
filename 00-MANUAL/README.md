@@ -34,6 +34,9 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 28 | [[28-criacao-de-ofertas]] | Criação de ofertas |
 | 29 | [[29-lucro-por-anuncio]] | Lucro por anúncio (script próprio) |
 | 30 | [[30-criativos-com-ia]] | Plano de criativos com IA |
+| 31 | [[31-painel-proprio-shopify-meta]] | Painel próprio Shopify + Meta (substitui a Track Hunter por ora) |
+| 32 | [[32-ponto-de-equilibrio]] | Ponto de equilíbrio e CPA máximo/ideal (script `ponto_equilibrio.py`) |
+| 33 | [[33-parcerias-de-conteudo]] | Parcerias de conteúdo real (permuta de ajuda por fotos/criativos) |
 | — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).

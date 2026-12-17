@@ -29,6 +29,7 @@
 - [[18-devolucoes-e-reembolsos]] e [[19-oferta-validada]].
 
 - [[../07-GRISI/README|07-GRISI]] (mentoria), [[20-como-criar-marca-de-nicho-estilo-hellcat]], [[21-contexto-para-mineracao-com-ia]], [[../06-MARCA/referencias/hellcatjewels/raio-x]].
+- Painel próprio Shopify+Meta: [[31-painel-proprio-shopify-meta]]; ponto de equilíbrio: [[32-ponto-de-equilibrio]]; parcerias de conteúdo real: [[33-parcerias-de-conteudo]]; relatos de aula do Grisi: [[../07-GRISI/relatos-de-aula]].
 - Track Hunter: [[../04-MARKETING/ferramentas/trackhunter]]; lucro por anúncio: [[29-lucro-por-anuncio]]; criativos IA: [[30-criativos-com-ia]]; diagnóstico HellCat: [[../06-MARCA/referencias/hellcatjewels/diagnostico-funil-2026-12-16]].
 - Ads e diagnóstico: [[26-quando-as-vendas-param]]; 80/20: [[27-80-20-da-operacao]]; ofertas: [[28-criacao-de-ofertas]]; [[INVENTARIO-DE-ENTREGAS]].
 - Processo único de criação: [[23-processo-de-criacao-de-loja-de-nicho]].

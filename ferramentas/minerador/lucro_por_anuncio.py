@@ -9,13 +9,31 @@ Para baixar o JSON real: meta_insights.py com --nivel ad (e time_increment=1, ve
 """
 import argparse, json, os
 from collections import defaultdict
+from urllib.parse import urlparse, parse_qs
+
+def pedidos_por_anuncio(arquivo, custo_item, frete):
+    """Lê pedidos da Shopify (JSON {'orders': [...]} da Admin API ou export equivalente) e soma por
+    (dia, anúncio) usando utm_content em landing_site. Devolve {(dia, anuncio): dict(compras, receita, custo, reemb)}.
+    O anúncio precisa ter UTM dinâmico: utm_content={{ad.name}} (ver 00-MANUAL/31)."""
+    out = defaultdict(lambda: dict(compras=0, receita=0.0, custo=0.0, reemb=0.0))
+    for o in json.load(open(arquivo)).get('orders', []):
+        q = parse_qs(urlparse(o.get('landing_site') or '').query)
+        ad = (q.get('utm_content') or [None])[0]
+        if not ad: continue
+        k = ((o.get('created_at') or '')[:10], ad)
+        itens = sum(int(i.get('quantity', 1)) for i in o.get('line_items', []))
+        out[k]['compras'] += 1
+        out[k]['receita'] += float(o.get('total_price', 0))
+        out[k]['custo'] += itens * custo_item + frete
+        out[k]['reemb'] += sum(float(t.get('amount', 0)) for r in o.get('refunds', []) for t in r.get('transactions', []))
+    return out
 
 def acao(lista, tipos):
     for a in lista or []:
         if a.get('action_type') in tipos: return float(a.get('value', 0))
     return 0.0
 
-def calcula(linhas, ticket, custo, taxa_pct, taxa_fixa, reemb):
+def calcula(linhas, ticket, custo, taxa_pct, taxa_fixa, reemb, reais=None):
     por_ad = defaultdict(list)
     for l in linhas:
         imp = float(l.get('impressions', 0)); gasto = float(l.get('spend', 0))
@@ -24,6 +42,13 @@ def calcula(linhas, ticket, custo, taxa_pct, taxa_fixa, reemb):
         v3 = acao(l.get('actions'), ('video_view',))
         clicks = float(l.get('inline_link_clicks', l.get('clicks', 0)))
         liquido = receita * (1 - reemb) - compras * (custo + taxa_fixa) - receita * taxa_pct
+        if reais is not None:  # pedidos reais da Shopify (por utm_content) substituem a estimativa da Meta
+            r = reais.get((l.get('date_start'), l.get('ad_name', l.get('ad_id', '?'))))
+            if r:
+                compras, receita = r['compras'], r['receita']
+                liquido = receita - r['reemb'] - r['custo'] - receita * taxa_pct - compras * taxa_fixa
+            else:
+                compras = receita = liquido = 0.0
         por_ad[l.get('ad_name', l.get('ad_id', '?'))].append(dict(
             dia=l.get('date_start'), gasto=gasto, imp=imp, compras=compras, receita=receita,
             lucro=liquido - gasto, ctr=clicks / imp if imp else 0, hook=v3 / imp if imp else 0,
@@ -53,10 +78,15 @@ def main():
     ap.add_argument('--ticket', type=float, default=29.90); ap.add_argument('--custo', type=float, default=10.47)
     ap.add_argument('--taxa-pct', type=float, default=0.054); ap.add_argument('--taxa-fixa', type=float, default=0.30)
     ap.add_argument('--reembolso', type=float, default=0.05)
+    ap.add_argument('--pedidos', help='JSON de pedidos da Shopify (orders) com utm_content = nome do anúncio')
+    ap.add_argument('--custo-item', type=float, default=3.50); ap.add_argument('--frete', type=float, default=5.00)
     a = ap.parse_args()
     f = os.path.join(os.path.dirname(__file__), 'fixtures', 'insights_ads.json') if a.fixture else a.arquivo
     linhas = json.load(open(f))['data']
-    out, acerto = calcula(linhas, a.ticket, a.custo, a.taxa_pct, a.taxa_fixa, a.reembolso)
+    reais = None
+    if a.pedidos:
+        reais = pedidos_por_anuncio(a.pedidos, a.custo_item, a.frete)
+    out, acerto = calcula(linhas, a.ticket, a.custo, a.taxa_pct, a.taxa_fixa, a.reembolso, reais)
     print('| Anúncio | Dias | Gasto | Compras | CPA | Lucro est. | Hook | CTR | Dias seguidos no lucro | Fadiga | Teto/dia lucrativo |')
     print('|---|---|---|---|---|---|---|---|---|---|---|')
     for r in out:

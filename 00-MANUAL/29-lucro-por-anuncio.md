@@ -16,3 +16,7 @@ Com dados reais: baixar insights no nível de anúncio, por dia (`meta_insights.
 
 ## Limites
 Compras e receita vêm do pixel (atribuição da Meta), não dos pedidos reais; custo é premissa. Próximo passo: cruzar com pedidos da Shopify por UTM.
+
+
+## Com pedidos reais da Shopify
+O script aceita `--pedidos pedidos.json` e passa a usar compras/receita da Shopify por `utm_content`. Passo a passo e limites em [[31-painel-proprio-shopify-meta]].
