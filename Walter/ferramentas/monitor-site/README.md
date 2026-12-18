@@ -16,11 +16,35 @@ Rodar na mão: `python3 Walter/ferramentas/monitor-site/monitor.py snapshot`. Co
 
 Sem mudança: "Walter, nada mudou no site hoje."
 
+## Shopify (conectada em 18/12/2026, só leitura)
+- Conector oficial da Shopify no Claude, ligado pelo Aure (Configurações > Plugins > Shopify). Loja "Hell Cat Jewels", moeda USD, fuso de São Paulo, plano Basic.
+- O aviso diário traz: pedidos, faturamento, ticket médio, visitas e conversão de **ontem**. Uso só consultas de leitura (ShopifyQL), nunca altero a loja.
+- Se o conector pedir login de novo: Configurações > Plugins > Shopify > três pontinhos > desconectar e conectar, ou pedir os pedidos da loja numa conversa normal do Claude, que abre o botão de login.
+- **Lucro ainda não entra**: os custos por pedido (produto, frete, imposto) estão com os mentores. Quando chegarem, o aviso passa a mostrar margem e CPA de verdade.
+
 ## Meta Ads (leitura apenas)
-As campanhas são dos mentores. **Só leitura, nunca alterar nada.** Para o resumo diário de métricas é preciso:
-1. Os mentores darem ao Aure acesso de **Analista** (só ver desempenho) à conta de anúncios da HellCAT no Gerenciador de Negócios deles.
-2. Ligar uma forma de leitura automática: um conector só de leitura no Claude ou um token `ads_read` guardado como segredo do ambiente (nunca no chat nem no GitHub). Passo a passo do token: `ferramentas/minerador/LEIA-ME.md`.
-Enquanto isso não existir, o aviso diário traz só o site.
+As campanhas são dos mentores. **Só leitura, nunca alterar nada.** O Aure já tem acesso ao Gerenciador. Falta a chave de leitura (uns 10 minutos):
+1. developers.facebook.com > Meus apps > criar app do tipo "Empresa".
+2. Explorador da API do Graph > escolher o app > marcar só `ads_read` > Gerar token.
+3. Ferramenta de depuração de token > "Estender token de acesso" (dura 60 dias; renovar a cada 60 dias).
+4. Guardar no Claude: Configurações do projeto > Ambiente na nuvem > engrenagem > Network secrets. Host `graph.facebook.com`, cabeçalho `Authorization`, valor `Bearer <token>`.
+5. Mandar no chat só o ID da conta de anúncios (`act_...`), que não é segredo.
+
+**Nunca colar o token no chat nem no GitHub.** O site `graph.facebook.com` já foi liberado na rede do ambiente (18/12). Passo a passo alternativo (usuário do sistema): `ferramentas/minerador/LEIA-ME.md`.
 
 ## Primeira foto (18/12/2026)
 41 anéis, todos a **US$34,90** sem preço riscado; oferta na home "Up to 2 Rings Free"; 7 coleções (Mais vendidos 21, Dark Omens 11, Dark Romance 10, Creatures of the Night 10, Molten Metal 10, Unholy Relics 9, New Arrivals 41); tema "HellcAT - Oficial" (Maximeta). Política de frete: entrega 5–9 dias para EUA e Europa, impostos e taxas de importação por conta da loja.
+
+## Primeira leitura da Shopify (11 a 17/12/2026)
+| Dia | Visitas | Pedidos | Faturamento |
+|---|---|---|---|
+| 11/12 | 217 | 0 | US$0 |
+| 12/12 | 403 | 1 | US$75,31 |
+| 13/12 | 309 | 1 | US$43,10 |
+| 14/12 | 47 | 0 | US$0 |
+| 15/12 | 236 | 0 | US$0 |
+| 16/12 | 257 | 1 | US$71,85 |
+| 17/12 | 282 | 1 | US$41,98 |
+| **Total** | **1.751** | **4** | **US$232,24** |
+
+Ticket médio US$58,06. **Conversão 0,17%** (1 venda a cada ~580 visitas). Referência de mercado para drop: 1% a 2% (**hipótese** de referência, não medida aqui). Leitura: tráfego está chegando; o gargalo está entre a visita e a compra (oferta, página de produto ou checkout). Próximo passo: olhar o funil (adicionar ao carrinho, iniciar checkout) por dia.
