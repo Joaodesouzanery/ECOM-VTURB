@@ -1,5 +1,7 @@
 # Time de 3: divisão de tarefas (proposta, 17/12/2026)
 
+> **Superado em 18/12/2026** pela versão 2, com mais etapas, frequência, pasta lenta por pessoa e skills: [[processos-e-papeis-detalhado]]. Mantido como histórico.
+
 **Conclusão primeiro:** dividir por **três papéis** que casam com as fases do projeto e com as pastas do repositório. Cada papel tem um dono, um ritual diário e uma "dupla" de IA (skills/agentes). Decisões de dinheiro e de campanha ficam no grupo e nos mentores. **Hipótese:** o time tem 3 pessoas e os sócios são Aure, Walter, Caneco e Paraíba; quem assume qual papel é decisão de vocês (abaixo uso A, B e C, sem nomes).
 
 ## Os 3 papéis

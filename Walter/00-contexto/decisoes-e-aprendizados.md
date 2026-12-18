@@ -4,6 +4,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 18/12/2026 | Pendência | Proposta de automações n8n (Fase 1: relatório diário, alertas, pedidos no canal) e divisão v2 do time de 3 | Aguardam aprovação do usuário | `ferramentas/automacoes-n8n-proposta.md`, `00-contexto/processos-e-papeis-detalhado.md` |
 | 17/12/2026 | Pendência | Divisão de tarefas do time de 3 em papéis A (dados), B (criativos), C (loja e fornecedor) | Proposta, falta decidir quem assume cada papel | `00-contexto/divisao-de-tarefas-time-de-3.md` |
 | 17/12/2026 | Aprendizado | Grupo: ~10 criativos em teste, 2 vendas vieram de criativos com pouco gasto; estrutura 1-1-10 CBO; cortar quem gastou o suficiente; fornecedora deu desconto de US$4 (3 itens) e US$6 (5 itens) | Fase atual é validar criativo e país; desconto sobe o CPA máximo em ~R$23/R$34 (hipótese) | `F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md` |
 | 17/12/2026 | Pendência | Posição do projeto sobre avaliações copiadas e imagens de marcas: não recomendado (risco legal e de bloqueio) | Decidir com Aure e mentores | `F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md` seção 4 |
