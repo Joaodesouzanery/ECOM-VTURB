@@ -34,6 +34,7 @@ Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passo
 - [Conversa do grupo com o Grisi (16/12): teste de criativos, estrutura, fornecedor](F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md)
 - [Perguntas para os mentores e para a Ella](00-contexto/perguntas-para-os-mentores.md)
 - [Como trabalhar com o Aure](00-contexto/como-trabalhar-com-o-aure.md)
+- [**Monitor diário do site HellCAT e do Meta Ads** (aviso às 7h47)](ferramentas/monitor-site/README.md)
 - [Métodos de pesquisa que funcionam](ferramentas/metodos-de-pesquisa.md)
 - [Quem seguir para aprender drop global](referencias/quem-seguir.md)
 

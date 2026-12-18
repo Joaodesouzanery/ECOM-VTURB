@@ -4,6 +4,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 18/12/2026 | Decisão | Monitor diário do site HellCAT (preço, fotos, textos, branding) com aviso curto às 7h47; Meta Ads entra quando houver acesso de leitura | Pedido do Aure. Achado na 1ª foto: anéis a US$34,90 (o registro antigo dizia US$29,90) e oferta "Up to 2 Rings Free" | `ferramentas/monitor-site/` |
 | 18/12/2026 | Decisão | Papéis de aprovação: o Nery (dono) publica direto e aprova PR; o Aure e os demais sócios abrem PR | Ajusta `REGRAS.md` e `CLAUDE.md` | `REGRAS.md` |
 | 18/12/2026 | Decisão | Criada a pasta `automacao/` (ideias, rotinas e 33 cartões de automação) e a matriz v3 do time de 3 | Base para o Nery aprovar o que entra em rotina | `automacao/README.md`, `00-contexto/matriz-time-de-3-completa.md` |
 | 18/12/2026 | Decisão | O projeto é do Nery: o que ele aprova entra direto na `main`; PR vale só para os outros sócios | Corrige a leitura anterior de que o dono precisava de PR | `00-contexto/processos-e-papeis-detalhado.md` |
