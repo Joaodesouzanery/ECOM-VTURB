@@ -7,6 +7,7 @@ Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, 
 
 - [ ] (18/12) "Fala, pessoal! Apareceu em todos os anúncios da HellCAT o aviso 'Requisitos incompletos: verificação do anunciante' (vou mandar o print). Isso está limitando a entrega em algum país ou dá para ignorar?"
 - [ ] (18/12) "O preço dos anéis passou de US$29,90 para US$34,90 e a home agora diz 'Up to 2 Rings Free'. Foi decisão de vocês? Quero atualizar nossa conta de margem."
+- [ ] (18/12) "Chegam mensagens de clientes no Instagram e no Facebook (ex.: uma de 6 dias atrás perguntando se o Web Weaver Ring tem estoque, ainda sem resposta). Vocês costumam responder? Quem fica responsável e em quanto tempo? Se for a gente, tem algum padrão de resposta?"
 
 ## Urgentes
 - [ ] 1. A campanha vai rodar nos EUA? O imposto de ~31% sobre bijuteria é pago pela loja (envio DDP) ou pelo cliente na entrega? Pelo nosso estudo, o pedido de 3 anéis nos EUA quase não deixa margem (~US$2).
