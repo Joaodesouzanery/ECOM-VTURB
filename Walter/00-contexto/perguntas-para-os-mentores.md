@@ -5,7 +5,7 @@ Só o que depende deles. Quando uma pergunta for respondida, escreva a resposta 
 ## Pendentes para mandar (lembrete diário)
 Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, marque `[x]` com a data. Quando responderem, leve a resposta para a pergunta certa abaixo.
 
-- [ ] (18/12) "Fala, pessoal! Apareceu em todos os anúncios da HellCAT o aviso 'Requisitos incompletos: verificação do anunciante' (vou mandar o print). Isso está limitando a entrega em algum país ou dá para ignorar?"
+- [ ] (18/12) "Fala, pessoal! Apareceu em todos os anúncios da HellCAT o aviso 'Requisitos incompletos: verificação do anunciante' (vou mandar o print). No Gerenciador a faixa diz que a verificação é exigida para anúncios em Taiwan. Como a campanha é WW, isso só bloqueia Taiwan ou afeta a entrega em outros países? Vale fazer a verificação ou tirar Taiwan?"
 - [ ] (18/12) "O preço dos anéis passou de US$29,90 para US$34,90 e a home agora diz 'Up to 2 Rings Free'. Foi decisão de vocês? Quero atualizar nossa conta de margem."
 - [ ] (18/12) "Chegam mensagens de clientes no Instagram e no Facebook (ex.: uma de 6 dias atrás perguntando se o Web Weaver Ring tem estoque, ainda sem resposta). Vocês costumam responder? Quem fica responsável e em quanto tempo? Se for a gente, tem algum padrão de resposta?"
 
