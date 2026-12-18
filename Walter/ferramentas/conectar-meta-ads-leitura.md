@@ -29,6 +29,8 @@ As campanhas da HellCAT são dos mentores (Grisi e Ian). **O Claude só lê. Nun
 12. Tela **"Requisitos"**: aparece "Nenhum requisito identificado". Clique em **"Avançar"**.
 13. Tela **"Visão geral"**: confira (nome HellCAT leitura, caso de uso API de Marketing, nenhuma empresa) e clique no botão verde **"Criar aplicativo"** (canto inferior direito). Se pedir a senha do Facebook, digite.
 
+13b. Abre o **Painel** do app ("Personalização do app e requisitos"). Não precisa publicar nem virar "Provedor de Tecnologia". Só confira: clique na 1ª linha, **"Personalizar o caso de uso 'Criar e gerenciar anúncios com a API de Marketing'"**. Na lista "Permissões e recursos", a linha **ads_read** deve estar como **"Pronto para teste"**. Se estiver, não clique em nada (se tiver botão "Adicionar", clique).
+
 ## Parte 3: gerar a chave de leitura
 14. Abra **developers.facebook.com/tools/explorer** (Explorador da Graph API).
 15. No painel da **direita**, em "App da Meta", escolha **HellCAT leitura**.
