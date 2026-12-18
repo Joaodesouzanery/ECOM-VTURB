@@ -1,0 +1,45 @@
+<div class="twirl-recent page-width" data-current="{{ product.handle }}" hidden>
+  <h2 class="twirl-recent__title">{{ section.settings.title }}</h2>
+  <div class="twirl-recent__track"></div>
+</div>
+<script>
+(function () {
+  var root = document.currentScript.previousElementSibling;
+  var key = 'twirl_recent';
+  var current = root.dataset.current;
+  var list = [];
+  try { list = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) {}
+  var show = list.filter(function (h) { return h !== current; }).slice(0, 6);
+  if (current) {
+    list = [current].concat(list.filter(function (h) { return h !== current; })).slice(0, 12);
+    try { localStorage.setItem(key, JSON.stringify(list)); } catch (e) {}
+  }
+  if (!show.length) return;
+  var track = root.querySelector('.twirl-recent__track');
+  Promise.all(show.map(function (h) {
+    return fetch('{{ routes.root_url | remove_last: '/' }}/products/' + h + '.js').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  })).then(function (items) {
+    items.filter(Boolean).forEach(function (p) {
+      var a = document.createElement('a');
+      a.className = 'twirl-recent__card';
+      a.href = p.url;
+      var img = document.createElement('img');
+      img.src = (p.featured_image || '') + (p.featured_image ? (p.featured_image.indexOf('?') > -1 ? '&' : '?') + 'width=400' : '');
+      img.alt = p.title; img.loading = 'lazy'; img.width = 400; img.height = 400;
+      var t = document.createElement('span'); t.textContent = p.title;
+      var pr = document.createElement('span'); pr.textContent = (p.price / 100).toLocaleString(undefined, { style: 'currency', currency: {{ cart.currency.iso_code | json }} });
+      a.append(img, t, pr); track.appendChild(a);
+    });
+    if (track.children.length) root.hidden = false;
+  });
+})();
+</script>
+{% schema %}
+{
+  "name": "Recently viewed",
+  "tag": "section",
+  "class": "section",
+  "settings": [ { "type": "text", "id": "title", "label": "Heading", "default": "Recently viewed" } ],
+  "presets": [ { "name": "Recently viewed" } ]
+}
+{% endschema %}

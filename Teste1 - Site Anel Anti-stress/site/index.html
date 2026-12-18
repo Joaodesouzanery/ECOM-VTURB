@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twirl &amp; Co</title>
+<meta name="claude:search" content="A working storefront for a fidget ring jewelry brand: home page, best sellers, new arrivals, collections, product pages with photo galleries and a slide-out cart with buy 2 get 1 and buy 3 get 2 bundle pricing. Rose, cream and gold palette, made for phone and desktop. Similar to a Shopify jewelry store.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="topmarq"></div>
+<header class="hdr">
+  <div class="hdr-top">
+    <div><button class="burger" id="burger" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+    <a href="#home" class="logo">Twirl<span>&amp;</span>Co</a>
+    <div class="icons">
+      <button aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+      <button aria-label="Account"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+      <button aria-label="Cart" id="cartBtn"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="count" id="count" hidden>0</span></button>
+    </div>
+  </div>
+  <nav class="nav"><ul id="navList"></ul></nav>
+</header>
+<main id="app"></main>
+<section class="news">
+  <div class="wrap">
+    <h2>Join the circle</h2>
+    <p>New drops and early access to bundles, about twice a month.</p>
+    <form id="newsForm"><input id="newsEmail" type="email" placeholder="Your email" aria-label="Email"><button class="btn">Sign up</button></form>
+    <p id="newsMsg" style="margin-top:12px"></p>
+  </div>
+</section>
+<footer class="ft">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a href="#home" class="logo">Twirl&amp;Co</a>
+        <p style="margin:0;max-width:300px">Anti-stress rings that look like fine jewelry. A quiet spin for busy hands.</p>
+        <span class="tpl"><b>★★★★★</b> 5,000+ reviews on Trustpilot</span>
+        <div class="soc"><a href="#home" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a><a href="#home" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3v12a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5"/></svg></a><a href="#home" aria-label="Pinterest"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m10 21 2-9"/></svg></a></div>
+      </div>
+      <div><h4>Shop</h4><ul id="ftShop"></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#help">Shipping &amp; delivery</a></li><li><a href="#help">Returns &amp; exchanges</a></li><li><a href="#help">Ring size guide</a></li><li><a href="#help">Track your order</a></li><li><a href="#help">FAQ</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>support@yourdomain.com</li><li>Mon to Fri, 9am to 6pm CET</li><li>We answer within 24 hours</li></ul></div>
+    </div>
+    <div class="row">
+      <div class="pay"><span>VISA</span><span>Mastercard</span><span>AMEX</span><span>PayPal</span><span>Apple Pay</span><span>Google Pay</span><span>Klarna</span></div>
+      <div style="display:flex;gap:8px"><select aria-label="Language"><option>English</option><option>Deutsch</option><option>Français</option><option>Español</option><option>Italiano</option><option>Nederlands</option></select><select aria-label="Currency"><option>USD $</option><option>EUR €</option><option>GBP £</option></select></div>
+    </div>
+    <div class="row" style="border:0;margin-top:12px;padding-top:0;font-size:12px"><span>© 2026 Twirl &amp; Co. Company name, address and registration number go here.</span><span><a href="#help">Privacy</a> · <a href="#help">Terms</a> · <a href="#help">Refund policy</a></span></div>
+  </div>
+</footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Cart"></aside>
+<nav class="mnav" id="mnav"></nav>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
