@@ -63,6 +63,13 @@ Termos:
 | Campanha | Orçamento | Para que serve | Conjuntos |
 |---|---|---|---|
 | [CBO Teste] [Ads 01] [Estáticos] [WW] | R$100/dia, desde 11/12 | **Testar criativos**: 10 anúncios estáticos (AD1–AD10) no mundo todo, para achar os que vendem | 1 conjunto "[WW] [Aberto]": mundo todo, menos 16 países (ex.: Índia, Brasil, Taiwan, Singapura, Romênia) |
-| [CBO] [Teste de Países] [Ads 02] | R$180/dia, desde 18/12 | **Testar regiões**: os mesmos anúncios em 5 blocos de países, e a CBO mostra onde a venda sai mais barata. É o "afunilar" | América do Norte (EUA, Canadá); França e Sul da Europa (FR, IT, ES, PT, GR, MT); Inglês, Japão e Israel (GB, IE, AU, NZ, JP, IL); Alemão e Benelux (DE, AT, CH, NL, BE, LU); Nórdicos e Leste (15 países) |
+| [CBO] [Teste de Países] [Ads 02] | R$180/dia, desde 18/12 | **Testar regiões**: criativos novos (CTV-21 a CTV-30, em pares) em 5 blocos de países, e a CBO mostra onde a venda sai mais barata. É o "afunilar" | América do Norte (EUA, Canadá); França e Sul da Europa (FR, IT, ES, PT, GR, MT); Inglês, Japão e Israel (GB, IE, AU, NZ, JP, IL); Alemão e Benelux (DE, AT, CH, NL, BE, LU); Nórdicos e Leste (15 países) |
 
 Leitura: a 1ª campanha acha o **anúncio** vencedor; a 2ª acha a **região** vencedora. Depois o natural é escalar o par anúncio + região que vender mais barato. Isso responde em parte a pergunta nº 2 aos mentores ("como vão afunilar"). **Hipótese** sobre o próximo passo; confirmar com eles.
+
+## Quem mexeu na conta em 17/12 à noite (registro de atividades, só leitura)
+- 23h39 (SP): campanha "[CBO] [Teste de Países] [Ads 02]" criada.
+- 23h46: a Meta aprovou os anúncios (é a notificação "Seus anúncios foram aprovados" que chegou ao Aure).
+- 23h49–23h50: **Ian Lemos** (mentor) ativou os 5 conjuntos e os anúncios CTV-21+22 a CTV-29+30.
+- Nenhuma ação do Aure nem do Claude na conta. Criar o app "HellCAT leitura" e a chave `ads_read` não gera anúncio nem notificação de aprovação.
+- Dá para ver isso sempre: Gerenciador > menu ☰ > "Histórico de atividades" (ou pela API, campo `activities`).
