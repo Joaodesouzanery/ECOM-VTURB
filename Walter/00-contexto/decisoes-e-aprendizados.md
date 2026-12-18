@@ -4,6 +4,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 18/12/2026 | Decisão | Meta Ads: acesso do Claude é **só leitura** (permissão `ads_read`). Nunca mexer nas campanhas, que são dos mentores. Objetivo: estudo do Aure e dos sócios | Regra do Aure | `ferramentas/conectar-meta-ads-leitura.md` |
 | 18/12/2026 | Aprendizado | Shopify conectada ao Claude (só leitura). 11–17/12: 1.751 visitas, 4 pedidos, US$232, ticket US$58, conversão 0,17% | Gargalo está na conversão, não no tráfego. Aviso diário passa a trazer os números de ontem; Meta Ads entra quando houver token `ads_read` | `ferramentas/monitor-site/README.md` |
 | 18/12/2026 | Decisão | Monitor diário do site HellCAT (preço, fotos, textos, branding) com aviso curto às 7h47; Meta Ads entra quando houver acesso de leitura | Pedido do Aure. Achado na 1ª foto: anéis a US$34,90 (o registro antigo dizia US$29,90) e oferta "Up to 2 Rings Free" | `ferramentas/monitor-site/` |
 | 18/12/2026 | Decisão | Papéis de aprovação: o Nery (dono) publica direto e aprova PR; o Aure e os demais sócios abrem PR | Ajusta `REGRAS.md` e `CLAUDE.md` | `REGRAS.md` |
