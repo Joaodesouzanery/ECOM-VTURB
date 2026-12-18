@@ -140,4 +140,4 @@ Você tem razão: mesmo sem usar a ferramenta, **a lógica** de várias delas se
 6. **Sempre registrar** (planilha/livro) e **sempre avisar quando falha**.
 
 ## 11. Sobre aprovação e repositório
-Como o projeto é seu, **o que você aprovar eu já coloco direto**, sem passar por PR; a regra de PR do `REGRAS.md` vale para os outros sócios. (`REGRAS.md` e `CLAUDE.md` citam o Aure como aprovador: se quiser, eu atualizo para o seu nome.)
+Como o projeto é seu, **o que você aprovar eu já coloco direto**, sem passar por PR; a regra de PR do `REGRAS.md` vale para os outros sócios. (Atualizado em 18/12: `REGRAS.md` e `CLAUDE.md` agora dizem que o Nery aprova e que o Aure e os demais sócios abrem PR.) Versão organizada por cartão e por etapa: pasta `automacao/` na raiz.

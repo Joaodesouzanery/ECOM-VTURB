@@ -16,7 +16,7 @@ Todo conhecimento, ferramenta, decisão, teste, aprendizado e contexto do projet
 - Criar ou editar arquivos **dentro de `Walter/`**.
 - Corrigir erro de digitação ou link quebrado em qualquer lugar.
 
-## 3. O que precisa de PR e aprovação do Aure (nunca direto na principal)
+## 3. O que precisa de PR e aprovação do Nery (nunca direto na principal)
 
 Qualquer mudança "séria" fora de `Walter/`:
 
@@ -26,9 +26,9 @@ Qualquer mudança "séria" fora de `Walter/`:
 - Reescrever o histórico (force-push, rebase da principal) ou apagar branches.
 - Adicionar arquivo grande (mais de 20 MB) ou material pago de terceiros.
 
-Como fazer: crie uma branch, abra um PR explicando o que muda e por quê, e espere o Aure aprovar.
+Como fazer: crie uma branch, abra um PR explicando o que muda e por quê, e espere o Nery aprovar. O Nery é o dono do repositório e publica direto; o Aure e os demais sócios abrem PR.
 
-Dentro de `Walter/`, apagar ou mover um arquivo também pede um aviso antes ao Aure, porque outros links podem quebrar.
+Dentro de `Walter/`, apagar ou mover um arquivo também pede um aviso antes ao Nery, porque outros links podem quebrar.
 
 ## 4. Nunca no repositório
 
