@@ -3,6 +3,8 @@
 Só o que depende deles. Quando uma pergunta for respondida, escreva a resposta embaixo dela, com a data, e marque `[x]`.
 
 ## Pendentes para mandar (lembrete diário)
+Cópia viva no Notion (página Dropshipping Global → base "Perguntas para os mentores", com Status e Resposta): https://app.notion.com/p/43a076ad95d7819f8cccd9802924854f
+
 Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, marque `[x]` com a data. Quando responderem, leve a resposta para a pergunta certa abaixo.
 
 - [ ] (18/12) "Fala, pessoal! Apareceu em todos os anúncios da HellCAT o aviso 'Requisitos incompletos: verificação do anunciante' (vou mandar o print). No Gerenciador a faixa diz que a verificação é exigida para anúncios em Taiwan. Como a campanha é WW, isso só bloqueia Taiwan ou afeta a entrega em outros países? Vale fazer a verificação ou tirar Taiwan?"
