@@ -81,3 +81,63 @@ Tradução assistida (q), avisos por WhatsApp (t), agregador de avaliações (j)
 4. Quais da Fase 2 você quer desenhar primeiro (sugestão: N6 WISMO e N7 reembolso)?
 5. Dono de cada automação (sugestão na tabela).
 Depois da aprovação, transformo cada uma em rotina (`Walter/00-contexto/processos-e-papeis-detalhado.md`) e em passo a passo de montagem.
+
+---
+# Revisão de 18/12/2026 (a pedido): o que dá para adaptar do que eu tinha descartado + segundo lote
+
+## 7. Revisão do que eu tinha descartado (Odoo, PIM, COD, raspagem, listagem por foto)
+Você tem razão: mesmo sem usar a ferramenta, **a lógica** de várias delas serve. O que muda é trocar Odoo/PIM por **planilha-mestre**, a Índia por nossos países e a raspagem por dados públicos permitidos.
+
+| Origem | O que aproveitar, adaptado para nós | Vira | Valor | Quando |
+|---|---|---|---|---|
+| **l, m, n, U** (Shopify ↔ Odoo: contato, produto, cliente, pedido de venda) | A lógica de **achar por chave única e não duplicar** (e-mail do cliente, SKU do produto) e de gravar o **pedido com custo e referência do fornecedor**. Odoo = "ERP"; o nosso ERP mínimo é uma planilha | **Livro de pedidos** (já N4) com: pedido, SKU, custo real, nº no fornecedor, rastreio, margem do pedido. E **mapa de produtos** (SKU Shopify ↔ SKU Ella ↔ ID no DSers/AliExpress ↔ custo ↔ peso) | Alto: sem isso o CPA máximo por país e o break-even ficam no achismo | Fase 1/2 |
+| **a** (PIM → Shopify com regra "produto pronto" + chamado do que falta) | **Fonte única do catálogo** + regra de "pronto para publicar" (nome, descrição, preço, foto, peso, custo) e lista automática do que falta, em vez de Jira (usar Slack/planilha) | **N14: catálogo mestre**: a planilha da Ella vira a fonte; só vai à Shopify o que passa na regra | Alto em F2/F4 (41 produtos agora; cresce) | Fase 2 |
+| **d** (cliente novo → boas-vindas e alerta) | Marcar cliente novo × recorrente × alto valor **na Shopify** (tags) para alimentar públicos de remarketing e para o nosso alerta de VIP | Tag automática por pedido (1º pedido, 2+ pedidos, ≥ US$X) + alerta no canal | Médio (prepara recompra/CRM) | Fase 2 |
+| **u, J, P** (risco de pedido COD) | Não vendemos COD, mas a ideia de **pontuar o risco de um pedido e segurar antes de comprar do fornecedor** serve: janela curta de espera (ex.: 12–24 h) em que checamos **endereço** (formato por país, apartamento/CEP faltando, IA para validar), **país × IP × e-mail**, cliente com disputa antes. Evita reenvio, devolução e chargeback. **Modo "só avisa" (shadow) primeiro**, depois "segura" | **N15: checagem de pedido antes de pagar o fornecedor** | Alto à medida que o volume sobe; endereço ruim é causa de WISMO | Fase 2 |
+| **g** (raspar site e importar com variantes e fotos) | **Não** copiar catálogo alheio. Dois usos legítimos: (1) **importar nosso catálogo da Ella** com variantes (tamanhos de anel) e fotos em lote; a própria Shopify tem importação por planilha; (2) **monitor de ofertas de concorrentes**: semanalmente, com dados públicos (`/products.json`) e a Ad Library oficial, registrar preço, oferta e anúncios novos no nosso catálogo de ofertas (já temos `shopify_loja.py` e `meta_adlib.py`) [verificar termos de uso de cada site] | **N13: monitor de ofertas** (agenda + scripts) | Médio-alto: "sempre olhar as ofertas" é regra do projeto | Fase 1/2 |
+| **e** (foto → listagem com GPT-4o) | Gerar em **lote** título, descrição, alt text, SEO e tradução para os produtos, **em rascunho**, com nota de confiança e revisão humana. Também: usar visão para **descrever o criativo vencedor** e alimentar o briefing de variações (cap. 30) | **N17: textos de produto em lote** e **N18: briefing a partir do criativo vencedor** | Médio (poupa horas; cuidado com claims) | Fase 2/3 |
+
+## 8. Segundo lote (24 automações; chamo de L2-a ... L2-x para não confundir)
+| # | Automação | Serve? | O que aproveitar / por quê |
+|---|---|---|---|
+| L2-a | Confirmação de pedido e envio por WhatsApp (SyncMate) | Fase 3 | Reduz "cadê meu pedido?". Mensagem de pedido/envio é transacional, mas precisa de número válido e consentimento/regras da API oficial [verificar]. Começar por e-mail |
+| L2-b | Comissão de creators com código de desconto e extrato em PDF | Fase 3 | **Código único por creator** liga venda ao creator (útil para "Worn by the pack"); planilha de comissão simples antes do PDF. Imposto (TDS) é da Índia: ignorar |
+| L2-c | Nota fiscal GST/e-way bill da Índia | Não | Só a ideia: **registro fiscal por pedido** (país, valor, imposto cobrado) para o contador (OSS/imposto): **N12** |
+| L2-d | Triagem de reembolso/fraude (formulário, verifica pedido, checa foto, Gemini, Jira) | **Fase 2** | **Formulário de reembolso** com número do pedido + e-mail (só abre se baterem) + foto; IA classifica e sugere; humano decide. Sem Jira/Klaviyo: **N11** |
+| L2-e | Pedido Shopify → fatura no Xero | Depois | Só quando a LLC/contador definirem o sistema contábil. Por ora, planilha + DRE |
+| L2-f | Postar produtos no Pinterest e Instagram (SocialRobot) | Fase 3 | Pinterest pode ser canal grátis para joia (visual escuro) [hipótese]. Usar ferramenta oficial de agendamento; evitar automação que fira regra do Instagram |
+| L2-g | Lista de espera "avise quando voltar" | Fase 3 | Não temos estoque, mas serve para peça que o fornecedor esgotou e volta |
+| L2-h | Auditoria de dados do produto (JSON-LD, preço/disponibilidade) + reescrita com checagem de claims | Fase 3 | Evita divergência de preço/estoque entre página e Shopify (reprovação no Merchant Center). **Padrão ótimo:** reescrita da IA **rejeitada por código** se inventar número ou afirmação; usar na revisão de claims (B9) |
+| L2-i | Triagem de devolução (RMA) com classificação do motivo | Fase 2 | **Classificar o motivo** (defeito, tamanho, atraso, mudou de ideia) em planilha: dá base para negociar com a Ella e reduzir reembolso. Junta com N7/N11 |
+| L2-J | Risco COD com Shiprocket | Não | Já coberto em **N15** |
+| L2-K | Vídeo de anúncio animando a foto do produto (Sisif) | Fase 3 | Teste de criativo curto; produto real e sem enganar; vídeos feitos de uma foto só tendem a ser genéricos |
+| L2-L | Alerta de pedido B2B/atacado | Não | Já temos alerta de valor alto (N3) |
+| L2-M | Vídeo vertical de produto com Veo → TikTok/Reels/Shorts | Fase 3 | Conteúdo orgânico de volume (B). Custo/billing do Veo [verificar]; rotular IA quando exigido |
+| L2-N | **Regra de preço riscado da UE (menor preço dos últimos 30 dias)** | **Fase 2, se usarmos preço riscado** | Se a loja mostrar "de US$X por US$Y" para clientes da UE, o preço de referência é o menor dos últimos 30 dias (diretiva Omnibus) [verificar texto oficial e se vale para nós]. A Shopify não guarda histórico: a automação guarda e avisa. **N16**. Hoje a HellCAT usa preço único (US$29,90): então é só regra de "não riscar preço sem checar" |
+| L2-O | Detectar produto recolhido (CPSC/FDA) | Fase 3 | Anel de metal pode ter recall por chumbo/cádmio; checagem trimestral manual no começo; automação depois. Junta com conformidade de joalheria do fornecedor |
+| L2-P | Confirmar COD por WhatsApp + Shiprocket | Não | Índia |
+| L2-Q | Postar produtos no Pinterest (PinBridge) | Fase 3 | Igual a L2-f; chave de idempotência (1 pin por produto) é boa prática |
+| L2-R | Alerta de estoque baixo por e-mail | Não | Sem estoque; adaptação: checar disponibilidade do fornecedor |
+| L2-S | Blog SEO com WordPress | Não agora | Igual a (b) |
+| L2-T | Auditoria de imagens (peso, formato, dimensão) | Fase 2 simples | Imagem pesada deixa o site lento (conversão e custo do clique). Primeiro checar à mão com PageSpeed; automação só se o catálogo crescer |
+| L2-U | Pedido pago → Odoo | Não | Lógica já aproveitada em §7 |
+| L2-V | Confirmação de pedido com Claude + **uma** sugestão de upsell, sem escassez falsa | Fase 2/3 | **Upsell pós-compra** (do pack de 3 para o de 5; "Buy 2 Get 3") é alavanca de ticket (F0). Regras boas: **nunca inventar data de entrega nem rastreio**, sem desconto agressivo. A Shopify já manda confirmação própria; começar com texto fixo e testar |
+| L2-W | Variações de anúncio a partir da URL do produto (Canvora) | Fase 2 teste | Gera formatos (quadrado, story) para testar mais criativos: testar numa semana contra os nossos; sempre revisar fidelidade do produto |
+| L2-X | Foto personalizada de upsell com Dreem | Não | Feito para roupa (modelo vestindo peças) |
+
+## 9. Lista atualizada (para você aprovar)
+**Fase 1:** N1 relatório diário · N2 alertas de regra · N3 pedido novo no canal (+ alerta de valor alto) · N4 **livro de pedidos + mapa de produtos** · N5 alerta de erro · **N13 monitor de ofertas de concorrentes**.
+**Fase 2:** N6 WISMO · N7 reembolso com regra · **N11 formulário de reembolso + classificação do motivo** · N8 carrinho abandonado por e-mail · N9 pedido de avaliação real · N10 prova para chargeback · **N12 registro fiscal por pedido** · **N14 catálogo mestre e "produto pronto"** · **N15 checagem de pedido antes de pagar o fornecedor** · **N16 regra de preço riscado (se usarmos)** · N17 textos de produto em lote.
+**Fase 3:** WhatsApp (L2-a), comissão de creators (L2-b), Pinterest (L2-f/Q), vídeos IA (L2-K/M), N18 briefing a partir do criativo vencedor, auditoria de dados do produto (L2-h), recalls (L2-O), lista de espera (L2-g), tradução (q).
+**Ainda descartadas:** UnoPim, Odoo (como ferramenta), GST/COD/Índia, raspagem de concorrente, Dreem para upsell, estoque baixo.
+
+## 10. Padrões bons que valem em qualquer automação nossa
+1. **Modo "só avisa" antes de agir** (shadow), depois agir.
+2. **Regra de decisão em um único lugar** (limites, valores, prazos) para mudar sem mexer no fluxo.
+3. **Idempotência**: o mesmo evento duas vezes não gera duas ações.
+4. **Rascunho + aprovação humana** para tudo que gasta dinheiro ou fala com cliente em situação delicada.
+5. **Checagem de claims por código** na saída da IA (rejeitar número ou afirmação que não está nos dados).
+6. **Sempre registrar** (planilha/livro) e **sempre avisar quando falha**.
+
+## 11. Sobre aprovação e repositório
+Como o projeto é seu, **o que você aprovar eu já coloco direto**, sem passar por PR; a regra de PR do `REGRAS.md` vale para os outros sócios. (`REGRAS.md` e `CLAUDE.md` citam o Aure como aprovador: se quiser, eu atualizo para o seu nome.)

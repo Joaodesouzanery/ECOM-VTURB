@@ -131,7 +131,7 @@ Mensal (1ª semana): A fecha DRE e imposto; B revisa políticas e avaliações; 
 ## 7. Skills: resumo
 **Já existem (✅):** `analista-metricas-meta`, `operacao-consulta`, `basex-conhecimento`, `vturb-conhecimento`, `marketing-conhecimento`, `grisi-conhecimento`, `gustavo-conhecimento`, `criativos-ia`, `ofertas`, `guia-de-estilo`, `padrao-de-loja`, `analisa-loja-oferta`, `extrair-anuncios-concorrente`, `pesquisa-produto-nicho`, `cotacao-fornecedor`, `suporte-cliente`, `compliance-ue`, `registro-de-erros`, `processo-de-criacao`, `vturb-baixar-transcricoes`, `vturb-resumir-video`.
 **Sugeridas (🆕), em ordem de prioridade:** 1 `meta-ads-diario` · 2 `pedidos-e-rastreio` · 3 `wismo-e-reembolso` · 4 `banco-de-criativos` · 5 `rastreio-pixel-capi` · 6 `auditoria-funil` / `checkout-saude` · 7 `financeiro-dre` · 8 `direitos-e-avaliacoes` · 9 `contas-e-acessos` · 10 `alfandega-ddp` · 11 `chargeback-defesa` · 12 `teste-de-paises` · 13 `copy-de-pagina` · 14 `instagram-calendario` · 15 `lucro-por-anuncio`.
-Nota: **criar skill fora de `Walter/` exige PR com aprovação do Aure** (`REGRAS.md`: `.claude/` é código/configuração). Posso escrever o texto de cada skill em `Walter/` primeiro e o PR depois.
+Nota (corrigida em 18/12): o projeto é do **Nery**, então o que ele aprovar aqui já vai para a `main` e eu posso criar as skills direto em `.claude/skills/`. A regra de PR (`REGRAS.md`) vale para os **outros** membros do time, que abrem PR no repositório.
 
 ## 8. Riscos desta divisão
 - Poucas pessoas e muitas etapas: se o volume for baixo, **juntar A e C na primeira semana** e separar quando os pedidos subirem.
