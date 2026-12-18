@@ -2,7 +2,7 @@
 
 **Para que serve:** os sócios eliminam uma por uma, juntos, até sobrar as 5 melhores para modelar nas próximas lojas. O Claude só coletou os dados e listou prós e contras; **a decisão é dos sócios**.
 
-**Planilha para preencher:** [30-lojas-drop-global.xlsx](30-lojas-drop-global.xlsx) (colunas amarelas no fim: Decisão, Rodada em que saiu, Motivo). A aba "Como ler" explica cada coluna.
+**Planilha para marcar (versão viva, no Google Sheets do Aure):** [30 lojas para drop global](https://docs.google.com/spreadsheets/d/1kee7es18iu2WGI0STwO1QNHR6qbb9l1lbCEEDjrq3Aw/edit). Todas começam em branco; os sócios marcam a coluna C (Verde = gostou, Amarelo = mais ou menos, Vermelho = sai) e a linha muda de cor. Cópia de segurança: [30-lojas-drop-global.xlsx](30-lojas-drop-global.xlsx). A aba "Como ler" explica cada coluna.
 
 ## Padrões que apareceram
 1. **Anel anti-estresse (fidget)** em 5 lojas: Luminora, Vielring, Orélina, Anxi Ring, Ideaure. É anel, como a HellCAT; Luminora tem o maior volume da lista (~480 anúncios).
