@@ -31,7 +31,7 @@ As campanhas são dos mentores. **Só leitura, nunca alterar nada.** O Aure já 
 2. Explorador da API do Graph > escolher o app > marcar só `ads_read` > Gerar token.
 3. Ferramenta de depuração de token > "Estender token de acesso" (dura 60 dias; renovar a cada 60 dias).
 4. Guardar no Claude: Configurações do projeto > Ambiente na nuvem > engrenagem > Network secrets. Host `graph.facebook.com`, cabeçalho `Authorization`, valor `Bearer <token>`.
-5. Mandar no chat só o ID da conta de anúncios (`act_...`), que não é segredo.
+5. ID da conta de anúncios: **act_1056633547374279** (conta "Hellcat", portfólio empresarial "Max E-comm 00"). Recebido em 18/12. Campanha ativa vista no print: `[CBO Teste] [Ads 01][Estáticos] [WW]`.
 
 **Nunca colar o token no chat nem no GitHub.** O site `graph.facebook.com` já foi liberado na rede do ambiente (18/12). Passo a passo alternativo (usuário do sistema): `ferramentas/minerador/LEIA-ME.md`.
 
