@@ -1,4 +1,4 @@
-# 30 lojas candidatas para drop global (18/12/2026)
+# 34 lojas candidatas para drop global (18/12/2026; 4 últimas adicionadas depois)
 
 **Para que serve:** os sócios eliminam uma por uma, juntos, até sobrar as 5 melhores para modelar nas próximas lojas. O Claude só coletou os dados e listou prós e contras; **a decisão é dos sócios**.
 
@@ -8,7 +8,7 @@
 1. **Anel anti-estresse (fidget)** em 5 lojas: Luminora, Vielring, Orélina, Anxi Ring, Ideaure. É anel, como a HellCAT; Luminora tem o maior volume da lista (~480 anúncios).
 2. **Joia de fé** em 4: Seven Surahs e CĀIRO (islâmicas), God's Legion (cristã), Asteria (católica). Três têm a maioria dos anúncios com mais de 90 dias.
 3. **Joia à prova d'água banhada a ouro** em 3: Regina, Ava Lockhart e, em parte, Omega Amsterdam.
-4. **Sete lojas não vendem joia:** Worn, Phantom, ActiveDim, Frosten, Korura, OENKO, Gnoce (esta é marca grande com licenças).
+4. **Onze lojas não vendem joia:** Worn, Phantom, ActiveDim, Frosten, Korura, OENKO, Gnoce (marca grande com licenças) e as 4 adicionadas em 18/12 (Norudia, Sockenschuhe, Laimer, Alessio: meias e acessórios de esporte).
 5. **Anúncios mais estáveis** (maioria com +90 dias): Seven Surahs, Omega Amsterdam, Korura, Luminora, Boho Peak, ActiveDim, Orélina, CĀIRO, Asteria.
 
 ## Resumo (dados completos na planilha)
@@ -45,6 +45,10 @@
 | 28 | [Asteria](https://theasteria.co) | Joias religiosas católicas e colares com inicial, sites por idioma | ~260 (busca pelo nome) | 16 de 29 | No Brasil abre theasteria.com.br em português, até 65% off | ~1/3 do preço (1+2) | Vários idiomas (EN, ES, PT), um site por país | Religião |
 | 29 | [CĀIRO](https://cairojewellery.store) | Joias islâmicas (versículo Ayatul Kursi) | ~180 (busca pelo nome) | 17 de 23 | Sacola de presente grátis e 10% off; oferta não aparece na home | ~€17,50 (1+1) | Inglês e turco nos anúncios, €, mundial | Religião |
 | 30 | [Luminora](https://luminora.nl) | Anéis anti-estresse (fidget) de aço 'wellness' (Holanda) | ~480 | 23 de 29 | 2 + 2 grátis, mix & match | ~€17,50 (2+2) | Holandês, €, Holanda | Alegação de saúde |
+| 31 | [Norudia](https://norudia.com) | Meias de trabalho acolchoadas (quem passa o turno em pé) + brindes de alívio (Itália) | ~81 | 0 de 30 | 2+2 grátis (Black Friday) no site; anúncios: leve 3, ganhe mais 3 | ~€11,50 (2+2) | Italiano, €, Itália | Fora de joias |
+| 32 | [Sockenschuhe (Skinners)](https://sockenschuhe.at) | Meia-sapato (sola fina, barefoot) e meias de merino (Áustria/Alemanha) | ~42 | 0 de 29 | Oferta não aparece na home; preço cheio €59,90 | Não verificado | Alemão, €, Áustria e Alemanha | Marca registrada; fora de joias |
+| 33 | [Laimer Sportbedarf](https://laimer-sportbedarf.at) | Caneleira para bota de esqui, meias esportivas, palmilhas (Áustria) | ~110 | 5 de 30 | Caneleira grátis (anúncio 'LIMITIERT'); 10% no cadastro | Não verificado | Alemão, €, Áustria | Fora de joias; sazonal |
+| 34 | [Alessio](https://alessio-us.com) | Meias e cuecas de bambu (EUA) | ~350 | 13 de 23 | Buy 4 Get 4 Free (8 pares) no site e nos anúncios | ~US$8 por par (8 pares) | Inglês, US$, EUA | Fora de joias |
 
 ## Como foi coletado
 - Biblioteca de Anúncios sem login, busca "frase exata" pelo domínio, todos os países, só ativos. A Biblioteca mostra primeiro os ~30 de maior alcance; a data mais antiga e o "+90 dias" vêm dessa amostra.
