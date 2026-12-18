@@ -7,6 +7,7 @@ Pedido do Aure (18/12/2026): todo dia de manhã, um aviso curto do que mudou no 
 - O script lê só páginas públicas de hellcatjewels.com: `products.json`, `collections.json`, página inicial, política de frete e de devolução.
 - Guarda a "foto" do dia em `snapshots/AAAA-MM-DD.json` e compara com a foto anterior.
 - O que ele pega: produto novo ou removido, nome, **preço**, preço riscado ("de"), estoque, **fotos** (novas, removidas, ordem), descrição, tags, coleções, título e descrição do Google, **tema e cores (branding)**, imagens e textos da página inicial (ofertas, faixas de aviso), textos das políticas.
+- **Oferta de verdade no carrinho** (desde 18/12): põe 1, 3 e 5 anéis num carrinho de teste e anota o total e o nome do desconto. Foi assim que vimos a troca de 17/12 (3 anéis de US$39,90 para US$69,90).
 - O que ele **não** pega: mudanças só no checkout, apps de upsell que carregam por JavaScript, e páginas fora da lista acima. Se precisar, adiciona aqui.
 
 Rodar na mão: `python3 Walter/ferramentas/monitor-site/monitor.py snapshot`. Comparar dois dias: `python3 Walter/ferramentas/monitor-site/monitor.py diff snapshots/A.json snapshots/B.json`.

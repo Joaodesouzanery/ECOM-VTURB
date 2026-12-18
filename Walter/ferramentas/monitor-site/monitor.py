@@ -37,6 +37,26 @@ def texto(h):
     return linhas
 
 
+def carrinho(variantes):
+    """Testa a oferta de verdade: põe 1, 3 e 5 anéis num carrinho novo e lê o total."""
+    import http.cookiejar
+    res = {}
+    for n in (1, 3, 5):
+        jar = http.cookiejar.CookieJar()
+        op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+        for v in variantes[:n]:
+            req = urllib.request.Request(SITE + "/cart/add.js", data=json.dumps({"id": v, "quantity": 1}).encode(),
+                                         headers={**UA, "Content-Type": "application/json"})
+            op.open(req, timeout=40).read()
+        c = json.loads(op.open(urllib.request.Request(SITE + "/cart.js", headers=UA), timeout=40).read())
+        nomes = sorted({d.get("discount_application", {}).get("title") or d.get("title") or ""
+                        for i in c["items"] for d in i.get("line_level_discount_allocations", [])} |
+                       {d.get("title") or "" for d in c.get("cart_level_discount_applications", [])})
+        res[str(n)] = {"total": c["total_price"] / 100, "sem_desconto": c["original_total_price"] / 100,
+                       "ofertas": [x for x in nomes if x]}
+    return res
+
+
 def arquivo_img(src):
     return src.split("?")[0].split("/")[-1]
 
@@ -76,7 +96,11 @@ def snapshot():
             pag[nome] = {"textos": texto(re.sub(r"(?s).*?<main", "<main", get(path), count=1))}
         except Exception as e:
             pag[nome] = {"erro": str(e)}
-    return {"data": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+    try:
+        oferta = carrinho([p["variants"][0]["id"] for p in prods if p["variants"][0].get("available")])
+    except Exception as e:
+        oferta = {"erro": str(e)}
+    return {"oferta_carrinho": oferta, "data": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "produtos": produtos, "colecoes": colecoes, "paginas": pag}
 
 
@@ -134,6 +158,14 @@ def diff(a, b):
             m.append(f"Coleção {cb[h]['titulo']}: {ca[h]['qtd']} para {cb[h]['qtd']} produtos")
         if ca[h]["texto"] != cb[h]["texto"]:
             m.append(f"Texto da coleção {cb[h]['titulo']} mudou")
+    oa, ob = a.get("oferta_carrinho", {}), b.get("oferta_carrinho", {})
+    for n in ("1", "3", "5"):
+        x, y = oa.get(n), ob.get(n)
+        if x and y and (x["total"] != y["total"] or x["ofertas"] != y["ofertas"]):
+            m.append(f"Oferta no carrinho, {n} anel(éis): {usd(x['total'])} para {usd(y['total'])}"
+                     + (f" ({', '.join(y['ofertas'])})" if y["ofertas"] else ""))
+    if "erro" in ob and "erro" not in oa:
+        m.append("Não consegui testar o carrinho hoje")
     ia, ib = a["paginas"]["inicio"], b["paginas"]["inicio"]
     if ia["titulo"] != ib["titulo"]:
         m.append(f"Título do site: \"{ia['titulo']}\" para \"{ib['titulo']}\"")

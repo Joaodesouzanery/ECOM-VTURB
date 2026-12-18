@@ -36,7 +36,28 @@
    "titulo": "Unholy Relics"
   }
  },
- "data": "2026-12-18 01:18 UTC",
+ "data": "2026-12-18 03:15 UTC",
+ "oferta_carrinho": {
+  "1": {
+   "ofertas": [],
+   "sem_desconto": 34.9,
+   "total": 34.9
+  },
+  "3": {
+   "ofertas": [
+    "Buy 2, Get 1 Free"
+   ],
+   "sem_desconto": 104.7,
+   "total": 69.9
+  },
+  "5": {
+   "ofertas": [
+    "Buy 3, Get 2 Free"
+   ],
+   "sem_desconto": 174.5,
+   "total": 104.9
+  }
+ },
  "paginas": {
   "devolucao": {
    "textos": [

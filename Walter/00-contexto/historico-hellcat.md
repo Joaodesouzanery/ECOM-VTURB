@@ -48,7 +48,7 @@ Baseado nas aulas do Grisi (com o Ian na aula de oferta), no áudio de 16/12 e n
 
 | Pedido | Preço antigo | CPA máximo antigo | Preço novo | CPA máximo novo |
 |---|---|---|---|---|
-| 1 anel | US$29,90 | ~R$117 | US$34,90 | ~R$138 |
+| 1 anel | US$29,90 | ~R$111 | US$34,90 | ~R$138 |
 | 3 anéis | US$39,90 | ~R$125 | **US$69,90** | **~R$287** |
 | 5 anéis | US$69,90 | ~R$247 | **US$104,90** | **~R$436** |
 
