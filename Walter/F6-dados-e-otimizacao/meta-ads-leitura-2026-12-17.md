@@ -33,3 +33,21 @@ Fonte: API da Meta, só leitura (`ads_read`), conta **Hellcat** act_105663354737
 
 ## Observação
 A conta tem gasto desde 28/09/2026 (R$10.554, 54 compras no total). Parte disso é **anterior à HellCAT** (hipótese: conta usada antes pelos mentores). Não usar esse total como número da HellCAT.
+
+## De onde veio cada pedido (cruzando Shopify × Meta, 18/12)
+Pergunta do Aure: a Shopify mostrou 4 pedidos e a Meta 2. A diferença era a **data**: a leitura acima vai até 16/12 e o pedido de 17/12 ficou de fora. Incluindo 17/12 (gasto R$110,90), a Meta conta **3 compras**.
+
+| Pedido | Data | País | Anéis | Valor | Origem (UTM da Shopify) | Meta contou? |
+|---|---|---|---|---|---|---|
+| #1001 | 12/12 | Letônia | 5 | US$75,31 | Anúncio **AD8**, Instagram Reels, entrou direto no Monolith Ring | Sim |
+| #1002 | 13/12 | Eslováquia | 3 | US$43,10 | **Sem rastro** (sem visita registrada): orgânico, direto ou rastreio bloqueado | Não |
+| #1003 | 16/12 | Israel | 5 | US$71,85 | Anúncio **AD2**, Instagram Feed | Sim |
+| #1004 | 17/12 | Japão | 3 | US$41,98 | Anúncio **AD2**, Instagram Stories | Sim |
+
+Leitura:
+- **3 de 4 pedidos vieram dos anúncios.** Só o #1002 não tem origem; não dá para afirmar que foi orgânico (**hipótese**: o cliente pode ter visto o anúncio e voltado depois digitando o site, ou bloqueado cookies).
+- Até 17/12: R$725 gastos, 3 compras pela Meta → **CPA ~R$242**. Contando os 4 pedidos da loja: ~R$181 por pedido.
+- **AD2 vendeu 2 vezes** (Feed e Stories). AD8 vendeu 1 (Reels).
+- **Ninguém comprou 1 anel só**: todos os pedidos foram de 3 ou 5 (as ofertas "leve grátis" funcionando).
+- Todos de países diferentes (Letônia, Eslováquia, Israel, Japão), nenhum dos EUA.
+- Como ver isso na Shopify: pedido > "Resumo da jornada do cliente" (origem e UTM).
