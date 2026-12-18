@@ -1,15 +1,15 @@
-# Trilha de criativos por etapa (do nicho ao site e ao Instagram)
+# 34 · Trilha de criativos por etapa (do nicho ao site e ao Instagram)
 
 18/12/2026 · pedido do dono do projeto, para começar a testar com o **Teste 1: Site Anel Anti-stress** (marca provisória Twirl & Co; pasta no PR 5, branch `claude/project-thread-apy1lz`).
 
-**Para que serve:** quem ficar com os criativos (papel B na [matriz do time de 3](../00-contexto/matriz-time-de-3-completa.md)) abre este arquivo e vê, etapa por etapa: o que fazer, como fazer, o que já está validado no grupo do Grisi, o que o Claude e o repositório já automatizam, o que ainda é manual e o que fazer no Teste 1.
+**Para que serve:** quem ficar com os criativos (papel B na [matriz do time de 3](../Walter/00-contexto/matriz-time-de-3-completa.md)) abre este arquivo e vê, etapa por etapa: o que fazer, como fazer, o que já está validado no grupo do Grisi, o que o Claude e o repositório já automatizam, o que ainda é manual e o que fazer no Teste 1.
 
 > "Método do Guilherme" aqui = o curso BaseX / Sistema X / ECOM que temos no repositório (`02-BASEX/`, `03-ECOM/`). Se você quis dizer outra coisa, me avise.
 
 ## Regras que valem para toda a trilha
 1. **A briga é pela oferta, não pelo criativo bonito.** Meta de teste: quem lê a oferta em 5 segundos entende por que o pack é a melhor compra. Isso vem de preço claro por peça, comparação simples e garantia. **Não** vale humilhar o cliente, urgência falsa, "grátis" sem preço efetivo ou prometer saúde (nada de "trata ansiedade"; use "calm", "fidget", "anti-stress"). Ver `00-MANUAL/28-criacao-de-ofertas.md` e a skill `compliance-ue`.
-2. **Referência é estudo, não cópia.** Lemos a mecânica (oferta, ordem das seções, tipo de imagem, ângulo) e refazemos com a nossa marca, nossas fotos e nossa copy. Nada de copiar nome, logo, texto, imagem ou review de terceiros (reviews copiados são fraudulentos: ver "não copiar" em [grupo-grisi-2026-12-16](../F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md)).
-3. **Meta Ads só leitura.** Nunca criar, pausar ou editar campanha. Os mentores cuidam das campanhas; criativo novo é proposto e alinhado antes de subir ([`conectar-meta-ads-leitura.md`](../ferramentas/conectar-meta-ads-leitura.md)).
+2. **Referência é estudo, não cópia.** Lemos a mecânica (oferta, ordem das seções, tipo de imagem, ângulo) e refazemos com a nossa marca, nossas fotos e nossa copy. Nada de copiar nome, logo, texto, imagem ou review de terceiros (reviews copiados são fraudulentos: ver "não copiar" em [grupo-grisi-2026-12-16](../Walter/F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md)).
+3. **Meta Ads só leitura.** Nunca criar, pausar ou editar campanha. Os mentores cuidam das campanhas; criativo novo é proposto e alinhado antes de subir ([`conectar-meta-ads-leitura.md`](../Walter/ferramentas/conectar-meta-ads-leitura.md)).
 4. **Loja de 50 a 100 anúncios ativos e antigos** é o alvo de estudo (filtro do Grisi): é sinal de que o anúncio dá lucro, sem ser tão disputado quanto as lojas gigantes. Uso como filtro, não como garantia.
 
 ## O que o Claude consegue e o que não consegue (sem enrolação)
@@ -20,7 +20,7 @@
 | Baixar o vídeo/imagem do concorrente pela API? | **Não.** A API não entrega os arquivos de mídia. Para usar como contexto: print ou download manual pela tela, guardado como estudo privado. |
 | Ler prints e vídeos que você mandar? | **Sim.** Eu leio as imagens e transcrevo textos, ofertas, ganchos e estrutura. Vídeo: eu leio por quadros-chave/prints; a transcrição da fala pede o áudio (Whisper local, opcional). |
 | Contar 50 a 100 anúncios por loja? | **UE/UK: automático** (`meta_adlib.py --min-ads 50 --max-ads 100`). **Resto do mundo: manual** (contar na tela) ou por print. |
-| Track Hunter ajuda a achar ofertas/criativos de concorrente? | **Não.** Ele só lê a **sua** conta de anúncios (ver [`04-MARKETING/ferramentas/trackhunter.md`](../../04-MARKETING/ferramentas/trackhunter.md)). Para o seu criativo depois que roda, a versão nossa é `lucro_por_anuncio.py` + [`31-painel-proprio-shopify-meta`](../../00-MANUAL/31-painel-proprio-shopify-meta.md). |
+| Track Hunter ajuda a achar ofertas/criativos de concorrente? | **Não.** Ele só lê a **sua** conta de anúncios (ver [`04-MARKETING/ferramentas/trackhunter.md`](../04-MARKETING/ferramentas/trackhunter.md)). Para o seu criativo depois que roda, a versão nossa é `lucro_por_anuncio.py` + [`31-painel-proprio-shopify-meta`](31-painel-proprio-shopify-meta.md). |
 | Conectar o Meta Ads ao Claude? | **Sim, só leitura**, para ver o desempenho dos **nossos** anúncios. Já feito para a HellCAT (18/12). Não serve para espiar concorrente. |
 | Gerar criativo estático parecido com o de referência, com a nossa marca? | **Sim.** Eu leio a referência, extraio a estrutura (layout, hierarquia, oferta) e monto o criativo no Claude Design (tipo "Design" dos artifacts do Claude), com a paleta e as fontes da nossa marca. Exporto em PNG nos formatos de anúncio. Qualidade final precisa de revisão humana. |
 | Gerar vídeo? | **Roteiro, storyboard, prompts e legendas: sim.** A geração em si roda nas ferramentas (Higgsfield, Billo, Insense, ElevenLabs, sync.so), que você ou um sócio opera com conta. Eu não tenho conta nelas aqui. Preços: [verificar nos sites]. |
@@ -33,10 +33,10 @@ Legenda de automação: ✅ já existe no repositório · 🔧 dá para construi
 
 ### Etapa 0 · Definir ramo e nicho
 - **O que fazer:** escolher um ramo, ver se há demanda e se a conta fecha (preço, custo, frete, imposto, CPA).
-- **Como:** skill `pesquisa-produto-nicho`; conta da equação do ticket (30% anúncio, 10% taxas, 30–35% custo, 25–30% margem); margem por país em [frete e impostos](../F1-concorrentes-e-paises/frete-e-impostos-por-pais.md); planilha da [F0](../F0-fundamentos/como-usar-a-planilha.md) e `ferramentas/ponto_equilibrio.py`.
-- **Validado no grupo do Grisi:** CPA ideal 25–30% do ticket; funil saudável (carrinho 10–30%, checkout 30–60% do carrinho); minerar **ofertas**, não produtos ([`mineracao-ofertas-grisi.md`](../F1-concorrentes-e-paises/mineracao-ofertas-grisi.md)).
+- **Como:** skill `pesquisa-produto-nicho`; conta da equação do ticket (30% anúncio, 10% taxas, 30–35% custo, 25–30% margem); margem por país em [frete e impostos](../Walter/F1-concorrentes-e-paises/frete-e-impostos-por-pais.md); planilha da [F0](../Walter/F0-fundamentos/como-usar-a-planilha.md) e `ferramentas/ponto_equilibrio.py`.
+- **Validado no grupo do Grisi:** CPA ideal 25–30% do ticket; funil saudável (carrinho 10–30%, checkout 30–60% do carrinho); minerar **ofertas**, não produtos ([`mineracao-ofertas-grisi.md`](../Walter/F1-concorrentes-e-paises/mineracao-ofertas-grisi.md)).
 - **Automação:** ✅ cálculo; 👤 escolha.
-- **Saída:** nicho escolhido + conta de viabilidade (arquivo em `F2-oferta-e-fornecedores/`).
+- **Saída:** nicho escolhido + conta de viabilidade (arquivo em `Walter/F2-oferta-e-fornecedores/`).
 
 ### Etapa 1 · Pesquisar na Biblioteca de Anúncios (conectar e minerar)
 - **O que fazer:** achar as lojas que já anunciam o nicho e juntar as ofertas.
@@ -67,7 +67,7 @@ Legenda de automação: ✅ já existe no repositório · 🔧 dá para construi
 - **Vídeo (rota semi-automática):**
   1. Claude escreve 10 ganchos por ângulo e roteiros Hook/Body/CTA de 10 a 20 s (skill `criativos-ia`).
   2. Para anel giratório o vídeo vendedor é **a demonstração do giro**, mão no anelar, close do mecanismo, antes/depois de "mãos inquietas" (hipótese a testar, ver Etapa 7).
-  3. Produção: real (amostras do fornecedor + creator: Billo/Insense, ver [`33-parcerias-de-conteudo`](../../00-MANUAL/33-parcerias-de-conteudo.md)) ou IA (Higgsfield) para atmosfera. Regra da casa: **real para o que decide a compra**, IA para volume de teste.
+  3. Produção: real (amostras do fornecedor + creator: Billo/Insense, ver [`33-parcerias-de-conteudo`](33-parcerias-de-conteudo.md)) ou IA (Higgsfield) para atmosfera. Regra da casa: **real para o que decide a compra**, IA para volume de teste.
   4. Voz/legenda em outros idiomas: ElevenLabs + sync.so (motor BaseX `voz-lipsync`).
 - **Validado no grupo:** fotos 100% Claude + Magnific; ~10 criativos no teste; 2 de 10 venderam; UGC/creator profissional não é necessário no início (relato).
 - **Nosso limite honesto:** imagem de IA tem de **representar o produto real** (devolução e reclamação vêm daí). No Teste 1 as fotos foram geradas com IA (Higgsfield): antes de anunciar, comparar com a amostra real do fornecedor.
@@ -108,7 +108,7 @@ Legenda de automação: ✅ já existe no repositório · 🔧 dá para construi
   2. Comparar com o molde (`00-MANUAL/22`) e as seções essenciais (`00-MANUAL/25`: 8 seções + páginas obrigatórias).
   3. Aplicar identidade (Etapa 5) e oferta (Etapa 4) com o prompt `03`.
   4. Teste de seção em **cópia do tema** (rascunho): muda 1 seção, vê a prévia, publica só o que melhora.
-  5. Público e países: o que a Biblioteca mostra (países com anúncio ativo) + [frete e impostos](../F1-concorrentes-e-paises/frete-e-impostos-por-pais.md) + diagnóstico do funil (`06-MARCA/referencias/hellcatjewels/diagnostico-funil-2026-12-16.md`).
+  5. Público e países: o que a Biblioteca mostra (países com anúncio ativo) + [frete e impostos](../Walter/F1-concorrentes-e-paises/frete-e-impostos-por-pais.md) + diagnóstico do funil (`06-MARCA/referencias/hellcatjewels/diagnostico-funil-2026-12-16.md`).
 - **Temas:** os candidatos são Dawn customizado (Teste 1), Maximeta (HellCAT) e os temas BaseX. A escolha vem da comparação com o molde, não de gosto. Conversão só se mede com tráfego real.
 - **Automação:** ✅ análise e adaptação · 🔧 sincronizar `tema-shopify/` do Teste 1 com o `site/` (pendência) · 👤 subir na Shopify.
 
@@ -120,14 +120,14 @@ Roteiro fixo para cada nicho. Preencher com evidência e marcar o que é hipóte
 | Que dor ou desejo o produto resolve, e quem compra (quem paga × quem usa)? | anúncios, reviews, comentários, Reddit/TikTok |
 | É compra de impulso, presente ou necessidade? | tipo de anúncio e oferta |
 | Quantas lojas anunciam e há quanto tempo? | Biblioteca de Anúncios (anúncio mais antigo, +90 dias) |
-| A conta fecha? Ticket, custo, peso/frete, imposto por país | [frete e impostos](../F1-concorrentes-e-paises/frete-e-impostos-por-pais.md) |
+| A conta fecha? Ticket, custo, peso/frete, imposto por país | [frete e impostos](../Walter/F1-concorrentes-e-paises/frete-e-impostos-por-pais.md) |
 | Em quais países a concorrência anuncia (e onde não)? | Biblioteca (países ativos) |
 | Dá para diferenciar (marca, oferta, ângulo)? | ficha dos concorrentes |
 | Risco: marca registrada, alegação de saúde, material (níquel), urgência falsa | skill `compliance-ue` |
 | Tem recompra, upsell, cross-sell? | catálogo dos concorrentes |
 | Tem demonstração em vídeo fácil? | formatos dos anúncios |
 
-- **Caso HellCAT (o que sabemos):** a loja foi montada com o método do Grisi (tema "Maximeta"). Hipótese: oferta e estrutura vieram de lojas mineradas com mecânica validada (pack "leve mais"), e a marca/tribo gótica foi criada por cima. **Não confirmado**: perguntar ao Grisi qual loja inspirou e como fizeram a identidade ([`origem-provavel.md`](../../06-MARCA/referencias/hellcatjewels/origem-provavel.md), [histórico](../00-contexto/historico-hellcat.md)).
+- **Caso HellCAT (o que sabemos):** a loja foi montada com o método do Grisi (tema "Maximeta"). Hipótese: oferta e estrutura vieram de lojas mineradas com mecânica validada (pack "leve mais"), e a marca/tribo gótica foi criada por cima. **Não confirmado**: perguntar ao Grisi qual loja inspirou e como fizeram a identidade ([`origem-provavel.md`](../06-MARCA/referencias/hellcatjewels/origem-provavel.md), [histórico](../Walter/00-contexto/historico-hellcat.md)).
 - **Caso Teste 1 (o que sabemos):** 5 lojas de anel anti-estresse na nossa lista de 30: Luminora (~480 anúncios, 23 de 29 países, oferta 2+2 grátis, ~€17,50 cada), Vielring (~160, DACH, 3 por 2, ~€26,60), Orélina (~67, 21 de 29 países, 50% off com contador, usa urgência falsa), Anxi Ring (~44, EUA, 15% com cupom) e Ideaure (~68, bloqueia acesso do Brasil). Luminora, Orélina e Vielring têm anúncio com mais de 90 dias (sinal de lucro). **Hipótese de por que o nicho funciona:** produto leve (frete barato), compra por impulso e presente, com demonstração visual do giro, que é o próprio criativo. Falta checar: custo no fornecedor, peso, material (prata 925 ou aço, níquel) e se alegação de saúde (Luminora) é risco.
 
 ### Etapa 8 · Loja no Instagram?

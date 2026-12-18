@@ -37,6 +37,8 @@ Este manual junta **tudo o que existe no repositório** (curso BaseX, sistema, p
 | 31 | [[31-painel-proprio-shopify-meta]] | Painel próprio Shopify + Meta (substitui a Track Hunter por ora) |
 | 32 | [[32-ponto-de-equilibrio]] | Ponto de equilíbrio e CPA máximo/ideal (script `ponto_equilibrio.py`) |
 | 33 | [[33-parcerias-de-conteudo]] | Parcerias de conteúdo real (permuta de ajuda por fotos/criativos) |
+| 34 | [[34-trilha-criativos-por-etapa]] | Trilha de criativos por etapa: biblioteca de anúncios, ofertas, criativos, marca, site, nicho |
+| 35 | [[35-molde-de-criativo]] | Molde de criativo a partir de print (estrutura, não arte) |
 | — | [MAPA-DO-CONHECIMENTO.md](MAPA-DO-CONHECIMENTO.md) · [COBERTURA-GERAL.md](COBERTURA-GERAL.md) · [guias/](guias/) · [lacunas/](lacunas/) | Roteador, cobertura, guias por assunto, lacunas |
 
 **Fontes brutas** (extração fiel de cada parte, usada para escrever o manual): [fontes/](fontes/).

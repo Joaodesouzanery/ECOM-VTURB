@@ -7,7 +7,7 @@
 - UGC "Worn by the pack" autorizado.
 - Método de criativos com IA no repositório: `00-MANUAL/30-criativos-com-ia.md` (skill `criativos-ia`).
 
-- **Trilha por etapa (18/12):** [trilha-criativos-por-etapa.md](trilha-criativos-por-etapa.md), com o que fazer, como, o que é automático e o plano do Teste 1 (anel anti-stress).
+- **Trilha por etapa (18/12):** [../../00-MANUAL/34-trilha-criativos-por-etapa.md](../../00-MANUAL/34-trilha-criativos-por-etapa.md), com o que fazer, como, o que é automático e o plano do Teste 1 (anel anti-stress).
 
 ## Regra
 Os mentores cuidam das campanhas. Criativos novos são propostos e alinhados antes de subir.
