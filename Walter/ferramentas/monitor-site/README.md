@@ -26,6 +26,7 @@ Sem mudança: "Walter, nada mudou no site hoje."
 - **Lucro ainda não entra**: os custos por pedido (produto, frete, imposto) estão com os mentores. Quando chegarem, o aviso passa a mostrar margem e CPA de verdade.
 
 ## Meta Ads (leitura apenas)
+**Ligado em 18/12/2026.** Chave `ads_read` guardada como segredo do ambiente (vence ~16/02/2027; renovar antes). Moeda da conta: R$.
 Passo a passo completo, tela por tela: [`../conectar-meta-ads-leitura.md`](../conectar-meta-ads-leitura.md).
 As campanhas são dos mentores. **Só leitura, nunca alterar nada.** O Aure já tem acesso ao Gerenciador. Falta a chave de leitura (uns 10 minutos):
 1. developers.facebook.com > Meus apps > criar app do tipo "Empresa".

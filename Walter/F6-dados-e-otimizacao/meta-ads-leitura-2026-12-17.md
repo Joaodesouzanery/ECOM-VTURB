@@ -1,0 +1,35 @@
+# Primeira leitura do Meta Ads da HellCAT (17/12/2026)
+
+Fonte: API da Meta, só leitura (`ads_read`), conta **Hellcat** act_1056633547374279. Moeda da conta: **R$**. Números da Meta (atribuição padrão: clique de 7 dias). **Dado**, salvo onde marcado como hipótese.
+
+## Conclusão primeiro
+- **Gargalo: carrinho → checkout.** De 308 adições ao carrinho, só 17 iniciaram o checkout (5,5%). O anúncio e a página de produto estão funcionando; a venda morre no carrinho.
+- **Orçamento quase triplicou hoje.** Nova campanha "[CBO] [Teste de Países] [Ads 02]" (R$180/dia, começou 18/12 às 02h) + a WW (R$100/dia) = **R$280/dia**, contra os R$100/dia combinados (R$3.000/mês). Pergunta para os mentores.
+
+## Últimos 7 dias (11 a 16/12)
+| Dia | Gasto | Impressões | CTR | CPM | Cliques no link | Visitas à página | Carrinho | Checkout | Compras | Valor |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 11/12 | R$61,51 | 11.216 | 2,28% | R$5,48 | 190 | 140 | 39 | 3 | 0 | — |
+| 12/12 | R$139,48 | 19.070 | 2,49% | R$7,31 | 361 | 295 | 130 | 6 | 1 | R$433,89 |
+| 13/12 | R$111,20 | 15.701 | 2,25% | R$7,08 | 252 | 202 | 65 | 3 | 0 | — |
+| 14/12 | R$55,08 | 3.152 | 1,24% | R$17,47 | 25 | 21 | 3 | 0 | 0 | — |
+| 15/12 | R$122,50 | 14.030 | 2,43% | R$8,73 | 199 | 124 | 28 | 1 | 0 | — |
+| 16/12 | R$124,42 | 9.334 | 3,13% | R$13,33 | 172 | 119 | 43 | 4 | 1 | R$413,10 |
+| **Total** | **R$614,19** | 72.503 | ~2,4% | ~R$8,50 | 1.199 | 901 | **308** | **17** | **2** | **R$846,99** |
+
+- CPA (custo por compra): **~R$307**. ROAS: **~1,38**.
+- Funil: visita → carrinho **34%** (muito alto), carrinho → checkout **5,5%** (muito baixo), checkout → compra 12%.
+- A Shopify registrou 4 pedidos de 11 a 17/12 e a Meta atribuiu 2. Normal haver diferença (atribuição, pedidos orgânicos).
+
+## Hipóteses para o carrinho → checkout (a testar, não confirmadas)
+1. Choque no carrinho: preço total, moeda ou frete diferente do esperado.
+2. A oferta "leve 2 grátis" adiciona itens automaticamente e infla o "carrinho", que não é intenção real de compra.
+3. Algum problema técnico no botão de checkout ou no carrinho lateral (testar no celular).
+
+## Estrutura de campanhas (17/12)
+- **[CBO Teste] [Ads 01] [Estáticos] [WW]** — R$100/dia, desde 11/12, conjunto "[WW] [Aberto]".
+- **[CBO] [Teste de Países] [Ads 02]** — R$180/dia, desde 18/12, 5 conjuntos: América do Norte; França e Sul da Europa; Inglês, Japão e Israel; Alemão e Benelux; Nórdicos e Leste (todos "Aberto", otimizando para compra).
+- Anúncios AD1 a AD10. Nos 7 dias, AD2 gastou mais (R$189,58) e trouxe mais carrinhos (104) e 1 compra. AD8 trouxe 1 compra com R$7,46.
+
+## Observação
+A conta tem gasto desde 28/09/2026 (R$10.554, 54 compras no total). Parte disso é **anterior à HellCAT** (hipótese: conta usada antes pelos mentores). Não usar esse total como número da HellCAT.
