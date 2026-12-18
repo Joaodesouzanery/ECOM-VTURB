@@ -6,7 +6,7 @@ Só o que depende deles. Quando uma pergunta for respondida, escreva a resposta 
 Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, marque `[x]` com a data. Quando responderem, leve a resposta para a pergunta certa abaixo.
 
 - [ ] (18/12) "Fala, pessoal! Apareceu em todos os anúncios da HellCAT o aviso 'Requisitos incompletos: verificação do anunciante' (vou mandar o print). No Gerenciador a faixa diz que a verificação é exigida para anúncios em Taiwan. Como a campanha é WW, isso só bloqueia Taiwan ou afeta a entrega em outros países? Vale fazer a verificação ou tirar Taiwan?"
-- [ ] (18/12) "O preço dos anéis passou de US$29,90 para US$34,90 e a home agora diz 'Up to 2 Rings Free'. Foi decisão de vocês? Quero atualizar nossa conta de margem."
+- [ ] (18/12) "Vi que a oferta mudou: 1 anel US$34,90, 3 por US$69,90 e 5 por US$104,90 (antes 29,90 / 39,90 / 69,90). Qual foi o raciocínio? Foi para caber o CPA? Quero atualizar nossa conta de margem."
 - [ ] (18/12) "Chegam mensagens de clientes no Instagram e no Facebook (ex.: uma de 6 dias atrás perguntando se o Web Weaver Ring tem estoque, ainda sem resposta). Vocês costumam responder? Quem fica responsável e em quanto tempo? Se for a gente, tem algum padrão de resposta?"
 - [ ] (18/12) "Vi que entrou a campanha de Teste de Países (R$180/dia) junto com a WW (R$100/dia), total R$280/dia. Tínhamos combinado ~R$100/dia (R$3.000/mês). Qual o plano de orçamento agora e por quanto tempo?"
 - [ ] (18/12) "Nos últimos 7 dias foram 308 adições ao carrinho e só 17 checkouts iniciados. Vocês já viram isso? Tem algo no carrinho (frete, preço, app da oferta) que possa estar travando?"

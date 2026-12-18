@@ -24,6 +24,7 @@ Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passo
 | F7 Playbook | ⚪ No fim | Régua de preço de mentoria já levantada. | [F7](F7-playbook/README.md) |
 
 ## Contexto e apoio
+- [**Histórico da HellCAT do zero até hoje** (linha do tempo, números, estratégia dos mentores)](00-contexto/historico-hellcat.md)
 - [O projeto em uma página](00-contexto/projeto.md): sócios, loja, oferta, verba, regras com os mentores.
 - [Registro de decisões, testes e aprendizados](00-contexto/decisoes-e-aprendizados.md)
 - [Divisão de tarefas para um time de 3 (v1)](00-contexto/divisao-de-tarefas-time-de-3.md)
