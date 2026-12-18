@@ -4,6 +4,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 18/12/2026 | Decisão | Trilha de criativos por etapa (biblioteca de anúncios → ofertas → criativos → marca → site → por que o nicho → Instagram), com piloto no Teste 1 (anel anti-stress). Limites: API da Biblioteca só UE/UK e sem mídia; Track Hunter só lê conta própria; Shopify sem escrita aqui | Pedido do dono do projeto para começar a testar e ver o que dá para automatizar | `F3-criativos/trilha-criativos-por-etapa.md` |
 | 18/12/2026 | Aprendizado | Oferta mudou em 17/12: 1 anel US$34,90; 3 por US$69,90; 5 por US$104,90 (antes 29,90/39,90/69,90). CPA máximo do pack de 3 sobe de ~R$125 para ~R$287 (hipótese de custos) | Mentores subiram o ticket no mesmo dia em que criaram o teste de países. Esperar 7 dias para ler | `00-contexto/historico-hellcat.md` |
 | 18/12/2026 | Aprendizado | Meta Ads ligado (só leitura). 11–16/12: R$614 gastos, 2 compras, CPA ~R$307, ROAS ~1,38. 308 carrinhos → 17 checkouts (5,5%) | Gargalo é carrinho → checkout. Orçamento subiu para R$280/dia com nova campanha de teste de países | `F6-dados-e-otimizacao/meta-ads-leitura-2026-12-17.md` |
 | 18/12/2026 | Decisão | Meta Ads: acesso do Claude é **só leitura** (permissão `ads_read`). Nunca mexer nas campanhas, que são dos mentores. Objetivo: estudo do Aure e dos sócios | Regra do Aure | `ferramentas/conectar-meta-ads-leitura.md` |
