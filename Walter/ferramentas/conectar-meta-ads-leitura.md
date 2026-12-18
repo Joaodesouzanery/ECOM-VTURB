@@ -46,17 +46,21 @@ As campanhas da HellCAT são dos mentores (Grisi e Ian). **O Claude só lê. Nun
 23. Aparece um token novo embaixo. **Copie esse novo** (é o de 60 dias).
 
 ## Parte 5: guardar a chave no Claude (nunca no chat)
-24. No Claude, abra o projeto > **Configurações do projeto** > **Ambiente na nuvem** > engrenagem do ambiente.
-25. Em **"Network secrets"**, adicione:
-    - Host: `graph.facebook.com`
-    - Cabeçalho: `Authorization`
-    - Valor: `Bearer ` (com espaço) + o token
-26. Salve e avise o Claude no chat: "chave do Meta salva".
+Dica: o token já pode vir com validade de ~2 meses (o Depurador mostra "Expira: há aproximadamente 2 meses"). Nesse caso não precisa estender.
+24. No Claude, abra o projeto > **Configurações do projeto** > **Ambiente** > botão **"Editar"** (ao lado de "Default").
+25. Abra **"Segredos de rede"** > **"+ Adicionar segredo"**.
+26. Na janela "Adicionar segredo":
+    - **Tipo de segredo:** deixe "Bearer".
+    - **Sites permitidos:** `graph.facebook.com`
+    - **Prefixos de caminho:** vazio.
+    - **Cabeçalhos personalizados:** já vem "Authorization" e "Bearer". Cole o token só na caixa **"Valor"** (a 3ª), sem escrever "Bearer" de novo.
+    - Clique em **"Adicionar"** e depois em **"Concluído"**.
+27. Avise o Claude no chat: "chave salva". Ele testa na hora.
 
 **Nunca cole o token no chat, no WhatsApp ou no GitHub.** Se vazar: developers.facebook.com > Meus apps > HellCAT leitura > remover acesso, e gere outro.
 
 ## Renovação
-A chave vence em 60 dias. Repita as partes 3, 4 e 5 (o app já existe). O Claude avisa antes de vencer.
+A chave atual (18/12/2026) vence por volta de **16/02/2027**; há lembrete agendado para 08/02. A chave vence em 60 dias. Repita as partes 3, 4 e 5 (o app já existe). O Claude avisa antes de vencer.
 
 ## O que o Claude faz com isso
 Todo dia no aviso das 7h47: gasto, CPA, ROAS, CTR, CPM e compras de ontem, e o que chamou atenção. Tudo salvo em `Walter/`, para estudo do Aure e dos sócios.
