@@ -11,6 +11,9 @@ Pedido do Aure (18/12/2026): todo dia de manhã, um aviso curto do que mudou no 
 
 Rodar na mão: `python3 Walter/ferramentas/monitor-site/monitor.py snapshot`. Comparar dois dias: `python3 Walter/ferramentas/monitor-site/monitor.py diff snapshots/A.json snapshots/B.json`.
 
+## Lembrete no fim do aviso
+O aviso termina com "Lembrete: perguntas para mandar aos mentores", puxado da seção **Pendentes para mandar** de [`00-contexto/perguntas-para-os-mentores.md`](../../00-contexto/perguntas-para-os-mentores.md). Toda dúvida nova que surgir nas conversas entra lá.
+
 ## Formato do aviso
 > Walter, mudou no site: preço do Blood Crescent Ring de US$34,90 para US$39,90; 2 fotos novas no Hell Queen Ring.
 

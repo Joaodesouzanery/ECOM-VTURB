@@ -2,6 +2,12 @@
 
 Só o que depende deles. Quando uma pergunta for respondida, escreva a resposta embaixo dela, com a data, e marque `[x]`.
 
+## Pendentes para mandar (lembrete diário)
+Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, marque `[x]` com a data. Quando responderem, leve a resposta para a pergunta certa abaixo.
+
+- [ ] (18/12) "Fala, pessoal! Apareceu em todos os anúncios da HellCAT o aviso 'Requisitos incompletos: verificação do anunciante' (vou mandar o print). Isso está limitando a entrega em algum país ou dá para ignorar?"
+- [ ] (18/12) "O preço dos anéis passou de US$29,90 para US$34,90 e a home agora diz 'Up to 2 Rings Free'. Foi decisão de vocês? Quero atualizar nossa conta de margem."
+
 ## Urgentes
 - [ ] 1. A campanha vai rodar nos EUA? O imposto de ~31% sobre bijuteria é pago pela loja (envio DDP) ou pelo cliente na entrega? Pelo nosso estudo, o pedido de 3 anéis nos EUA quase não deixa margem (~US$2).
 - [ ] 2. Com R$100 por dia, por que mundo todo em vez de 3 a 6 países? Nosso estudo de margem aponta Japão, Austrália e Reino Unido como os melhores. Como e quando vão afunilar?
