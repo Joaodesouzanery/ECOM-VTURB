@@ -29,6 +29,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 | 10/12/2026 | Decisão | Plano em 8 fases (F0 a F7) | Aprender em ordem e virar playbook | `README.md` |
 | 10/12/2026 | Decisão | Comprar até ~1 mil seguidores no Instagram, junto com conteúdo real | Prova social mínima para quem chega pelo anúncio | `F5-instagram/` |
 | 10/12/2026 | Decisão | UGC "Worn by the pack" autorizado | Ângulo de criativo | `F3-criativos/` |
+| 18/12/2026 | Decisão | Base "Referências" de lojas criada no Notion (página Dropshipping Global); 1ª: Maison Foufou | Guardar lojas que inspiram oferta, marca e loja | `referencias/lojas-referencia.md` |
 
 ## Testes planejados (ainda não rodaram)
 | Teste | Hipótese | Métrica | Quando |

@@ -40,6 +40,7 @@ Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passo
 - [Como ligar o Meta Ads ao Claude, só leitura (passo a passo com cada tela)](ferramentas/conectar-meta-ads-leitura.md)
 - [Métodos de pesquisa que funcionam](ferramentas/metodos-de-pesquisa.md)
 - [Quem seguir para aprender drop global](referencias/quem-seguir.md)
+- [Lojas de referência (cópia da base do Notion)](referencias/lojas-referencia.md)
 
 ## Outras pastas do repositório que alimentam o projeto
 `00-MANUAL/` (manual da operação) · `07-GRISI/` (notas da mentoria) · `06-MARCA/` (raio-x da HellCAT) · `02-BASEX/` · `ferramentas/minerador/`. Essas pastas são de outras pessoas: só alterar por PR (ver [REGRAS](REGRAS.md)).
