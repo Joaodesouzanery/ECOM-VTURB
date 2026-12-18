@@ -1,0 +1,24 @@
+{%- liquid
+  case collection.handle
+    when 'best-sellers'
+      assign src = 'bn-best.jpg' | asset_url
+    when 'new-arrivals'
+      assign src = 'bn-new.jpg' | asset_url
+    else
+      if collection.image
+        assign src = collection.image | image_url: width: 2000
+      else
+        assign src = 'bn-coll.jpg' | asset_url
+      endif
+  endcase
+-%}
+<section class="twirl-cbanner">
+  <img src="{{ src }}" alt="" width="2000" height="860">
+  <div class="page-width twirl-cbanner__txt">
+    <h1>{{ collection.title | escape }}</h1>
+    {%- if collection.description != blank -%}<div>{{ collection.description }}</div>{%- endif -%}
+  </div>
+</section>
+{% schema %}
+{ "name": "Collection banner", "settings": [] }
+{% endschema %}
