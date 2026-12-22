@@ -14,6 +14,7 @@ Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, 
 - [ ] (18/12) "Nos últimos 7 dias foram 308 adições ao carrinho e só 17 checkouts iniciados. Vocês já viram isso? Tem algo no carrinho (frete, preço, app da oferta) que possa estar travando?"
 - [ ] (20/12) "O pedido #1005 (África do Sul, 19/12) chegou na Shopify com a UTM literal '{{ad.name}}' / '{{campaign.name}}', sem o nome do anúncio. Os 4 primeiros vieram certinhos (AD2, AD8). Pode ter algum anúncio novo com o parâmetro de URL digitado errado? Isso atrapalha saber qual anúncio vendeu."
 - [ ] (20/12) "Vi que vocês pausaram 4 dos 5 conjuntos do Teste de Países e deixaram Nórdicos e Leste. Foi pelo CPM alto (R$100+)? O que aprenderam com esse teste e qual o próximo passo?"
+- [ ] (22/12) "Vi que pausaram a Teste de Países Ads 02 e criaram a Ads 03 (R$100/dia, os mesmos 5 blocos de países, criativos novos de Stories). O que muda nesse teste? E o WW teve 27 carrinhos e 0 checkout ontem: já dá pra olhar o carrinho/checkout?"
 
 ## Urgentes
 - [ ] 1. A campanha vai rodar nos EUA? O imposto de ~31% sobre bijuteria é pago pela loja (envio DDP) ou pelo cliente na entrega? Pelo nosso estudo, o pedido de 3 anéis nos EUA quase não deixa margem (~US$2).

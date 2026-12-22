@@ -1,0 +1,1440 @@
+{
+ "colecoes": {
+  "creatures-of-the-night": {
+   "qtd": 10,
+   "texto": "Ravens, spiders, serpents and dragons that perch, crawl and coil around your finger.",
+   "titulo": "Creatures of the Night"
+  },
+  "dark-omens": {
+   "qtd": 11,
+   "texto": "Moons, stars, skulls and fallen angels: signs from the other side.",
+   "titulo": "Dark Omens"
+  },
+  "dark-romance": {
+   "qtd": 10,
+   "texto": "Hearts, roses and blood-red stones for a love with a haunted streak.",
+   "titulo": "Dark Romance"
+  },
+  "mais-vendidos": {
+   "qtd": 21,
+   "texto": "The pieces the pack keeps coming back for.",
+   "titulo": "Best Sellers"
+  },
+  "molten-metal": {
+   "qtd": 10,
+   "texto": "Liquid silver, lava textures and glossy drips, frozen mid-melt.",
+   "titulo": "Molten Metal"
+  },
+  "new-arrivals": {
+   "qtd": 41,
+   "texto": "The latest pieces to crawl out of the dark.",
+   "titulo": "New Arrivals"
+  },
+  "unholy-relics": {
+   "qtd": 9,
+   "texto": "Crosses, rosaries and crowns from a cathedral that lost its faith.",
+   "titulo": "Unholy Relics"
+  }
+ },
+ "data": "2026-12-22 10:51 UTC",
+ "oferta_carrinho": {
+  "1": {
+   "ofertas": [],
+   "sem_desconto": 34.9,
+   "total": 34.9
+  },
+  "3": {
+   "ofertas": [
+    "Buy 2, Get 1 Free"
+   ],
+   "sem_desconto": 104.7,
+   "total": 69.9
+  },
+  "5": {
+   "ofertas": [
+    "Buy 3, Get 2 Free"
+   ],
+   "sem_desconto": 174.5,
+   "total": 104.9
+  }
+ },
+ "paginas": {
+  "devolucao": {
+   "textos": [
+    "Refund policy",
+    "Changed your mind? No stress. You have",
+    "30 days",
+    "from the day your order arrives to return it. That’s more than double the 14 days EU law asks for.",
+    "What can be returned",
+    "Any HellcAT piece, as long as it’s in the condition you received it, with its original packaging.",
+    "Feel free to try it on, just like you would in a store. If an item comes back worn, scratched or damaged beyond that, we may deduct the loss in value from your refund.",
+    "How to return",
+    "Email us at info@hellcatjewels.com with your order number and the item(s) you’re sending back. You can also use the withdrawal form at the bottom of this page. Any clear statement works.",
+    "We’ll reply within 1 business day to confirm your return.",
+    "Send the item(s) to:",
+    "MAXIMETA LLC (HellcAT Returns)",
+    "8200 NW 41st Street, 2nd Floor",
+    "Doral, FL 33166",
+    "United States",
+    "Return shipping is on you.",
+    "The cost of sending a change-of-mind return back to us is paid by the customer. We recommend a tracked service, and keep your receipt until your refund lands.",
+    "Refunds",
+    "We refund you within 14 days of receiving your return request, to your original payment method, at no extra fee.",
+    "We may hold the refund until the item reaches us or you send us proof that it’s on its way, whichever comes first.",
+    "If you return your whole order, we also refund the standard shipping you paid. Return shipping isn’t refunded.",
+    "Damaged, faulty or wrong item?",
+    "That’s on us. Email us your order number and a photo as soon as you spot the problem, and we’ll send a replacement or a full refund. If we need the item back, we cover the return shipping. Often you won’t even need to send it.",
+    "Caring for your jewelry",
+    "Our pieces are made to be worn, but they’re still jewelry. Normal wear, tarnishing or fading caused by water, perfume, lotions, cleaning products or everyday knocks isn’t a manufacturing defect. Take them off before showering, swimming or working out and they’ll stay dark and sharp for longer.",
+    "Your legal rights",
+    "This policy is a bonus on top of your legal rights, and doesn’t replace them. If you live in the EU or Switzerland, you’re also covered by the legal guarantee of conformity of at least 2 years from delivery.",
+    "Withdrawal form",
+    "Copy, fill in and email this form to info@hellcatjewels.com (optional, any clear statement also works):",
+    "To MAXIMETA LLC (HellcAT), 8200 NW 41st Street, 2nd Floor, Doral, FL 33166, United States, info@hellcatjewels.com:",
+    "I/We hereby give notice that I/We withdraw from my/our contract of sale of the following goods: ____________",
+    "Ordered on / received on: ____________",
+    "Order number: ____________",
+    "Name of consumer(s): ____________",
+    "Address of consumer(s): ____________",
+    "Date: ____________",
+    "Questions? Just drop us a line at info@hellcatjewels.com. We usually get back to you within 24 hours, Monday to Friday.",
+    "Join the Pack",
+    "New drops and pack-only offers, straight to your inbox.",
+    "Subscribe",
+    "Gothic rings for the dark at heart",
+    "Lost in the dark? Ask us anything about your order, fit or shipping. We usually reply within 24 hours, Monday to Friday.",
+    "info@hellcatjewels.com",
+    "Shop",
+    "Shop All",
+    "Best Sellers",
+    "New Arrivals",
+    "Collections",
+    "Dark Romance",
+    "Creatures of the Night",
+    "Unholy Relics",
+    "Molten Metal",
+    "Dark Omens",
+    "Help",
+    "Shipping Policy",
+    "Returns & Refunds",
+    "Contact Us",
+    "Track Your Order",
+    "Legal",
+    "Privacy Policy",
+    "Terms of Service",
+    "Legal Notice",
+    "Payment methods",
+    "© HellcAT. All rights reserved.",
+    "Language:",
+    "English",
+    "EN",
+    "Español",
+    "ES",
+    "Italiano",
+    "IT",
+    "Português",
+    "PT",
+    "Deutsch",
+    "DE",
+    "Français",
+    "FR",
+    "Nederlands",
+    "NL",
+    "Ελληνικά",
+    "EL",
+    "Choosing a selection refreshes the whole page.",
+    "Opens in a new window."
+   ]
+  },
+  "frete": {
+   "textos": [
+    "Shipping policy",
+    "Where we ship",
+    "We ship to more than 200 countries and territories worldwide, including the United States, Canada, the United Kingdom, Australia and most European countries. If your country is available at checkout, we deliver there.",
+    "Shipping cost",
+    "Free on every order, with tracking.",
+    "How long it takes",
+    "Processing:",
+    "your order is packed and handed to the carrier within 1–3 business days. Most orders head out within 24 hours.",
+    "Delivery:",
+    "5–9 days once it’s on its way to the United States and Europe. Elsewhere, it can take a little longer depending on the destination.",
+    "All in, most orders land within one to two weeks of purchase. Delivery times are estimates, and the odd parcel may take a little longer during peak season or because of customs checks.",
+    "Tracking",
+    "Every order ships with full tracking. As soon as your parcel is on its way, we email you the tracking number and a link to follow it to your door.",
+    "Taxes & duties",
+    "Import taxes and customs duties are on us, wherever you are. We settle them before your parcel arrives, so there’s nothing extra to pay at the door. In the EU our prices already include VAT, and in the United States any applicable sales tax is shown at checkout.",
+    "Something wrong with your delivery?",
+    "Typo in your address?",
+    "Email us within 12 hours of ordering and we’ll fix it before the parcel ships.",
+    "Parcel running late?",
+    "If it hasn’t arrived 20 days after shipping, get in touch and we’ll sort it out with a reship or a full refund.",
+    "Arrived damaged?",
+    "Send us a photo and we’ll make it right. See our Returns & Refunds policy.",
+    "Questions? Drop us a line at",
+    "info@hellcatjewels.com",
+    ".",
+    "Join the Pack",
+    "New drops and pack-only offers, straight to your inbox.",
+    "Subscribe",
+    "Gothic rings for the dark at heart",
+    "Lost in the dark? Ask us anything about your order, fit or shipping. We usually reply within 24 hours, Monday to Friday.",
+    "Shop",
+    "Shop All",
+    "Best Sellers",
+    "New Arrivals",
+    "Collections",
+    "Dark Romance",
+    "Creatures of the Night",
+    "Unholy Relics",
+    "Molten Metal",
+    "Dark Omens",
+    "Help",
+    "Shipping Policy",
+    "Returns & Refunds",
+    "Contact Us",
+    "Track Your Order",
+    "Legal",
+    "Privacy Policy",
+    "Terms of Service",
+    "Legal Notice",
+    "Payment methods",
+    "© HellcAT. All rights reserved.",
+    "Language:",
+    "English",
+    "EN",
+    "Español",
+    "ES",
+    "Italiano",
+    "IT",
+    "Português",
+    "PT",
+    "Deutsch",
+    "DE",
+    "Français",
+    "FR",
+    "Nederlands",
+    "NL",
+    "Ελληνικά",
+    "EL",
+    "Choosing a selection refreshes the whole page.",
+    "Opens in a new window."
+   ]
+  },
+  "inicio": {
+   "cores": [
+    "--color-background: 124,90,247",
+    "--color-background: 20,15,29",
+    "--color-background: 245,245,245",
+    "--color-background: 255,255,255",
+    "--color-background: 26,0,71",
+    "--color-background-contrast: 138,71,255",
+    "--color-background-contrast: 140,116,183",
+    "--color-background-contrast: 181,181,181",
+    "--color-background-contrast: 191,191,191",
+    "--color-background-contrast: 51,10,200",
+    "--color-badge-background: 124,90,247",
+    "--color-badge-background: 20,15,29",
+    "--color-badge-background: 245,245,245",
+    "--color-badge-background: 255,255,255",
+    "--color-badge-background: 26,0,71",
+    "--color-badge-border: 20,15,29",
+    "--color-badge-border: 247,247,247",
+    "--color-badge-border: 255,255,255",
+    "--color-badge-foreground: 20,15,29",
+    "--color-badge-foreground: 247,247,247",
+    "--color-badge-foreground: 255,255,255",
+    "--color-button: 20,15,29",
+    "--color-button: 255,255,255",
+    "--color-button-text: 20,15,29",
+    "--color-button-text: 255,255,255",
+    "--color-button-text: 26,0,71",
+    "--color-button-text: 82,55,194",
+    "--color-foreground: 20,15,29",
+    "--color-foreground: 247,247,247",
+    "--color-foreground: 255,255,255",
+    "--color-link: 179,150,254",
+    "--color-link: 20,15,29",
+    "--color-link: 255,255,255",
+    "--color-secondary-button: 124,90,247",
+    "--color-secondary-button: 20,15,29",
+    "--color-secondary-button: 245,245,245",
+    "--color-secondary-button: 255,255,255",
+    "--color-secondary-button: 26,0,71",
+    "--color-secondary-button-text: 179,150,254",
+    "--color-secondary-button-text: 20,15,29",
+    "--color-secondary-button-text: 255,255,255",
+    "--color-shadow: 0,0,0",
+    "--color-shadow: 20,15,29"
+   ],
+   "descricao": "Gothic rings with ravens, spiders, skulls and blood-red stones, made to be noticed. Free tracked shipping and 30-day returns.",
+   "fotos": [
+    "Banner_3.png",
+    "Banner_mobile.png",
+    "Logotipo_de_Gato_Preto_em_Silhueta_Grunge.png",
+    "Logotipo_de_Gato_Preto_em_Silhueta_Grunge_341d1487-738d-42ce-8e0a-8414337582ef.png",
+    "black-talon-ring-1.jpg",
+    "bleeding-bloom-ring-1.jpg",
+    "blood-crescent-ring-1.jpg",
+    "blood-feather-ring-1.jpg",
+    "broken-doll-ring-1.jpg",
+    "chained-hearts-ring-1.jpg",
+    "checkmate-ring-1.jpg",
+    "crimson-drip-ring-1.jpg",
+    "crimson-eclipse-ring-1.jpg",
+    "cross-my-heart-ring-1.jpg",
+    "dark-sun-ring-1.jpg",
+    "dripping-star-ring-1.jpg",
+    "fallen-angel-ring-1.jpg",
+    "heart-crown-ring-1.jpg",
+    "heartkeeper-ring-1.jpg",
+    "hell-queen-ring-1.jpg",
+    "hellcat-menu-creatures-of-the-night.jpg",
+    "hellcat-menu-dark-omens.jpg",
+    "hellcat-menu-dark-romance.jpg",
+    "hellcat-menu-molten-metal.jpg",
+    "hellcat-menu-unholy-relics.jpg",
+    "hellcat-prova-01.png",
+    "hellcat-prova-02.png",
+    "hellcat-prova-03.png",
+    "hellcat-prova-04.jpg",
+    "hellcat-prova-05.png",
+    "hellcat-prova-06.png",
+    "hellcat-prova-07.png",
+    "hellcat-prova-08.jpg",
+    "hellcat-prova-09.png",
+    "hellcat-prova-10.png",
+    "hellcat-prova-11.png",
+    "hourglass-ring-1.jpg",
+    "ice-relic-ring-1.jpg",
+    "lava-flow-ring-1.jpg",
+    "molten-cross-ring-1.jpg",
+    "monolith-ring-1.jpg",
+    "night-flight-ring-1.jpg",
+    "nightshade-rose-ring-1.jpg",
+    "pearl-dragon-ring-1.jpg",
+    "pinned-wings-ring-1.jpg",
+    "ravens-oath-ring-1.jpg",
+    "red-fang-ring-1.jpg",
+    "red-sanctum-ring-1.jpg",
+    "rising-dragon-ring-1.jpg",
+    "rose-blade-ring-1.jpg",
+    "serpents-apple-ring-1.jpg",
+    "silver-serpent-ring-1.jpg",
+    "skeleton-hug-ring-1.jpg",
+    "skull-cross-ring-1.jpg",
+    "twin-embers-ring-1.jpg",
+    "unholy-rosary-ring-1.jpg",
+    "violet-cross-ring-1.jpg",
+    "violet-wings-ring-1.jpg",
+    "watcher-ring-1.jpg",
+    "web-weaver-ring-1.jpg",
+    "witching-hour-ring-1.jpg"
+   ],
+   "tema": "HellcAT - Oficial",
+   "textos": [
+    "HellcAT | Gothic Rings for the Dark at Heart",
+    "Skip to content",
+    "Your Cart Is Empty",
+    "Shop All Rings",
+    "Got an account?",
+    "Log in",
+    "to check out faster.",
+    "Your Cart",
+    "Loading...",
+    "Tracked Shipping",
+    "Free",
+    "Total",
+    "$0.00 USD",
+    "Taxes, discounts and",
+    "shipping",
+    "calculated at checkout.",
+    "Checkout Securely",
+    "Payment methods",
+    "Free Worldwide Shipping",
+    "Adjustable Fit on Every Ring",
+    "30-Day Returns",
+    "Menu",
+    "Shop All",
+    "Best Sellers",
+    "21",
+    "New Arrivals",
+    "41",
+    "Shop by Collection",
+    "Dark Romance",
+    "10 rings",
+    "Creatures of the Night",
+    "Unholy Relics",
+    "9 rings",
+    "Molten Metal",
+    "Dark Omens",
+    "11 rings",
+    "Help",
+    "Shipping",
+    "Returns & Refunds",
+    "Lost in the dark? Ask us anything about your order, fit or shipping. We usually reply within 24 hours, Monday to Friday.",
+    "info@hellcatjewels.com",
+    "Language:",
+    "English",
+    "EN",
+    "Español",
+    "ES",
+    "Italiano",
+    "IT",
+    "Português",
+    "PT",
+    "Deutsch",
+    "DE",
+    "Français",
+    "FR",
+    "Nederlands",
+    "NL",
+    "Ελληνικά",
+    "EL",
+    "Gothic rings for the dark at heart",
+    "Search",
+    "Collections",
+    "All Rings",
+    "41 rings",
+    "Cart",
+    "Mix & Match Any Rings",
+    "One Ring Is Never Enough.",
+    "Buy 2",
+    ">>>",
+    "Get 1 Free",
+    "Buy 3",
+    "Get 2 Free",
+    "On every ring in the store. The free rings come off automatically in your cart.",
+    "Choose Your Rings",
+    "Premium Quality",
+    "detailed metalwork with a deep black, silver or blood-red finish.",
+    "Easy Returns",
+    "changed your mind? send it back within 30 days of delivery.",
+    "Fast Shipping",
+    "free and tracked, with most orders leaving within 24 hours.",
+    "Real Human Support",
+    "questions about fit or your order? we reply within 24 hours, Monday to Friday.",
+    "Black Talon Ring",
+    "$34.90",
+    "$20.98",
+    "Each in a 5-⁠Pack",
+    "Up to 2 Rings Free",
+    "Add to cart",
+    "Bleeding Bloom Ring",
+    "Blood Crescent Ring",
+    "Blood Feather Ring",
+    "Broken Doll Ring",
+    "Chained Hearts Ring",
+    "Checkmate Ring",
+    "Crimson Drip Ring",
+    "Crimson Eclipse Ring",
+    "Cross My Heart Ring",
+    "Dark Sun Ring",
+    "Dripping Star Ring",
+    "Fallen Angel Ring",
+    "Heart Crown Ring",
+    "Heartkeeper Ring",
+    "Hell Queen Ring",
+    "Hourglass Ring",
+    "Ice Relic Ring",
+    "Lava Flow Ring",
+    "Molten Cross Ring",
+    "Monolith Ring",
+    "Night Flight Ring",
+    "Nightshade Rose Ring",
+    "Pearl Dragon Ring",
+    "Pinned Wings Ring",
+    "Raven's Oath Ring",
+    "Red Fang Ring",
+    "Red Sanctum Ring",
+    "Rising Dragon Ring",
+    "Rose Blade Ring",
+    "Serpent's Apple Ring",
+    "Silver Serpent Ring",
+    "Skeleton Hug Ring",
+    "Skull Cross Ring",
+    "Twin Embers Ring",
+    "Unholy Rosary Ring",
+    "Violet Cross Ring",
+    "Violet Wings Ring",
+    "Watcher Ring",
+    "Web Weaver Ring",
+    "Witching Hour Ring",
+    "Worn by the pack",
+    "Join the Pack",
+    "New drops and pack-only offers, straight to your inbox.",
+    "Subscribe",
+    "Shop",
+    "Shipping Policy",
+    "Contact Us",
+    "Track Your Order",
+    "Legal",
+    "Privacy Policy",
+    "Terms of Service",
+    "Legal Notice",
+    "© HellcAT. All rights reserved.",
+    "Choosing a selection refreshes the whole page.",
+    "Opens in a new window."
+   ],
+   "titulo": "HellcAT | Gothic Rings for the Dark at Heart"
+  }
+ },
+ "produtos": {
+  "black-talon-ring": {
+   "fotos": [
+    "black-talon-ring-1.jpg",
+    "black-talon-ring-2.jpg",
+    "black-talon-ring-3.jpg",
+    "black-talon-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "feather",
+    "silver"
+   ],
+   "texto": "Black Talon folds a pair of carved wings around the finger and keeps its claws out. Four gold-tone talons grip a dark pear-shaped stone at the center. Heavy, vintage and made for biker, metal and gothic styles that ride at night. The wide band is covered in deeply carved feathers with an antiqued silver finish, so the darker grooves bring out every detail. The black zircon is smooth and glossy, framed by the warm gold-tone prongs. Pair it with leather, denim and boots, and give it a finger of its own. Details Design: wide feathered band with gold-tone talons holding a pear-cut stone Stone: black pear-cut zircon Material: silver-plated copper with an antiqued silver finish and gold-tone accents Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Black Talon Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "bleeding-bloom-ring": {
+   "fotos": [
+    "bleeding-bloom-ring-1.jpg",
+    "bleeding-bloom-ring-2.jpg",
+    "bleeding-bloom-ring-3.jpg",
+    "bleeding-bloom-ring-4.jpg",
+    "Se2ba1f562d56434992369f435def9371c.webp",
+    "Sd023a54c6f0a48a7b4b986f231306172Y.webp",
+    "S69b561a499404a02a250ed9eb80756b75.webp",
+    "S2c96a0d4b09844bda7f3a11920a07950o.webp",
+    "S499b5fad9c134221a60308f359c6982eh.webp"
+   ],
+   "tags": [
+    "black",
+    "flower",
+    "red"
+   ],
+   "texto": "Bleeding Bloom wraps a blood-red flower around your finger and lets a crimson drop swing from the other end. It is romance with a haunted streak, made for dark romantic and witchy looks that like their florals a little dangerous. The curled petals glow deep red against a black, branch-like band, and the small drop charm holds a red rhinestone that catches the light as you move. Wear it on your index or middle finger so the charm can dangle freely, with lace, velvet or an all-black outfit. Details Design: red flower with curled petals and a dangling drop charm Stones: red rhinestones Material: zinc alloy with a black and blood-red finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Bleeding Bloom Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "blood-crescent-ring": {
+   "fotos": [
+    "blood-crescent-ring-1.jpg",
+    "blood-crescent-ring-2.jpg",
+    "blood-crescent-ring-3.jpg",
+    "blood-crescent-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "moon",
+    "red"
+   ],
+   "texto": "Blood Crescent drips a glossy red moon from a slim black band, like the moon on the darkest night of the year. Dramatic and moody, it is made for vampire, witchy and gothic looks that want one bold detail. Black drips run down from the crescent's edge and a sharp black star sits at its top tip, while the red surface has a deep, glassy shine. The band itself is thin and simple, so the moon stays the focus. Wear it alone on a night out, or with slim black rings. Details Design: dripping crescent moon with a black star Material: copper with a black and glossy red finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Blood Crescent Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "blood-feather-ring": {
+   "fotos": [
+    "blood-feather-ring-1.jpg",
+    "blood-feather-ring-2.jpg",
+    "blood-feather-ring-3.jpg",
+    "blood-feather-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "feather",
+    "red"
+   ],
+   "texto": "Blood Feather spirals one feather around your finger and seals it with a single blood-red stone. Seductive and a little dangerous, it suits vampire, dark romantic and boho-goth looks. The feather starts in polished silver and fades into red and black at the tip, with every barb carved in fine detail. The other end narrows into a sharp point set with an oval red stone. Wear it on your index or ring finger so the feather can curve across the hand. Details Design: wrapped feather with a stone accent Stone: red oval stone Material: zinc alloy with a silver, red and black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Blood Feather Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "broken-doll-ring": {
+   "fotos": [
+    "broken-doll-ring-1.jpg",
+    "broken-doll-ring-2.jpg",
+    "broken-doll-ring-3.jpg",
+    "broken-doll-ring-4.jpg"
+   ],
+   "tags": [
+    "antique",
+    "doll",
+    "face"
+   ],
+   "texto": "Broken Doll puts an antique doll face at the center of a darkened band, beautiful and slightly unsettling, like a toy found in a haunted attic. It is made for creepy-cute, horror and Victorian goth looks. The doll has long wavy hair and wide, empty eyes, framed by small sculpted figures and drips on each side, including a little elephant with a brass-tone skull. The antiqued finish keeps everything shadowy and worn. Wear it alone on your index or middle finger and let people ask. Details Design: doll face sculpture with small figures on each side Material: silver-plated copper with an antiqued finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Broken Doll Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "chained-hearts-ring": {
+   "fotos": [
+    "chained-hearts-ring-1.jpg",
+    "chained-hearts-ring-2.jpg",
+    "chained-hearts-ring-3.jpg",
+    "chained-hearts-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "heart",
+    "pink",
+    "silver"
+   ],
+   "texto": "Chained Hearts puts two sides of one heart together: one half black, one half soft pink, bound by silver chains and thorns. It is for emo, grunge and alternative styles that can be sweet and savage in the same breath. The heart is outlined in polished silver with sharp spikes around the edge, and two fine chains cross over the stones like they are holding it shut. Tiny accent stones sit at the top. Wear it on your index finger, or let it lead a stack of chunky silver rings. Details Design: split heart with spikes and crossed chains Stones: black and pink stones that form a heart, with small accent stones Material: silver-plated metal with a silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Chained Hearts Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "checkmate-ring": {
+   "fotos": [
+    "checkmate-ring-1.jpg",
+    "checkmate-ring-2.jpg",
+    "checkmate-ring-3.jpg",
+    "checkmate-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "checkerboard",
+    "silver",
+    "white"
+   ],
+   "texto": "Checkmate lays a black and white checkerboard over a band of raw, melting silver, topped with a dark square stone. Your move. Graphic, playful and a little rebellious, it is made for skater, punk and emo looks. The checks are crisp on one side and break into molten silver on the other, as if the pattern is melting off the band. The black stone sits on its point in four small prongs. Pair it with band tees, plaid or checkered sneakers. Details Design: checkerboard pattern with molten texture and a black stone Stone: black square stone Material: copper with silver, finished in silver, black and white Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Checkmate Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "crimson-drip-ring": {
+   "fotos": [
+    "crimson-drip-ring-1.jpg",
+    "crimson-drip-ring-2.jpg",
+    "crimson-drip-ring-3.jpg",
+    "crimson-drip-ring-4.jpg"
+   ],
+   "tags": [
+    "heart",
+    "red",
+    "silver"
+   ],
+   "texto": "Crimson Drip lets red run through molten silver like veins. The band spirals around the finger, flushed with glossy red, and ends in a small crystal drop that swings freely. Romantic and raw at the same time, it is made for dark romantic, vampire and avant-garde looks. The silver is uneven and liquid, while the red flows over it and gathers at one end. The kite-shaped red crystal hangs from a tiny loop and catches light every time you move your hand. Wear it on your index or ring finger with soft fabrics or all black. Details Design: spiral molten band with red veins and a crystal drop Stone: red crystal Material: metal alloy with a silver and red finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Crimson Drip Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "crimson-eclipse-ring": {
+   "fotos": [
+    "crimson-eclipse-ring-1.jpg",
+    "crimson-eclipse-ring-2.jpg",
+    "crimson-eclipse-ring-3.jpg",
+    "crimson-eclipse-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "moon",
+    "red"
+   ],
+   "texto": "Crimson Eclipse traps a glossy red crescent moon in a tangle of black thorns, as if the night is swallowing it whole. A small skull hides at the tip of the moon for anyone who looks closely. Built for gothic and occult looks that like a little drama on the hand. The black band is raw and branch-like, with thorny vines curling over the moon, while the red finish shines like wet glass from every angle. It is wide enough to stand alone as a statement ring, and it also works stacked next to slimmer black bands. Details Design: red crescent moon wrapped in black thorns, with a small skull detail Material: copper with a black finish and a glossy red liquid effect Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Crimson Eclipse Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "cross-my-heart-ring": {
+   "fotos": [
+    "cross-my-heart-ring-1.jpg",
+    "cross-my-heart-ring-2.jpg",
+    "cross-my-heart-ring-3.jpg",
+    "cross-my-heart-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "cross",
+    "heart",
+    "red"
+   ],
+   "texto": "Cross My Heart wraps a black dagger cross around your finger and ends in a red heart that refuses to break. Love hurts, so wear it anyway. It is made for emo, punk and dark romantic hearts that love hard and loud. The cross has sharp, leaf-like arms and a red marquise stone at its center, while the faceted heart sits on the other end of the open wrap band. Both stones flash bright red against the glossy black metal. Wear it on your index or ring finger as a dark love token, alone or stacked. Details Design: dagger cross and heart on an open wrap band Stones: red cubic zirconia, heart-cut and marquise Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Cross My Heart Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "dark-sun-ring": {
+   "fotos": [
+    "dark-sun-ring-1.jpg",
+    "dark-sun-ring-2.jpg",
+    "dark-sun-ring-3.jpg",
+    "dark-sun-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "red",
+    "sun"
+   ],
+   "texto": "Dark Sun puts a deep red orb at the heart of a molten black band, like a sun still burning after the world went dark. It suits grunge, metal and alternative looks that prefer raw texture over polish. The band is rough and uneven, like cooled lava, and small claws hold the round red stone in place. Under light the stone shows a dark, swirling glow rather than a hard sparkle. Wear it on your middle finger as a heavy everyday piece, or pair it with other textured rings. Details Design: round red stone held by claws in a molten, textured band Stone: round red stone Material: copper with a black liquid-effect finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Dark Sun Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "dripping-star-ring": {
+   "fotos": [
+    "dripping-star-ring-1.jpg",
+    "dripping-star-ring-2.jpg",
+    "dripping-star-ring-3.jpg",
+    "dripping-star-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "red",
+    "star"
+   ],
+   "texto": "Dripping Star looks like something alive has taken over the ring. A glossy red four-point star spreads across a slim black band, wrapped in black drips that seem to still be moving. Unsettling in the best way, made for alt, horror-loving and grunge styles. The deep red surface has a marbled, liquid shine, while the black drips coil around the star and run down its points. The band itself stays thin, so the star does all the talking. It looks sharpest alone, or next to simple black rings that let the red take over. Details Design: liquid four-point star wrapped in black drips Material: silver-plated copper with a black finish and glossy red Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Dripping Star Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "fallen-angel-ring": {
+   "fotos": [
+    "fallen-angel-ring-1.jpg",
+    "fallen-angel-ring-2.jpg",
+    "fallen-angel-ring-3.jpg",
+    "fallen-angel-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "star",
+    "wings"
+   ],
+   "texto": "Fallen Angel closes dark wings around a clear stone, as if a star fell from the sky and got caught on the way down. A thin silver chain still binds one wing. Minimal and mysterious, it is made for everyday goth, grunge and alternative looks. Black feathers run along both sides of the open band, and the faceted clear stone sits in silver prongs at the center, flashing white against the dark metal. The silver chain adds a small rebel detail. It is easy to wear every day, alone or in a stack. Details Design: black wings holding a star stone, with a small silver chain Stone: clear artificial gemstone Material: metal alloy with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Fallen Angel Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "heart-crown-ring": {
+   "fotos": [
+    "heart-crown-ring-1.jpg",
+    "heart-crown-ring-2.jpg",
+    "heart-crown-ring-3.jpg",
+    "heart-crown-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "heart",
+    "red"
+   ],
+   "texto": "Heart Crown is a tiny tiara for your finger, made for the queen of the night. Black filigree lace frames a red heart-cut stone topped with a small cross, with a black rose on each side. Regal, romantic and wonderfully wicked for gothic and vampire looks. Each rose holds a small red stone, and little crosses hang below the heart like the points of a crown. The openwork band lets light through, so it looks delicate even in all black. Wear it on your ring finger, or stack it with thin black bands for a fuller look. Details Design: black filigree band with a heart centerpiece, roses and crosses Stones: red cubic zirconia, with a heart-cut center stone Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Heart Crown Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "heartkeeper-ring": {
+   "fotos": [
+    "heartkeeper-ring-1.jpg",
+    "heartkeeper-ring-2.jpg",
+    "heartkeeper-ring-3.jpg",
+    "heartkeeper-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "heart",
+    "purple",
+    "raven"
+   ],
+   "texto": "Heartkeeper is a dark romantic raven ring: a black raven spreads its wings around a faceted purple heart, keeping it safe from the light. Made for gothic, witchy and alternative looks that want one piece to do all the talking. The heart stone flashes violet from every angle, while the deeply textured feathers and band keep the piece moody and raw. Wear it alone as your statement ring or stack it with your darker pieces. Details Design: raven wings wrapped around a heart-cut stone Stone: purple heart-cut stone Material: zinc alloy with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Heartkeeper Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "hell-queen-ring": {
+   "fotos": [
+    "hell-queen-ring-1.jpg",
+    "hell-queen-ring-2.jpg",
+    "hell-queen-ring-3.jpg",
+    "hell-queen-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "crown",
+    "red"
+   ],
+   "texto": "Hell Queen is a crown for anyone ready to rule their own underworld. Sharp black spikes rise around a single red stone, so the ring reads like a throne in miniature. Bold enough for metal, vampire and gothic looks with attitude. The spikes are layered like flames, with a tall central point above a kite-shaped red zircon that flashes deep red. The band underneath is smooth and simple, which keeps the crown front and center. Wear it on your ring or middle finger, alone, so nothing competes with it. Details Design: spiked crown with a kite-shaped stone Stone: red zircon Material: zinc alloy with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Hell Queen Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "hourglass-ring": {
+   "fotos": [
+    "hourglass-ring-1.jpg",
+    "hourglass-ring-2.jpg",
+    "hourglass-ring-3.jpg",
+    "hourglass-ring-4.jpg"
+   ],
+   "tags": [
+    "red",
+    "silver",
+    "spider"
+   ],
+   "texto": "Hourglass is a silver spider ring, beautiful and a little deadly. Long, jointed legs wrap around your finger while a red mark glows on its back, the signature of the black widow. Made for creepy-cute, goth and alternative looks. The legs are shaped like slender bones and wrap the open band, so the spider looks like it is holding on. The polished silver keeps it clean and sharp, while the glossy red mark adds the only touch of color. Wear it on your index finger or let it crawl over a stack. Details Design: spider with long jointed legs and a red mark on its back Material: metal alloy with a silver finish and red detail Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Hourglass Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "ice-relic-ring": {
+   "fotos": [
+    "ice-relic-ring-1.jpg",
+    "ice-relic-ring-2.jpg",
+    "ice-relic-ring-3.jpg",
+    "ice-relic-ring-4.jpg"
+   ],
+   "tags": [
+    "molten",
+    "silver"
+   ],
+   "texto": "Ice Relic looks like silver frozen mid-melt. Polished metal flows and twists around a clear rectangular stone, like ice caught the moment it started to thaw. Cold, sculptural and strangely beautiful, it fits minimalist goth, avant-garde and alternative looks. The silver ripples outward in sharp, wave-like points, so the ring changes shape as you turn your hand. The clear stone in the center adds an icy flash. Wear it with all black for maximum chill, or mix it with other molten silver pieces. Details Design: sculptural molten shape around a clear rectangular stone Stone: clear rectangular stone Material: zinc alloy with a silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Ice Relic Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "lava-flow-ring": {
+   "fotos": [
+    "lava-flow-ring-1.jpg",
+    "lava-flow-ring-2.jpg",
+    "lava-flow-ring-3.jpg",
+    "lava-flow-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "lava",
+    "silver"
+   ],
+   "texto": "Lava Flow looks forged where the earth cracks open. Raw lava texture splits the band into black and silver layers, like magma cooling on a volcanic rift. It is a heavy, no-fuss piece for grunge, metal and alternative wardrobes. The band is about 10 mm wide, with rough, molten ridges that catch light differently from every side. There is no stone, just texture and contrast. Wear it on your index or middle finger, alone as a chunky statement or stacked with slimmer black and silver rings. Details Design: irregular lava texture, about 10 mm wide Material: copper with a black and silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Lava Flow Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "molten-cross-ring": {
+   "fotos": [
+    "molten-cross-ring-1.jpg",
+    "molten-cross-ring-2.jpg",
+    "molten-cross-ring-3.jpg",
+    "molten-cross-ring-4.jpg"
+   ],
+   "tags": [
+    "cross",
+    "red",
+    "silver"
+   ],
+   "texto": "Molten Cross shows a silver cross that started to melt under a burning sky, with glossy red running through every groove. Holy shape, unholy attitude, made for alternative, horror-loving and gothic punk looks. The silver is smooth and liquid, with drips running from the arms and the long lower point. Glossy red glaze fills the hollows and shines like fresh paint. The band is simple and open, so the cross sits flat on the finger. Wear it alone on your index finger or with plain silver bands. Details Design: melting cross with glossy red glaze Material: stainless steel with a silver finish and glossy red glaze Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Molten Cross Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "monolith-ring": {
+   "fotos": [
+    "monolith-ring-1.jpg",
+    "monolith-ring-2.jpg",
+    "monolith-ring-3.jpg",
+    "monolith-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "cross",
+    "silver"
+   ],
+   "texto": "Monolith sets a black square stone in the middle of a molten silver cross, with sharp points stretching out like thorns. Clean, edgy and easy to wear, it goes with everything in your closet, especially the black. A fit for minimalist goth, techwear and alternative styles. The silver arms ripple with a liquid texture while the black stone stays flat and glossy, so the contrast feels graphic. Wear it alone for a clean, sharp look, or pair it with other molten silver pieces. Details Design: molten cross with a square centerpiece Stone: black square stone Material: zinc alloy with a silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Monolith Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "night-flight-ring": {
+   "fotos": [
+    "night-flight-ring-1.jpg",
+    "night-flight-ring-2.jpg",
+    "night-flight-ring-3.jpg",
+    "night-flight-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "raven",
+    "red"
+   ],
+   "texto": "Night Flight catches a black raven mid-flight, wings spread wide over a fiery red stone. It feels straight out of a midnight poem, made for dark academia readers, gothic romantics and keepers of old secrets. The square red stone is set at an angle and flashes red and orange as it moves, while the raven's feathers trail back along the black band. It is a big, sculptural piece, so let it shine alone on your index or middle finger with a dark coat and silver details. Details Design: raven in flight over a square stone, with a feathered band Stone: square red faceted stone Material: stainless steel and aluminium alloy with a black and red finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Night Flight Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "nightshade-rose-ring": {
+   "fotos": [
+    "nightshade-rose-ring-1.jpg",
+    "nightshade-rose-ring-2.jpg",
+    "nightshade-rose-ring-3.jpg",
+    "nightshade-rose-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "purple",
+    "rose"
+   ],
+   "texto": "Nightshade Rose only blooms after dark. A black rose opens on one end of the band, and the twisting stem curls around to meet ribbed black leaves on the other. Romantic, a little poisonous and made for dark romantic and witchy looks. Three purple cubic zirconia add color: a small round stone in the heart of the rose, a marquise at its base and a teardrop between the leaves. The violet flashes stand out against the deep black petals. Wear it on your ring finger or index finger with florals, lace or all black. Details Design: black rose with a twisted stem and ribbed leaves Stones: purple cubic zirconia Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Nightshade Rose Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "pearl-dragon-ring": {
+   "fotos": [
+    "pearl-dragon-ring-1.jpg",
+    "pearl-dragon-ring-2.jpg",
+    "pearl-dragon-ring-3.jpg",
+    "pearl-dragon-ring-4.jpg"
+   ],
+   "tags": [
+    "dragon",
+    "pearl",
+    "silver"
+   ],
+   "texto": "Pearl Dragon features a slender silver dragon that seems to rise from the deep with its treasure. It wraps around the finger with a pale, milky stone set along its body. Calm, mysterious and made for fantasy, ethereal goth and whimsigoth looks. The dragon has long whiskers, curling claws and a flowing tail, all in bright polished silver. The marquise-shaped stone has a soft mint tint and a gentle glow instead of a hard sparkle. Wear it alone, or let it float between fine silver rings. Details Design: slender dragon wrapped around the finger with a pale stone accent Stone: pearl accent with a soft mint tint Material: plated metal with a silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Pearl Dragon Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "pinned-wings-ring": {
+   "fotos": [
+    "pinned-wings-ring-1.jpg",
+    "pinned-wings-ring-2.jpg",
+    "pinned-wings-ring-3.jpg",
+    "pinned-wings-ring-4.jpg"
+   ],
+   "tags": [
+    "butterfly",
+    "silver"
+   ],
+   "texto": "Pinned Wings holds a butterfly frozen in silver, like a find from an old collector's cabinet. Delicate, strange and quietly dark, it suits dark academia, whimsigoth and Victorian-inspired looks. The butterfly's wings are marbled in black and white, set against an ornate silver spire that rises above and below it like a lamp or a pin. Small scrolls frame the sides of the band. Wear it on your middle finger with lace, a high-neck blouse or a vintage coat, or stack it with fine silver bands. Details Design: butterfly on an ornate silver spire with lamp detail Material: silver-plated copper with a silver finish and black accents Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Pinned Wings Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "ravens-oath-ring": {
+   "fotos": [
+    "ravens-oath-ring-1.jpg",
+    "ravens-oath-ring-2.jpg",
+    "ravens-oath-ring-3.jpg",
+    "ravens-oath-ring-4.jpg",
+    "S7a35983c8cfd4541a260813249392f13n.webp",
+    "S066ac99d3c9d4b07bc4c223ff999a0ffE.webp",
+    "S3e4970aeab444e7e831f6e754f913589g.webp",
+    "Sb6bfd0c867264b9bb34defa25c2b430cz.webp"
+   ],
+   "tags": [
+    "black",
+    "raven",
+    "red"
+   ],
+   "texto": "Raven's Oath is a gothic raven ring about loyalty that outlasts the light. A black raven perches on a branch-like band and stands guard over a single red stone. Made for dark romantic and vampire-inspired looks, and meaningful enough to wear as a promise. The raven is carved in fine detail, from its folded wings to its long tail feathers, and the round red cubic zirconia sits in a nest of black claws that make it glow like an ember. Wear it alone on your ring finger or index finger and let the raven do the talking. Details Design: black raven perched beside a round red stone on a branch-like band Stone: round red cubic zirconia Material: copper with a black and red finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Raven's Oath Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "red-fang-ring": {
+   "fotos": [
+    "red-fang-ring-1.jpg",
+    "red-fang-ring-2.jpg",
+    "red-fang-ring-3.jpg",
+    "red-fang-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "red",
+    "thorn"
+   ],
+   "texto": "Red Fang grips a red kite-shaped stone in black claws and thorns, like a heartbeat that refuses to stop after midnight. Sharp, hungry and made to be noticed, it fits vampire, metal and gothic looks. The black band twists into curved claws at both ends, with thorny spikes reaching toward the stone. The red zircon is long and faceted, so it flashes bright red when it catches light. Give it your middle finger and let it bite, or line it up next to other raw black pieces. Details Design: thorned claws holding a kite-cut stone Stone: red zircon, kite cut Material: 925 silver, as specified by the manufacturer, with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Red Fang Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "red-sanctum-ring": {
+   "fotos": [
+    "red-sanctum-ring-1.jpg",
+    "red-sanctum-ring-2.jpg",
+    "red-sanctum-ring-3.jpg",
+    "red-sanctum-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "cross",
+    "red"
+   ],
+   "texto": "Red Sanctum turns an ornate black cross into a statement ring, sacred in shape and not at all saintly. Five red stones glow from inside it like light through a cathedral window. Made for gothic, occult and dark academia looks. The long cross is wrapped in knotwork and filigree, with one large red stone at the center and four small ones between the arms. It covers a good part of the finger, so it reads best worn alone on the middle or index finger with black lace, leather or a high collar. Details Design: long ornate gothic cross with knotwork and filigree Stones: red faceted stones, one center stone and four small accents Material: copper with a black and red finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Red Sanctum Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "rising-dragon-ring": {
+   "fotos": [
+    "rising-dragon-ring-1.jpg",
+    "rising-dragon-ring-2.jpg",
+    "rising-dragon-ring-3.jpg",
+    "rising-dragon-ring-4.jpg"
+   ],
+   "tags": [
+    "dragon",
+    "gold",
+    "silver"
+   ],
+   "texto": "Rising Dragon climbs your finger in a long S-shaped curve, head held high and tail trailing behind. Ancient power in a modern piece, it is made for fantasy, alternative and dark academia looks. The silver dragon has flowing whiskers, a ridged spine and gold-tone accents along its back, as if it caught the last light of the sun. It covers a lot of the finger, so it looks best worn alone on the index or middle finger with simple clothes. Details Design: climbing dragon with gold-tone accents Material: silver-plated metal with a silver finish and gold-tone accents Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Rising Dragon Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "rose-blade-ring": {
+   "fotos": [
+    "rose-blade-ring-1.jpg",
+    "rose-blade-ring-2.jpg",
+    "rose-blade-ring-3.jpg",
+    "rose-blade-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "red",
+    "rose",
+    "sword"
+   ],
+   "texto": "Rose Blade is a promise sealed with roses and a blade. A black sword cuts across the ring and pierces a single red stone, while carved roses bloom along the open band. Made for dark romantic, vampire and gothic looks with a sharp edge. Every rose is sculpted petal by petal in deep black, so the red cubic zirconia stands out like a drop of blood. The sword hilt and point reach past the band for a bold, asymmetric look. Wear it on your index finger alone, or pair it with a slim black band. Details Design: black roses along an open band with a sword through the center Stone: red cubic zirconia Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Rose Blade Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "serpents-apple-ring": {
+   "fotos": [
+    "serpents-apple-ring-1.jpg",
+    "serpents-apple-ring-2.jpg",
+    "serpents-apple-ring-3.jpg",
+    "serpents-apple-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "red",
+    "snake"
+   ],
+   "texto": "Serpent's Apple coils a black snake around a deep red orb, guarding it like a forbidden fruit. Tempting, hypnotic and a little sinful, it was made for occult, witchy and dark romantic looks. The snake is covered in fine carved scales, and its head rests on top of the round red stone while its tail wraps the open band. The stone has a smooth, glossy dome that glows rather than sparkles. Let it coil on your index finger alone, or build a stack around it with other serpents and black bands. Details Design: black serpent coiled around a round red orb Stone: round red stone Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Serpent's Apple Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "silver-serpent-ring": {
+   "fotos": [
+    "silver-serpent-ring-1.jpg",
+    "silver-serpent-ring-2.jpg",
+    "silver-serpent-ring-3.jpg",
+    "silver-serpent-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "silver",
+    "snake"
+   ],
+   "texto": "Silver Serpent winds a coiled snake up your finger, ready to strike. Its silver scales are marked with black patches, giving it retro punk energy with a venomous bite. Made for punk, rock and alternative styles. The snake climbs the finger in an S-shape, with finely textured scales, a raised head and a tail that tapers into a curl. The glossy black glaze breaks up the silver like real snake markings. Wear it alone on your index finger, or stack it with chunky silver pieces. Details Design: coiled snake with black markings Material: silver-plated stainless steel with glaze, in a silver and black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Silver Serpent Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "skeleton-hug-ring": {
+   "fotos": [
+    "skeleton-hug-ring-1.jpg",
+    "skeleton-hug-ring-2.jpg",
+    "skeleton-hug-ring-3.jpg",
+    "skeleton-hug-ring-4.jpg"
+   ],
+   "tags": [
+    "silver",
+    "skeleton",
+    "skull"
+   ],
+   "texto": "Skeleton Hug wraps a full skeleton around your finger: skull up front, ribs across the top and bony arms holding on tight. It is a vintage punk classic with a dark sense of humor, made for punk, biker and rockabilly styles. The antiqued silver finish fills the ribcage and eye sockets with shadow, so every bone stands out. The spine curls down the side of the band and the arms reach around the back. Wear it on your index or middle finger, alone or with chunky skull and chain rings. Details Design: wrap-around skeleton Material: silver-plated copper with an antiqued silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Skeleton Hug Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "skull-cross-ring": {
+   "fotos": [
+    "skull-cross-ring-1.jpg",
+    "skull-cross-ring-2.jpg",
+    "skull-cross-ring-3.jpg",
+    "skull-cross-ring-4.jpg"
+   ],
+   "tags": [
+    "antique",
+    "cross",
+    "silver",
+    "skull"
+   ],
+   "texto": "Skull Cross rests a skull at the center of an ornate cross, a classic gothic symbol with a heavy, vintage feel. No confession needed. It is made for metal, biker and old-school gothic styles. The cross has wide, flared fleur-style arms, and the antiqued silver finish settles into every curve so the skull's eyes and teeth stand out. It is a big piece that covers much of the finger. Wear it on your middle or index finger with leather, chains and black denim. Details Design: skull on a flared gothic cross Material: metal alloy with an antiqued silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Skull Cross Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "twin-embers-ring": {
+   "fotos": [
+    "twin-embers-ring-1.jpg",
+    "twin-embers-ring-2.jpg",
+    "twin-embers-ring-3.jpg",
+    "twin-embers-ring-4.jpg"
+   ],
+   "tags": [
+    "band",
+    "red",
+    "silver"
+   ],
+   "texto": "Twin Embers keeps it bold and minimal: a wide silver band with two red baguette stones standing side by side at the opening. They glow like two embers in the dark. Made for modern goth, punk and alternative looks that like clean lines. The polished silver has a slightly rippled edge, and the deep red stones carry warm orange flashes as they move. The open front leaves a small gap between the stones, so the ring adjusts easily. Wear it on your index or middle finger, alone, or stack it with thinner black bands. Details Design: wide band with twin baguettes Stones: red baguette stones Material: silver-plated metal with a polished silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Twin Embers Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "unholy-rosary-ring": {
+   "fotos": [
+    "unholy-rosary-ring-1.jpg",
+    "unholy-rosary-ring-2.jpg",
+    "unholy-rosary-ring-3.jpg",
+    "unholy-rosary-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "cross",
+    "purple"
+   ],
+   "texto": "Unholy Rosary links a chain of black crosses around your finger, like a rosary left behind in an abandoned chapel. It suits gothic, occult and punk looks that borrow holy shapes for unholy reasons. Each cross has flared, fleur-style arms and a small purple cubic zirconia at its center, so the violet sparkles repeat all the way along the band. It sits fairly flat, which makes it easy to stack. Wear it alone on your ring finger, or pair it with silver or black cross pieces. Details Design: linked gothic crosses forming the band Stones: purple cubic zirconia Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Unholy Rosary Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "violet-cross-ring": {
+   "fotos": [
+    "violet-cross-ring-1.jpg",
+    "violet-cross-ring-2.jpg",
+    "violet-cross-ring-3.jpg",
+    "violet-cross-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "cross",
+    "purple"
+   ],
+   "texto": "Violet Cross takes the classic gothic cross and paves it in purple crystals. A rebellious take on faith, made to catch the light, it fits witchy, gothic and dark romantic styles. Rows of small purple stones run along each arm of the black cross and continue onto the shoulders of the band, so the sparkle flows across the finger. The angular, segmented band keeps the look sharp. Wear it on your ring or middle finger, or mix it with silver crosses for contrast. Details Design: gothic cross on an angular band Stones: purple crystals Material: copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Violet Cross Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "violet-wings-ring": {
+   "fotos": [
+    "violet-wings-ring-1.jpg",
+    "violet-wings-ring-2.jpg",
+    "violet-wings-ring-3.jpg",
+    "violet-wings-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "purple",
+    "wings"
+   ],
+   "texto": "Violet Wings raises a pair of black feathered wings around a purple teardrop, like a spirit blooming in the dark. Magical and moody, it is made for witchy, fairy-goth and dark romantic looks. The wings sweep up from the open band, each tipped with a small round purple stone, while the larger teardrop sits between them and throws bright violet sparkle. The black finish keeps the purple glowing. Wear it on your ring finger or middle finger, alone or with slim black bands. Details Design: black wings around a teardrop stone Stones: purple cubic zirconia, one teardrop and two round accents Material: copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Violet Wings Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "watcher-ring": {
+   "fotos": [
+    "watcher-ring-1.jpg",
+    "watcher-ring-2.jpg",
+    "watcher-ring-3.jpg",
+    "watcher-ring-4.jpg"
+   ],
+   "tags": [
+    "antique",
+    "face",
+    "silver"
+   ],
+   "texto": "Watcher is a carved half face that stares out from your finger, like a fragment of a forgotten Greek statue. Wide, weathered and quietly intense, it is made for dark academia, art-school and alternative looks. Only the eyes, nose and upper lip appear, cut off as if broken from a larger sculpture. The antiqued silver finish darkens the deep lines and leaves the cheekbones bright. It looks right with a turtleneck, a long coat and a stack of plain silver bands. Details Design: half-face sculpture inspired by Greek mythology Material: zinc alloy with an antiqued silver finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Watcher Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "web-weaver-ring": {
+   "fotos": [
+    "web-weaver-ring-1.jpg",
+    "web-weaver-ring-2.jpg",
+    "web-weaver-ring-3.jpg",
+    "web-weaver-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "purple",
+    "red",
+    "spider"
+   ],
+   "texto": "Web Weaver sets a black spider on your finger, its body glowing with red and violet stones. It is a creepy, elegant piece for goth, witchy and horror-loving styles that like their jewelry with legs. A red pear-cut stone forms the body and a small purple stone sits at the head, while long curved legs grip the double black band. The red catches light from every angle. Wear it alone on your index finger, or pair it with a skull ring or a simple black band. Details Design: black spider on a double band Stones: red and purple cubic zirconia Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Web Weaver Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  },
+  "witching-hour-ring": {
+   "fotos": [
+    "witching-hour-ring-1.jpg",
+    "witching-hour-ring-2.jpg",
+    "witching-hour-ring-3.jpg",
+    "witching-hour-ring-4.jpg"
+   ],
+   "tags": [
+    "black",
+    "purple",
+    "star"
+   ],
+   "texto": "Witching Hour sets a violet oval between black starbursts, like a constellation drawn for a midnight ritual. Elegant, eerie and easy to spot across the room, it is made for witchy, celestial and dark romantic looks. The purple cubic zirconia sits high in the center, flanked by four-point stars with tiny clear stones and two clear marquise accents that throw sharp sparkle. Below them, the black band opens into lacy filigree. Wear it alone as a cocktail ring, or stack it with thin black bands for a night out. Details Design: oval centerpiece flanked by black starbursts on a filigree band Stones: purple and clear cubic zirconia Material: silver-plated copper with a black finish Fit: open, adjustable band that fits most fingers Care Take it off before showering, swimming or working out, and keep it away from perfume, lotions and cleaning products. Store it somewhere dry and wipe it with a soft cloth.",
+   "tipo": "Ring",
+   "titulo": "Witching Hour Ring",
+   "variantes": {
+    "Default Title": {
+     "de": null,
+     "disponivel": true,
+     "preco": "34.90"
+    }
+   }
+  }
+ }
+}
