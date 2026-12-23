@@ -35,6 +35,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 | 10/12/2026 | Decisão | Comprar até ~1 mil seguidores no Instagram, junto com conteúdo real | Prova social mínima para quem chega pelo anúncio | `F5-instagram/` |
 | 10/12/2026 | Decisão | UGC "Worn by the pack" autorizado | Ângulo de criativo | `F3-criativos/` |
 | 18/12/2026 | Decisão | Base "Referências" de lojas criada no Notion (página Dropshipping Global); 1ª: Maison Foufou | Guardar lojas que inspiram oferta, marca e loja | `referencias/lojas-referencia.md` |
+| 23/12/2026 | Estudo | Precificação da loja de meias de bambu (FFORDER e SANYU). Recomendação: FFORDER com 5+5 a US$ 64,90; falta confirmar imposto, pares da SANYU e preço dos kits maiores | Saber quanto dá para pagar de anúncio antes de abrir a loja | `F2-oferta-e-fornecedores/precificacao-meias-de-bambu.md` |
 
 ## Testes planejados (ainda não rodaram)
 | Teste | Hipótese | Métrica | Quando |
