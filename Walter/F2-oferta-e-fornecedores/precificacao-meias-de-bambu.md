@@ -12,12 +12,20 @@ Mesma estrutura e taxas da planilha do Ian (Hell Cat). Uma aba por fornecedor (F
 | Alemanha | US$ 9,23 | US$ 12,00 |
 
 ## Máximo de anúncio por venda, sem lucro nem prejuízo (EUA)
-| Oferta | Preço sugerido | Empate | Já contando 5% de trocas (hipótese) |
+| Oferta | Preço | Empate | Já contando 5% de trocas (hipótese) |
 |---|---|---|---|
 | FFORDER 5+5 | US$ 64,90 | US$ 38,62 | US$ 35,38 |
 | FFORDER 10+10 | US$ 99,90 | US$ 50,30 | US$ 45,31 |
-| SANYU 6+6 | US$ 69,90 | US$ 37,50 | US$ 34,01 |
-| SANYU 12+12 | US$ 109,90 | US$ 48,07 | US$ 42,57 |
+| SANYU 6+6 (preço do Aure) | US$ 71,90 | US$ 39,33 | US$ 35,73 |
+| SANYU 12+12 (preço do Aure) | US$ 119,90 | US$ 57,18 | US$ 51,18 |
+
+## Comparação com a Alessio (EUA, 23/12)
+| Nossa oferta | Por par | Alessio | Por par | Nosso par mais barato em |
+|---|---|---|---|---|
+| SANYU 12 pares, US$ 71,90 | US$ 5,99 | 8 pares, US$ 64,99 | US$ 8,12 | 26% |
+| SANYU 24 pares, US$ 119,90 | US$ 5,00 | 16 pares, US$ 99,99 | US$ 6,25 | 20% |
+| FFORDER 10 pares, US$ 64,90 | US$ 6,49 | 8 pares, US$ 64,99 | US$ 8,12 | 20% |
+| FFORDER 20 pares, US$ 99,90 | US$ 5,00 | 16 pares, US$ 99,99 | US$ 6,25 | 20% |
 
 ## Taxas (iguais às da Hell Cat, conferidas célula por célula)
 Tributação 6%, IOF 3,5% sobre o custo, gateway 2,9% + US$ 0,30. Checkout, Shopify, Descontos e Frete + Imposto estão em zero nas duas. Os descontos da fornecedora por kit (na Hell Cat, US$ 8 e US$ 10) têm campo próprio aqui (D52 e D53), em zero até serem informados.

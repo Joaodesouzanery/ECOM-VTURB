@@ -36,6 +36,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 | 10/12/2026 | Decisão | UGC "Worn by the pack" autorizado | Ângulo de criativo | `F3-criativos/` |
 | 18/12/2026 | Decisão | Base "Referências" de lojas criada no Notion (página Dropshipping Global); 1ª: Maison Foufou | Guardar lojas que inspiram oferta, marca e loja | `referencias/lojas-referencia.md` |
 | 23/12/2026 | Estudo | Precificação da loja de meias de bambu (FFORDER e SANYU). Recomendação: FFORDER com 5+5 a US$ 64,90; frete e imposto já inclusos e SANYU com 6 pares (Aure); falta desconto dos kits e embalagem | Saber quanto dá para pagar de anúncio antes de abrir a loja | `F2-oferta-e-fornecedores/precificacao-meias-de-bambu.md` |
+| 23/12/2026 | Decisão | Meias de bambu, kits da SANYU: 12 pares a US$ 71,90 e 24 pares a US$ 119,90 (Aure) | Por par, 26% e 20% abaixo da Alessio; máximo de anúncio nos EUA de US$ 39,33 e US$ 57,18 | `F2-oferta-e-fornecedores/precificacao-meias-de-bambu.md` |
 
 ## Testes planejados (ainda não rodaram)
 | Teste | Hipótese | Métrica | Quando |
