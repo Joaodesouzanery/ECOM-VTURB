@@ -48,7 +48,7 @@
 | 31 | [Norudia](https://norudia.com) | Meias de trabalho acolchoadas (quem passa o turno em pé) + brindes de alívio (Itália) | ~81 | 0 de 30 | 2+2 grátis (Black Friday) no site; anúncios: leve 3, ganhe mais 3 | ~€11,50 (2+2) | Italiano, €, Itália | Fora de joias |
 | 32 | [Sockenschuhe (Skinners)](https://sockenschuhe.at) | Meia-sapato (sola fina, barefoot) e meias de merino (Áustria/Alemanha) | ~42 | 0 de 29 | Oferta não aparece na home; preço cheio €59,90 | Não verificado | Alemão, €, Áustria e Alemanha | Marca registrada; fora de joias |
 | 33 | [Laimer Sportbedarf](https://laimer-sportbedarf.at) | Caneleira para bota de esqui, meias esportivas, palmilhas (Áustria) | ~110 | 5 de 30 | Caneleira grátis (anúncio 'LIMITIERT'); 10% no cadastro | Não verificado | Alemão, €, Áustria | Fora de joias; sazonal |
-| 34 | [Alessio](https://alessio-us.com) | Meias e cuecas de bambu (EUA) | ~350 | 13 de 23 | Buy 4 Get 4 Free (8 pares) no site e nos anúncios | ~US$8 por par (8 pares) | Inglês, US$, EUA | Fora de joias |
+| 34 | [Alessio](https://alessio-us.com) | Meias de bambu que não apertam nem marcam a perna (EUA) | ~360 (23/12; todos nos EUA) | 13 de 23 | Buy 4 Get 4 Free (8 pares por US$64,99) ou Buy 8 Get 8 (16 pares por US$99,99); 30 dias de garantia | ~US$8,12 por par (4+4) ou ~US$6,25 (8+8) | Inglês, US$, só EUA (0 anúncios no Canadá) | Fora de joias |
 
 ## Como foi coletado
 - Biblioteca de Anúncios sem login, busca "frase exata" pelo domínio, todos os países, só ativos. A Biblioteca mostra primeiro os ~30 de maior alcance; a data mais antiga e o "+90 dias" vêm dessa amostra.
