@@ -25,6 +25,10 @@ Para o Aure e os sócios entenderem a operação passo a passo. **Dado** = medid
 | 17/12 (entre 8h e 22h) | **Preço e oferta mudam**: 1 anel US$34,90; **3 por US$69,90** ("Buy 2, Get 1 Free"); **5 por US$104,90** ("Buy 3, Get 2 Free"). Home: "Up to 2 Rings Free" | Dado (carrinho testado 18/12) |
 | 17/12 23h39 | **Ian cria a campanha "[CBO] [Teste de Países] [Ads 02]"**, R$180/dia, 5 conjuntos por região, 10 criativos novos (CTV-21 a CTV-30). Ativa às 23h49 | Dado (histórico de atividades) |
 | 18/12 | Ligamos o monitor do site, a Shopify e o Meta Ads (só leitura) | Dado |
+| 19/12 | Pedido #1005: África do Sul, 3 anéis, US$69,90 (1ª venda com o preço novo, AD10) | Dado |
+| 20/12 | Ian pausa 4 dos 5 conjuntos do Teste de Países (fica Nórdicos e Leste); à noite pausa o AD10 | Dado (Meta) |
+| 21/12 | **Reunião de segunda com os mentores** (formato Fato, Causa e Ação, toda segunda). Teste de países não performou; público curioso; muito visitante para pouca venda. Ações: filtrar países, mais criativos, ancoragem no site, nova precificação (compre 1 leve 3, compre 3 leve 5). Ian cria a Teste de Países Ads 03 (R$100/dia) | Relato + dado. Ver `F6-dados-e-otimizacao/reuniao-mentores-2026-12-21.md` |
+| 22/12 | Ads 02 pausada. Orçamento ativo R$200/dia. Total gasto desde 11/12 ~R$2.053 para 5 pedidos | Dado (Meta) |
 
 ## Os números até 17/12
 | | Valor |

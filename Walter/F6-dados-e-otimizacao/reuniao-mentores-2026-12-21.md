@@ -1,0 +1,35 @@
+---
+name: Reunião com os mentores (Maximeta), 21/12/2026
+description: O que os mentores disseram na call de segunda e o que muda na HellCAT
+---
+# Reunião com os mentores (Maximeta), segunda 21/12/2026
+
+Fonte: resumo do Aure e do Caneco no grupo "Drop Global" (print do WhatsApp de 22/12, trazido pelo Aure). Não temos o áudio: o Caneco gravou a tela sem som.
+
+## Formato combinado
+- **Toda segunda tem reunião** para alinhar como estão as coisas, no formato **FATO, CAUSA E AÇÃO** (call de melhorias e continuidade, ajustando oferta e tráfego).
+
+## O que eles disseram (diagnóstico)
+- O **teste por países não performou bem**. As métricas dentro do site não foram boas. Muitos países podem trazer gente curiosa, e isso encarece um pouco.
+- **Copiar os países onde os concorrentes mais anunciam não funcionou tanto.** Talvez seja por causa dos criativos, mas ainda é teste.
+- **Estamos atraindo público desqualificado**, muitos curiosos. Pode ter relação com o site: muito visitante para pouca venda.
+
+## O que vão fazer (ações)
+1. Filtrar mais os países.
+2. Testar mais criativos, partindo do que já performou e buscando novos.
+3. Otimizações na estrutura do site (ancoragem de preço).
+4. Oferta nova (já teve uma venda).
+5. Nova precificação: "compre 1 leve 3, compre 3 leve 5", com desconto de US$10 no kit de 5 e de US$8 no kit de 3. **O preço final ainda não está claro** (perguntado ao Aure em 23/12). O monitor do site vai avisar quando o carrinho mudar.
+
+## Como isso bate com os dados (Meta, só leitura)
+- 20/12 01h31: Ian pausou 4 dos 5 conjuntos do Teste de Países. 22/12 00h24: pausou a campanha Ads 02 inteira.
+- 21/12 15h08: Ian criou a "[CBO] [Teste de Países] [Ads 03]", R$100/dia, os mesmos 5 blocos de países e criativos novos de Stories (CTV-34/36/38). Isso é a ação 1 e 2 na prática.
+- "Muito visitante para pouca venda" bate com o funil: 11 a 22/12 foram ~580 carrinhos e ~33 checkouts, e conversão da loja entre 0% e 0,5%.
+- Gasto desde 11/12 até 22/12 (parcial): ~R$2.053 para 5 pedidos.
+
+## Perguntas que isso respondeu
+- Por que pausaram o Teste de Países e o que aprenderam: respondida.
+- O que muda na Ads 03: respondida em parte (filtrar países e testar mais criativos).
+- Raciocínio da oferta: em parte (vem nova precificação, sem o porquê do preço de 17/12).
+
+Continuam abertas: orçamento, carrinho → checkout, UTM do #1005, mensagens de clientes, verificação de Taiwan.

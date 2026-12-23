@@ -33,6 +33,7 @@ Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passo
 - [Pasta `automacao/` (rotinas e cartões de automação, na raiz do repositório)](../automacao/README.md)
 - [Automações n8n: proposta para aprovação (inclui revisão do que era descartado e o 2º lote)](ferramentas/automacoes-n8n-proposta.md)
 - [Diário de métricas (1 linha por dia, loja + Meta)](F6-dados-e-otimizacao/diario-metricas.md)
+- [Reunião com os mentores, 21/12 (fato, causa e ação; nova precificação)](F6-dados-e-otimizacao/reuniao-mentores-2026-12-21.md)
 - [**Primeira leitura do Meta Ads (17/12): gargalo carrinho → checkout, orçamento R$280/dia**](F6-dados-e-otimizacao/meta-ads-leitura-2026-12-17.md)
 - [Conversa do grupo com o Grisi (16/12): teste de criativos, estrutura, fornecedor](F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md)
 - [Perguntas para os mentores e para a Ella](00-contexto/perguntas-para-os-mentores.md)
