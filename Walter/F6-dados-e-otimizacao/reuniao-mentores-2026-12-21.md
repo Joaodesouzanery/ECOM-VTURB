@@ -32,4 +32,9 @@ Fonte: resumo do Aure e do Caneco no grupo "Drop Global" (print do WhatsApp de 2
 - O que muda na Ads 03: respondida em parte (filtrar países e testar mais criativos).
 - Raciocínio da oferta: em parte (vem nova precificação, sem o porquê do preço de 17/12).
 
-Continuam abertas: orçamento, carrinho → checkout, UTM do #1005, mensagens de clientes, verificação de Taiwan.
+Complemento do Aure (23/12):
+- Carrinho → checkout: os mentores vão mexer na **página do produto** e no site para ver o que impede as pessoas de chegar ao checkout. **Base para comparar depois:** 11 a 22/12 no Meta, 582 carrinhos e 33 checkouts (~6%).
+- Orçamento: os sócios cobraram os mentores em 22/12; aguardando resposta.
+- Mensagens no Instagram/Facebook: os mentores acham que vale responder, mas quase não chegou mensagem. Falta definir quem responde.
+
+Continuam abertas: orçamento (aguardando), UTM do #1005, verificação de Taiwan, quem responde clientes, preços finais da nova oferta.
