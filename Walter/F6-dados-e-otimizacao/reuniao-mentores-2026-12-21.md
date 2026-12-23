@@ -38,3 +38,10 @@ Complemento do Aure (23/12):
 - Mensagens no Instagram/Facebook: os mentores acham que vale responder, mas quase não chegou mensagem. Falta definir quem responde.
 
 Continuam abertas: orçamento (aguardando), UTM do #1005, verificação de Taiwan, quem responde clientes, preços finais da nova oferta.
+
+## Achado de 23/12: anúncio e site com ofertas diferentes
+- Lido na API do Meta (só leitura): os 6 anúncios ativos da WW (AD2, AD3, AD4, AD6, AD8, AD9) dizem **"Buy 1, get 2 FREE"**. Os anúncios da Ads 03 (CTV-32 a CTV-40 Stories) dizem **"Buy 2, Get 1 Free"**.
+- O site, desde 17/12, cobra US$34,90 por 1 anel e **US$69,90 por 3** (Buy 2 Get 1).
+- Um cliente (death_ofdark) mandou no domingo um print da arte antiga "Buy 1 get 2 FREE" no Instagram.
+- **Hipótese:** parte do carrinho → checkout fraco depois de 17/12 vem daí. A pessoa clica esperando 3 anéis pelo preço de 1, vê o dobro no carrinho e desiste. A nova precificação "compre 1 leve 3" falada na reunião alinharia site e anúncio de novo.
+- **Como testar:** quando site e anúncio estiverem iguais, comparar a taxa carrinho → checkout com a base de 11 a 22/12 (~6%).
