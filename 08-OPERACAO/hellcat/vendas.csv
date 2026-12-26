@@ -1,0 +1,4 @@
+data,pedido,origem,aneis,valor_usd,obs
+,,organico,3,42.00,data e nº do pedido a confirmar no admin
+2026-12-12,,anuncio,5,76.00,apareceu como US$75,31 no painel de 12/12 (data exata a confirmar)
+2026-12-16,,anuncio,5,72.00,venda de hoje informada no chat
