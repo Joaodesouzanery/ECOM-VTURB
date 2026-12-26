@@ -1,0 +1,158 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "rating": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<span class=\"twirl-rating-line\"><span class=\"twirl-stars\">★★★★★</span>5,000+ reviews on Trustpilot</span>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "offers": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'twirl-bundle' %}"
+          }
+        },
+        "trust": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"twirl-trust\">\n<span><i aria-hidden=\"true\">✈</i>Free tracked shipping</span>\n<span><i aria-hidden=\"true\">↺</i>30-day returns</span>\n<span><i aria-hidden=\"true\">◯</i>Adjustable fit</span>\n<span><i aria-hidden=\"true\">🔒</i>Secure checkout</span>\n</div>"
+          }
+        },
+        "about": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<details class=\"twirl-about accordion\"><summary><div class=\"summary__title\"><h2 class=\"h4 accordion__title inline-richtext\">About this piece</h2></div>{{- 'icon-caret.svg' | inline_asset_content -}}</summary><div class=\"accordion__content rte\">{{ product.description }}</div></details>"
+          }
+        },
+        "care": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Care",
+            "icon": "none",
+            "content": "<p>Wipe it with a soft dry cloth after wearing. Keep it away from perfume, lotion and chlorine, and store it in its pouch so the spinner stays smooth.</p>"
+          }
+        },
+        "how": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How buy 2, get 1 free works",
+            "icon": "none",
+            "content": "<ol><li><strong>Pick your deal:</strong> buy 2, get 1 free, or buy 3, get 2 free.</li><li><strong>Choose your pieces:</strong> mix any rings and necklaces.</li><li><strong>Add to cart:</strong> the free pieces come off automatically. No code needed.</li></ol>"
+          }
+        },
+        "ship": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping & returns",
+            "icon": "none",
+            "content": "<ul><li>Free tracked shipping on every order</li><li>Ships in 1–3 business days, delivered in 5–9</li><li>30-day returns</li><li>Arrived damaged? We replace it or refund you</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "rating",
+        "title",
+        "price",
+        "offers",
+        "trust",
+        "about",
+        "care",
+        "how",
+        "ship"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_position": "left",
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "show",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "crew": {
+      "type": "twirl-crew",
+      "blocks": {
+        "m0": {
+          "type": "media",
+          "settings": {}
+        },
+        "m1": {
+          "type": "media",
+          "settings": {}
+        },
+        "m2": {
+          "type": "media",
+          "settings": {}
+        },
+        "m3": {
+          "type": "media",
+          "settings": {}
+        },
+        "m4": {
+          "type": "media",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "settings": {
+        "title": "The Twirl Club",
+        "reviews_text": "5,000+ reviews on Trustpilot",
+        "color_scheme": "scheme-4"
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 5,
+        "columns_desktop": 5,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "recent": {
+      "type": "twirl-recently-viewed",
+      "settings": {
+        "title": "Recently viewed"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "crew",
+    "related-products",
+    "recent"
+  ]
+}

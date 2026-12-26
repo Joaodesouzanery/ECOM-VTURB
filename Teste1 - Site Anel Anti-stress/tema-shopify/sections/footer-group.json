@@ -1,0 +1,62 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "brand": {
+          "type": "text",
+          "settings": {
+            "heading": "Twirl & Co",
+            "subtext": "<p>Everyday rings with a part that moves. Made for restless hands, worn like fine jewelry.</p><p>\u2605\u2605\u2605\u2605\u2605 5,000+ reviews on Trustpilot</p>"
+          }
+        },
+        "shop": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop",
+            "menu": "footer-shop"
+          }
+        },
+        "help": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Help",
+            "menu": "footer"
+          }
+        },
+        "contact": {
+          "type": "text",
+          "settings": {
+            "heading": "Talk to us",
+            "subtext": "<p>support@yourdomain.com<br>Mon to Fri \u00b7 replies within 24h</p><p>Free tracked shipping<br>30-day returns</p>"
+          }
+        }
+      },
+      "block_order": [
+        "brand",
+        "shop",
+        "help",
+        "contact"
+      ],
+      "settings": {
+        "color_scheme": "scheme-4",
+        "newsletter_enable": true,
+        "newsletter_heading": "Join the crew",
+        "enable_follow_on_shop": false,
+        "show_social": true,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}
