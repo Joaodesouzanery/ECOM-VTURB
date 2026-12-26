@@ -4,6 +4,8 @@
 
 **Planilha para marcar (versão viva, no Google Sheets do Aure):** [30 lojas para drop global](https://docs.google.com/spreadsheets/d/1kee7es18iu2WGI0STwO1QNHR6qbb9l1lbCEEDjrq3Aw/edit). Todas começam em branco; os sócios marcam a coluna C (Verde = gostou, Amarelo = mais ou menos, Vermelho = sai) e a linha muda de cor. Cópia de segurança: [30-lojas-drop-global.xlsx](30-lojas-drop-global.xlsx). A aba "Como ler" explica cada coluna.
 
+**Situação em 26/12:** os sócios já marcaram cor em 32 das 34 lojas; faltam Norudia e Laimer. As cores e os comentários valem só na planilha, que pode ter ordem diferente desta cópia. Ainda não há as 5 finalistas.
+
 ## Padrões que apareceram
 1. **Anel anti-estresse (fidget)** em 5 lojas: Luminora, Vielring, Orélina, Anxi Ring, Ideaure. É anel, como a HellCAT; Luminora tem o maior volume da lista (~480 anúncios).
 2. **Joia de fé** em 4: Seven Surahs e CĀIRO (islâmicas), God's Legion (cristã), Asteria (católica). Três têm a maioria dos anúncios com mais de 90 dias.

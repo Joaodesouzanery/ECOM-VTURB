@@ -29,6 +29,10 @@ Para o Aure e os sócios entenderem a operação passo a passo. **Dado** = medid
 | 20/12 | Ian pausa 4 dos 5 conjuntos do Teste de Países (fica Nórdicos e Leste); à noite pausa o AD10 | Dado (Meta) |
 | 21/12 | **Reunião de segunda com os mentores** (formato Fato, Causa e Ação, toda segunda). Teste de países não performou; público curioso; muito visitante para pouca venda. Ações: filtrar países, mais criativos, ancoragem no site, nova precificação (compre 1 leve 3, compre 3 leve 5). Ian cria a Teste de Países Ads 03 (R$100/dia) | Relato + dado. Ver `F6-dados-e-otimizacao/reuniao-mentores-2026-12-21.md` |
 | 22/12 | Ads 02 pausada. Orçamento ativo R$200/dia. Total gasto desde 11/12 ~R$2.053 para 5 pedidos | Dado (Meta) |
+| 22/12 22h57 | Ian baixa o orçamento para R$50/dia por campanha, total **R$100/dia**, de volta ao combinado. Achado: anúncios da WW dizem "Buy 1, get 2 FREE" e o site cobra 3 por US$69,90 | Dado (Meta) |
+| 23/12 | Melhor dia até aqui: 2 pedidos de 1 anel (#1006 EUA, 1ª venda no país, e #1007 Romênia), os 2 creditados à Ads 03 | Dado |
+| 25/12 | Pedido #1008: Ilha da Reunião, 3 anéis, US$73,70. Acumulado desde 11/12: ~R$2.385 para 8 pedidos (~R$298 por pedido) | Dado |
+| 26/12 | Aure prepara 2 mensagens aos mentores: alinhar anúncio com o site e tirar 9 países curiosos. Ver `F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md` | Relato |
 
 ## Os números até 17/12
 | | Valor |

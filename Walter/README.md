@@ -2,20 +2,20 @@
 
 **Esta é a página central do projeto.** Todo conhecimento, ferramenta, decisão e contexto fica nesta pasta, organizado por fases. Antes de mudar algo, leia as [REGRAS](REGRAS.md).
 
-Atualizado em 16/12/2026.
+Atualizado em 26/12/2026.
 
 ## Onde estamos
-Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passos, em ordem:
-1. Conversar com os mentores sobre as perguntas urgentes 1 a 4 (países e imposto dos EUA): [perguntas](00-contexto/perguntas-para-os-mentores.md).
-2. Pedir à Ella custo do anel, peso de 1/3/5 anéis e frete para os 15 países. Lançar na aba Cotações da planilha.
-3. Com os números reais, refazer a margem por país e atualizar esta página.
+Fase de validação: ~R$2.385 em anúncios desde 11/12 para 8 pedidos (até 25/12). Próximos passos, em ordem:
+1. Mandar aos mentores as 2 mensagens de 26/12: [anúncio diferente do site e países curiosos](F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md).
+2. Confirmar com o Ian se os custos da planilha dele incluem frete e imposto, e refazer a margem por país.
+3. Sócios: escolher as 5 lojas finalistas. Meias de bambu: pedir desconto nos kits e preço da embalagem.
 
 ## As fases
 
 | Fase | Status | O que aprendemos | Material |
 |---|---|---|---|
 | F0 Fundamentos | ✅ 10/12 | Cada pedido precisa sobrar dinheiro para pagar o anúncio. Sem imposto, até ~US$18,70 por venda. O pedido de 5 anéis deixa quase 3x mais que o de 3: é a alavanca de lucro. | [Aula](F0-fundamentos/aula-conta-do-negocio.md) · [Planilha](F0-fundamentos/HellCAT_conta_do_negocio.xlsx) · [Como usar](F0-fundamentos/como-usar-a-planilha.md) · [Glossário](F0-fundamentos/glossario.md) |
-| F1 Concorrentes e países | ✅ 10-11/12 | Concorrentes fortes anunciam em EUA, Europa e Japão; nenhum em "mundo todo". Artemis é quase igual à HellCAT (US$49,90 por 4). Nosso pedido de entrada é o mais barato do nicho. O imposto pesa mais que o frete: Japão, Austrália e UK têm a melhor margem; EUA a pior. | [Concorrentes](F1-concorrentes-e-paises/concorrentes-ad-library.md) · [Frete e impostos](F1-concorrentes-e-paises/frete-e-impostos-por-pais.md) · [Lojas do Grisi](F1-concorrentes-e-paises/mineracao-ofertas-grisi.md) · [30 lojas para drop global (18/12)](F1-concorrentes-e-paises/30-lojas-drop-global.md) · [Fichas das 4 lojas de pack do Teste 1 (18/12)](F1-concorrentes-e-paises/fichas-4-ofertas-teste1.md) |
+| F1 Concorrentes e países | ✅ 10-11/12 | Concorrentes fortes anunciam em EUA, Europa e Japão; nenhum em "mundo todo". Artemis é quase igual à HellCAT (US$49,90 por 4). Nosso pedido de entrada é o mais barato do nicho. O imposto pesa mais que o frete: Japão, Austrália e UK têm a melhor margem; EUA a pior. | [Concorrentes](F1-concorrentes-e-paises/concorrentes-ad-library.md) · [Frete e impostos](F1-concorrentes-e-paises/frete-e-impostos-por-pais.md) · [Lojas do Grisi](F1-concorrentes-e-paises/mineracao-ofertas-grisi.md) · [Como avaliar oferta e nicho](F1-concorrentes-e-paises/como-avaliar-oferta-e-nicho.md) · [30 lojas para drop global (18/12)](F1-concorrentes-e-paises/30-lojas-drop-global.md) · [Fichas das 4 lojas de pack do Teste 1 (18/12)](F1-concorrentes-e-paises/fichas-4-ofertas-teste1.md) |
 | F2 Oferta e fornecedores | ⏳ Próxima | Cotar Ella e outros agentes, testar preço por região, achar acessórios. | [F2](F2-oferta-e-fornecedores/README.md) · [Preços das meias de bambu](F2-oferta-e-fornecedores/precificacao-meias-de-bambu.md) |
 | F3 Criativos | ⚪ | Ângulos mapeados; UGC "Worn by the pack" autorizado. Trilha etapa por etapa (biblioteca → oferta → criativos → marca → site → nicho) para o Teste 1. | [F3](F3-criativos/README.md) · [**Trilha de criativos por etapa**](../00-MANUAL/34-trilha-criativos-por-etapa.md) |
 | F4 Loja (conversão) | ⚪ | 1º teste: Buy 2 Get 3 pré-selecionado. | [F4](F4-loja-conversao/README.md) |
@@ -33,6 +33,7 @@ Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passo
 - [Pasta `automacao/` (rotinas e cartões de automação, na raiz do repositório)](../automacao/README.md)
 - [Automações n8n: proposta para aprovação (inclui revisão do que era descartado e o 2º lote)](ferramentas/automacoes-n8n-proposta.md)
 - [Diário de métricas (1 linha por dia, loja + Meta)](F6-dados-e-otimizacao/diario-metricas.md)
+- [**Anúncio x site, 26/12: qual anúncio vendeu e as mensagens para os mentores**](F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md)
 - [Reunião com os mentores, 21/12 (fato, causa e ação; nova precificação)](F6-dados-e-otimizacao/reuniao-mentores-2026-12-21.md)
 - [Carrinhos por país, 23/12 (9 países curiosos = 2/3 dos carrinhos, 0 compra)](F6-dados-e-otimizacao/carrinhos-por-pais-2026-12-23.md)
 - [**Primeira leitura do Meta Ads (17/12): gargalo carrinho → checkout, orçamento R$280/dia**](F6-dados-e-otimizacao/meta-ads-leitura-2026-12-17.md)
@@ -41,8 +42,11 @@ Entre a F1 e a F2, com os anúncios rodando desde 11-12/12/2026. Próximos passo
 - [Como trabalhar com o Aure](00-contexto/como-trabalhar-com-o-aure.md)
 - [**Monitor diário: site HellCAT, vendas da Shopify e Meta Ads** (aviso às 7h47)](ferramentas/monitor-site/README.md)
 - [Como ligar o Meta Ads ao Claude, só leitura (passo a passo com cada tela)](ferramentas/conectar-meta-ads-leitura.md)
+- [Responder clientes no Instagram e Facebook: regras e respostas prontas](ferramentas/atendimento-clientes.md)
+- [Prompts prontos para a extensão do Chrome](ferramentas/prompts-extensao-chrome.md)
 - [Métodos de pesquisa que funcionam](ferramentas/metodos-de-pesquisa.md)
 - [Quem seguir para aprender drop global](referencias/quem-seguir.md)
+- [Influenciadores góticos (lista inicial)](referencias/influenciadores-goticos.md)
 - [Lojas de referência (cópia da base do Notion)](referencias/lojas-referencia.md)
 
 ## Outras pastas do repositório que alimentam o projeto

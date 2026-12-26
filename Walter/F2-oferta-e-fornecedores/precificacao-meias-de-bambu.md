@@ -33,6 +33,16 @@ Tributação 6%, IOF 3,5% sobre o custo, gateway 2,9% + US$ 0,30. Checkout, Shop
 ## Recomendação (os sócios decidem)
 FFORDER nos EUA, França e Alemanha, com 5+5 como oferta principal e 10+10 como segunda opção. No Reino Unido a SANYU sai mais barata por par. Referência de preço: Alessio, 4+4 a US$ 64,99 e 8+8 a US$ 99,99.
 
+## Markup (preço dividido pelo custo do kit, EUA)
+| Kit | FFORDER | SANYU (preços do Aure) |
+|---|---|---|
+| Menor | 5+5: **3,32** | 6+6: 2,88 |
+| Maior | 10+10: 2,56 | 12+12: 2,40 |
+
+Pela regra de custo até 35% do preço (markup de 2,86), passam o 5+5 e, por pouco, o 6+6. O kit maior rende menos por dólar de custo, mas deixa mais dólares por venda para o anúncio.
+
+**Teste sugerido no kit de 12:** lançar a US$ 71,90 com "12 pares, US$ 5,99 cada" bem visível. A US$ 64,90 só compensa se vender uns 20% a mais com o mesmo gasto.
+
 ## A confirmar
 - Desconto das fornecedoras nos kits de 10, 12, 20 e 24 pares (hoje é a cotação multiplicada).
 - Custo da embalagem (está em zero).

@@ -3,6 +3,8 @@
 Só o que depende deles. Quando uma pergunta for respondida, escreva a resposta embaixo dela, com a data, e marque `[x]`.
 
 ## Pendentes para mandar (lembrete diário)
+Texto final das 2 mensagens de 26/12, em tom informal: [anúncio x site](../F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md).
+
 Cópia viva no Notion (página Dropshipping Global → base "Perguntas para os mentores", com Status e Resposta): https://app.notion.com/p/43a076ad95d7819f8cccd9802924854f
 
 Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, marque `[x]` com a data. Quando responderem, leve a resposta para a pergunta certa abaixo.
@@ -22,13 +24,13 @@ Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, 
 - [x] (26/12: Aure diz que já está em conversa com os mentores; sai do lembrete) (23/12) "Sobre as mensagens no Instagram e no Facebook: quem fica responsável por responder, nós ou vocês? Tem algum padrão de resposta?"
 
 ## Urgentes
-- [ ] 1. A campanha vai rodar nos EUA? O imposto de ~31% sobre bijuteria é pago pela loja (envio DDP) ou pelo cliente na entrega? Pelo nosso estudo, o pedido de 3 anéis nos EUA quase não deixa margem (~US$2).
+- [ ] 1. (parte respondida em 22/12: a política do site diz que a loja paga o imposto; falta confirmar na prática e saber o plano para os EUA) A campanha vai rodar nos EUA? O imposto de ~31% sobre bijuteria é pago pela loja (envio DDP) ou pelo cliente na entrega? Pelo nosso estudo, o pedido de 3 anéis nos EUA quase não deixa margem (~US$2).
 - [ ] 2. Com R$100 por dia, por que mundo todo em vez de 3 a 6 países? Nosso estudo de margem aponta Japão, Austrália e Reino Unido como os melhores. Como e quando vão afunilar?
 - [ ] 3. Qual a estrutura da campanha e quais os critérios para pausar, matar ou escalar? Podemos ter acesso de leitura ao Gerenciador?
 - [ ] 4. A loja já tem IOSS (União Europeia) e registro de IVA no Reino Unido? Sem isso, o imposto pode cair no cliente.
 
 ## Custos
-- [ ] 5. Quais custos vocês usaram para validar a oferta (anel, embalagem, frete)? Qual CPA e ROAS vocês consideram o limite? (Nossa conta com hipóteses: CPA ~US$18,70 e ROAS ~2,2 sem imposto.)
+- [ ] 5. (23/12: os custos estão na planilha do Ian; falta saber se incluem frete e imposto) Quais custos vocês usaram para validar a oferta (anel, embalagem, frete)? Qual CPA e ROAS vocês consideram o limite? (Nossa conta com hipóteses: CPA ~US$18,70 e ROAS ~2,2 sem imposto.)
 - [ ] 6. Vocês modelaram a oferta em algum concorrente (a Artemis, por exemplo)?
 
 ## Estrutura e cobrança
