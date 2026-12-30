@@ -1,6 +1,6 @@
 # Como usar a planilha HellCAT_conta_do_negocio.xlsx
 
-> **Atenção (23/12/2026):** os custos desta planilha são estimativas e ficaram **baixos** em relação à planilha oficial do Ian (no Google Drive do Aure, ver [projeto.md](../00-contexto/projeto.md)). Para decidir preço ou CPA, use a do Ian. Falta confirmar com ele se o custo inclui frete e imposto.
+> **Atenção (23/12/2026):** os custos desta planilha são estimativas e ficaram **baixos** em relação à planilha oficial do Ian (no Google Drive do Aure, ver [projeto.md](../00-contexto/projeto.md)). Para decidir preço ou CPA, use a do Ian. O custo já inclui frete e imposto de importação (confirmado pelo Aure em 30/12): não somar por fora.
 
 Arquivo: [HellCAT_conta_do_negocio.xlsx](HellCAT_conta_do_negocio.xlsx) (criada em 10/12/2026). Valores em US$, exceto onde diz R$.
 

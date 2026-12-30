@@ -31,7 +31,7 @@ Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, 
 - [ ] 4. A loja já tem IOSS (União Europeia) e registro de IVA no Reino Unido? Sem isso, o imposto pode cair no cliente.
 
 ## Custos
-- [ ] 5. (23/12: os custos estão na planilha do Ian; falta saber se incluem frete e imposto) Quais custos vocês usaram para validar a oferta (anel, embalagem, frete)? Qual CPA e ROAS vocês consideram o limite? (Nossa conta com hipóteses: CPA ~US$18,70 e ROAS ~2,2 sem imposto.)
+- [ ] 5. (23/12: os custos estão na planilha do Ian; 30/12: frete e imposto já inclusos) Quais custos vocês usaram para validar a oferta (anel, embalagem, frete)? Qual CPA e ROAS vocês consideram o limite? (Nossa conta com hipóteses: CPA ~US$18,70 e ROAS ~2,2 sem imposto.)
 - [ ] 6. Vocês modelaram a oferta em algum concorrente (a Artemis, por exemplo)?
 
 ## Estrutura e cobrança
@@ -48,5 +48,5 @@ Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, 
 - [ ] Custo do anel e material dos anéis.
 - [ ] Peso real de 1, 3 e 5 anéis embalados.
 - [ ] Frete dela para os 15 países do estudo e prazo (úteis ou corridos).
-- [ ] A linha para os EUA já inclui o imposto (DDP)?
+- [x] (30/12, Aure: frete e imposto já estão no custo da planilha) A linha para os EUA já inclui o imposto (DDP)?
 - [ ] Código fiscal (HS) do anel.
