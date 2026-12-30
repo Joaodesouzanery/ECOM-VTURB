@@ -45,3 +45,6 @@ Continuam abertas: orçamento (aguardando), UTM do #1005, verificação de Taiwa
 - Um cliente mandou no domingo um print da arte antiga "Buy 1 get 2 FREE" no Instagram.
 - **Hipótese:** parte do carrinho → checkout fraco depois de 17/12 vem daí. A pessoa clica esperando 3 anéis pelo preço de 1, vê o dobro no carrinho e desiste. A nova precificação "compre 1 leve 3" falada na reunião alinharia site e anúncio de novo.
 - **Como testar:** quando site e anúncio estiverem iguais, comparar a taxa carrinho → checkout com a base de 11 a 22/12 (~6%).
+
+## Segunda 28/12: sem reunião
+Relato do Aure (30/12): os mentores falaram com os sócios que, no fim do ano, não compensa gastar muito nem mudar muita coisa, porque o anúncio fica caro e pouca gente compra no mundo todo. Plano: segurar com orçamento menor até janeiro; em janeiro, mais verba e mais testes (oferta nova, página do produto, criativos).
