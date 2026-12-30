@@ -4,6 +4,8 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 30/12/2026 | Decisão | Foco atual: mapear a operação inteira para repetir em lojas próprias. Para a próxima loja, os sócios querem abrir a própria LLC (sem data) | Pedido do Aure, ideia do Caneco | `F6-dados-e-otimizacao/mapa-dos-anuncios.md`, `F7-playbook/abrir-llc-para-loja-propria.md` |
+| 30/12/2026 | Aprendizado | AD2 foi desligado com 2 vendas, religado em 27/12 e vendeu mais 4 em 3 dias (7 vendas, CPA R$78). Quem já vendeu não sai por um dia ruim | 12 vendas em R$2.780 até 29/12; última semana a R$89 por venda | `F6-dados-e-otimizacao/mapa-dos-anuncios.md` |
 | 26/12/2026 | Aprendizado | Dos 4 anúncios ativos da WW com a promoção antiga, só o AD8 vendeu (12/12). Prioridade é corrigir o anúncio; tirar os 9 países limpa os números, mas economiza pouco | Como testar: carrinho → checkout sem os 9 países, base de 9% | `F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md` |
 | 26/12/2026 | Decisão | Mensagens aos mentores são informais e curtas, uma por assunto. Taiwan, oferta de 17/12, UTM, nova precificação e quem responde clientes já estão em conversa | Pedido do Aure | `00-contexto/perguntas-para-os-mentores.md` |
 | 28/12/2026 | Decisão | Sem reunião de segunda em 28/12. Plano dos mentores: segurar até janeiro (fim de ano é caro e com pouca compra no mundo todo); orçamento reduzido, poucas mudanças. Em janeiro, mais verba e mais testes | Relato do Aure em 30/12 | `F6-dados-e-otimizacao/reuniao-mentores-2026-12-21.md` |

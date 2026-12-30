@@ -33,6 +33,8 @@ Fase de validação: ~R$2.385 em anúncios desde 11/12 para 8 pedidos (até 25/1
 - [Pasta `automacao/` (rotinas e cartões de automação, na raiz do repositório)](../automacao/README.md)
 - [Automações n8n: proposta para aprovação (inclui revisão do que era descartado e o 2º lote)](ferramentas/automacoes-n8n-proposta.md)
 - [Diário de métricas (1 linha por dia, loja + Meta)](F6-dados-e-otimizacao/diario-metricas.md)
+- [**Mapa dos anúncios, 30/12: campanhas, cortes, criativos, nomes e passo a passo para a próxima loja**](F6-dados-e-otimizacao/mapa-dos-anuncios.md) ([dados automáticos](ferramentas/mapa-anuncios/dados-automaticos.md))
+- [**Abrir a LLC para uma loja própria: prazo, custo e impostos**](F7-playbook/abrir-llc-para-loja-propria.md)
 - [**Anúncio x site, 26/12: qual anúncio vendeu e as mensagens para os mentores**](F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md)
 - [Reunião com os mentores, 21/12 (fato, causa e ação; nova precificação)](F6-dados-e-otimizacao/reuniao-mentores-2026-12-21.md)
 - [Carrinhos por país, 23/12 (9 países curiosos = 2/3 dos carrinhos, 0 compra)](F6-dados-e-otimizacao/carrinhos-por-pais-2026-12-23.md)
