@@ -4,6 +4,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 30/12/2026 | Aprendizado | Ano Novo Chinês em 06/02/2027: fornecedores param. Não estrear loja entre o fim de janeiro e o fim de fevereiro | Confirmar datas com a Ella até 10/01 | `F7-playbook/guia-da-loja-nova.md` |
 | 30/12/2026 | Decisão | Foco atual: mapear a operação inteira para repetir em lojas próprias. Para a próxima loja, os sócios querem abrir a própria LLC (sem data) | Pedido do Aure, ideia do Caneco | `F6-dados-e-otimizacao/mapa-dos-anuncios.md`, `F7-playbook/abrir-llc-para-loja-propria.md` |
 | 30/12/2026 | Aprendizado | AD2 foi desligado com 2 vendas, religado em 27/12 e vendeu mais 4 em 3 dias (7 vendas, CPA R$78). Quem já vendeu não sai por um dia ruim | 12 vendas em R$2.780 até 29/12; última semana a R$89 por venda | `F6-dados-e-otimizacao/mapa-dos-anuncios.md` |
 | 26/12/2026 | Aprendizado | Dos 4 anúncios ativos da WW com a promoção antiga, só o AD8 vendeu (12/12). Prioridade é corrigir o anúncio; tirar os 9 países limpa os números, mas economiza pouco | Como testar: carrinho → checkout sem os 9 países, base de 9% | `F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md` |
