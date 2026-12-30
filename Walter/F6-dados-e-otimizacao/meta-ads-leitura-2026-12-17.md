@@ -3,6 +3,7 @@
 Fonte: API da Meta, só leitura (`ads_read`), conta **Hellcat** act_1056633547374279. Moeda da conta: **R$**. Números da Meta (atribuição padrão: clique de 7 dias). **Dado**, salvo onde marcado como hipótese.
 
 ## Conclusão primeiro
+- **Correção de 30/12:** o Meta conta mais carrinhos do que a Shopify. Ver [funil Shopify x Meta](funil-shopify-x-meta-2026-12-30.md).
 - **Gargalo: carrinho → checkout.** De 308 adições ao carrinho, só 17 iniciaram o checkout (5,5%). O anúncio e a página de produto estão funcionando; a venda morre no carrinho.
 - **Orçamento quase triplicou hoje.** Nova campanha "[CBO] [Teste de Países] [Ads 02]" (R$180/dia, começou 18/12 às 02h) + a WW (R$100/dia) = **R$280/dia**, contra os R$100/dia combinados (R$3.000/mês). Pergunta para os mentores.
 

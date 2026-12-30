@@ -4,6 +4,7 @@ Uma linha por evento, mais recente em cima. Formato: data · tipo (decisão / te
 
 | Data | Tipo | O quê | Por quê / resultado | Detalhe |
 |---|---|---|---|---|
+| 30/12/2026 | Aprendizado | O Meta mostra 715 carrinhos de 11 a 29/12; a Shopify, 189 visitas com carrinho (4,8% das visitas) | Medir carrinho pela Shopify. A maior perda está entre visita e carrinho; corrige a leitura de 17/12 | `F6-dados-e-otimizacao/funil-shopify-x-meta-2026-12-30.md` |
 | 30/12/2026 | Aprendizado | Ano Novo Chinês em 06/02/2027: fornecedores param. Não estrear loja entre o fim de janeiro e o fim de fevereiro | Confirmar datas com a Ella até 10/01 | `F7-playbook/guia-da-loja-nova.md` |
 | 30/12/2026 | Decisão | Foco atual: mapear a operação inteira para repetir em lojas próprias. Para a próxima loja, os sócios querem abrir a própria LLC (sem data) | Pedido do Aure, ideia do Caneco | `F6-dados-e-otimizacao/mapa-dos-anuncios.md`, `F7-playbook/abrir-llc-para-loja-propria.md` |
 | 30/12/2026 | Aprendizado | AD2 foi desligado com 2 vendas, religado em 27/12 e vendeu mais 4 em 3 dias (7 vendas, CPA R$78). Quem já vendeu não sai por um dia ruim | 12 vendas em R$2.780 até 29/12; última semana a R$89 por venda | `F6-dados-e-otimizacao/mapa-dos-anuncios.md` |

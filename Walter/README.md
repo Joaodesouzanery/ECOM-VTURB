@@ -42,6 +42,7 @@ Fase de validação: ~R$2.385 em anúncios desde 11/12 para 8 pedidos (até 25/1
 - [Carrinhos por país, 23/12 (9 países curiosos = 2/3 dos carrinhos, 0 compra)](F6-dados-e-otimizacao/carrinhos-por-pais-2026-12-23.md)
 - [**Primeira leitura do Meta Ads (17/12): gargalo carrinho → checkout, orçamento R$280/dia**](F6-dados-e-otimizacao/meta-ads-leitura-2026-12-17.md)
 - [Conversa do grupo com o Grisi (16/12): teste de criativos, estrutura, fornecedor](F6-dados-e-otimizacao/grupo-grisi-2026-12-16.md)
+- [Funil Shopify x Meta, 11 a 29/12: onde a venda se perde](F6-dados-e-otimizacao/funil-shopify-x-meta-2026-12-30.md)
 - [Perguntas para os mentores e para a Ella](00-contexto/perguntas-para-os-mentores.md)
 - [Como trabalhar com o Aure](00-contexto/como-trabalhar-com-o-aure.md)
 - [**Monitor diário: site HellCAT, vendas da Shopify e Meta Ads** (aviso às 7h47)](ferramentas/monitor-site/README.md)
