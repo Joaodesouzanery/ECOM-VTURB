@@ -35,6 +35,7 @@ Fase de validação: ~R$2.385 em anúncios desde 11/12 para 8 pedidos (até 25/1
 - [Diário de métricas (1 linha por dia, loja + Meta)](F6-dados-e-otimizacao/diario-metricas.md)
 - [**Mapa dos anúncios, 30/12: campanhas, cortes, criativos, nomes e passo a passo para a próxima loja**](F6-dados-e-otimizacao/mapa-dos-anuncios.md) ([dados automáticos](ferramentas/mapa-anuncios/dados-automaticos.md))
 - [**Guia da loja nova: nicho, fornecedor, anúncios, atendimento, rotina e calendário 2027**](F7-playbook/guia-da-loja-nova.md)
+- [Ordem das campanhas no Meta: ABO, CBO, aquecimento e fase de aprendizado](F7-playbook/ordem-das-campanhas.md)
 - [**Abrir a LLC para uma loja própria: prazo, custo e impostos**](F7-playbook/abrir-llc-para-loja-propria.md)
 - [**Anúncio x site, 26/12: qual anúncio vendeu e as mensagens para os mentores**](F6-dados-e-otimizacao/anuncio-x-site-2026-12-26.md)
 - [Reunião com os mentores, 21/12 (fato, causa e ação; nova precificação)](F6-dados-e-otimizacao/reuniao-mentores-2026-12-21.md)
