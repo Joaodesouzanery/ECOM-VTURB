@@ -1,0 +1,84 @@
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "header": {
+      "type": "header",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-4",
+        "logo_position": "top-center",
+        "menu": "main-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": false,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "perks": {
+      "type": "twirl-marquee",
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "text": "Silent 360° spin"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "text": "Stainless steel"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "text": "Free tracked shipping"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "text": "Buy 2, get 1 free"
+          }
+        },
+        "m4": {
+          "type": "item",
+          "settings": {
+            "text": "30-day returns"
+          }
+        },
+        "m5": {
+          "type": "item",
+          "settings": {
+            "text": "Adjustable fit"
+          }
+        },
+        "m6": {
+          "type": "item",
+          "settings": {
+            "text": "Buy 3, get 2 free"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6"
+      ]
+    }
+  },
+  "order": [
+    "perks",
+    "header"
+  ]
+}

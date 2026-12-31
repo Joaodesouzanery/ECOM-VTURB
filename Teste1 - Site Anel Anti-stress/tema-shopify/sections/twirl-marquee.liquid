@@ -1,0 +1,16 @@
+{%- comment -%} Scrolling perks strip {%- endcomment -%}
+<div class="twirl-marq" aria-label="{% for block in section.blocks %}{{ block.settings.text | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}">
+  <div class="twirl-marq__track">
+    {%- for i in (1..4) -%}
+      {%- for block in section.blocks -%}<span {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</span><i aria-hidden="true">✦</i>{%- endfor -%}
+    {%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Scrolling perks",
+  "max_blocks": 10,
+  "blocks": [ { "type": "item", "name": "Item", "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "Free tracked shipping" } ] } ],
+  "presets": [ { "name": "Scrolling perks" } ]
+}
+{% endschema %}

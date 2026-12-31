@@ -1,0 +1,26 @@
+{%- liquid
+  assign n = cart.item_count
+  if n >= 5
+    assign msg = 'Best deal unlocked: buy 3, get 2 free.'
+    assign pct = 100
+  elsif n == 4
+    assign msg = 'Add 1 more ring. It is free.'
+    assign pct = 80
+  elsif n == 3
+    assign msg = 'Buy 2, get 1 free unlocked. Add 2 more: buy 3, get 2 free.'
+    assign pct = 50
+  elsif n == 2
+    assign msg = 'Add 1 more ring. It is free.'
+    assign pct = 30
+  else
+    assign msg = 'Add 2 more rings: buy 2, get 1 free.'
+    assign pct = 10
+  endif
+-%}
+{%- if n > 0 -%}
+<div class="twirl-progress" role="status">
+  <p class="twirl-progress__msg">{{ msg }}</p>
+  <div class="twirl-progress__bar" aria-hidden="true"><span style="width: {{ pct }}%"></span></div>
+  <div class="twirl-progress__steps" aria-hidden="true"><span>1 ring</span><span>3 rings · 1 free</span><span>5 rings · 2 free</span></div>
+</div>
+{%- endif -%}

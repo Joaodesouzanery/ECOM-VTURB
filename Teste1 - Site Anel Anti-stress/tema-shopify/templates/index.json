@@ -1,0 +1,202 @@
+{
+  "sections": {
+    "hero": {
+      "type": "twirl-banner",
+      "settings": {
+        "fallback_asset": "hero.jpg",
+        "layout": "left",
+        "height": 720,
+        "focal": "70% center",
+        "eyebrow": "Anti-stress rings",
+        "heading": "Spin away the stress.",
+        "text": "",
+        "button_label": "Shop now",
+        "button_link": "shopify://collections/all",
+        "color_scheme": "scheme-1",
+        "show_tiers": true,
+        "unit": 32.9
+      }
+    },
+    "best": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "best-sellers",
+        "products_to_show": 8,
+        "title": "Best sellers",
+        "heading_size": "h1",
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "link",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 56,
+        "padding_bottom": 24
+      }
+    },
+    "offer": {
+      "type": "twirl-banner",
+      "settings": {
+        "fallback_asset": "offer.jpg",
+        "layout": "split",
+        "eyebrow": "Mix any rings",
+        "heading": "Calm hands, pretty rings.",
+        "text": "",
+        "button_label": "Build your stack",
+        "button_link": "shopify://collections/all",
+        "color_scheme": "scheme-3",
+        "show_tiers": true,
+        "unit": 32.9
+      }
+    },
+    "new": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "New arrivals",
+        "heading_size": "h1",
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "link",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 48,
+        "padding_bottom": 24
+      }
+    },
+    "crew": {
+      "type": "twirl-crew",
+      "blocks": {
+        "m0": {
+          "type": "media",
+          "settings": {}
+        },
+        "m1": {
+          "type": "media",
+          "settings": {}
+        },
+        "m2": {
+          "type": "media",
+          "settings": {}
+        },
+        "m3": {
+          "type": "media",
+          "settings": {}
+        },
+        "m4": {
+          "type": "media",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "settings": {
+        "title": "The Twirl Club",
+        "reviews_text": "5,000+ reviews on Trustpilot",
+        "color_scheme": "scheme-4"
+      }
+    },
+    "news": {
+      "type": "newsletter",
+      "blocks": {
+        "h": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the crew",
+            "heading_size": "h1"
+          }
+        },
+        "p": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>New drops and member-only bundles. No spam.</p>"
+          }
+        },
+        "f": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "h",
+        "p",
+        "f"
+      ],
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "cols": {
+      "type": "collection-list",
+      "blocks": {
+        "c0": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "everyday-spin"
+          }
+        },
+        "c1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "blooms-charms"
+          }
+        },
+        "c2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "beads-chains"
+          }
+        },
+        "c3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "spin-necklaces"
+          }
+        }
+      },
+      "block_order": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "settings": {
+        "title": "Shop by collection",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "show_view_all": true,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "best",
+    "cols",
+    "offer",
+    "new",
+    "crew",
+    "news"
+  ]
+}

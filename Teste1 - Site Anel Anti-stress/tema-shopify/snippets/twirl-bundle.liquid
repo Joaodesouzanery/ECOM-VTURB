@@ -1,0 +1,88 @@
+{%- comment -%} Hellcat-style bundle picker: pick a deal, then choose the other pieces. Discounts come from 2 automatic Buy X Get Y discounts in Shopify. {%- endcomment -%}
+{%- assign p1 = product.price -%}
+{%- assign t3 = p1 | times: 2 -%}
+{%- assign t5 = p1 | times: 3 -%}
+<div class="twb" data-twb data-variant="{{ product.selected_or_first_available_variant.id }}">
+  <p class="twb__mix"><span>Mix any pieces you want</span></p>
+  <label class="twb__opt is-on" data-n="3">
+    <input type="radio" name="twb-{{ product.id }}" value="3" checked>
+    <span class="twb__h"><span><b>Buy 2, get 1 free</b><em>{{ t3 | divided_by: 3 | money }} each</em></span>
+      <span class="twb__p"><strong>{{ t3 | money }}</strong><s>{{ p1 | times: 3 | money }}</s></span></span>
+    <span class="twb__slots"></span>
+  </label>
+  <label class="twb__opt" data-n="5">
+    <input type="radio" name="twb-{{ product.id }}" value="5">
+    <span class="twb__h"><span><b>Buy 3, get 2 free</b><em>Save {{ p1 | times: 5 | minus: t5 | money }}</em></span>
+      <span class="twb__p"><strong>{{ t5 | money }}</strong><s>{{ p1 | times: 5 | money }}</s></span></span>
+    <span class="twb__slots"></span>
+  </label>
+  <label class="twb__opt" data-n="1">
+    <input type="radio" name="twb-{{ product.id }}" value="1">
+    <span class="twb__h"><span><b>Buy 1</b></span><span class="twb__p"><strong>{{ p1 | money }}</strong></span></span>
+    <span class="twb__slots"></span>
+  </label>
+  <p class="twb__note">Free pieces are discounted automatically in the cart.</p>
+  <button type="button" class="button button--full-width twb__add" data-twb-add>Add to cart</button>
+
+  <dialog class="twb__modal" data-twb-modal>
+    <div class="twb__mh"><h3 data-twb-title>Choose your piece</h3><button type="button" data-twb-close aria-label="Close">×</button></div>
+    <div class="twb__pills">
+      <button type="button" class="on" data-f="">All</button>
+      {%- for c in collections -%}{%- if c.handle != 'all' and c.handle != 'frontpage' and c.handle != 'best-sellers' and c.handle != 'new-arrivals' and c.products_count > 0 -%}
+      <button type="button" data-f="{{ c.handle }}">{{ c.title }}</button>
+      {%- endif -%}{%- endfor -%}
+    </div>
+    <div class="twb__grid">
+      {%- for p in collections.all.products limit: 60 -%}
+      {%- assign v = p.selected_or_first_available_variant -%}
+      <button type="button" data-pick="{{ v.id }}" data-title="{{ p.title | escape }}" data-img="{{ p.featured_image | image_url: width: 160 }}" data-c="{% for c in p.collections %}{{ c.handle }} {% endfor %}">
+        {{ p.featured_image | image_url: width: 400 | image_tag: loading: 'lazy', alt: p.title }}<span>{{ p.title }}</span>
+      </button>
+      {%- endfor -%}
+    </div>
+  </dialog>
+</div>
+<script>
+(() => {
+  const root = document.currentScript.previousElementSibling;
+  if (!root || root.dataset.ready) return; root.dataset.ready = 1;
+  const self = { id: root.dataset.variant, title: {{ product.title | json }}, img: {{ product.featured_image | image_url: width: 160 | json }} };
+  const modal = root.querySelector('[data-twb-modal]'), addBtn = root.querySelector('[data-twb-add]');
+  let n = 3, picks = [], slot = 0;
+  const labels = k => k === 3 ? ['Choose your 2nd piece', 'Choose your FREE piece'] : ['Choose your 2nd piece', 'Choose your 3rd piece', 'Choose your FREE piece', 'Choose your FREE piece'];
+  function draw() {
+    root.querySelectorAll('.twb__opt').forEach(o => {
+      const on = +o.dataset.n === n; o.classList.toggle('is-on', on);
+      const box = o.querySelector('.twb__slots'); box.innerHTML = '';
+      if (!on || n === 1) return;
+      box.innerHTML = `<span class="twb__slot is-self"><img src="${self.img}" alt=""><span>${self.title}</span><small>This piece</small></span>` +
+        labels(n).map((t, i) => picks[i]
+          ? `<button type="button" class="twb__slot" data-slot="${i}"><img src="${picks[i].img}" alt=""><span>${picks[i].title}</span><small>Change</small></button>`
+          : `<button type="button" class="twb__slot is-empty" data-slot="${i}"><i>+</i><span>${t}</span></button>`).join('');
+    });
+    const left = n === 1 ? 0 : (n - 1) - picks.filter(Boolean).length;
+    addBtn.textContent = left ? `Choose ${left} more piece${left > 1 ? 's' : ''}` : 'Add to cart';
+    addBtn.disabled = !!left;
+  }
+  root.addEventListener('change', e => { if (e.target.name && e.target.name.startsWith('twb-')) { n = +e.target.value; picks = picks.slice(0, n - 1); draw(); } });
+  root.addEventListener('click', e => {
+    const s = e.target.closest('[data-slot]');
+    if (s) { e.preventDefault(); slot = +s.dataset.slot; root.querySelector('[data-twb-title]').textContent = labels(n)[slot]; modal.showModal(); return; }
+    const pk = e.target.closest('[data-pick]');
+    if (pk) { picks[slot] = { id: pk.dataset.pick, title: pk.dataset.title, img: pk.dataset.img }; modal.close(); draw(); return; }
+    const f = e.target.closest('[data-f]');
+    if (f) { root.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('on', b === f));
+      root.querySelectorAll('[data-pick]').forEach(b => b.hidden = !!f.dataset.f && !b.dataset.c.split(' ').includes(f.dataset.f)); return; }
+    if (e.target.closest('[data-twb-close]')) modal.close();
+  });
+  addBtn.addEventListener('click', async () => {
+    const ids = [self.id].concat(n === 1 ? [] : picks.map(p => p.id));
+    const q = {}; ids.forEach(id => q[id] = (q[id] || 0) + 1);
+    addBtn.disabled = true;
+    await fetch(window.Shopify.routes.root + 'cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ items: Object.entries(q).map(([id, quantity]) => ({ id: +id, quantity })) }) });
+    window.location.href = window.Shopify.routes.root + 'cart';
+  });
+  draw();
+})();
+</script>
