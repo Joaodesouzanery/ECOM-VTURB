@@ -23,6 +23,7 @@ Esta lista entra no fim do aviso das 7h47, como lembrete. Quando o Aure mandar, 
 - [x] (21/12: idem, mudanças na página do produto) (23/12) "Na reunião vocês falaram de público curioso e muito visitante para pouca venda. De 11 a 22/12 foram ~580 carrinhos e só ~33 checkouts. A melhoria do site (ancoragem) vai mexer no carrinho também? Tem algo travando entre o carrinho e o checkout?"
 - [x] (26/12: Aure diz que já está em conversa com os mentores; sai do lembrete) (23/12) "Como vai ficar a nova precificação (compre 1 leve 3, compre 3 leve 5, desconto de US$10 no kit de 5 e US$8 no de 3)? Quais os preços finais de 1, 3 e 5 anéis, e quando entra no site?"
 - [x] (26/12: Aure diz que já está em conversa com os mentores; sai do lembrete) (23/12) "Sobre as mensagens no Instagram e no Facebook: quem fica responsável por responder, nós ou vocês? Tem algum padrão de resposta?"
+- [ ] (01/01) "A verba de R$3.000 acabou em 31/12 e as campanhas seguem rodando a uns R$100/dia. Seguimos assim em janeiro ou muda o orçamento?"
 
 ## Urgentes
 - [ ] 1. (parte respondida em 22/12: a política do site diz que a loja paga o imposto; falta confirmar na prática e saber o plano para os EUA) A campanha vai rodar nos EUA? O imposto de ~31% sobre bijuteria é pago pela loja (envio DDP) ou pelo cliente na entrega? Pelo nosso estudo, o pedido de 3 anéis nos EUA quase não deixa margem (~US$2).
